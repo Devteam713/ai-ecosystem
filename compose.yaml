@@ -1,0 +1,24 @@
+# Local-development services only. This file is for running a local Ollama
+# backend next to the repo during development. It is NOT a production
+# deployment, and nothing here is required to run the test suite (tests use
+# local protocol test servers under tests/ and never touch a real backend).
+#
+# Usage (optional):
+#   docker compose up -d ollama
+#   # then set the local-ollama-* deployment `model` fields in
+#   # configs/models.yaml to models the server actually serves,
+#   # and point the gateway at http://localhost:11434
+services:
+  ollama:
+    # Local Ollama server image. Pulls a public image; no credentials.
+    image: ollama/ollama:latest
+    container_name: ai-ecosystem-ollama
+    ports:
+      # Host port 11434 -> container port 11434 (Ollama default).
+      - "11434:11434"
+    volumes:
+      # Local model data only. Nothing is shared outside this machine.
+      - ollama-data:/root/.ollama
+    # No environment secrets are set here. Ollama needs no API key.
+volumes:
+  ollama-data:

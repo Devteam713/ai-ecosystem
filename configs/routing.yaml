@@ -1,0 +1,28 @@
+# Group preference order per routing strategy. Routing iterates the order
+# for the requested strategy and picks the first group with an eligible
+# deployment (allowlist + capability + local-only + queue capacity).
+group_order:
+  policy_default:
+    - structured_extraction
+    - fast_general
+    - tool_planner
+    - code_specialist
+    - deep_reasoning
+  prefer_latency:
+    - fast_general
+    - structured_extraction
+    - tool_planner
+    - code_specialist
+    - deep_reasoning
+  prefer_efficiency:
+    - fast_general
+    - structured_extraction
+    - tool_planner
+    - code_specialist
+    - deep_reasoning
+  prefer_quality:
+    - deep_reasoning
+    - code_specialist
+    - tool_planner
+    - structured_extraction
+    - fast_general

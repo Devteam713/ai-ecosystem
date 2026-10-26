@@ -1,0 +1,7 @@
+agent:
+  agent_id: builder_agent
+  default_task_type: code_patch
+  default_operation: generate
+  preferred_group: code_specialist
+  local_only: true
+  persist_content: false

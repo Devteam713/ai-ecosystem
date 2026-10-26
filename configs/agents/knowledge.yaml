@@ -1,0 +1,7 @@
+agent:
+  agent_id: knowledge_agent
+  default_task_type: extract
+  default_operation: generate
+  preferred_group: structured_extraction
+  local_only: true
+  persist_content: false

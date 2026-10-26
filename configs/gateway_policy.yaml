@@ -1,0 +1,48 @@
+# Gateway policy: budgets and group allowlists.
+# These are authorization inputs, not header values. Headers never grant
+# authorization; this file (plus deployment data) decides what is allowed.
+policy:
+  max_output_tokens_limit: 4096
+  max_input_chars: 200000
+  max_timeout_ms: 300000
+  default_max_inference_attempts: 1
+  allowed_groups_by_operation:
+    generate:
+      - fast_general
+      - structured_extraction
+      - tool_planner
+      - code_specialist
+      - deep_reasoning
+    embed:
+      - embedding
+    rerank:
+      - reranker
+  task_type_groups:
+    classify:
+      - fast_general
+      - structured_extraction
+    extract:
+      - structured_extraction
+      - fast_general
+    transform:
+      - fast_general
+      - structured_extraction
+    summarize:
+      - fast_general
+      - deep_reasoning
+    answer_grounded:
+      - deep_reasoning
+      - structured_extraction
+      - fast_general
+    code_explain:
+      - code_specialist
+      - deep_reasoning
+    code_patch:
+      - code_specialist
+      - deep_reasoning
+    plan_tools:
+      - tool_planner
+      - deep_reasoning
+    synthesize:
+      - deep_reasoning
+      - fast_general

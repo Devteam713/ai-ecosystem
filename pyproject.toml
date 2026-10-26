@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-ecosystem"
+version = "0.1.0"
+description = "Local Python monorepo: task apps, agents, tools, knowledge, memory, model lab, and a fully working model gateway."
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["core*", "apps*", "agents*", "tools*", "knowledge*", "memory*", "model_lab*"]

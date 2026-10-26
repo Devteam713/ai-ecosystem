@@ -1,0 +1,9 @@
+workflow:
+  workflow_id: example-workflow
+  steps:
+    - step_id: extract
+      agent: knowledge_agent
+      task_type: extract
+    - step_id: summarize
+      agent: analyst_agent
+      task_type: summarize

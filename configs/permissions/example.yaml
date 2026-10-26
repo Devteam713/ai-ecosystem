@@ -1,0 +1,10 @@
+permissions:
+  roles:
+    - role: reader
+      allowed_operations:
+        - generate
+    - role: operator
+      allowed_operations:
+        - generate
+        - embed
+        - rerank

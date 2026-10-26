@@ -1,0 +1,7 @@
+agent:
+  agent_id: analyst_agent
+  default_task_type: summarize
+  default_operation: generate
+  preferred_group: deep_reasoning
+  local_only: true
+  persist_content: false
