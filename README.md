@@ -14,7 +14,7 @@ python3 -m unittest discover -s tests -t .
 
 | Component | Status |
 |---|---|
-| `core/model_gateway/` | **Real.** Header validation, policy, routing, scheduling, recovery budgets, response validation, telemetry, heuristic input screening, and real HTTP adapters (Ollama, OpenAI-compatible). No fake adapter exists in the product package. See `docs/gateway.md`. |
+| `core/model_gateway/` | **Real.** Header validation, policy, routing, scheduling, recovery budgets, response validation, telemetry, heuristic input screening, and real HTTP adapters (Ollama, OpenAI-compatible, OpenAI, Grok, Anthropic). No fake adapter exists in the product package. No vendor SDKs are used — the provider adapters speak the providers' HTTP APIs directly with `urllib`, keeping the repo stdlib-only. See `docs/gateway.md`. |
 | `core/store/` | **Real.** Shared on-disk JSON/JSONL store (`data/`, gitignored) for tasks, workflows, events, and telemetry, used by the API and the dashboard. |
 | `core/orchestrator/` | **Real.** Sequential steps, conditional branches on prior outputs, approval gates, failure jumps to recovery steps, opt-in pause on screened-flagged steps, and serializable state. |
 | `apps/api/` | **Real.** Task submission + status backed by the gateway and the shared store. Screen-flagged tasks are held as `awaiting_review` until released or rejected. |
@@ -30,23 +30,31 @@ python3 -m unittest discover -s tests -t .
 
 Everything in the product path is wired to real backends, but a model
 call needs a backend to exist. The shipped registry names real backend
-types (`ollama`, `openai_compatible`) with a `model` field the operator
-must set to a model their backend actually serves — the placeholder
-value `OPERATOR_SET_MODEL` is intentionally not a real model, and no
-model is claimed to be installed anywhere. To run a real call:
+types (`ollama`, `openai_compatible`, `openai`, `grok`, `anthropic`)
+with a `model` field the operator must set to a model their backend
+actually serves — the placeholder value `OPERATOR_SET_MODEL` is
+intentionally not a real model, and no model is claimed to be installed
+anywhere. To run a real call:
 
 1. Start local Ollama (`ollama serve`), pull a model you use
    (`ollama pull <model>`), and set the `model` field in
    `configs/models.yaml` to that model; **or**
 2. Set `OPENAI_COMPATIBLE_BASE_URL` and `OPENAI_COMPATIBLE_API_KEY` in
    the environment and set the remote deployment's `model` field to a
-   model that backend serves.
+   model that backend serves; **or**
+3. Set a provider key in the environment — `OPENAI_API_KEY` (OpenAI),
+   `XAI_API_KEY` (Grok), or `ANTHROPIC_API_KEY` (Claude) — and set the
+   matching remote deployment's `model` field to a model that provider
+   serves. Grok and Anthropic expose no embeddings endpoint, and
+   Anthropic exposes no models-list endpoint; those operations fail
+   with `unsupported_operation` rather than fabricated results.
 
-Live-backend behavior against a real Ollama/OpenAI-compatible server is
-**UNTESTED from this build environment** (no backend was reachable
-here); adapter behavior is verified against local protocol test servers
-under `tests/` that speak the real protocols. That verification is
-reported as what it is — protocol-level, not a live-backend proof.
+Live-backend behavior against a real Ollama/OpenAI-compatible/OpenAI/
+Grok/Anthropic server is **UNTESTED from this build environment** (no
+backend was reachable here); adapter behavior is verified against
+local protocol test servers under `tests/` that speak the real
+protocols. That verification is reported as what it is —
+protocol-level, not a live-backend proof.
 
 ## Sandbox exception (stated plainly, not hidden)
 
@@ -88,9 +96,10 @@ and its tests.
 ## Safety
 
 - No real API keys, tokens, or credentials anywhere in this repo.
-  `.env.example` contains placeholders only. The OpenAI-compatible adapter
-  reads its key from an environment variable only, never from code, and
-  never logs it.
+  `.env.example` contains placeholders only. The provider adapters
+  read their keys from environment variables only
+  (`OPENAI_COMPATIBLE_API_KEY`, `OPENAI_API_KEY`, `XAI_API_KEY`,
+  `ANTHROPIC_API_KEY`), never from code, and never log them.
 - `tools/sandbox_runner.py` never executes code. It returns a plan.
 - `tools/workspace_reader.py` refuses any path outside its configured root.
 - Tests use local protocol test servers under `tests/` only; adversarial

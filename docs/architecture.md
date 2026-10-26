@@ -38,7 +38,8 @@ caller (app, agent, orchestrator)
     -> routing.select_group            (strategy + capability + local-only)
     -> scheduler.select + checkout     (queue limits, least-loaded)
     -> recovery loop                   (attempt budget = max_inference_attempts)
-    -> adapter call                    (ollama / openai_compatible — real HTTP)
+    -> adapter call                    (ollama / openai_compatible /
+                                        openai / grok / anthropic — real HTTP)
     -> validation.validate_response    (json_schema / tool_calls / text;
                                         tool calls need the declared capability
                                         and, when set, the policy allowlist)

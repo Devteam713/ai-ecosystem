@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from core.model_gateway.contracts import CAPABILITIES, PREFERRED_GROUPS, GatewayError
 from core.model_gateway.yaml_subset import load_yaml_file
 
-ADAPTER_TYPES = ("ollama", "openai_compatible")
+ADAPTER_TYPES = ("ollama", "openai_compatible", "openai", "grok", "anthropic")
 
 
 @dataclass(frozen=True)

@@ -18,6 +18,10 @@ class AdapterResponse:
     output: Any
     model_id: str
     latency_ms: float = 0.0
+    # Token usage reported by the backend, when the backend reports it
+    # (currently only the Anthropic adapter populates this). Never
+    # fabricated; None means the backend did not report usage.
+    usage: dict | None = None
 
 
 class BaseAdapter:

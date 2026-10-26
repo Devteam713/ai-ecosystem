@@ -20,9 +20,10 @@ Fully working core under `core/model_gateway/`. Standard library only.
    failover) never exceed `limits.max_inference_attempts`. Only retryable
    adapter errors are retried; validation/policy/queue errors fail fast.
    Elapsed time is checked against `limits.timeout_ms` before each attempt.
-7. Adapter call — `ollama` or `openai_compatible`, real HTTP via `urllib`.
-   There is no fake adapter and no silent fallback: an empty registry
-   or an unreachable backend fails with `adapter_not_configured`.
+7. Adapter call — `ollama`, `openai_compatible`, `openai`, `grok`, or
+   `anthropic`, real HTTP via `urllib`. There is no fake adapter and
+   no silent fallback: an empty registry or an unreachable backend
+   fails with `adapter_not_configured`.
 8. `validation.validate_response` — json_schema (types, required,
    additionalProperties), tool-call shape (requires the declared
    `tool_calls` capability and, when set, the policy allowlist), or text
@@ -70,37 +71,66 @@ Validation checks shape. Authorization lives in `policy.py`:
   never in configs. Missing key or base URL, or a refused connection,
   raises `adapter_not_configured` before any network use. Rerank ->
   `unsupported_operation`.
-- Rerank has no deployment on purpose: neither shipped backend exposes
+- `adapters/openai_compatible.py` also serves the `openai` deployment
+  type (same API shape): default base `https://api.openai.com/v1`,
+  Bearer key from `OPENAI_API_KEY` (falling back to
+  `OPENAI_COMPATIBLE_API_KEY` if that is already set). Embeddings
+  supported; rerank -> `unsupported_operation`.
+- `adapters/grok.py` — thin subclass of the OpenAI-compatible adapter
+  for xAI's Grok API (same chat/models shape, default base
+  `https://api.x.ai/v1`, Bearer key from `XAI_API_KEY` only). The one
+  difference: xAI exposes no embeddings endpoint, so `embed` raises
+  `unsupported_operation` — vectors are never fabricated. Rerank ->
+  `unsupported_operation`.
+- `adapters/anthropic.py` — Anthropic's native Messages API (not
+  OpenAI-shaped, so its own implementation): `POST
+  {base_url}/v1/messages` with an `x-api-key` header and an
+  `anthropic-version` header (2023-06-01); key from
+  `ANTHROPIC_API_KEY` only. System turns split into a separate
+  `system` field; `text` content blocks concatenate into the output;
+  `tool_use` blocks map to the gateway's tool-call shape; the
+  `usage` block (`input_tokens`/`output_tokens`) is carried on the
+  response when present. Anthropic exposes no embeddings endpoint and
+  no models-list endpoint, so `embed` AND `health()` raise
+  `unsupported_operation` — health is not faked against an unrelated
+  endpoint. Rerank -> `unsupported_operation`.
+- Rerank has no deployment on purpose: no shipped backend exposes
   a rerank endpoint, and this repo never fabricates rerank scores.
+  Grok and Anthropic likewise have no embedding deployment.
 
 ## Registry and configs
 
 `configs/models.yaml` names real backend deployments: each entry has a
-backend type (`ollama` or `openai_compatible`), a `base_url`, and a
-`model` field. **The operator must set `model` to a model their backend
-actually serves.** The shipped placeholder `OPERATOR_SET_MODEL` is
-intentionally not a real model; no specific model is claimed to be
-installed anywhere. A call against the placeholder fails at the backend
-with a typed adapter error.
+backend type (`ollama`, `openai_compatible`, `openai`, `grok`, or
+`anthropic`), a `base_url`, and a `model` field. **The operator must
+set `model` to a model their backend actually serves.** The shipped
+placeholder `OPERATOR_SET_MODEL` is intentionally not a real model; no
+specific model is claimed to be installed anywhere. A call against the
+placeholder fails at the backend with a typed adapter error. Remote
+deployments (`is_local: false`) are excluded from `local_only=true`
+requests by the policy filter; only local Ollama deployments serve
+those.
 
 ## Tests use local protocol servers, not fakes
 
 Deterministic adapter tests run against local HTTP servers under
 `tests/helpers/` (stdlib `http.server`, labeled test-only in their
-files) that speak the real Ollama / OpenAI-compatible protocols,
-including failure injection (N×503 then success, malformed JSON,
-delays). The adapter code under test is the real HTTP code; only the
-backend endpoint is local. Product code never imports anything from
-`tests/`.
+files) that speak the real Ollama / OpenAI-compatible / Anthropic
+Messages protocols, including failure injection (N×503 then success,
+malformed JSON, delays, 401 auth failures). The adapter code under
+test is the real HTTP code; only the backend endpoint is local.
+Product code never imports anything from `tests/`.
 
 ## Live-backend status
 
-**UNTESTED from this build environment.** No live Ollama or
-OpenAI-compatible backend was reachable here, so no live call is
-claimed. Adapter behavior is verified at the protocol level against the
-local test servers. Live verification is an open item for an environment
-with a backend: start Ollama (or set the OpenAI-compatible env vars),
-set the `model` fields, and run `python3 -m apps.cli.main demo`.
+**UNTESTED from this build environment.** No live Ollama,
+OpenAI-compatible, OpenAI, Grok, or Anthropic backend was reachable
+here, so no live call is claimed for any provider. Adapter behavior is
+verified at the protocol level against the local test servers. Live
+verification is an open item for an environment with a backend and
+keys: set the provider key env var (`OPENAI_API_KEY`, `XAI_API_KEY`,
+or `ANTHROPIC_API_KEY`), set the `model` fields, and run
+`python3 -m apps.cli.main demo`.
 
 ## Example request (smoke — requires a real backend)
 

@@ -8,12 +8,20 @@ product code and must never be imported by product modules.
 - OllamaTestServer: POST /api/chat, POST /api/embeddings, GET /api/tags.
 - OpenAITestServer: POST /v1/chat/completions, POST /v1/embeddings,
   GET /v1/models (optionally requires a Bearer token, 401 otherwise).
+  Also serves the Grok and OpenAI deployment types, which share this
+  protocol shape (Grok embeddings are never called: the Grok adapter
+  refuses them before any HTTP).
+- AnthropicTestServer: POST /v1/messages speaking Anthropic's native
+  Messages API (content blocks, usage). There is deliberately no GET
+  route: Anthropic exposes no models-list endpoint, so the adapter's
+  health check is unsupported rather than faked.
 
 Both support failure injection for recovery/error tests:
-``fail_next(n)`` fails the next n requests with HTTP 503, and
-``malformed_next()`` returns invalid JSON once. Responses are
-test fixtures configured by the test; the adapter code under test is
-always the real product adapter.
+``fail_next(n)`` fails the next n requests with HTTP 503,
+``malformed_next()`` returns invalid JSON once, and
+``unauthorized_next(n)`` returns HTTP 401 n times (auth-failure
+mapping). Responses are test fixtures configured by the test; the
+adapter code under test is always the real product adapter.
 """
 
 from __future__ import annotations
@@ -46,9 +54,11 @@ class _State:
     def __init__(self) -> None:
         self.chat_content: str = "test backend response"
         self.chat_tool_calls: list | None = None
+        self.anthropic_tool_calls: list | None = None
         self.embedding: list = list(DEFAULT_EMBEDDING)
         self.fail_next: int = 0
         self.malformed_next: bool = False
+        self.unauthorized_next: int = 0
         self.delay_seconds: float = 0.0
         self.requests: list = []
 
@@ -83,10 +93,25 @@ def _make_handler(state: _State, kind: str):
             except ValueError:
                 return {}
 
+        def _record(self, method: str) -> None:
+            state.requests.append(
+                {
+                    "method": method,
+                    "path": self.path,
+                    "body": {},
+                    "auth": self.headers.get("Authorization"),
+                    "x_api_key": self.headers.get("x-api-key"),
+                }
+            )
+
         def _maybe_fail(self) -> bool:
             if state.malformed_next:
                 state.malformed_next = False
                 self._send_raw(200, b"{not json")
+                return True
+            if state.unauthorized_next > 0:
+                state.unauthorized_next -= 1
+                self._send_json(401, {"error": "test-injected auth failure"})
                 return True
             if state.fail_next > 0:
                 state.fail_next -= 1
@@ -98,7 +123,15 @@ def _make_handler(state: _State, kind: str):
             if state.delay_seconds:
                 time.sleep(state.delay_seconds)
             body = self._read_body()
-            state.requests.append({"method": "POST", "path": self.path, "body": body})
+            state.requests.append(
+                {
+                    "method": "POST",
+                    "path": self.path,
+                    "body": body,
+                    "auth": self.headers.get("Authorization"),
+                    "x_api_key": self.headers.get("x-api-key"),
+                }
+            )
             if self._maybe_fail():
                 return
             if kind == "ollama" and self.path == "/api/chat":
@@ -123,13 +156,36 @@ def _make_handler(state: _State, kind: str):
                     self._send_json(401, {"error": "missing bearer token"})
                     return
                 self._send_json(200, {"data": [{"embedding": state.embedding}]})
+            elif kind == "anthropic" and self.path == "/v1/messages":
+                if not self.headers.get("x-api-key"):
+                    self._send_json(401, {"error": "missing api key"})
+                    return
+                blocks: list = [{"type": "text", "text": state.chat_content}]
+                if state.anthropic_tool_calls is not None:
+                    for index, call in enumerate(state.anthropic_tool_calls):
+                        blocks.append(
+                            {
+                                "type": "tool_use",
+                                "id": f"toolu-test-{index}",
+                                "name": call["name"],
+                                "input": call["input"],
+                            }
+                        )
+                self._send_json(
+                    200,
+                    {
+                        "content": blocks,
+                        "usage": {"input_tokens": 10, "output_tokens": 5},
+                        "stop_reason": "end_turn",
+                    },
+                )
             else:
                 self._send_json(404, {"error": "unknown test route"})
 
         def do_GET(self):  # noqa: N802
             if state.delay_seconds:
                 time.sleep(state.delay_seconds)
-            state.requests.append({"method": "GET", "path": self.path, "body": {}})
+            self._record("GET")
             if kind == "ollama" and self.path == "/api/tags":
                 self._send_json(200, {"models": [{"name": "test-model"}]})
             elif kind == "openai" and self.path == "/v1/models":
@@ -166,6 +222,9 @@ class _TestServer:
     def malformed_next(self) -> None:
         self.state.malformed_next = True
 
+    def unauthorized_next(self, count: int = 1) -> None:
+        self.state.unauthorized_next = count
+
 
 class OllamaTestServer(_TestServer):
     def __init__(self) -> None:
@@ -175,6 +234,11 @@ class OllamaTestServer(_TestServer):
 class OpenAITestServer(_TestServer):
     def __init__(self) -> None:
         super().__init__("openai")
+
+
+class AnthropicTestServer(_TestServer):
+    def __init__(self) -> None:
+        super().__init__("anthropic")
 
 
 def default_test_deployments(base_url: str, adapter: str, model: str = "test-model") -> list:

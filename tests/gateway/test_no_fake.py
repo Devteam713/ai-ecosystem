@@ -55,7 +55,12 @@ class NoFakeTests(unittest.TestCase):
 
     def test_fake_not_in_adapter_types(self):
         self.assertNotIn("fake", ADAPTER_TYPES)
-        self.assertEqual(set(ADAPTER_TYPES), {"ollama", "openai_compatible"})
+        # Updated when the provider backends landed: the set grows, but
+        # "fake" must never be in it.
+        self.assertEqual(
+            set(ADAPTER_TYPES),
+            {"ollama", "openai_compatible", "openai", "grok", "anthropic"},
+        )
 
     def test_factory_rejects_unknown_adapter_type(self):
         deployment = Deployment(

@@ -5,10 +5,10 @@ with ``AI_ECOSYSTEM_DATA_DIR``), so ``status`` works across CLI
 invocations and the dashboard reads the same records.
 
 There is no demo/fake mode. Every gateway call goes to the real
-registry (Ollama by default, OpenAI-compatible when configured). If no
-backend is reachable, the command fails cleanly with
-``adapter_not_configured`` and instructions — it never prints
-fabricated model output.
+registry (Ollama by default, OpenAI-compatible or a provider backend
+— OpenAI, Grok, Anthropic — when configured). If no backend is
+reachable, the command fails cleanly with ``adapter_not_configured``
+and instructions — it never prints fabricated model output.
 """
 
 from __future__ import annotations
@@ -61,6 +61,10 @@ BACKEND_INSTRUCTIONS = (
     "     and OPENAI_COMPATIBLE_API_KEY in the environment, and set the\n"
     "     `model` field of the remote deployment in configs/models.yaml\n"
     "     to a model that backend serves.\n"
+    "  3. Use a provider backend: set OPENAI_API_KEY (OpenAI), XAI_API_KEY\n"
+    "     (Grok), or ANTHROPIC_API_KEY (Claude) in the environment, and\n"
+    "     set the `model` field of the matching remote deployment in\n"
+    "     configs/models.yaml to a model that provider serves.\n"
     "No output was fabricated."
 )
 

@@ -19,7 +19,9 @@ from __future__ import annotations
 import os
 import time
 
+from core.model_gateway.adapters.anthropic import AnthropicAdapter
 from core.model_gateway.adapters.base import BaseAdapter
+from core.model_gateway.adapters.grok import GrokAdapter
 from core.model_gateway.adapters.ollama import OllamaAdapter
 from core.model_gateway.adapters.openai_compatible import OpenAICompatibleAdapter
 from core.model_gateway.contracts import GatewayError, ValidatedRequest, validate_request
@@ -42,6 +44,27 @@ def default_adapter_factory(deployment) -> BaseAdapter:
         )
     if deployment.adapter == "openai_compatible":
         return OpenAICompatibleAdapter(
+            model_id, deployment.base_url, deployment.is_local, deployment.capabilities
+        )
+    if deployment.adapter == "openai":
+        # OpenAI's own API shape is the OpenAI-compatible shape; the only
+        # differences are the default base URL and the key env var.
+        return OpenAICompatibleAdapter(
+            model_id,
+            deployment.base_url,
+            deployment.is_local,
+            deployment.capabilities,
+            key_env_vars=("OPENAI_API_KEY", "OPENAI_COMPATIBLE_API_KEY"),
+            default_base_url="https://api.openai.com/v1",
+            base_url_env_var=None,
+            backend_label="openai",
+        )
+    if deployment.adapter == "grok":
+        return GrokAdapter(
+            model_id, deployment.base_url, deployment.is_local, deployment.capabilities
+        )
+    if deployment.adapter == "anthropic":
+        return AnthropicAdapter(
             model_id, deployment.base_url, deployment.is_local, deployment.capabilities
         )
     raise GatewayError(
