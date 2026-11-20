@@ -1,0 +1,125 @@
+# promtool test rules for deploy/prometheus/alerts.yaml (SX-03).
+# Run: promtool test rules deploy/prometheus/alerts_test.yaml
+# (from the ai-ecosystem repo root). Each case feeds recorded
+# cumulative-counter series and pins when the alert is pending vs
+# firing, including the `for: 5m` hold period. The series are
+# synthetic by design -- they stand in for scraped /metrics values;
+# the live-stack proof that real scrapes feed these rules is the
+# Prometheus run in docs/monitoring-sx03.md, and the evaluator in
+# core/metrics/alerts.py proves the same thresholds against live
+# store values.
+rule_files:
+  - alerts.yaml
+
+evaluation_interval: 15s
+
+tests:
+  - interval: 15s
+    input_series:
+      - series: 'sentinelx_policy_decisions_total{decision="block"}'
+        values: 0+2x28
+      - series: 'sentinelx_policy_decisions_total{decision="allow"}'
+        values: 0+2x28
+      - series: 'sentinelx_policy_decisions_total{decision="flag_for_review"}'
+        values: 0+1x28
+    alert_rule_test:
+      - eval_time: 2m
+        alertname: SentinelXHighBlockRate
+        exp_alerts: []
+      - eval_time: 7m
+        alertname: SentinelXHighBlockRate
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+            exp_annotations:
+              summary: 'Blocked-request share over 5m above 20%'
+
+  - interval: 15s
+    input_series:
+      - series: 'sentinelx_entropy_band_total{band="high"}'
+        values: 0+2x28
+      - series: 'sentinelx_entropy_band_total{band="normal"}'
+        values: 0+2x28
+      - series: 'sentinelx_entropy_band_total{band="low"}'
+        values: 0+0x28
+    alert_rule_test:
+      - eval_time: 2m
+        alertname: SentinelXEntropyAnomaly
+        exp_alerts: []
+      - eval_time: 7m
+        alertname: SentinelXEntropyAnomaly
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+            exp_annotations:
+              summary: 'High-entropy-band share over 5m above 30%'
+
+  - interval: 15s
+    input_series:
+      - series: 'sentinelx_trust_score_bucket{le="0.5"}'
+        values: 0+1x28
+      - series: 'sentinelx_trust_score_count'
+        values: 0+1x28
+    alert_rule_test:
+      - eval_time: 2m
+        alertname: SentinelXLowTrustSurge
+        exp_alerts: []
+      - eval_time: 7m
+        alertname: SentinelXLowTrustSurge
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+            exp_annotations:
+              summary: 'Low-trust decision share over 5m above 40%'
+
+  - interval: 15s
+    input_series:
+      - series: 'sentinelx_errors_total{error_code="max_attempts_exceeded"}'
+        values: 0+1x28
+      - series: 'sentinelx_requests_total'
+        values: 0+5x28
+    alert_rule_test:
+      - eval_time: 2m
+        alertname: SentinelXHighErrorRate
+        exp_alerts: []
+      - eval_time: 7m
+        alertname: SentinelXHighErrorRate
+        exp_alerts:
+          - exp_labels:
+              severity: warning
+            exp_annotations:
+              summary: 'Failed-request share over 5m above 10%'
+
+  - interval: 15s
+    input_series:
+      - series: 'sentinelx_policy_decisions_total{decision="block"}'
+        values: 0+0x28
+      - series: 'sentinelx_policy_decisions_total{decision="allow"}'
+        values: 0+5x28
+      - series: 'sentinelx_policy_decisions_total{decision="flag_for_review"}'
+        values: 0+0x28
+      - series: 'sentinelx_entropy_band_total{band="high"}'
+        values: 0+0x28
+      - series: 'sentinelx_entropy_band_total{band="normal"}'
+        values: 0+5x28
+      - series: 'sentinelx_trust_score_bucket{le="0.5"}'
+        values: 0+0x28
+      - series: 'sentinelx_trust_score_count'
+        values: 0+5x28
+      - series: 'sentinelx_errors_total{error_code="max_attempts_exceeded"}'
+        values: 0+0x28
+      - series: 'sentinelx_requests_total'
+        values: 0+5x28
+    alert_rule_test:
+      - eval_time: 7m
+        alertname: SentinelXHighBlockRate
+        exp_alerts: []
+      - eval_time: 7m
+        alertname: SentinelXEntropyAnomaly
+        exp_alerts: []
+      - eval_time: 7m
+        alertname: SentinelXLowTrustSurge
+        exp_alerts: []
+      - eval_time: 7m
+        alertname: SentinelXHighErrorRate
+        exp_alerts: []

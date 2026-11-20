@@ -1,0 +1,50 @@
+# Production-style app service (SX-07). Pair with compose.yaml's local
+# Ollama service only if a local backend is wanted:
+#   docker compose -f compose.yaml -f compose.app.yaml up
+#
+# Security notes, all enforced by this file's shape, not by convention:
+# - The dashboard has no authentication, so the port is published on
+#   localhost only (127.0.0.1:8000). Never change that binding without
+#   adding authentication first.
+# - Environment entries are bare names: values pass through from the
+#   host environment at compose time and NO value is stored in this
+#   file. An unset key stays unset/empty in the container, which the
+#   adapters treat as unconfigured.
+# - The store lives in the named volume app-data, outside the image, so
+#   rolling back the image never deletes task/event history (see
+#   deploy/rollback.md).
+# - The healthcheck hits /health (liveness). Orchestrators that need
+#   readiness should additionally poll /ready, which strictly parses
+#   every store and answers 503 on corruption.
+#
+# This file is statically validated but has NOT been applied in this
+# environment: the container runtime cannot start here. A real
+# `docker compose up` is still pending real infrastructure.
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ai-ecosystem-dashboard:0.1.0
+    container_name: ai-ecosystem-dashboard
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      - OPENAI_API_KEY
+      - OPENAI_COMPATIBLE_API_KEY
+      - OPENAI_COMPATIBLE_BASE_URL
+      - XAI_API_KEY
+      - ANTHROPIC_API_KEY
+      - OLLAMA_BASE_URL
+    volumes:
+      - app-data:/data
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+
+volumes:
+  app-data:

@@ -1,0 +1,20 @@
+# Build context hygiene (SX-07). Nothing secret or stateful may enter
+# the image: no .env, no runtime data, no caches, no test/docs weight.
+.git
+__pycache__
+*.py[cod]
+.venv
+venv
+.env
+data/
+.ai-ecosystem-tasks.json
+*.log
+.DS_Store
+tests/
+.github/
+docs/
+deploy/
+compose.yaml
+compose.app.yaml
+Dockerfile
+.dockerignore

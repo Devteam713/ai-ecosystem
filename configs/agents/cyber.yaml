@@ -1,0 +1,29 @@
+agent:
+  agent_id: cyber_agent
+  default_task_type: security_review
+  default_operation: generate
+  preferred_group: code_specialist
+  local_only: true
+  persist_content: false
+skills:
+  - authorization
+  - recon
+  - probes
+  - review
+  - hardening
+  - report
+  - network_scan
+  - phishing_analysis
+  - malware_indicators
+  - tooling
+  - exploit_map
+  - wireless_audit
+  - azure_audit
+  - summarize
+probes:
+  max_probes_per_run: 12
+  delay_seconds: 0.1
+  timeout_seconds: 5
+network_scan:
+  timeout_seconds: 1
+  max_ports: 100

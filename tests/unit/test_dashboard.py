@@ -21,7 +21,7 @@ sys.path.insert(
 from apps.dashboard.server import Dashboard, serve
 from core.events.events import EventEmitter
 from core.orchestrator.workflow import Step, Workflow
-from core.store.store import TaskStore, WorkflowStore
+from core.store.store import EventLog, TaskStore, WorkflowStore
 from tests.helpers.servers import OllamaTestServer, make_test_service
 
 
@@ -141,6 +141,91 @@ class DashboardTests(unittest.TestCase):
         with self.assertRaises(urllib.error.HTTPError) as ctx:
             self._get("/tasks/nope")
         self.assertEqual(ctx.exception.code, 404)
+
+    def test_index_labels_source_agent_and_freshness(self):
+        TaskStore(self.tmp.name).put(
+            {
+                "task_id": "task-dash-label",
+                "status": "completed",
+                "request": {"headers": {"agent_id": "agent-label-check"}},
+                "result": {"model_id": "test-fast"},
+                "error_code": None,
+                "error_message": None,
+                "created_at": 1.0,
+            }
+        )
+        EventLog(self.tmp.name).append(
+            {"task_id": "task-dash-label", "event_type": "completed",
+             "timestamp": 1793067000.0}
+        )
+        status, body = self._get("/")
+        self.assertEqual(status, 200)
+        self.assertIn("live store data from", body)
+        self.assertIn(self.tmp.name, body)
+        self.assertIn("agent-label-check", body)
+        self.assertIn("Latest event or telemetry:", body)
+        self.assertIn("test-fast", body)
+        self.assertIn('beginning with "test-"', body)
+
+    def test_source_column_distinguishes_test_live_unknown(self):
+        # TEST: model id from a local test backend.
+        TaskStore(self.tmp.name).put(
+            {
+                "task_id": "task-dash-test",
+                "status": "completed",
+                "request": {},
+                "result": {"model_id": "test-fast"},
+                "error_code": None,
+                "error_message": None,
+                "created_at": 1.0,
+            }
+        )
+        # LIVE: model id from a real backend deployment.
+        TaskStore(self.tmp.name).put(
+            {
+                "task_id": "task-dash-live",
+                "status": "completed",
+                "request": {},
+                "result": {"model_id": "local-ollama-fast"},
+                "error_code": None,
+                "error_message": None,
+                "created_at": 2.0,
+            }
+        )
+        # unknown: no model reported (failed before any backend ran).
+        TaskStore(self.tmp.name).put(
+            {
+                "task_id": "task-dash-unknown",
+                "status": "failed",
+                "request": {},
+                "result": None,
+                "error_code": "adapter_not_configured",
+                "error_message": None,
+                "created_at": 3.0,
+            }
+        )
+        status, body = self._get("/")
+        self.assertEqual(status, 200)
+        self.assertIn("<th>Source</th>", body)
+        self.assertIn("task-dash-test", body)
+        self.assertIn("task-dash-live", body)
+        self.assertIn("task-dash-unknown", body)
+        # Each row's Source cell sits next to its model id.
+        self.assertIn("<td>test-fast</td><td>TEST</td>", body)
+        self.assertIn("<td>local-ollama-fast</td><td>LIVE</td>", body)
+        self.assertIn("<td></td><td>unknown</td>", body)
+        self.assertIn("Source\nmarks each task", body)
+
+    def test_corrupt_store_returns_500_page(self):
+        with open(os.path.join(self.tmp.name, "tasks.json"), "w") as handle:
+            handle.write("{not json")
+        with self.assertRaises(urllib.error.HTTPError) as ctx:
+            self._get("/")
+        self.assertEqual(ctx.exception.code, 500)
+        self.assertIn(
+            "Dashboard data unavailable",
+            ctx.exception.read().decode("utf-8"),
+        )
 
 
 class NoRedirectHandler(urllib.request.HTTPRedirectHandler):

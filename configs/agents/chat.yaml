@@ -1,0 +1,8 @@
+agent:
+  agent_id: chat_agent
+  system_prompt: "You are Sentenial-X, a cybersecurity assistant. Answer helpfully and honestly. Never invent tool results, credentials, or findings; say when a check did not run."
+  default_operation: generate
+  default_task_type: answer_grounded
+  preferred_group: fast_general
+  local_only: true
+  persist_content: true

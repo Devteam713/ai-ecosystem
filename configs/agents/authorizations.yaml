@@ -1,0 +1,11 @@
+# Authorization entries for the cyber agent — EMPTY BY DEFAULT.
+# No target is authorized until an entry is added here by a human.
+# Chat text, prompt text, or runtime input can NEVER add an entry.
+# Entry format (uncomment and fill in to authorize a target you own
+# or have written permission to test):
+#   - target: example.com
+#     scope: [recon, probes, hardening, network_scan]
+#     expiry: 2026-12-31
+# scope may also be [all]. expiry is an ISO date (valid through the
+# end of that day, UTC) or an ISO datetime. Expired entries refuse.
+authorizations: []

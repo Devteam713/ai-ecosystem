@@ -19,6 +19,8 @@ from __future__ import annotations
 import os
 import time
 
+from core.alethia.assess import assess
+from core.alethia.decision import AlethiaPolicy
 from core.model_gateway.adapters.anthropic import AnthropicAdapter
 from core.model_gateway.adapters.base import BaseAdapter
 from core.model_gateway.adapters.grok import GrokAdapter
@@ -82,6 +84,7 @@ class GatewayService:
         telemetry: Telemetry | None = None,
         scheduler: Scheduler | None = None,
         adapter_factory=None,
+        alethia_policy: AlethiaPolicy | None = None,
     ) -> None:
         self.registry = registry
         self.policy = policy
@@ -89,6 +92,7 @@ class GatewayService:
         self.telemetry = telemetry or Telemetry()
         self.scheduler = scheduler or Scheduler()
         self.adapter_factory = adapter_factory or default_adapter_factory
+        self.alethia_policy = alethia_policy or AlethiaPolicy()
         self._adapters: dict[str, BaseAdapter] = {}
 
     @classmethod
@@ -126,6 +130,32 @@ class GatewayService:
                         "operation": validated.operation,
                         "reasons": list(screened["reasons"]),
                     }
+                )
+            # SX-02 Alethia assessment: trust vector + entropy measurement
+            # + policy decision, computed from the same request text. A
+            # block decision stops the pipeline here: nothing is routed,
+            # executed, or sent to any backend. Other decisions travel
+            # with the result and telemetry as metadata-only evidence.
+            alethia = assess(validated, screened, self.alethia_policy)
+            self.telemetry.record(
+                {
+                    "event": "policy_decision",
+                    "request_id": validated.request_id,
+                    "task_id": validated.task_id,
+                    "agent_id": validated.agent_id,
+                    "operation": validated.operation,
+                    "decision": alethia["decision"]["decision"],
+                    "trust_score": alethia["trust_vector"]["trust_score"],
+                    "entropy_band": alethia["entropy"]["band"],
+                    "reasons": list(alethia["decision"]["reasons"]),
+                }
+            )
+            if alethia["decision"]["decision"] == "block":
+                raise GatewayError(
+                    "alethia_blocked",
+                    "alethia policy decision: block ("
+                    + ",".join(alethia["decision"]["reasons"])
+                    + ")",
                 )
             self.policy.check(validated)
             if not self.registry.deployments:
@@ -181,6 +211,7 @@ class GatewayService:
                 "attempts": attempts_made,
                 "duration_ms": duration_ms,
                 "screened": screened,
+                "alethia": alethia,
             }
         except GatewayError as error:
             if validated is not None:

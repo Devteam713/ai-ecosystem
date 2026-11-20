@@ -1,0 +1,45 @@
+# Sentenial-X alert rules for Prometheus (SX-03).
+#
+# Load from prometheus.yml with:
+#   rule_files:
+#     - alerts.yaml
+#
+# Every expression below mirrors the evaluator in core/metrics/alerts.py
+# (same metric names, same thresholds, same 5-observation minimum
+# sample). The evaluator proves the threshold logic against live store
+# values; the `for: 5m` hold period is enforced by Prometheus itself.
+# Live evaluation: real Prometheus 3.16.0 scraped the dashboard and
+# loaded these rules 2026-11-10 (see docs/monitoring-sx03.md); the
+# expressions are additionally proven by `promtool test rules
+# deploy/prometheus/alerts_test.yaml`.
+groups:
+  - name: sentinelx
+    rules:
+      - alert: SentinelXHighBlockRate
+        expr: 'sum(increase(sentinelx_policy_decisions_total{decision="block"}[5m])) / sum(increase(sentinelx_policy_decisions_total[5m])) > 0.2 and sum(increase(sentinelx_policy_decisions_total[5m])) >= 5'
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'Blocked-request share over 5m above 20%'
+      - alert: SentinelXEntropyAnomaly
+        expr: 'sum(increase(sentinelx_entropy_band_total{band="high"}[5m])) / sum(increase(sentinelx_entropy_band_total[5m])) > 0.3 and sum(increase(sentinelx_entropy_band_total[5m])) >= 5'
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'High-entropy-band share over 5m above 30%'
+      - alert: SentinelXLowTrustSurge
+        expr: 'sum(increase(sentinelx_trust_score_bucket{le="0.5"}[5m])) / sum(increase(sentinelx_trust_score_count[5m])) > 0.4 and sum(increase(sentinelx_trust_score_count[5m])) >= 5'
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'Low-trust decision share over 5m above 40%'
+      - alert: SentinelXHighErrorRate
+        expr: 'sum(increase(sentinelx_errors_total[5m])) / sum(increase(sentinelx_requests_total[5m])) > 0.1 and sum(increase(sentinelx_requests_total[5m])) >= 5'
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'Failed-request share over 5m above 10%'

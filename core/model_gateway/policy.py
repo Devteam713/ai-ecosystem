@@ -3,6 +3,21 @@
 Authorization lives here, NOT in header validation. Headers are shape
 only (contracts.py). This module enforces budgets, group allowlists,
 capability filtering, and the local-only restriction.
+
+It also carries the defense-in-depth rule for cyber skills
+(``check_cyber_skill_request``): a named network skill (recon,
+probes, hardening, network_scan) may only run when a config-loaded
+authorization store holds a covering, unexpired entry for its target.
+This mirrors the agent-level gate in ``agents/cyber/agent.py`` — it
+does not replace it. The chat service consults this rule before
+dispatching a skill turn, so a refusal is raised at the policy layer
+even before the agent gate re-checks it. Local (non-network) skills
+need no authorization and always pass this rule. Wiring the same
+check into ``GatewayService.infer`` for direct gateway callers is a
+follow-up outside this change: the gateway service constructs its
+policy from config files and has no authorization store to consult,
+and no model-path gateway request can execute a skill on its own
+(the gateway returns text; only ``CyberAgent.dispatch`` runs skills).
 """
 
 from __future__ import annotations
@@ -11,6 +26,11 @@ from dataclasses import dataclass, field
 
 from core.model_gateway.contracts import GatewayError, ValidatedRequest
 from core.model_gateway.yaml_subset import load_yaml_file
+
+# Network skills whose execution requires a recorded authorization
+# entry. Must match NETWORK_SKILLS in agents/cyber/agent.py and the
+# scope names in agents/cyber/authorization.py.
+CYBER_NETWORK_SKILLS = ("recon", "probes", "hardening", "network_scan")
 
 
 @dataclass
@@ -56,6 +76,31 @@ class GatewayPolicy:
                 "not_authorized",
                 "preferred_group is not allowed for this operation/task_type",
             )
+
+    def check_cyber_skill_request(
+        self, skill: str, target: str | None, authorization_store
+    ) -> None:
+        """Refuse a named network cyber skill without a covering entry.
+
+        ``authorization_store`` is an ``AuthorizationStore`` (config
+        entries only) or None. Raises ``GatewayError`` with code
+        ``not_authorized`` when the store is missing or its decision
+        denies; returns None when the skill is not a network skill
+        (local skills need no authorization) or the entry allows it.
+        Chat text is never consulted here — only the store's decision
+        counts, exactly as in the agent-level gate.
+        """
+        if skill not in CYBER_NETWORK_SKILLS:
+            return None
+        if authorization_store is None:
+            raise GatewayError(
+                "not_authorized",
+                "refused: no authorization store configured — network "
+                "skills require entries from configs/agents/authorizations.yaml",
+            )
+        decision = authorization_store.authorize(target or "", skill)
+        if not decision.allowed:
+            raise GatewayError("not_authorized", decision.reason)
 
     def filter_deployments(self, request: ValidatedRequest, deployments) -> list:
         """Keep deployments satisfying local-only and capability filters."""
