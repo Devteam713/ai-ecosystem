@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai-ecosystem dashboard</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:2rem;background:#0b1220;color:#e6edf3}
+a{color:#58a6ff} .card{background:#111a2e;border:1px solid #22304d;border-radius:8px;padding:1rem;margin:1rem 0}
+pre{white-space:pre-wrap;word-break:break-word}
+</style>
+</head>
+<body>
+<h1>ai-ecosystem</h1>
+<p>Live views are served by <code>apps/dashboard/server.py</code> from the shared store.
+This static shell links the real endpoints; it contains no sample data.</p>
+<div class="card"><h2>Tasks / approvals / traces</h2>
+<p><a href="/">Live dashboard (tasks, workflows, events, telemetry)</a></p></div>
+<div class="card"><h2>Health</h2><pre id="health">loading…</pre></div>
+<div class="card"><h2>Metrics</h2><p><a href="/metrics">/metrics</a> · <a href="/ready">/ready</a></p></div>
+<script>
+fetch('/health').then(r=>r.text()).then(t=>document.getElementById('health').textContent=t)
+ .catch(e=>document.getElementById('health').textContent='health endpoint unreachable: '+e);
+</script>
+</body>
+</html>
