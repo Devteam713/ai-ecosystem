@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Ecosystem — Observability</title>
+<style>body{font-family:system-ui;background:#0b1020;color:#e6e9f5;margin:0;padding:20px}h1{font-size:22px}h2{font-size:16px;margin-top:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.card{background:#141b33;border:1px solid #26305a;border-radius:10px;padding:14px}
+.ok{color:#4ade80}.bad{color:#f87171}.dim{color:#93a0c4;font-size:13px}table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{padding:6px 8px;border-bottom:1px solid #26305a;text-align:left}input,select{background:#141b33;color:#e6e9f5;border:1px solid #26305a;border-radius:6px;padding:6px}
+.badge{font-size:11px;border:1px solid #26305a;border-radius:99px;padding:2px 8px}.sev-high,.sev-critical{color:#f87171}.sev-medium{color:#fbbf24}</style></head>
+<body><h1>AI Ecosystem Observability <span class="dim">agents · traces · cost · CI · alerts — self-hosted, no per-span billing</span></h1>
+<div id="totals" class="dim">Loading live data…</div>
+<h2>Agents (live health)</h2><div id="agents" class="grid"></div>
+<h2>Alerts</h2><div id="alerts" class="dim">—</div>
+<h2>Security findings</h2><div id="findings" class="dim">—</div>
+<h2>CI visibility (GitHub Actions)</h2><div id="ci" class="dim">—</div>
+<h2>Span explorer</h2>
+<p><input id="f-agent" placeholder="agent id"> <input id="f-model" placeholder="model contains">
+<select id="f-status"><option value="">any status</option><option>ok</option><option>error</option></select>
+<button onclick="loadSpans()">Filter</button></p>
+<table><thead><tr><th>Time</th><th>Agent</th><th>Name</th><th>Model</th><th>Tokens</th><th>Latency</th><th>Cost</th><th>Status</th></tr></thead><tbody id="spans"></tbody></table>
+<script>
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function load(){
+ const d=await (await fetch('/api/overview?days=2')).json();
+ const t=d.totals;
+ $('totals').textContent=`Last ${d.windowDays}d · ${t.spans} LLM spans · error rate ${t.errorRate==null?'—':(t.errorRate*100).toFixed(1)+'%'} · ${(t.inputTokens+t.outputTokens).toLocaleString()} tokens · est. cost $${t.costUsd.toFixed(4)} · ${t.findings} security findings · store ${d.storeReady?'ready':'SETUP PENDING'}`;
+ $('agents').innerHTML=d.agents.map(a=>{const h=a.health,s=a.stats||{};
+  return `<div class="card"><b>${esc(a.name)}</b> <span class="badge">${esc(a.kind)}</span><br>
+  ${h?`<span class="${h.ok?'ok':'bad'}">${h.ok?'● up':'● down'} ${h.status??h.error??''}</span> <span class="dim">${h.latencyMs}ms</span>`:'<span class="dim">no public health URL — ingest-only</span>'}
+  <div class="dim">${s.spans||0} spans · err ${s.errorRate==null?'—':(s.errorRate*100).toFixed(0)+'%'} · p95 ${s.p95==null?'—':Math.round(s.p95)+'ms'} · $${(s.costUsd||0).toFixed(4)}</div></div>`}).join('');
+ $('alerts').innerHTML=d.alerts.length?d.alerts.map(a=>`<div class="sev-${esc(a.severity)}">▲ ${esc(a.message)} <span class="dim">${new Date(a.ts).toLocaleString()}</span></div>`).join(''):'No alerts in window.';
+ $('findings').innerHTML=d.findings.length?d.findings.map(f=>`<div class="sev-${esc(f.severity)}">[${esc(f.severity)}] ${esc(f.agent)}: ${esc(f.finding||f.message||'')}</div>`).join(''):'No security findings ingested yet.';
+ $('ci').innerHTML=d.ci.map(c=>c.state!=='ok'?`<div>${esc(c.repo)} <span class="dim">${esc(c.detail)}</span></div>`
+   :`<div><b>${esc(c.repo)}</b> `+c.runs.map(r=>`<span class="${r.conclusion==='success'?'ok':r.conclusion?'bad':'dim'}">${esc(r.name)}: ${esc(r.conclusion||r.status)}</span>`).join(' · ')+'</div>').join('');
+ loadSpans();
+}
+async function loadSpans(){
+ const q=new URLSearchParams({agent:$('f-agent').value,model:$('f-model').value,status:$('f-status').value});
+ const d=await (await fetch('/api/spans?'+q)).json();
+ $('spans').innerHTML=(d.records||[]).map(s=>`<tr><td>${new Date(s.ts).toLocaleTimeString()}</td><td>${esc(s.agent)}</td><td>${esc(s.name)}</td><td>${esc(s.model||'—')}</td><td>${(s.inputTokens||0)+(s.outputTokens||0)}</td><td>${s.latencyMs==null?'—':Math.round(s.latencyMs)+'ms'}</td><td>${s.costUsd==null?'unknown':'$'+s.costUsd.toFixed(5)}</td><td class="${s.status==='error'?'bad':'ok'}">${esc(s.status)}</td></tr>`).join('')||'<tr><td colspan="8" class="dim">No spans yet — instrument an agent (see README, 5 minutes).</td></tr>';
+}
+load(); setInterval(load,60000);
+</script></body></html>
