@@ -41,6 +41,14 @@ and are deliberately not registered here.
 - No APM auto-instrumentation, no log tailing, no infra metrics — agents
   push records explicitly via the SDK.
 
+## AI Gateway
+LLM route is Vercel AI Gateway, default model
+`deepseek/deepseek-v4.1-flash-1214` (verified in `vercel ai-gateway models
+list`), override with `AI_GATEWAY_MODEL`. Auth: `AI_GATEWAY_API_KEY` env or
+project `VERCEL_OIDC_TOKEN`. Feature: `GET /api/summarize` — AI incident
+summary over trailing-24h ingested data; honest `setup_pending` with no key,
+`gateway_error` surfaced verbatim, never a substituted model.
+
 ## Erik gates
 - `GITHUB_TOKEN` env (fine-grained, Actions:read) for private-repo CI.
 - Rotate/regenerate agent keys: replace hashes in `OBS_KEY_HASHES`, redeploy.

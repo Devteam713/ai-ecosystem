@@ -8,7 +8,7 @@ td,th{padding:6px 8px;border-bottom:1px solid #26305a;text-align:left}input,sele
 <body><h1>AI Ecosystem Observability <span class="dim">agents · traces · cost · CI · alerts — self-hosted, no per-span billing</span></h1>
 <div id="totals" class="dim">Loading live data…</div>
 <h2>Agents (live health)</h2><div id="agents" class="grid"></div>
-<h2>Alerts</h2><div id="alerts" class="dim">—</div>
+<h2>AI incident summary <button onclick="summarize()">Summarize last 24h</button></h2><div id="summary" class="dim">Powered by Vercel AI Gateway · deepseek/deepseek-v4.1-flash-1214</div><h2>Alerts</h2><div id="alerts" class="dim">—</div>
 <h2>Security findings</h2><div id="findings" class="dim">—</div>
 <h2>CI visibility (GitHub Actions)</h2><div id="ci" class="dim">—</div>
 <h2>Span explorer</h2>
@@ -37,5 +37,6 @@ async function loadSpans(){
  const d=await (await fetch('/api/spans?'+q)).json();
  $('spans').innerHTML=(d.records||[]).map(s=>`<tr><td>${new Date(s.ts).toLocaleTimeString()}</td><td>${esc(s.agent)}</td><td>${esc(s.name)}</td><td>${esc(s.model||'—')}</td><td>${(s.inputTokens||0)+(s.outputTokens||0)}</td><td>${s.latencyMs==null?'—':Math.round(s.latencyMs)+'ms'}</td><td>${s.costUsd==null?'unknown':'$'+s.costUsd.toFixed(5)}</td><td class="${s.status==='error'?'bad':'ok'}">${esc(s.status)}</td></tr>`).join('')||'<tr><td colspan="8" class="dim">No spans yet — instrument an agent (see README, 5 minutes).</td></tr>';
 }
+async function summarize(){$('summary').textContent='Asking gateway…';const d=await (await fetch('/api/summarize')).json();$('summary').textContent=d.state==='ok'?d.summary:('['+d.state+'] '+(d.detail||''));}
 load(); setInterval(load,60000);
 </script></body></html>

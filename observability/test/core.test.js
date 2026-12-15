@@ -38,3 +38,18 @@ test('health allowlist SSRF-safe', ()=>{
   assert(!isAllowedHealthUrl('http://169.254.169.254/latest/meta-data'));
   assert(!isAllowedHealthUrl('https://example.com'));
 });
+
+import { gatewayConfig, summarizeIncident, DEFAULT_MODEL } from '../lib/gateway.js';
+test('gateway: exact default model, env override, no-key fallback', async ()=>{
+  assert.equal(DEFAULT_MODEL,'deepseek/deepseek-v4.1-flash-1214');
+  assert.equal(gatewayConfig({}).model,DEFAULT_MODEL);
+  assert.equal(gatewayConfig({AI_GATEWAY_MODEL:'x/y'}).model,'x/y');
+  const out=await summarizeIncident({},{});
+  assert.equal(out.state,'setup_pending'); assert.equal(out.model,DEFAULT_MODEL);
+  const ok=await summarizeIncident({a:1},{AI_GATEWAY_API_KEY:'k'},async(url,opts)=>{
+    assert(url.endsWith('/chat/completions'));
+    assert.equal(JSON.parse(opts.body).model,DEFAULT_MODEL);
+    return {ok:true,json:async()=>({model:DEFAULT_MODEL,choices:[{message:{content:'all clear'}}],usage:{total_tokens:9}})};
+  });
+  assert.equal(ok.state,'ok'); assert.equal(ok.summary,'all clear');
+});
