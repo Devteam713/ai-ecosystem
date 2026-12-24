@@ -5,7 +5,7 @@ import json, sys
 from datetime import date
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "firefly-agent"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "firefly-agent"))
 from firefly import analysis as ff          # noqa: E402
 from firefly.plaid_data import fetch_snapshot, default_runner  # noqa: E402
 from firefly.report import render_brief as firefly_brief       # noqa: E402

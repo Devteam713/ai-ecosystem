@@ -129,10 +129,6 @@ def _main(argv=None) -> int:
     return 0
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())
-
-
 def _parse_waivers(specs: list[str]) -> list[dict]:
     out = []
     for spec in specs:
@@ -150,3 +146,7 @@ def main(argv=None) -> int:
     except (DatapackError, ValueError, FileNotFoundError, OSError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

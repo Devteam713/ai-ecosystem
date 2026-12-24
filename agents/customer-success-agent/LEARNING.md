@@ -1,0 +1,12 @@
+# Continuous Learning — customer-success-agent
+
+This agent is wired into the fleet learning loop (Agent Learning Core,
+`agents/agent-learning-core/` in Devteam713/ai-ecosystem; see
+`~/workspace/agent-learning-core/INTEGRATION.md`).
+
+- Record every significant task outcome: `python3 learning.py "<task>" success|fail|partial [feedback -1..1]`
+  or `from learning import record_feedback` in code.
+- Experiences feed lesson extraction, bounded parameter/rule adaptation
+  with audit trail, drift detection, and curriculum practice scheduling.
+- Honest label: feedback-driven adaptation, NOT ML/neural training.
+- Local fallback state: `.learning/experiences.jsonl` (runtime, not shipped in the zip).

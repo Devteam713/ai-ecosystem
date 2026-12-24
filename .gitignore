@@ -33,13 +33,12 @@ htmlcov/
 # Local model / cache
 .ollama/
 models/cache/
-__pycache__/
-*.py[cod]
-*.egg-info/
 .venv/
 venv/
-.env
 *.log
 .ai-ecosystem-tasks.json
 data/
-.DS_Store
+.env.*
+!.env.example
+.tox/
+.learning/

@@ -11,3 +11,6 @@ dependencies = []
 
 [tool.setuptools.packages.find]
 include = ["core*", "apps*", "agents*", "tools*", "knowledge*", "memory*", "model_lab*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

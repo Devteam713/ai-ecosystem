@@ -91,3 +91,12 @@ Lifecycle Telemetry and Task Result
      +--> Evidence / Persistence (verification required)
      +--> Operational Dashboard (integration pending)
      +--> Prometheus / Grafana (roadmap)
+```
+
+## Agent fleet
+
+65 learning-wired agents under `agents/` — see [`agents/AGENTS_INDEX.md`](agents/AGENTS_INDEX.md) and [`agents/ORG_CHART.md`](agents/ORG_CHART.md).
+
+## Development
+
+Python 3.12+. Run tests with `pytest -q` from the repo root, or per agent: `python3 -m unittest discover -s tests` inside `agents/<name>/`.

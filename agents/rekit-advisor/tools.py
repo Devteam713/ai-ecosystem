@@ -6,7 +6,7 @@ from .core import live_brief, rekit_paper_status, unified_net_worth, alerts
 from .planners import goal_progress, debt_plan, retirement_projection
 import sys
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "firefly-agent"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "firefly-agent"))
 from firefly.plaid_data import fetch_snapshot  # noqa: E402
 from firefly import analysis as ff            # noqa: E402
 from .core import all_debts                   # noqa: E402

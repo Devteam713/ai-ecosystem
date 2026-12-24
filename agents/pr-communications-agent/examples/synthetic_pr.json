@@ -1,0 +1,88 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented contacts/releases/coverage, not real media",
+  "contacts": [
+    {
+      "name": "Example Reporter (synthetic)",
+      "outlet": "Example Daily (synthetic)",
+      "beat": "technology",
+      "email": "reporter@example.com"
+    },
+    {
+      "name": "Example Editor (synthetic)",
+      "outlet": "Example Weekly (synthetic)",
+      "beat": "business"
+    },
+    {
+      "name": "Do Not Contact (synthetic)",
+      "outlet": "Example Gazette (synthetic)",
+      "beat": "technology",
+      "do_not_contact": true
+    }
+  ],
+  "releases": [
+    {
+      "id": "rel-1",
+      "headline": "Example Co Launches Example Product (synthetic)",
+      "stage": "in_review",
+      "body": "Synthetic body text.",
+      "quote": "Synthetic quote.",
+      "boilerplate": "About Example Co (synthetic).",
+      "media_contact": "press@example.com"
+    },
+    {
+      "id": "rel-2",
+      "headline": "Incomplete Draft (synthetic)",
+      "stage": "draft"
+    },
+    {
+      "id": "rel-3",
+      "headline": "Approved Example (synthetic)",
+      "stage": "approved",
+      "body": "Synthetic.",
+      "boilerplate": "Synthetic.",
+      "media_contact": "press@example.com",
+      "approved_by": "Erik (example approval record)"
+    }
+  ],
+  "coverage": [
+    {
+      "outlet": "Example Daily (synthetic)",
+      "headline": "Example coverage (synthetic)",
+      "date": "2025-12-15",
+      "sentiment": "positive",
+      "reach": 5000
+    },
+    {
+      "outlet": "Example Weekly (synthetic)",
+      "headline": "Example mention (synthetic)",
+      "date": "2025-12-20",
+      "sentiment": "neutral"
+    },
+    {
+      "outlet": "Example Daily (synthetic)",
+      "headline": "Second example (synthetic)",
+      "date": "2025-12-22"
+    }
+  ],
+  "talking_points": [
+    {
+      "topic": "product",
+      "audience": "media",
+      "point": "Example point with proof (synthetic)",
+      "proof": "Synthetic internal metric, Dec 2025",
+      "review_by": "2026-06-01"
+    },
+    {
+      "topic": "product",
+      "audience": "media",
+      "point": "Example point without proof (synthetic)"
+    },
+    {
+      "topic": "company",
+      "audience": "customers",
+      "point": "Stale example point (synthetic)",
+      "proof": "Synthetic source",
+      "review_by": "2025-01-01"
+    }
+  ]
+}

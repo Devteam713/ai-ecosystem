@@ -1,0 +1,73 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented accounts, not real customers",
+  "accounts": [
+    {
+      "id": "acct-alpha",
+      "name": "Alpha Widgets (synthetic)",
+      "csm": "example-csm",
+      "arr": 24000,
+      "usage_pct": 88,
+      "seats": 50,
+      "active_users": 44,
+      "open_support_tickets": 1,
+      "support_csat": 4.6,
+      "last_active_days_ago": 2,
+      "renewal_date": "2026-09-01",
+      "wins": [
+        "Adopted reporting module (synthetic)"
+      ],
+      "goals": [
+        "Expand to second team (synthetic)"
+      ],
+      "known_risks": [],
+      "onboarding_milestones": [
+        {
+          "name": "Kickoff",
+          "completed_date": "2025-10-01"
+        },
+        {
+          "name": "Data import",
+          "completed_date": "2025-10-15"
+        },
+        {
+          "name": "Team training",
+          "due_date": "2026-02-01"
+        }
+      ]
+    },
+    {
+      "id": "acct-beta",
+      "name": "Beta Logistics (synthetic)",
+      "arr": 12000,
+      "usage_pct": 25,
+      "seats": 30,
+      "active_users": 6,
+      "open_support_tickets": 5,
+      "support_csat": 3.1,
+      "last_active_days_ago": 64,
+      "renewal_date": "2026-02-15",
+      "onboarding_milestones": [
+        {
+          "name": "Kickoff",
+          "completed_date": "2025-11-01"
+        },
+        {
+          "name": "Integration setup",
+          "due_date": "2025-12-01"
+        }
+      ]
+    },
+    {
+      "id": "acct-gamma",
+      "name": "Gamma Retail (synthetic)",
+      "arr": 6000,
+      "usage_pct": 61,
+      "last_active_days_ago": 12,
+      "renewal_date": "2026-03-20"
+    },
+    {
+      "id": "acct-delta",
+      "name": "Delta Health (synthetic)"
+    }
+  ]
+}

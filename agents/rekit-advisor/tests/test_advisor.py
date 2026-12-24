@@ -1,8 +1,15 @@
 import sys, tempfile, unittest
 from datetime import date
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "firefly-agent"))
+import importlib.util
+_agent_dir = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(_agent_dir.parent / "firefly-agent"))
+_spec = importlib.util.spec_from_file_location(
+    "advisor", _agent_dir / "__init__.py",
+    submodule_search_locations=[str(_agent_dir)])
+_mod = importlib.util.module_from_spec(_spec)
+sys.modules["advisor"] = _mod
+_spec.loader.exec_module(_mod)
 from advisor.store import Store, default_profile
 from advisor.planners import goal_progress, debt_plan, retirement_projection, contribution_room
 from advisor.core import manual_assets_summary, unified_net_worth, alerts, unified_brief

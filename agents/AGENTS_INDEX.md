@@ -4,10 +4,11 @@ All agents: Python stdlib, CLI, LangChain tools, tests, synthetic labeled demos.
 
 ## Continuous learning
 
-Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Added 2026-12-24: data-engineer-agent (16 tests), ai-ml-engineer-agent (16), designer-brand-agent (18), events-agent (16), fleet-vehicle-agent (13), home-agent (14) — 93 tests, initial training recorded, fleet now 50 agents. Added 2026-12-24: cybersecurity defense team — vulnerability-hunter-agent (16 tests), threat-detection-agent (14), incident-response-agent (13), identity-access-agent (19), network-defense-agent (17), security-awareness-agent (16) — 95 tests, initial training recorded, fleet now 56 agents. Defensive/authorized-target only. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
+Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Added 2026-12-24: data-engineer-agent (16 tests), ai-ml-engineer-agent (16), designer-brand-agent (18), events-agent (16), fleet-vehicle-agent (13), home-agent (14) — 93 tests, initial training recorded, fleet now 50 agents. Added 2026-12-24: cybersecurity defense team — vulnerability-hunter-agent (16 tests), threat-detection-agent (14), incident-response-agent (13), identity-access-agent (19), network-defense-agent (17), security-awareness-agent (16) — 95 tests, initial training recorded, fleet now 56 agents. Defensive/authorized-target only. Added 2026-12-24: final gap sweep — payroll-agent (13 tests), accounting-bookkeeping-agent (12 tests), inventory-warehouse-agent (12 tests), customer-success-agent (11 tests), partnerships-bd-agent (10 tests), pr-communications-agent (10 tests), risk-management-agent (13 tests), internal-audit-agent (11 tests), sustainability-esg-agent (12 tests) — 104 tests, initial training recorded, fleet now 65 agents. Repo fix: corrected learning.py log_experience signature fleet-wide (home argument), pytest collection scoped to root tests/ in pyproject. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
 
-## Fleet
+## Fleet (65 agents)
 
+- `agents/accounting-bookkeeping-agent/` — learning wired ✅
 - `agents/agent-learning-core/` — learning wired ✅
 - `agents/ai-ml-engineer-agent/` — learning wired ✅
 - `agents/backtesting-agent/` — learning wired ✅
@@ -19,6 +20,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/community-agent/` — learning wired ✅
 - `agents/context-aware-agent/` — learning wired ✅
 - `agents/crypto-agent/` — learning wired ✅
+- `agents/customer-success-agent/` — learning wired ✅
 - `agents/customer-support-agent/` — learning wired ✅
 - `agents/data-engineer-agent/` — learning wired ✅
 - `agents/designer-brand-agent/` — learning wired ✅
@@ -34,12 +36,20 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/health-wellness-agent/` — learning wired ✅
 - `agents/home-agent/` — learning wired ✅
 - `agents/human-resources-agent/` — learning wired ✅
+- `agents/identity-access-agent/` — learning wired ✅
+- `agents/incident-response-agent/` — learning wired ✅
 - `agents/insurance-agent/` — learning wired ✅
+- `agents/internal-audit-agent/` — learning wired ✅
+- `agents/inventory-warehouse-agent/` — learning wired ✅
 - `agents/learning-coach-agent/` — learning wired ✅
 - `agents/legal-compliance-agent/` — learning wired ✅
 - `agents/marketing-agent/` — learning wired ✅
+- `agents/network-defense-agent/` — learning wired ✅
 - `agents/operations-people-agent/` — learning wired ✅
 - `agents/options-trader-agent/` — learning wired ✅
+- `agents/partnerships-bd-agent/` — learning wired ✅
+- `agents/payroll-agent/` — learning wired ✅
+- `agents/pr-communications-agent/` — learning wired ✅
 - `agents/procurement-vendor-agent/` — learning wired ✅
 - `agents/product-manager-agent/` — learning wired ✅
 - `agents/profit-loss-agent/` — learning wired ✅
@@ -49,17 +59,21 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/registry-agent/` — learning wired ✅
 - `agents/rekit-advisor/` — learning wired ✅
 - `agents/research-agent/` — learning wired ✅
+- `agents/risk-management-agent/` — learning wired ✅
 - `agents/sales-crm-agent/` — learning wired ✅
+- `agents/security-awareness-agent/` — learning wired ✅
 - `agents/social-media-agent/` — learning wired ✅
 - `agents/special-ops-agent/` — learning wired ✅
 - `agents/stocks-etf-agent/` — learning wired ✅
 - `agents/supervisor-agent/` — learning wired ✅
+- `agents/sustainability-esg-agent/` — learning wired ✅
 - `agents/tax-agent/` — learning wired ✅
+- `agents/threat-detection-agent/` — learning wired ✅
 - `agents/traffic-agent/` — learning wired ✅
 - `agents/travel-agent/` — learning wired ✅
 - `agents/volatility-agent/` — learning wired ✅
-
+- `agents/vulnerability-hunter-agent/` — learning wired ✅
 
 ## Org chart
 
-Fleet categorized by professional staff/department: see [`agents/ORG_CHART.md`](ORG_CHART.md).
+Fleet categorized by professional staff/department: see [`ORG_CHART.md`](ORG_CHART.md).

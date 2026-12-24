@@ -1,0 +1,107 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented partners/deals, not real agreements",
+  "partners": [
+    {
+      "name": "Northwind Resellers (synthetic)",
+      "type": "reseller",
+      "tier": "gold",
+      "status": "active",
+      "agreement_end": "2026-03-01",
+      "auto_renew": false
+    },
+    {
+      "name": "Acme Integrations (synthetic)",
+      "type": "technology",
+      "tier": "silver",
+      "status": "active",
+      "agreement_end": "2026-11-01",
+      "auto_renew": true
+    },
+    {
+      "name": "Local Chamber (synthetic)",
+      "type": "community",
+      "status": "active"
+    },
+    {
+      "name": "Old Alliance (synthetic)",
+      "type": "referral",
+      "status": "inactive",
+      "agreement_end": "2025-12-01"
+    }
+  ],
+  "deals": [
+    {
+      "name": "Deal A (synthetic)",
+      "partner": "Northwind Resellers (synthetic)",
+      "stage": "closed_won",
+      "value": 20000
+    },
+    {
+      "name": "Deal B (synthetic)",
+      "partner": "Northwind Resellers (synthetic)",
+      "stage": "proposal",
+      "value": 15000
+    },
+    {
+      "name": "Deal C (synthetic)",
+      "partner": "Acme Integrations (synthetic)",
+      "stage": "qualified"
+    },
+    {
+      "name": "Deal D (synthetic)",
+      "partner": "Acme Integrations (synthetic)",
+      "stage": "negotiation",
+      "value": 8000,
+      "probability": 0.6
+    }
+  ],
+  "referrals": [
+    {
+      "partner": "Northwind Resellers (synthetic)",
+      "status": "closed_won",
+      "deal_value": 20000,
+      "commission_rate_pct": 10,
+      "commission_paid": 500
+    },
+    {
+      "partner": "Northwind Resellers (synthetic)",
+      "status": "open"
+    },
+    {
+      "partner": "Acme Integrations (synthetic)",
+      "status": "closed_won"
+    },
+    {
+      "partner": "Acme Integrations (synthetic)",
+      "status": "closed_lost"
+    }
+  ],
+  "comarketing": [
+    {
+      "partner": "Northwind Resellers (synthetic)",
+      "task": "Joint webinar (synthetic)",
+      "status": "done",
+      "due_date": "2025-12-10",
+      "external": true
+    },
+    {
+      "partner": "Acme Integrations (synthetic)",
+      "task": "Co-branded one-pager (synthetic)",
+      "status": "open",
+      "due_date": "2025-12-20",
+      "external": true
+    },
+    {
+      "partner": "Acme Integrations (synthetic)",
+      "task": "Logo swap draft (synthetic)",
+      "status": "open",
+      "due_date": "2026-01-20",
+      "external": true
+    },
+    {
+      "partner": "Local Chamber (synthetic)",
+      "task": "Sponsorship idea (synthetic)",
+      "status": "open"
+    }
+  ]
+}

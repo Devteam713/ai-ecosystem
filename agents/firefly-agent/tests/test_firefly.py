@@ -2,6 +2,9 @@ import io
 import unittest
 from contextlib import redirect_stdout
 from datetime import date
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from firefly.analysis import analyze, net_worth, recurring, spending
 from firefly.cli import main
