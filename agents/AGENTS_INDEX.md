@@ -4,9 +4,9 @@ All agents: Python stdlib, CLI, LangChain tools, tests, synthetic labeled demos.
 
 ## Continuous learning
 
-Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Added 2026-12-24: data-engineer-agent (16 tests), ai-ml-engineer-agent (16), designer-brand-agent (18), events-agent (16), fleet-vehicle-agent (13), home-agent (14) — 93 tests, initial training recorded, fleet now 50 agents. Added 2026-12-24: cybersecurity defense team — vulnerability-hunter-agent (16 tests), threat-detection-agent (14), incident-response-agent (13), identity-access-agent (19), network-defense-agent (17), security-awareness-agent (16) — 95 tests, initial training recorded, fleet now 56 agents. Defensive/authorized-target only. Added 2026-12-24: final gap sweep — payroll-agent (13 tests), accounting-bookkeeping-agent (12 tests), inventory-warehouse-agent (12 tests), customer-success-agent (11 tests), partnerships-bd-agent (10 tests), pr-communications-agent (10 tests), risk-management-agent (13 tests), internal-audit-agent (11 tests), sustainability-esg-agent (12 tests) — 104 tests, initial training recorded, fleet now 65 agents. Repo fix: corrected learning.py log_experience signature fleet-wide (home argument), pytest collection scoped to root tests/ in pyproject. Feedback-driven bounded adaptation — not ML training. Added 2026-12-24: Growth Team — growth-experiments-agent (14 tests), seo-agent (11), retention-lifecycle-agent (11), referral-affiliate-agent (11); Product Launch Team — launch-manager-agent (13), beta-program-agent (12), pricing-agent (12), documentation-agent (12); Personal Life Team — family-coordinator-agent (9), career-agent (10), home-security-agent (10), errands-concierge-agent (10) — 135 tests, initial training recorded, fleet now 77 agents. Added 2026-12-24: Content & Media Team — content-strategy-agent (11 tests), video-production-agent (11), podcast-agent (11), newsletter-agent (11); Trading Research Team — market-structure-agent (11), sentiment-agent (11), risk-manager-trading-agent (12), trade-journal-agent (11); Infrastructure Team — cloud-cost-agent (11), database-admin-agent (11), api-management-agent (10), release-engineering-agent (11) — 132 tests, initial training recorded, fleet now 89 agents. Added 2026-12-24: Red Team — red-team-planner-agent (21 tests), attack-surface-mapper-agent (16), detection-validation-agent (14), adversary-emulation-library-agent (14); Blue Team — threat-hunting-agent (13), forensics-agent (13), hardening-cis-agent (14), threat-intelligence-agent (15) — 120 tests, initial training recorded, fleet now 97 agents. Defensive/authorized-only: adversary-emulation planning + detection validation against Erik's own assets/registered targets/published bug-bounty scope; no exploit code, payloads, credential attacks, malware, evasion tooling, third-party targeting, or network/scanning code. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
+Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Added 2026-12-24: data-engineer-agent (16 tests), ai-ml-engineer-agent (16), designer-brand-agent (18), events-agent (16), fleet-vehicle-agent (13), home-agent (14) — 93 tests, initial training recorded, fleet now 50 agents. Added 2026-12-24: cybersecurity defense team — vulnerability-hunter-agent (16 tests), threat-detection-agent (14), incident-response-agent (13), identity-access-agent (19), network-defense-agent (17), security-awareness-agent (16) — 95 tests, initial training recorded, fleet now 56 agents. Defensive/authorized-target only. Added 2026-12-24: final gap sweep — payroll-agent (13 tests), accounting-bookkeeping-agent (12 tests), inventory-warehouse-agent (12 tests), customer-success-agent (11 tests), partnerships-bd-agent (10 tests), pr-communications-agent (10 tests), risk-management-agent (13 tests), internal-audit-agent (11 tests), sustainability-esg-agent (12 tests) — 104 tests, initial training recorded, fleet now 65 agents. Repo fix: corrected learning.py log_experience signature fleet-wide (home argument), pytest collection scoped to root tests/ in pyproject. Feedback-driven bounded adaptation — not ML training. Added 2026-12-24: Growth Team — growth-experiments-agent (14 tests), seo-agent (11), retention-lifecycle-agent (11), referral-affiliate-agent (11); Product Launch Team — launch-manager-agent (13), beta-program-agent (12), pricing-agent (12), documentation-agent (12); Personal Life Team — family-coordinator-agent (9), career-agent (10), home-security-agent (10), errands-concierge-agent (10) — 135 tests, initial training recorded, fleet now 77 agents. Added 2026-12-24: Content & Media Team — content-strategy-agent (11 tests), video-production-agent (11), podcast-agent (11), newsletter-agent (11); Trading Research Team — market-structure-agent (11), sentiment-agent (11), risk-manager-trading-agent (12), trade-journal-agent (11); Infrastructure Team — cloud-cost-agent (11), database-admin-agent (11), api-management-agent (10), release-engineering-agent (11) — 132 tests, initial training recorded, fleet now 89 agents. Added 2026-12-24: Red Team — red-team-planner-agent (21 tests), attack-surface-mapper-agent (16), detection-validation-agent (14), adversary-emulation-library-agent (14); Blue Team — threat-hunting-agent (13), forensics-agent (13), hardening-cis-agent (14), threat-intelligence-agent (15) — 120 tests, initial training recorded, fleet now 97 agents. Added 2026-12-24: Tech Outage Team — incident-commander-agent (14 tests), sre-reliability-agent (13), root-cause-analysis-agent (17), status-comms-agent (16); Investigation Team — case-management-agent (14 tests), fraud-investigation-agent (15), workplace-investigation-agent (12), osint-research-agent (12) — 113 tests, initial training recorded. SRE boundary: no infra changes/restarts/rollbacks without explicit authorization, no invented telemetry. Investigation boundary: lawful, Erik's own matters/assets only, no doxxing/personal-data aggregation, PII masked, no legal conclusions. Reconciled 2026-12-24 after parallel pushes (Content/Trading-Research/Infrastructure `abf6002`, Tech Outage/Investigation `c581483`, Red/Blue `e93e584`): all 105 agent folders verified present in repo; index/org rebuilt to list every folder — fleet now 105 agents. Defensive/authorized-only: adversary-emulation planning + detection validation against Erik's own assets/registered targets/published bug-bounty scope; no exploit code, payloads, credential attacks, malware, evasion tooling, third-party targeting, or network/scanning code. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
 
-## Fleet (97 agents)
+## Fleet (105 agents)
 
 - `agents/accounting-bookkeeping-agent/` — learning wired ✅
 - `agents/adversary-emulation-library-agent/` — learning wired ✅
@@ -19,6 +19,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/broker-agent/` — learning wired ✅
 - `agents/business-analytics-agent/` — learning wired ✅
 - `agents/career-agent/` — learning wired ✅
+- `agents/case-management-agent/` — learning wired ✅
 - `agents/ceo-strategy-agent/` — learning wired ✅
 - `agents/cfo-finance-agent/` — learning wired ✅
 - `agents/chief-of-staff-agent/` — learning wired ✅
@@ -44,6 +45,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/fleet-vehicle-agent/` — learning wired ✅
 - `agents/forensics-agent/` — learning wired ✅
 - `agents/forex-agent/` — learning wired ✅
+- `agents/fraud-investigation-agent/` — learning wired ✅
 - `agents/grants-funding-agent/` — learning wired ✅
 - `agents/growth-experiments-agent/` — learning wired ✅
 - `agents/hardening-cis-agent/` — learning wired ✅
@@ -53,6 +55,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/home-security-agent/` — learning wired ✅
 - `agents/human-resources-agent/` — learning wired ✅
 - `agents/identity-access-agent/` — learning wired ✅
+- `agents/incident-commander-agent/` — learning wired ✅
 - `agents/incident-response-agent/` — learning wired ✅
 - `agents/insurance-agent/` — learning wired ✅
 - `agents/internal-audit-agent/` — learning wired ✅
@@ -66,6 +69,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/newsletter-agent/` — learning wired ✅
 - `agents/operations-people-agent/` — learning wired ✅
 - `agents/options-trader-agent/` — learning wired ✅
+- `agents/osint-research-agent/` — learning wired ✅
 - `agents/partnerships-bd-agent/` — learning wired ✅
 - `agents/payroll-agent/` — learning wired ✅
 - `agents/podcast-agent/` — learning wired ✅
@@ -86,12 +90,15 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/retention-lifecycle-agent/` — learning wired ✅
 - `agents/risk-management-agent/` — learning wired ✅
 - `agents/risk-manager-trading-agent/` — learning wired ✅
+- `agents/root-cause-analysis-agent/` — learning wired ✅
 - `agents/sales-crm-agent/` — learning wired ✅
 - `agents/security-awareness-agent/` — learning wired ✅
 - `agents/sentiment-agent/` — learning wired ✅
 - `agents/seo-agent/` — learning wired ✅
 - `agents/social-media-agent/` — learning wired ✅
 - `agents/special-ops-agent/` — learning wired ✅
+- `agents/sre-reliability-agent/` — learning wired ✅
+- `agents/status-comms-agent/` — learning wired ✅
 - `agents/stocks-etf-agent/` — learning wired ✅
 - `agents/supervisor-agent/` — learning wired ✅
 - `agents/sustainability-esg-agent/` — learning wired ✅
@@ -105,6 +112,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/video-production-agent/` — learning wired ✅
 - `agents/volatility-agent/` — learning wired ✅
 - `agents/vulnerability-hunter-agent/` — learning wired ✅
+- `agents/workplace-investigation-agent/` — learning wired ✅
 
 ## Org chart
 

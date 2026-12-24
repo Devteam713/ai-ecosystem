@@ -1,7 +1,7 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 97 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8 to 97)
-**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent; +12 team agents 2026-12-24 (135 tests, initial training recorded); +8 Red/Blue Team agents 2026-12-24 (120 tests, initial training recorded). Feedback-driven bounded adaptation — not ML training.
+**Fleet:** 105 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105)
+**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent; +12 team agents 2026-12-24 (135 tests, initial training recorded); +8 Red/Blue Team agents 2026-12-24 (120 tests, initial training recorded); +8 Tech Outage/Investigation agents 2026-12-24 (113 tests, initial training recorded). Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
 ```
@@ -102,7 +102,7 @@ Reports to: Chief of Staff. Department head role: Chief Operating Officer (opera
 
 | inventory-warehouse-agent | Inventory / Warehouse Manager | SKU/bin stock, cycle counts, reorder alerts, ABC, shrinkage |
 
-## Technology Department (CTO org) — 17 staff
+## Technology Department (CTO org) — 21 staff
 Reports to: Chief of Staff. Department head role: Chief Technology Officer (engineering-devops-agent).
 
 | Agent | Professional role | Responsibility |
@@ -124,8 +124,12 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | database-admin-agent | Database Administrator | Schema register, backup/restore-test checklists, supplied query-log analysis — no DB connections (Infrastructure Team) |
 | api-management-agent | API Manager | Endpoint register, versioning/deprecation, rate-limit plans, key-by-reference rotation (Infrastructure Team) |
 | release-engineering-agent | Release Engineer | Release trains, semver/changelog, rollback checklist gate, readiness scoring (Infrastructure Team) |
+| incident-commander-agent | Incident Commander (Outage) | Outage declaration/severity, roles/on-call roster, timeline, stakeholder update drafts approval-gated (Tech Outage Team) |
+| sre-reliability-agent | SRE / Reliability Engineer | SLO/error-budget from supplied metrics, toil log, reliability backlog (Tech Outage Team) |
+| root-cause-analysis-agent | Root Cause Analyst | 5-whys/fishbone, contributing factors, corrective actions, blameless postmortem draft (Tech Outage Team) |
+| status-comms-agent | Status & Communications Lead | Status page update drafts, customer impact summary, cadence tracker — never posts without approver (Tech Outage Team) |
 
-## Legal, Risk & Security (General Counsel / CISO org) — 18 staff
+## Legal, Risk & Security (General Counsel / CISO org) — 22 staff
 Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 
 | Agent | Professional role | Responsibility |
@@ -149,6 +153,10 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 | threat-intelligence-agent | Threat Intelligence Analyst | Supplied intel register, IOC lifecycle/expiry, relevance scoring, defanged report drafts — no feed fetching (Blue Team) |
 | risk-management-agent | Enterprise Risk Manager | Risk register inherent/residual, controls, KRIs, appetite, heat map |
 | internal-audit-agent | Internal Auditor | Audit universe/plan, control testing, findings, management actions — no assurance claims |
+| case-management-agent | Investigations Case Manager | Cases, hash-chained evidence register, chain of custody, deadlines (Investigation Team) |
+| fraud-investigation-agent | Fraud Investigator | Supplied-transaction anomaly heuristics, pattern analysis, loss quantification, referral draft (Investigation Team) |
+| workplace-investigation-agent | Workplace Investigator | HR-adjacent case tracker, masked interview register, findings draft — no legal conclusions (Investigation Team) |
+| osint-research-agent | OSINT Researcher (own-matter) | Source provenance/reliability, claim verification log, timeline — public sources only, no harvesting/fetching (Investigation Team) |
 
 ## Knowledge & Development — 12 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
@@ -178,10 +186,10 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | Trading Desk | CIO | 11 |
 | Revenue | CRO | 19 |
 | Operations | COO | 6 |
-| Technology | CTO | 17 |
-| Legal, Risk & Security | General Counsel / CISO | 18 |
+| Technology | CTO | 21 |
+| Legal, Risk & Security | General Counsel / CISO | 22 |
 | Knowledge & Development | Chief Knowledge Officer | 12 |
-| **Total** | | **97** |
+| **Total** | | **105** |
 
 ## Teams (cross-department groupings, added 2026-12-24)
 
@@ -237,6 +245,20 @@ Complements the cybersecurity defense team (vulnerability hunter / SOC / IR / id
 - hardening-cis-agent — benchmark scoring from supplied checks, remediation backlog, trend
 - threat-intelligence-agent — intel register, IOC lifecycle, relevance, defanged drafts
 
+### Tech Outage Team — Technology Department (4)
+SRE boundary: no infra changes/restarts/rollbacks without explicit authorization; no invented telemetry — supplied data only, actions drafted for approval.
+- incident-commander-agent — outage declaration/severity, roles/on-call, timeline, update drafts
+- sre-reliability-agent — SLO/error-budget, toil, reliability backlog
+- root-cause-analysis-agent — 5-whys/fishbone, corrective actions, blameless postmortem draft
+- status-comms-agent — status drafts, impact summary, cadence — never posts without approver
+
+### Investigation Team — Legal, Risk & Security (4)
+Lawful, Erik's own matters/assets only; no doxxing or third-party personal-data aggregation; PII masked; evidence handling; no legal conclusions.
+- case-management-agent — cases, hash-chained evidence, chain of custody, deadlines
+- fraud-investigation-agent — transaction anomaly heuristics, patterns, loss, referral draft
+- workplace-investigation-agent — case tracker, masked interviews, findings draft
+- osint-research-agent — source provenance/reliability, claim verification, timeline (no fetching)
+
 ## Verification & discrepancies
 
 - Repo `agents/AGENTS_INDEX.md` at `3162d39` lists exactly 31 agents; all 31 appear above exactly once, no invented agents.
@@ -246,3 +268,5 @@ Complements the cybersecurity defense team (vulnerability hunter / SOC / IR / id
 - 2026-12-24: +12 team agents (Growth 4 / Product Launch 4 / Personal Life 4, 135 tests) — fleet 65 → 77; Revenue 10 → 15, Technology 10 → 13, Knowledge 8 → 12.
 - 2026-12-24: +12 team agents (Content & Media 4 / Trading Research 4 / Infrastructure 4, 132 tests) — fleet 77 → 89; Revenue 15 → 19, Trading 7 → 11, Technology 13 → 17.
 - 2026-12-24: +8 Red/Blue Team agents (Red 4 / Blue 4, 120 tests) — fleet 89 → 97; Legal, Risk & Security 10 → 18. Defensive/authorized-only boundary in every README/system prompt.
+- 2026-12-24: +8 team agents (Tech Outage 4 / Investigation 4, 113 tests) — Technology 17 → 21, Legal/Risk/Security 18 → 22 (relative to Red/Blue chart).
+- 2026-12-24 reconciliation: parallel pushes Content/Trading-Research/Infrastructure (`abf6002`, fleet 89), Tech Outage/Investigation (`c581483`, fleet 85), Red/Blue (`e93e584`, fleet 97) each overwrote index/org from a stale base. Verified at `e93e584`: 109 dirs under `agents/` = 105 fleet agents + 4 legacy dirs (analyst, builder, cyber, knowledge, not in fleet index). No agent folder was missing/clobbered; index/org rebuilt to list all 105 exactly once — fleet 105.
