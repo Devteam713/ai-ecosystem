@@ -1,0 +1,85 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented family, not Erik's or any real family's records",
+  "as_of": "2026-12-24",
+  "events": [
+    {
+      "title": "Synthetic cousin birthday",
+      "person": "Synthetic Cousin",
+      "date": "2026-01-10",
+      "recurrence": "annual"
+    },
+    {
+      "title": "Synthetic family dinner",
+      "date": "2026-12-28",
+      "location": "Example home"
+    },
+    {
+      "title": "Synthetic anniversary",
+      "person": "Synthetic Parents",
+      "date": "2025-12-30",
+      "recurrence": "annual"
+    },
+    {
+      "title": "Synthetic picnic (past)",
+      "date": "2026-12-01"
+    }
+  ],
+  "gifts": [
+    {
+      "person": "Synthetic Mom",
+      "occasion": "birthday",
+      "date": "2027-01-05",
+      "budget": 100,
+      "spent": 40,
+      "status": "bought"
+    },
+    {
+      "person": "Synthetic Dad",
+      "occasion": "holiday",
+      "date": "2026-12-25",
+      "budget": 50,
+      "status": "idea"
+    },
+    {
+      "person": "Synthetic Cousin",
+      "occasion": "birthday",
+      "date": "2026-12-20",
+      "budget": 30,
+      "spent": 30,
+      "status": "bought"
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Synthetic Mom",
+      "relation": "parent",
+      "cadence_days": 7,
+      "last_contact": "2026-12-10",
+      "phone": "555-010-1111",
+      "email": "mom@example.invalid"
+    },
+    {
+      "name": "Synthetic Dad",
+      "relation": "parent",
+      "cadence_days": 14,
+      "last_contact": "2026-12-20",
+      "phone": "555-010-2222"
+    },
+    {
+      "name": "Synthetic Cousin",
+      "relation": "cousin",
+      "cadence_days": 30
+    }
+  ],
+  "notes": [
+    {
+      "person": "Synthetic Mom",
+      "date": "2026-12-15",
+      "text": "Synthetic note: likes tea (invented)."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Synthetic general family note (invented)."
+    }
+  ]
+}

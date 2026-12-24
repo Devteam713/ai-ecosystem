@@ -1,0 +1,14 @@
+# SYNTHETIC SAMPLE DATA - generated example, not a real program
+referral_id,referrer_id,referee_id,date,order_amount,status,referee_email,device_id
+R01,partner-a,cust-1,2026-05-01,100,approved,alice@example.invalid,dev-111
+R02,partner-a,cust-2,2026-05-02,50,approved,bob@example.invalid,dev-222
+R03,partner-a,cust-3,2026-05-03,80,pending,carol@example.invalid,dev-333
+R04,partner-b,cust-4,2026-05-03,200,completed,dan@example.invalid,dev-444
+R05,partner-b,cust-5,2026-05-04,120,refunded,erin@example.invalid,dev-555
+R06,partner-b,partner-b,2026-05-05,60,approved,partnerb@example.invalid,dev-666
+R07,partner-c,cust-1,2026-05-06,90,approved,alice@example.invalid,dev-111
+R08,partner-d,cust-6,2026-05-07,,approved,frank@example.invalid,dev-777
+R09,partner-e,cust-7,2026-05-08,40,approved,g1@example.invalid,dev-888
+R10,partner-e,cust-8,2026-05-08,40,approved,g2@example.invalid,dev-888
+R11,partner-e,cust-9,2026-05-08,40,approved,g3@example.invalid,dev-999
+R12,partner-e,cust-10,2026-05-08,40,approved,g4@example.invalid,dev-000

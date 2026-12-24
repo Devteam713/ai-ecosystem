@@ -1,0 +1,73 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented errands/shopping/appointments, not Erik's real list",
+  "as_of": "2026-12-24",
+  "errands": [
+    {
+      "title": "Pick up prescription (synthetic)",
+      "priority": "high",
+      "due": "2026-12-23",
+      "status": "open",
+      "category": "health"
+    },
+    {
+      "title": "Take trash out (synthetic)",
+      "priority": "high",
+      "due": "2026-12-24",
+      "status": "open",
+      "recurring_days": 7
+    },
+    {
+      "title": "Return package (synthetic)",
+      "priority": "medium",
+      "due": "2026-12-26",
+      "status": "open"
+    },
+    {
+      "title": "Water plants (synthetic)",
+      "priority": "medium",
+      "due": "2026-12-24",
+      "status": "done",
+      "last_done": "2026-12-24",
+      "recurring_days": 7
+    },
+    {
+      "title": "Buy stamps (synthetic)",
+      "priority": "low",
+      "due": "2027-01-02",
+      "status": "open"
+    }
+  ],
+  "shopping": [
+    {
+      "item": "Milk (synthetic)",
+      "qty": 2,
+      "unit_price": 3.5,
+      "store": "Example Store"
+    },
+    {
+      "item": "Eggs (synthetic)",
+      "qty": 1,
+      "unit_price": 4.0
+    },
+    {
+      "item": "Bread (synthetic)",
+      "qty": 1,
+      "unit_price": 2.5,
+      "bought": true
+    },
+    {
+      "item": "Mystery item (synthetic, no price supplied)",
+      "qty": 1
+    }
+  ],
+  "appointments": [
+    {
+      "title": "Dentist checkup (synthetic draft)",
+      "provider": "Example Dental",
+      "proposed_date": "2027-01-08",
+      "proposed_time": "09:00",
+      "status": "draft",
+      "booked": false
+    }
+  ]
+}

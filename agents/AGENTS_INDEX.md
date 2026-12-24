@@ -4,16 +4,18 @@ All agents: Python stdlib, CLI, LangChain tools, tests, synthetic labeled demos.
 
 ## Continuous learning
 
-Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Added 2026-12-24: data-engineer-agent (16 tests), ai-ml-engineer-agent (16), designer-brand-agent (18), events-agent (16), fleet-vehicle-agent (13), home-agent (14) — 93 tests, initial training recorded, fleet now 50 agents. Added 2026-12-24: cybersecurity defense team — vulnerability-hunter-agent (16 tests), threat-detection-agent (14), incident-response-agent (13), identity-access-agent (19), network-defense-agent (17), security-awareness-agent (16) — 95 tests, initial training recorded, fleet now 56 agents. Defensive/authorized-target only. Added 2026-12-24: final gap sweep — payroll-agent (13 tests), accounting-bookkeeping-agent (12 tests), inventory-warehouse-agent (12 tests), customer-success-agent (11 tests), partnerships-bd-agent (10 tests), pr-communications-agent (10 tests), risk-management-agent (13 tests), internal-audit-agent (11 tests), sustainability-esg-agent (12 tests) — 104 tests, initial training recorded, fleet now 65 agents. Repo fix: corrected learning.py log_experience signature fleet-wide (home argument), pytest collection scoped to root tests/ in pyproject. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
+Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Added 2026-12-24: data-engineer-agent (16 tests), ai-ml-engineer-agent (16), designer-brand-agent (18), events-agent (16), fleet-vehicle-agent (13), home-agent (14) — 93 tests, initial training recorded, fleet now 50 agents. Added 2026-12-24: cybersecurity defense team — vulnerability-hunter-agent (16 tests), threat-detection-agent (14), incident-response-agent (13), identity-access-agent (19), network-defense-agent (17), security-awareness-agent (16) — 95 tests, initial training recorded, fleet now 56 agents. Defensive/authorized-target only. Added 2026-12-24: final gap sweep — payroll-agent (13 tests), accounting-bookkeeping-agent (12 tests), inventory-warehouse-agent (12 tests), customer-success-agent (11 tests), partnerships-bd-agent (10 tests), pr-communications-agent (10 tests), risk-management-agent (13 tests), internal-audit-agent (11 tests), sustainability-esg-agent (12 tests) — 104 tests, initial training recorded, fleet now 65 agents. Repo fix: corrected learning.py log_experience signature fleet-wide (home argument), pytest collection scoped to root tests/ in pyproject. Feedback-driven bounded adaptation — not ML training. Added 2026-12-24: Growth Team — growth-experiments-agent (14 tests), seo-agent (11), retention-lifecycle-agent (11), referral-affiliate-agent (11); Product Launch Team — launch-manager-agent (13), beta-program-agent (12), pricing-agent (12), documentation-agent (12); Personal Life Team — family-coordinator-agent (9), career-agent (10), home-security-agent (10), errands-concierge-agent (10) — 135 tests, initial training recorded, fleet now 77 agents. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
 
-## Fleet (65 agents)
+## Fleet (77 agents)
 
 - `agents/accounting-bookkeeping-agent/` — learning wired ✅
 - `agents/agent-learning-core/` — learning wired ✅
 - `agents/ai-ml-engineer-agent/` — learning wired ✅
 - `agents/backtesting-agent/` — learning wired ✅
+- `agents/beta-program-agent/` — learning wired ✅
 - `agents/broker-agent/` — learning wired ✅
 - `agents/business-analytics-agent/` — learning wired ✅
+- `agents/career-agent/` — learning wired ✅
 - `agents/ceo-strategy-agent/` — learning wired ✅
 - `agents/cfo-finance-agent/` — learning wired ✅
 - `agents/chief-of-staff-agent/` — learning wired ✅
@@ -24,23 +26,29 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/customer-support-agent/` — learning wired ✅
 - `agents/data-engineer-agent/` — learning wired ✅
 - `agents/designer-brand-agent/` — learning wired ✅
+- `agents/documentation-agent/` — learning wired ✅
 - `agents/ecommerce-agent/` — learning wired ✅
 - `agents/engineering-devops-agent/` — learning wired ✅
 - `agents/enterprise-data-agent/` — learning wired ✅
+- `agents/errands-concierge-agent/` — learning wired ✅
 - `agents/events-agent/` — learning wired ✅
+- `agents/family-coordinator-agent/` — learning wired ✅
 - `agents/firefly-agent/` — learning wired ✅
 - `agents/fleet-vehicle-agent/` — learning wired ✅
 - `agents/forex-agent/` — learning wired ✅
 - `agents/grants-funding-agent/` — learning wired ✅
+- `agents/growth-experiments-agent/` — learning wired ✅
 - `agents/health-agent/` — learning wired ✅
 - `agents/health-wellness-agent/` — learning wired ✅
 - `agents/home-agent/` — learning wired ✅
+- `agents/home-security-agent/` — learning wired ✅
 - `agents/human-resources-agent/` — learning wired ✅
 - `agents/identity-access-agent/` — learning wired ✅
 - `agents/incident-response-agent/` — learning wired ✅
 - `agents/insurance-agent/` — learning wired ✅
 - `agents/internal-audit-agent/` — learning wired ✅
 - `agents/inventory-warehouse-agent/` — learning wired ✅
+- `agents/launch-manager-agent/` — learning wired ✅
 - `agents/learning-coach-agent/` — learning wired ✅
 - `agents/legal-compliance-agent/` — learning wired ✅
 - `agents/marketing-agent/` — learning wired ✅
@@ -50,18 +58,22 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/partnerships-bd-agent/` — learning wired ✅
 - `agents/payroll-agent/` — learning wired ✅
 - `agents/pr-communications-agent/` — learning wired ✅
+- `agents/pricing-agent/` — learning wired ✅
 - `agents/procurement-vendor-agent/` — learning wired ✅
 - `agents/product-manager-agent/` — learning wired ✅
 - `agents/profit-loss-agent/` — learning wired ✅
 - `agents/project-memory-agent/` — learning wired ✅
 - `agents/qa-testing-agent/` — learning wired ✅
 - `agents/real-estate-agent/` — learning wired ✅
+- `agents/referral-affiliate-agent/` — learning wired ✅
 - `agents/registry-agent/` — learning wired ✅
 - `agents/rekit-advisor/` — learning wired ✅
 - `agents/research-agent/` — learning wired ✅
+- `agents/retention-lifecycle-agent/` — learning wired ✅
 - `agents/risk-management-agent/` — learning wired ✅
 - `agents/sales-crm-agent/` — learning wired ✅
 - `agents/security-awareness-agent/` — learning wired ✅
+- `agents/seo-agent/` — learning wired ✅
 - `agents/social-media-agent/` — learning wired ✅
 - `agents/special-ops-agent/` — learning wired ✅
 - `agents/stocks-etf-agent/` — learning wired ✅

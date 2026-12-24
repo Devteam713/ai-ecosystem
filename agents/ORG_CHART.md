@@ -1,7 +1,7 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 65 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added)
-**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent. Feedback-driven bounded adaptation — not ML training.
+**Fleet:** 77 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77)
+**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent; +12 team agents 2026-12-24 (135 tests, initial training recorded). Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
 ```
@@ -59,7 +59,7 @@ Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk
 | backtesting-agent | Quantitative Researcher | Strategy backtests, walk-forward, parameter sweep + overfit warnings |
 | volatility-agent | Risk Analyst (Volatility) | Realized vol estimators, regimes, EWMA forecast, vol-target sizing |
 
-## Revenue Department (CRO org) — 10 staff
+## Revenue Department (CRO org) — 15 staff
 Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-crm-agent as pipeline lead).
 
 | Agent | Professional role | Responsibility |
@@ -75,6 +75,11 @@ Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-c
 | customer-success-agent | Customer Success Manager | Account health, onboarding, renewal risk, QBR drafts, playbooks |
 | partnerships-bd-agent | Partnerships / BD Manager | Partner register/pipeline, referral commissions, co-marketing, scorecards |
 | pr-communications-agent | PR & Communications Manager | Media register, press-release approval workflow (no sending), coverage, crisis comms |
+| growth-experiments-agent | Growth Experiments Manager | Experiment backlog, ICE scoring, hypothesis/results log, conversion-test significance, sample-size planning, learnings register (Growth Team) |
+| seo-agent | SEO Manager | Keyword register, page-audit checklist, rank-tracking import/movement, internal-link inventory — supplied data only, no live crawling (Growth Team) |
+| retention-lifecycle-agent | Retention / Lifecycle Manager | Cohort retention, churn-risk flags, lifecycle segments, approval-gated winback drafts (Growth Team) |
+| referral-affiliate-agent | Referral / Affiliate Manager | Program/referral register, commission calculation, approval-gated payout batches, fraud heuristic flags (Growth Team) |
+| pricing-agent | Pricing Manager | Pricing models (tiers/usage/bundles), elasticity scenarios labeled as model estimates, competitor price register, discount approval gate (Product Launch Team) |
 
 ## Operations Department (COO org) — 6 staff
 Reports to: Chief of Staff. Department head role: Chief Operating Officer (operations-people-agent).
@@ -89,7 +94,7 @@ Reports to: Chief of Staff. Department head role: Chief Operating Officer (opera
 
 | inventory-warehouse-agent | Inventory / Warehouse Manager | SKU/bin stock, cycle counts, reorder alerts, ABC, shrinkage |
 
-## Technology Department (CTO org) — 10 staff
+## Technology Department (CTO org) — 13 staff
 Reports to: Chief of Staff. Department head role: Chief Technology Officer (engineering-devops-agent).
 
 | Agent | Professional role | Responsibility |
@@ -104,6 +109,9 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | ai-ml-engineer-agent | AI/ML Engineer | Model registry, eval tracking/comparison, experiments, deployment gate, drift (PSI) |
 | designer-brand-agent | Brand Designer | Brand guidelines/assets, design tokens export, review checklist, consistency checker |
 | registry-agent | Registry / Asset Systems Manager | Universal entity registry (agents/assets/domains/licenses/keys-by-reference), expiry alerts, duplicate detection, audit history, fleet-sync drift — secret values refused |
+| launch-manager-agent | Launch Manager | Launch checklist runs, go/no-go gate with named approver, timeline/milestones, risk/blocker register, approval-gated comms drafts (Product Launch Team) |
+| beta-program-agent | Beta Program Manager | Tester roster (PII masked), cohort/invite waves with capacity, feedback triage, bug severity scoring, exit criteria (Product Launch Team) |
+| documentation-agent | Documentation Manager | Docs inventory, freshness/staleness, changelog builder, local broken-link check, coverage checklist (Product Launch Team) |
 
 ## Legal, Risk & Security (General Counsel / CISO org) — 10 staff
 Reports to: Chief of Staff. Department head role: General Counsel / CISO.
@@ -122,7 +130,7 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 | risk-management-agent | Enterprise Risk Manager | Risk register inherent/residual, controls, KRIs, appetite, heat map |
 | internal-audit-agent | Internal Auditor | Audit universe/plan, control testing, findings, management actions — no assurance claims |
 
-## Knowledge & Development — 8 staff
+## Knowledge & Development — 12 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
 
 | Agent | Professional role | Responsibility |
@@ -136,6 +144,10 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | health-agent | Health Records Coordinator | Conditions/medications/allergies register, appointments, adherence log, lab trends vs user-supplied ranges, coverage/providers/documents — records/admin only, NOT medical advice, PII masked |
 
 | sustainability-esg-agent | Sustainability / ESG Coordinator | Emissions estimates from user-supplied factors, energy/water/waste, goals, disclosure checklist |
+| family-coordinator-agent | Family Coordinator | Family events calendar (annual recurrence), gift tracker, contact-cadence reminders, family notes — local supplied data only (Personal Life Team) |
+| career-agent | Career Manager | Job application tracker, resume version register, interview prep log, skills/certification expiry alerts (Personal Life Team) |
+| home-security-agent | Home Security Coordinator | Physical security register (locks/cameras/lights/alarm/sensors), hardening checklist runs, incident log, maintenance reminders (Personal Life Team) |
+| errands-concierge-agent | Errands / Concierge Coordinator | Errand queue with priority/due dates, shopping list with supplied-price budget estimate, approval-gated booking drafts (no auto-book), recurring errands (Personal Life Team) |
 
 ## Headcount summary
 
@@ -144,12 +156,34 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | Executive Office | Chief of Staff | 4 |
 | Finance | CFO | 10 |
 | Trading Desk | CIO | 7 |
-| Revenue | CRO | 10 |
+| Revenue | CRO | 15 |
 | Operations | COO | 6 |
-| Technology | CTO | 10 |
+| Technology | CTO | 13 |
 | Legal, Risk & Security | General Counsel / CISO | 10 |
-| Knowledge & Development | Chief Knowledge Officer | 8 |
-| **Total** | | **65** |
+| Knowledge & Development | Chief Knowledge Officer | 12 |
+| **Total** | | **77** |
+
+## Teams (cross-department groupings, added 2026-12-24)
+
+Teams group agents for a shared mission; each agent keeps exactly one home department above.
+
+### Growth Team — Revenue Department (4)
+- growth-experiments-agent — experiments, ICE scoring, significance/sample-size
+- seo-agent — keywords, page audits, rank movement, internal links (supplied data, no crawling)
+- retention-lifecycle-agent — cohorts, churn-risk, lifecycle segments, winback drafts
+- referral-affiliate-agent — referral/affiliate register, commissions, payout gate, fraud flags
+
+### Product Launch Team — Technology + Revenue (4)
+- launch-manager-agent (Technology) — checklist, go/no-go gate, timeline, blockers
+- beta-program-agent (Technology) — tester cohorts, feedback triage, exit criteria
+- documentation-agent (Technology) — docs inventory/freshness, changelog, coverage
+- pricing-agent (Revenue) — pricing models, elasticity scenarios, discount gate
+
+### Personal Life Team — Knowledge & Development (4)
+- family-coordinator-agent — family events, gifts, contact cadence, notes
+- career-agent — applications, resume versions, interview prep, cert expiry
+- home-security-agent — physical security register, hardening checklists, incidents
+- errands-concierge-agent — errand queue, shopping budget, booking drafts (no auto-book)
 
 ## Verification & discrepancies
 
@@ -157,3 +191,4 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 - forex-agent, broker-agent, special-ops-agent exist in workspace and were building/pushing in parallel; categorized above as — if their push landed after this chart, headcount in repo becomes 34 with no category changes.
 - Older workspace dirs (ads-agent, ai-chat-agent, sentenial-x-*, six-agent desks, etc.) are not part of this fleet/repo index and are excluded — flag if Erik wants them staffed into departments too.
 - Every agent has exactly one home department; cross-department work routes through Chief of Staff / Supervisor.
+- 2026-12-24: +12 team agents (Growth 4 / Product Launch 4 / Personal Life 4, 135 tests) — fleet 65 → 77; Revenue 10 → 15, Technology 10 → 13, Knowledge 8 → 12.

@@ -1,0 +1,185 @@
+{
+  "label": "SYNTHETIC SAMPLE DATA - generated example, not Erik's or any real product's records",
+  "waves": [
+    {
+      "id": "WAVE-1",
+      "name": "Founding cohort (synthetic)",
+      "capacity": 10,
+      "status": "open"
+    },
+    {
+      "id": "WAVE-2",
+      "name": "Expansion cohort (synthetic)",
+      "capacity": 25,
+      "status": "planned"
+    }
+  ],
+  "testers": [
+    {
+      "id": "T-1",
+      "name": "Sample Tester One",
+      "email": "tester1@example.com",
+      "status": "active",
+      "wave_id": "WAVE-1",
+      "segment": "smb",
+      "joined": "2026-12-01",
+      "invites_sent_by_agent": false
+    },
+    {
+      "id": "T-2",
+      "name": "Sample Tester Two",
+      "email": "tester2@example.com",
+      "status": "active",
+      "wave_id": "WAVE-1",
+      "segment": "smb",
+      "joined": "2026-12-02",
+      "invites_sent_by_agent": false
+    },
+    {
+      "id": "T-3",
+      "name": "Sample Tester Three",
+      "email": "tester3@example.com",
+      "status": "active",
+      "wave_id": "WAVE-1",
+      "segment": "enterprise",
+      "joined": "2026-12-03",
+      "invites_sent_by_agent": false
+    },
+    {
+      "id": "T-4",
+      "name": "Sample Tester Four",
+      "email": "tester4@example.com",
+      "status": "active",
+      "wave_id": "WAVE-1",
+      "segment": "smb",
+      "joined": "2026-12-04",
+      "invites_sent_by_agent": false
+    },
+    {
+      "id": "T-5",
+      "name": "Sample Tester Five",
+      "email": "tester5@example.com",
+      "status": "invited",
+      "wave_id": "WAVE-1",
+      "segment": "enterprise",
+      "joined": null,
+      "invites_sent_by_agent": false
+    },
+    {
+      "id": "T-6",
+      "name": "Sample Tester Six",
+      "email": "tester6@example.com",
+      "status": "completed",
+      "wave_id": "WAVE-1",
+      "segment": "smb",
+      "joined": "2026-11-20",
+      "invites_sent_by_agent": false
+    }
+  ],
+  "feedback": [
+    {
+      "id": "FB-1",
+      "title": "Checkout crashes on submit (synthetic)",
+      "category": "bug",
+      "sentiment": "negative",
+      "status": "new",
+      "tester_id": "T-1",
+      "impact": 5,
+      "frequency": 4
+    },
+    {
+      "id": "FB-2",
+      "title": "Export drops last row (synthetic)",
+      "category": "bug",
+      "sentiment": "negative",
+      "status": "triaged",
+      "tester_id": "T-2",
+      "impact": 3,
+      "frequency": 4
+    },
+    {
+      "id": "FB-3",
+      "title": "Intermittent sync delay (synthetic)",
+      "category": "bug",
+      "sentiment": null,
+      "status": "new",
+      "tester_id": "T-3",
+      "impact": 2,
+      "frequency": null
+    },
+    {
+      "id": "FB-4",
+      "title": "Add bulk invite (synthetic)",
+      "category": "feature",
+      "sentiment": "positive",
+      "status": "triaged",
+      "tester_id": "T-4",
+      "impact": null,
+      "frequency": null
+    },
+    {
+      "id": "FB-5",
+      "title": "Dark mode request (synthetic)",
+      "category": "feature",
+      "sentiment": "neutral",
+      "status": "new",
+      "tester_id": "T-1",
+      "impact": null,
+      "frequency": null
+    },
+    {
+      "id": "FB-6",
+      "title": "Onboarding step 3 confusing (synthetic)",
+      "category": "usability",
+      "sentiment": "negative",
+      "status": "in_progress",
+      "tester_id": "T-2",
+      "impact": null,
+      "frequency": null
+    },
+    {
+      "id": "FB-7",
+      "title": "Dashboard is fast (synthetic)",
+      "category": "praise",
+      "sentiment": "positive",
+      "status": "resolved",
+      "tester_id": "T-6",
+      "impact": null,
+      "frequency": null
+    }
+  ],
+  "exit_criteria": [
+    {
+      "id": "EXIT-1",
+      "name": "Active testers",
+      "target": 4,
+      "current": 4,
+      "comparator": ">=",
+      "unit": "testers"
+    },
+    {
+      "id": "EXIT-2",
+      "name": "Open critical bugs",
+      "target": 0,
+      "current": 1,
+      "comparator": "<=",
+      "unit": "bugs"
+    },
+    {
+      "id": "EXIT-3",
+      "name": "Feedback triaged pct",
+      "target": 80,
+      "current": 57,
+      "comparator": ">=",
+      "unit": "%"
+    },
+    {
+      "id": "EXIT-4",
+      "name": "Week-2 retention",
+      "target": 60,
+      "current": null,
+      "comparator": ">=",
+      "unit": "%"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA - generated example, not real keyword data
+keyword,volume,difficulty,intent,target_url,current_rank
+synthetic widget guide,2400,32,informational,/widgets,14
+buy synthetic widgets,880,55,transactional,/widgets/buy,22
+widget vs gadget,1300,41,informational,/compare,9
+cheap widgets near me,,60,transactional,/local,

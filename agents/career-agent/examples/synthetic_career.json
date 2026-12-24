@@ -1,0 +1,88 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented applications/skills, not Erik's employment history",
+  "as_of": "2026-12-24",
+  "applications": [
+    {
+      "company": "Example Logistics Co (synthetic)",
+      "role": "Operations Associate",
+      "status": "interview",
+      "applied_date": "2026-12-01",
+      "next_step": "interview",
+      "next_step_date": "2026-12-29"
+    },
+    {
+      "company": "Example Manufacturing (synthetic)",
+      "role": "Technician",
+      "status": "applied",
+      "applied_date": "2026-12-10",
+      "next_step": "follow up",
+      "next_step_date": "2026-12-20"
+    },
+    {
+      "company": "Example Retail (synthetic)",
+      "role": "Associate",
+      "status": "rejected",
+      "applied_date": "2026-11-15"
+    },
+    {
+      "company": "Example Services (synthetic)",
+      "role": "Coordinator",
+      "status": "saved"
+    }
+  ],
+  "resume_versions": [
+    {
+      "version": "v1-general (synthetic)",
+      "date": "2026-11-01",
+      "target_role": "general"
+    },
+    {
+      "version": "v2-operations (synthetic)",
+      "date": "2026-12-05",
+      "target_role": "operations"
+    }
+  ],
+  "interview_prep": [
+    {
+      "company": "Example Logistics Co (synthetic)",
+      "role": "Operations Associate",
+      "date": "2026-12-28",
+      "topics": [
+        "safety",
+        "experience examples"
+      ],
+      "completed": false
+    },
+    {
+      "company": "Example Retail (synthetic)",
+      "role": "Associate",
+      "date": "2026-11-20",
+      "topics": [
+        "availability"
+      ],
+      "completed": true
+    }
+  ],
+  "skills": [
+    {
+      "name": "Synthetic forklift certification",
+      "certification": "Example Forklift Card",
+      "issued": "2025-01-10",
+      "expires": "2027-01-10"
+    },
+    {
+      "name": "Synthetic first aid",
+      "certification": "Example First Aid",
+      "expires": "2026-11-01"
+    },
+    {
+      "name": "Synthetic safety card",
+      "certification": "Example Safety Card",
+      "expires": "2028-01-01"
+    },
+    {
+      "name": "Spreadsheets (synthetic)",
+      "level": "intermediate"
+    }
+  ]
+}

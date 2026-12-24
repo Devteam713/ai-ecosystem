@@ -1,0 +1,8 @@
+# SYNTHETIC SAMPLE DATA - generated example, not real experiments
+id,name,hypothesis,impact,confidence,ease,status,owner,metric,control_conversions,control_visitors,variant_conversions,variant_visitors,result,learning,decision
+EXP-01,Shorter signup form,"Removing optional fields lifts signup completion",8,7,9,idea,unassigned,signup_rate,,,,,,,
+EXP-02,Social proof on pricing,"Testimonials near price lift trial starts",6,5,8,idea,unassigned,trial_rate,,,,,,,
+EXP-03,Exit-intent offer,"Exit offer recovers abandoning visitors",7,4,5,running,unassigned,conversion_rate,120,2000,150,2000,,,
+EXP-04,Onboarding checklist,"Checklist lifts activation",9,6,4,completed,unassigned,activation_rate,300,3000,390,3000,variant won,Checklist users activated faster in week 1,ship
+EXP-05,Annual plan default,"Defaulting to annual lifts revenue per signup",8,5,7,completed,unassigned,revenue_per_signup,200,2500,210,2500,inconclusive,No clear lift; annual mix rose but signups dipped,retest with more traffic
+EXP-06,Referral prompt timing,"Prompt after first win lifts invites",7,,6,idea,unassigned,invite_rate,,,,,,,

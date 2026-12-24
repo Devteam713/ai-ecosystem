@@ -1,0 +1,128 @@
+{
+  "label": "SYNTHETIC SAMPLE DATA - generated example, not Erik's or any real product's records",
+  "currency": "USD",
+  "plans": [
+    {
+      "id": "PLAN-1",
+      "name": "Starter (synthetic)",
+      "model": "tier",
+      "price": 29,
+      "included_units": null,
+      "overage_per_unit": null,
+      "components": [],
+      "bundle_discount_pct": null,
+      "features": [
+        "core"
+      ]
+    },
+    {
+      "id": "PLAN-2",
+      "name": "Pro (synthetic)",
+      "model": "tier",
+      "price": 79,
+      "included_units": null,
+      "overage_per_unit": null,
+      "components": [],
+      "bundle_discount_pct": null,
+      "features": [
+        "core",
+        "advanced"
+      ]
+    },
+    {
+      "id": "PLAN-3",
+      "name": "Usage add-on (synthetic)",
+      "model": "usage",
+      "price": 10,
+      "included_units": 1000,
+      "overage_per_unit": 0.02,
+      "components": [],
+      "bundle_discount_pct": null,
+      "features": [
+        "api units"
+      ]
+    },
+    {
+      "id": "PLAN-4",
+      "name": "Starter + Usage bundle (synthetic)",
+      "model": "bundle",
+      "price": null,
+      "included_units": null,
+      "overage_per_unit": null,
+      "components": [
+        "PLAN-1",
+        "PLAN-3"
+      ],
+      "bundle_discount_pct": 10,
+      "features": []
+    }
+  ],
+  "competitors": [
+    {
+      "id": "COMP-1",
+      "competitor": "Sample Rival A",
+      "plan": "Basic",
+      "price": 25,
+      "period": "month",
+      "source": "supplied sample record",
+      "as_of": "2026-12-01",
+      "note": "supplied data only \u2014 never scraped"
+    },
+    {
+      "id": "COMP-2",
+      "competitor": "Sample Rival B",
+      "plan": "Pro",
+      "price": 99,
+      "period": "month",
+      "source": "supplied sample record",
+      "as_of": "2026-12-01",
+      "note": "supplied data only \u2014 never scraped"
+    },
+    {
+      "id": "COMP-3",
+      "competitor": "Sample Rival C",
+      "plan": "Enterprise",
+      "price": null,
+      "period": "month",
+      "source": "supplied sample record, price not recorded",
+      "as_of": "2026-12-01",
+      "note": "supplied data only \u2014 never scraped"
+    }
+  ],
+  "discounts": [
+    {
+      "id": "DISC-1",
+      "plan_id": "PLAN-2",
+      "pct": 20,
+      "customer": "sample-customer",
+      "reason": "annual prepay (synthetic)",
+      "status": "approved",
+      "approved_by": "sample-approver",
+      "discount_applied_by_agent": false
+    },
+    {
+      "id": "DISC-2",
+      "plan_id": "PLAN-2",
+      "pct": 50,
+      "customer": "sample-prospect",
+      "reason": "requested, not approved (synthetic)",
+      "status": "pending",
+      "approved_by": null,
+      "discount_applied_by_agent": false
+    }
+  ],
+  "price_changes": [
+    {
+      "id": "CHG-1",
+      "plan_id": "PLAN-1",
+      "plan_name": "Starter (synthetic)",
+      "old_price": 25,
+      "new_price": 29,
+      "change_pct": 16.0,
+      "effective_date": "2026-12-01",
+      "approver": "sample-approver",
+      "reason": "synthetic sample change",
+      "note": "local store updated; billing change is a human step outside this tool"
+    }
+  ]
+}
