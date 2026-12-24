@@ -1,0 +1,6 @@
+# SYNTHETIC sample data - fake cases, not Erik's or any real matter
+case_id,title,matter_type,status,opened_date,deadline,owner
+CASE-001,Synthetic vendor dispute review,internal,open,2026-11-01,2026-12-20,alex.example@example.invalid
+CASE-002,Synthetic account recovery,internal,open,2026-12-01,2026-12-28,Sam Sample
+CASE-003,Synthetic closed review,internal,closed,2026-10-01,2026-11-15,Sam Sample
+CASE-004,Synthetic undated matter,internal,open,2026-12-10,,Sam Sample

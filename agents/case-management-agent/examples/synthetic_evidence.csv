@@ -1,0 +1,5 @@
+# SYNTHETIC sample data - fake evidence register, not real evidence
+evidence_id,case_id,description,source,collected_at,collected_by,file_name,content_text,sha256
+EV-001,CASE-001,Synthetic exported log,synthetic export,2026-12-02T09:00:00,Sam Sample,synthetic_log.txt,synthetic log contents v1,
+EV-002,CASE-001,Synthetic screenshot note,synthetic capture,2026-12-03T10:30:00,Sam Sample,synthetic_note.txt,synthetic note contents,
+EV-003,CASE-002,Synthetic item without hash,synthetic intake,2026-12-04T11:00:00,alex.example@example.invalid,synthetic_item.bin,,

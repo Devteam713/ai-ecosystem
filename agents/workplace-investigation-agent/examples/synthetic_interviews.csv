@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE DATA - generated example, fake people
+interview_id,case_id,interviewee,role,interviewer,date,notes_summary,follow_up
+INT-1,SYN-001,Jane Example,witness,Sam Sample,2026-11-10,Synthetic witness described the roster change; contact jane.example@example.invalid or 555-010-1234,yes
+INT-2,SYN-001,John Sample,respondent,Sam Sample,2026-11-12,Synthetic respondent gave a different account of the same week,no
+INT-3,SYN-001,,complainant,Sam Sample,,Synthetic complainant notes without a recorded date,yes

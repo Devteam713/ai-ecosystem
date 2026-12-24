@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "services": [
+    {"name": "synthetic-checkout-api", "target_pct": 99.9, "window_days": 30,
+     "total_events": 10000000, "good_events": 9985000},
+    {"name": "synthetic-search-api", "target_pct": 99.95, "window_days": 30,
+     "total_events": 4000000, "good_events": 3998800},
+    {"name": "synthetic-notifications", "target_pct": 99.0, "window_days": 30,
+     "observed_pct": 99.2, "elapsed_fraction_of_window": 0.5},
+    {"name": "synthetic-legacy-reports", "target_pct": 99.5, "window_days": 30}
+  ]
+}

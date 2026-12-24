@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE DATA - generated example, fake sources
+source_id,title,publisher,reference,source_type,published_date,accessed_date,reliability,provenance_notes
+SRC-1,Synthetic widget recall notice,Example Safety Board,example.invalid/recall,official_notice,2026-11-01,2026-11-03,A,Synthetic primary notice saved by Erik
+SRC-2,Synthetic trade-press summary,Example Trade Journal,example.invalid/summary,news,2026-11-05,2026-11-06,C,Synthetic secondary summary citing SRC-1
+SRC-3,Synthetic forum post,Example Forum,example.invalid/thread,forum,2026-11-04,,,

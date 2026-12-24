@@ -1,0 +1,7 @@
+# SYNTHETIC SAMPLE DATA - generated example, fake claims
+claim_id,claim,source_id,stance
+CLM-1,Synthetic claim: widget model X was recalled in November 2026,SRC-1,supports
+CLM-1,Synthetic claim: widget model X was recalled in November 2026,SRC-2,supports
+CLM-2,Synthetic claim: recall covered all widget models,SRC-2,supports
+CLM-2,Synthetic claim: recall covered all widget models,SRC-1,contradicts
+CLM-3,Synthetic claim: a replacement program was announced,SRC-3,mentions

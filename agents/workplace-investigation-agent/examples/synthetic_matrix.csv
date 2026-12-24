@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA - generated example, fake allegations
+allegation_id,case_id,allegation,evidence_ref,evidence_type,stance,determination
+ALG-1,SYN-001,Synthetic allegation: roster changed without notice,EV-1 roster export,document,supports,substantiated
+ALG-1,SYN-001,Synthetic allegation: roster changed without notice,INT-1 witness notes,interview,supports,substantiated
+ALG-2,SYN-001,Synthetic allegation: overtime not recorded,EV-2 timesheet,document,contradicts,unsubstantiated
+ALG-3,SYN-001,Synthetic allegation: training record missing,,,,

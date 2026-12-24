@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "events": [
+    {"timestamp": "2026-01-15T14:02:00Z", "type": "detected", "event": "Synthetic alert: checkout error rate high", "actor": "synthetic-monitor"},
+    {"timestamp": "2026-01-15T14:17:00Z", "type": "declared", "event": "SEV1 declared (synthetic)", "actor": "Synthetic Sam"},
+    {"timestamp": "2026-01-15T14:20:00Z", "event": "Synthetic bad deploy identified", "actor": "Synthetic Priya"},
+    {"timestamp": "2026-01-15T15:05:00Z", "event": "Synthetic rollback started by human operator", "actor": "Synthetic Priya"},
+    {"timestamp": "2026-01-15T15:40:00Z", "type": "mitigated", "event": "Synthetic error rate back to baseline", "actor": "synthetic-monitor"},
+    {"timestamp": "2026-01-15T16:10:00Z", "type": "resolved", "event": "Synthetic incident resolved", "actor": "Synthetic Sam"},
+    {"event": "Synthetic note with no timestamp supplied", "actor": "Synthetic Lee"}
+  ]
+}

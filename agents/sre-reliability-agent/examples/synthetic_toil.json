@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "team_capacity_hours_per_week": 160,
+  "entries": [
+    {"task": "Synthetic manual deploys", "category": "release", "hours_per_week": 6, "automatable": true},
+    {"task": "Synthetic noisy alert triage", "category": "alerting", "occurrences_per_week": 9, "minutes_each": 30, "automatable": true},
+    {"task": "Synthetic certificate rotation", "category": "security-ops", "hours_per_week": 3, "automatable": true},
+    {"task": "Synthetic ticket grooming", "category": "process", "hours_per_week": 2, "automatable": false},
+    {"task": "Synthetic capacity spreadsheet updates", "category": "process", "automatable": true}
+  ]
+}

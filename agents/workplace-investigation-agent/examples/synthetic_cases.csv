@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE DATA - generated example, not a real case
+case_id,title,category,status,opened_date,closed_date,priority,due_date
+SYN-001,Synthetic schedule dispute,scheduling,in_progress,2026-11-02,,high,2026-11-20
+SYN-002,Synthetic equipment complaint,safety,closed,2026-10-05,2026-10-28,medium,
+SYN-003,Synthetic pay query,payroll,open,2026-12-01,,low,

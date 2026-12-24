@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "items": [
+    {"title": "Synthetic automate certificate rotation", "impact": 4, "effort": 2, "service": "synthetic-checkout-api"},
+    {"title": "Synthetic multi-region failover", "impact": 5, "effort": 5, "service": "synthetic-checkout-api"},
+    {"title": "Synthetic alert threshold tuning", "impact": 3, "effort": 1, "service": "synthetic-search-api"},
+    {"title": "Synthetic dashboard cleanup", "impact": 2, "effort": 2},
+    {"title": "Synthetic chaos game day", "impact": 4}
+  ]
+}

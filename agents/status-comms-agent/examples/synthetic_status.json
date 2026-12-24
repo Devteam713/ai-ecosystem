@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "title": "SYNTHETIC example: checkout errors",
+  "status": "monitoring",
+  "started_at": "2026-12-20T14:00:00Z",
+  "resolved_at": "2026-12-20T15:30:00Z",
+  "as_of": "2026-12-20T15:45:00Z",
+  "cadence_minutes": 30,
+  "message": "Synthetic sample: a fix has been applied and error rates are returning to normal in the supplied record.",
+  "impact": "Synthetic sample: some checkout attempts failed during the window.",
+  "next_update_at": "2026-12-20T16:00:00Z",
+  "services": [
+    {"name": "checkout-api (synthetic)", "status": "degraded", "impact": "elevated errors (synthetic)"},
+    {"name": "payments (synthetic)", "status": "operational"},
+    {"name": "search (synthetic)", "status": "partial_outage", "impact": "stale results (synthetic)"}
+  ],
+  "regions": ["synthetic-region-1"],
+  "affected_features": ["checkout (synthetic)"],
+  "updates": [
+    {"posted_at": "2026-12-20T14:10:00Z", "status": "investigating", "message": "Synthetic: investigating checkout errors."},
+    {"posted_at": "2026-12-20T14:55:00Z", "status": "identified", "message": "Synthetic: cause identified in supplied record."},
+    {"posted_at": "2026-12-20T15:20:00Z", "status": "monitoring", "message": "Synthetic: fix applied, monitoring."}
+  ]
+}

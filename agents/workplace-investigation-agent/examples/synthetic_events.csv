@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA - generated example, fake events
+date,case_id,event,source_ref
+2026-11-02,SYN-001,Synthetic complaint received,case file
+2026-11-10,SYN-001,Synthetic witness interview,INT-1
+2026-12-15,SYN-001,Synthetic follow-up scheduled,case file
+,SYN-001,Synthetic undated note,case file

@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA - generated example, fake events
+date,event,source_id
+2026-11-01,Synthetic recall notice published,SRC-1
+2026-11-05,Synthetic trade summary published,SRC-2
+2026-12-20,Synthetic follow-up deadline stated in notice,SRC-1
+,Synthetic undated forum claim,SRC-3

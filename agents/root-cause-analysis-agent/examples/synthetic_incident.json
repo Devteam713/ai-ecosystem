@@ -1,0 +1,41 @@
+{
+  "synthetic": true,
+  "title": "SYNTHETIC example: checkout API elevated errors",
+  "severity": "SEV-2 (synthetic)",
+  "started_at": "2026-12-20T14:00:00Z",
+  "resolved_at": "2026-12-20T15:30:00Z",
+  "as_of": "2026-12-24",
+  "summary": "Synthetic sample: checkout requests returned errors for 90 minutes after a config change.",
+  "impact": "Synthetic sample: some checkout attempts failed; affected-customer count not supplied.",
+  "detection": "Synthetic sample: error-rate alert fired 6 minutes after start.",
+  "problem": "Checkout API returned elevated 5xx errors",
+  "whys": [
+    "the connection pool was exhausted",
+    "a config change lowered the pool size below peak demand",
+    "the change was not load-tested against peak traffic",
+    "no staging environment mirrors peak checkout load",
+    "peak-load testing was never added to the release checklist"
+  ],
+  "contributing_factors": [
+    {"category": "technology", "factor": "connection pool sized below peak demand", "evidence": "synthetic config diff"},
+    {"category": "process", "factor": "release checklist has no peak-load test step", "evidence": "synthetic checklist copy"},
+    {"category": "measurement", "factor": "pool-saturation alert threshold too high"},
+    {"category": "environment", "factor": "traffic peak during a synthetic sale event"},
+    {"category": "people", "factor": "single reviewer for config changes", "evidence": "synthetic review log"},
+    {"category": "mystery", "factor": "unclassified synthetic factor"}
+  ],
+  "timeline": [
+    {"time": "2026-12-20T14:00:00Z", "event": "Synthetic config change deployed"},
+    {"time": "2026-12-20T14:06:00Z", "event": "Synthetic error-rate alert fired"},
+    {"time": "2026-12-20T15:30:00Z", "event": "Synthetic rollback of config completed by on-call (supplied record)"}
+  ],
+  "what_went_well": ["Alert fired within minutes (synthetic)"],
+  "what_went_badly": ["Pool saturation had no early-warning alert (synthetic)"],
+  "where_we_got_lucky": ["Peak traffic window was short (synthetic)"],
+  "corrective_actions": [
+    {"id": "CA-1", "action": "Add peak-load test to release checklist", "owner": "synthetic-owner-a", "due": "2026-12-22", "status": "in_progress", "priority": "high"},
+    {"id": "CA-2", "action": "Lower pool-saturation alert threshold", "owner": "synthetic-owner-b", "due": "2026-12-23", "status": "done"},
+    {"id": "CA-3", "action": "Require two reviewers for config changes", "due": "2027-01-10", "status": "open"},
+    {"id": "CA-4", "action": "Mirror peak load in staging", "owner": "synthetic-owner-a", "status": "blocked"}
+  ]
+}

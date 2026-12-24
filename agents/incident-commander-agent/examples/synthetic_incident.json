@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "incident_id": "INC-SYNTHETIC-001",
+  "title": "Synthetic checkout API outage (sample)",
+  "service": "synthetic-checkout-api",
+  "status": "mitigating",
+  "declared_at": "2026-01-15T14:17:00Z",
+  "impact": {
+    "users_affected_pct": 82,
+    "critical_function_down": true,
+    "data_loss": false,
+    "workaround_available": false,
+    "revenue_impact_usd_per_hour": 25000
+  },
+  "impact_summary": "82% of synthetic users cannot complete checkout",
+  "current_action": "rolling back the synthetic bad deploy (human-executed)",
+  "known": ["bad synthetic deploy at 14:00Z", "error rate elevated since 14:02Z"],
+  "unknown": ["whether synthetic queued orders need replay"],
+  "next_update_at": "2026-01-15T14:47:00Z"
+}

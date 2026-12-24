@@ -1,0 +1,6 @@
+# SYNTHETIC sample data - fake custody log
+evidence_id,case_id,from_holder,to_holder,transferred_at,purpose,condition
+EV-001,CASE-001,Sam Sample,Pat Example,2026-12-02T12:00:00,synthetic review,sealed
+EV-001,CASE-001,Pat Example,Sam Sample,2026-12-05T12:00:00,return to register,sealed
+EV-002,CASE-001,Sam Sample,Pat Example,2026-12-03T12:00:00,synthetic review,sealed
+EV-002,CASE-001,Jo Sample,Sam Sample,2026-12-06T12:00:00,return,sealed

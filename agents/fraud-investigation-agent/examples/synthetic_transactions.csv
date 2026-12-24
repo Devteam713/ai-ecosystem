@@ -1,0 +1,14 @@
+# SYNTHETIC sample data - fake transactions, not Erik's or any real account
+txn_id,date,amount,counterparty,channel,description,loss_amount,recovered_amount
+TXN-001,2026-12-01T08:00:00,121.10,Synthetic Quick Pay,transfer,synthetic velocity row,,
+TXN-002,2026-12-01T09:00:00,132.20,Synthetic Quick Pay,transfer,synthetic velocity row,,
+TXN-003,2026-12-01T10:00:00,143.30,Synthetic Quick Pay,transfer,synthetic velocity row,,
+TXN-004,2026-12-01T11:00:00,154.40,Synthetic Quick Pay,transfer,synthetic velocity row,,
+TXN-005,2026-12-01T12:00:00,165.50,Synthetic Quick Pay,transfer,contact alex.example@example.invalid,,
+TXN-006,2026-12-02,1000,Synthetic Vendor B,card,synthetic duplicate row,1000,250
+TXN-007,2026-12-02,1000,Synthetic Vendor B,card,synthetic duplicate row,,
+TXN-008,2026-12-03,9501,Synthetic Party C,transfer,synthetic below-threshold row,9501,
+TXN-009,2026-12-04,9602,Synthetic Party C,transfer,synthetic below-threshold row,,
+TXN-010,2026-12-05,9703,Synthetic Party C,transfer,synthetic below-threshold row,,
+TXN-011,2026-12-06,84.32,Synthetic Grocer,card,synthetic normal row,,
+TXN-012,2026-12-07,45.10,Synthetic Cafe,card,synthetic normal row,,
