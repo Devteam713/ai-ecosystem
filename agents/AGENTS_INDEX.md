@@ -114,6 +114,10 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/vulnerability-hunter-agent/` — learning wired ✅
 - `agents/workplace-investigation-agent/` — learning wired ✅
 
+## Sandbox
+
+Controlled testing for the whole fleet: [`sandbox/`](../sandbox/README.md) — isolated runner, scenario battery (normal/missing/malformed/empty/secret-shaped/department defenses), per-agent behavior reports (how each works/thinks/defends/reacts) in `sandbox/reports/`. Latest run 2026-12-24: 105 agents, 970 scenarios, 925 pass / 0 fail / 45 not applicable; agents' own suites 1,434 tests passing in isolation.
+
 ## Org chart
 
 Fleet categorized by professional staff/department: see [`ORG_CHART.md`](ORG_CHART.md).
