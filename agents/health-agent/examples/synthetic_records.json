@@ -1,0 +1,316 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented records, not Erik's health records",
+  "conditions": [
+    {
+      "name": "Example Condition One",
+      "status": "recorded",
+      "noted_date": "2025-06-01"
+    },
+    {
+      "name": "Example Condition Two",
+      "status": "recorded",
+      "noted_date": null
+    }
+  ],
+  "medications": [
+    {
+      "name": "Example Medication A",
+      "dose": "as entered (synthetic)",
+      "schedule_times": [
+        "08:00",
+        "20:00"
+      ],
+      "start_date": "2025-12-01",
+      "end_date": null
+    },
+    {
+      "name": "Example Medication B",
+      "dose": "as entered (synthetic)",
+      "schedule_times": [
+        "08:00"
+      ],
+      "start_date": "2025-12-01",
+      "end_date": null
+    },
+    {
+      "name": "Example Medication C",
+      "dose": "as entered (synthetic)",
+      "schedule_times": null,
+      "start_date": null,
+      "end_date": null
+    }
+  ],
+  "allergies": [
+    {
+      "substance": "Example Substance One",
+      "reaction": "as entered (synthetic)",
+      "severity": "as entered"
+    },
+    {
+      "substance": "Example Substance Two",
+      "reaction": null,
+      "severity": null
+    }
+  ],
+  "appointments": [
+    {
+      "id": "SYN-A1",
+      "provider": "Example Clinic",
+      "type": "follow-up",
+      "date": "2026-01-20",
+      "time": "09:00",
+      "location": "Example Clinic, Suite 1",
+      "status": "scheduled"
+    },
+    {
+      "id": "SYN-A2",
+      "provider": "Example Specialist",
+      "type": "consult",
+      "date": "2026-02-10",
+      "time": "10:30",
+      "location": "Example Specialist Office",
+      "status": "scheduled"
+    },
+    {
+      "id": "SYN-A3",
+      "provider": "Example Clinic",
+      "type": "annual visit",
+      "date": "2026-03-01",
+      "time": "09:00",
+      "location": "Example Clinic",
+      "status": "scheduled"
+    },
+    {
+      "id": "SYN-A4",
+      "provider": "Example Lab",
+      "type": "lab draw",
+      "date": "2026-01-05",
+      "time": "08:00",
+      "location": "Example Lab",
+      "status": "scheduled"
+    },
+    {
+      "id": "SYN-A5",
+      "provider": "Example Clinic",
+      "type": "follow-up",
+      "date": "2025-12-20",
+      "time": "09:00",
+      "location": "Example Clinic",
+      "status": "completed"
+    },
+    {
+      "id": "SYN-A6",
+      "provider": "Example Clinic",
+      "type": "to schedule",
+      "date": null,
+      "time": null,
+      "location": null,
+      "status": "scheduled"
+    }
+  ],
+  "adherence_log": [
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-01",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-01",
+      "time": "20:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-02",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-02",
+      "time": "20:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-03",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-03",
+      "time": "20:00",
+      "taken": false
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-04",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-04",
+      "time": "20:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-05",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-05",
+      "time": "20:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-06",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-06",
+      "time": "20:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication A",
+      "date": "2026-01-07",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication B",
+      "date": "2026-01-01",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication B",
+      "date": "2026-01-02",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication B",
+      "date": "2026-01-03",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication B",
+      "date": "2026-01-04",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication B",
+      "date": "2026-01-05",
+      "time": "08:00",
+      "taken": true
+    },
+    {
+      "medication": "Example Medication B",
+      "date": "2026-01-06",
+      "time": "08:00",
+      "taken": true
+    }
+  ],
+  "labs": [
+    {
+      "test": "Example Test A",
+      "date": "2025-11-01",
+      "value": 90,
+      "unit": "synthetic units",
+      "reference_low": 80,
+      "reference_high": 120
+    },
+    {
+      "test": "Example Test A",
+      "date": "2025-12-01",
+      "value": 125,
+      "unit": "synthetic units",
+      "reference_low": 80,
+      "reference_high": 120
+    },
+    {
+      "test": "Example Test A",
+      "date": "2026-01-01",
+      "value": 110,
+      "unit": "synthetic units",
+      "reference_low": 80,
+      "reference_high": 120
+    },
+    {
+      "test": "Example Test B",
+      "date": "2025-12-01",
+      "value": 5.0,
+      "unit": "synthetic units",
+      "reference_low": null,
+      "reference_high": null
+    },
+    {
+      "test": "Example Test B",
+      "date": "2026-01-01",
+      "value": 5.5,
+      "unit": "synthetic units",
+      "reference_low": null,
+      "reference_high": null
+    }
+  ],
+  "coverage": [
+    {
+      "plan": "Example Health Plan",
+      "insurer": "Synthetic Health Co",
+      "member_id": "SYN-123456789",
+      "group_id": "GRP-987654",
+      "effective_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "phone": "555-010-1234"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Dr. Example One",
+      "specialty": "primary care (as entered)",
+      "clinic": "Example Clinic",
+      "phone": "555-010-2222",
+      "email": "dr.example.one@example.com"
+    },
+    {
+      "name": "Dr. Example Two",
+      "specialty": "specialist (as entered)",
+      "clinic": "Example Specialist Office",
+      "phone": null,
+      "email": null
+    }
+  ],
+  "documents": [
+    {
+      "name": "Synthetic lab report 2026-01",
+      "type": "lab_report",
+      "date": "2026-01-01",
+      "location": "local folder: health/lab-2026-01.pdf"
+    },
+    {
+      "name": "Synthetic insurance card scan",
+      "type": "insurance_card",
+      "date": "2026-01-01",
+      "location": "local folder: health/card.pdf"
+    },
+    {
+      "name": "Synthetic visit summary",
+      "type": "visit_summary",
+      "date": null,
+      "location": null
+    }
+  ]
+}

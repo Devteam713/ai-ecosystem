@@ -4,7 +4,7 @@ All agents: Python stdlib, CLI, LangChain tools, tests, synthetic labeled demos.
 
 ## Continuous learning
 
-Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
+Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
 
 ## Fleet
 
@@ -25,6 +25,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/firefly-agent/` — learning wired ✅
 - `agents/forex-agent/` — learning wired ✅
 - `agents/grants-funding-agent/` — learning wired ✅
+- `agents/health-agent/` — learning wired ✅
 - `agents/health-wellness-agent/` — learning wired ✅
 - `agents/human-resources-agent/` — learning wired ✅
 - `agents/insurance-agent/` — learning wired ✅
@@ -39,6 +40,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/project-memory-agent/` — learning wired ✅
 - `agents/qa-testing-agent/` — learning wired ✅
 - `agents/real-estate-agent/` — learning wired ✅
+- `agents/registry-agent/` — learning wired ✅
 - `agents/rekit-advisor/` — learning wired ✅
 - `agents/research-agent/` — learning wired ✅
 - `agents/sales-crm-agent/` — learning wired ✅

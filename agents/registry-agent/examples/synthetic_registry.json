@@ -1,0 +1,16 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented entities, not Erik's registry (fleet-sync demo compares it against a REAL read-only workspace scan)",
+  "entities": [
+    {"id": "agent-insurance-agent", "type": "agent", "name": "insurance-agent", "owner": "example-team", "status": "active", "created": "2026-01-01", "expires": null, "tags": ["fleet", "insurance"], "reference": "workspace/insurance-agent", "notes": "Synthetic stand-in for a fleet agent"},
+    {"id": "agent-registry-agent", "type": "agent", "name": "registry-agent", "owner": "example-team", "status": "active", "created": "2026-01-01", "expires": null, "tags": ["fleet", "registry"], "reference": "workspace/registry-agent", "notes": "Synthetic stand-in for a fleet agent"},
+    {"id": "agent-example-missing", "type": "agent", "name": "example-missing-agent", "owner": "example-team", "status": "active", "created": "2026-01-01", "expires": null, "tags": ["fleet"], "reference": "workspace/example-missing-agent", "notes": "Registered but deliberately not on disk, to show fleet-sync drift"},
+    {"id": "domain-example", "type": "domain", "name": "example.com", "owner": "example-team", "status": "active", "created": "2025-01-20", "expires": "2026-01-20", "tags": ["web"], "reference": "registrar:example", "notes": "Synthetic domain"},
+    {"id": "domain-example-dupe", "type": "domain", "name": "EXAMPLE.com", "owner": "example-team", "status": "active", "created": "2025-01-20", "expires": "2025-12-15", "tags": ["web"], "reference": "registrar:example", "notes": "Deliberate duplicate of domain-example (same normalized name and reference), already overdue"},
+    {"id": "license-synthetic", "type": "license", "name": "Synthetic Software License", "owner": "example-team", "status": "active", "created": "2025-03-01", "expires": "2026-03-01", "tags": ["software"], "reference": "vault://synthetic/license", "notes": "Synthetic license, reference only"},
+    {"id": "subscription-hosting", "type": "subscription", "name": "Synthetic Hosting Plan", "owner": "example-team", "status": "active", "created": "2025-02-10", "expires": "2026-02-10", "tags": ["hosting"], "reference": "account:synthetic-hosting", "notes": "Synthetic subscription"},
+    {"id": "key-synthetic-api", "type": "key", "name": "Synthetic API Key (reference only)", "owner": "example-team", "status": "active", "created": "2025-07-10", "expires": "2026-01-10", "tags": ["security"], "reference": "vault://synthetic/api-key", "notes": "Key registered by vault reference; the value itself is never stored"},
+    {"id": "account-registrar", "type": "account", "name": "Synthetic Registrar Account", "owner": "example-team", "status": "active", "created": "2025-01-05", "expires": null, "tags": ["web"], "reference": "vault://synthetic/registrar", "notes": "No expiry date supplied - named as missing, not assumed"},
+    {"id": "equipment-laptop", "type": "equipment", "name": "Synthetic Laptop", "owner": "example-team", "status": "active", "created": "2025-06-01", "expires": null, "tags": ["hardware"], "reference": "asset-tag:SYN-001", "notes": "Synthetic equipment"},
+    {"id": "asset-logo", "type": "asset", "name": "Synthetic Logo Files", "owner": "example-team", "status": "retired", "created": "2024-05-01", "expires": null, "tags": ["brand"], "reference": "drive:synthetic/logo", "notes": "Synthetic asset"}
+  ]
+}

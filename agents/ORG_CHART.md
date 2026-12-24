@@ -1,7 +1,7 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 42 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added)
-**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests — all pass, experiences logged, curriculum per agent. Feedback-driven bounded adaptation — not ML training.
+**Fleet:** 44 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added)
+**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass, experiences logged, curriculum per agent. Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
 ```
@@ -79,7 +79,7 @@ Reports to: Chief of Staff. Department head role: Chief Operating Officer (opera
 | procurement-vendor-agent | Procurement Manager | Vendor/contracts, renewal alerts, quote scoring, purchase approval gate |
 | enterprise-data-agent | Data Governance Manager | Catalog, profiling, quality checks, lineage, PII flagging, audit log |
 
-## Technology Department (CTO org) — 6 staff
+## Technology Department (CTO org) — 7 staff
 Reports to: Chief of Staff. Department head role: Chief Technology Officer (engineering-devops-agent).
 
 | Agent | Professional role | Responsibility |
@@ -90,6 +90,7 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | project-memory-agent | Knowledge Systems Engineer | One datapack → Claude/Cursor/Codex/Gemini rules, drift check, review gate |
 | context-aware-agent | Context Engineer | Signal snapshot/freshness/conflicts, relevance context packs, suggestions |
 | agent-learning-core | Director of Agent Learning | Experience log, lesson extraction, bounded adaptation, drift, curriculum |
+| registry-agent | Registry / Asset Systems Manager | Universal entity registry (agents/assets/domains/licenses/keys-by-reference), expiry alerts, duplicate detection, audit history, fleet-sync drift — secret values refused |
 
 ## Legal, Risk & Security (General Counsel / CISO org) — 2 staff
 Reports to: Chief of Staff. Department head role: General Counsel / CISO.
@@ -99,7 +100,7 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 | legal-compliance-agent | General Counsel (tracking) | Contract register, renewal/notice alerts, obligations, risk register — not legal advice |
 | special-ops-agent | Chief Information Security Officer | Defensive ops: asset/exposure register, hardening, incident playbooks, tabletops |
 
-## Knowledge & Development — 4 staff
+## Knowledge & Development — 5 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
 
 | Agent | Professional role | Responsibility |
@@ -108,6 +109,7 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | learning-coach-agent | Learning & Development Coach | Study plans, SM-2 spaced repetition, quizzes from notes, skill gaps |
 | health-wellness-agent | Wellness Coordinator | Habit/workout/sleep logging, trends, streaks, goals — tracking only, no medical advice |
 | travel-agent | Travel Coordinator | Trip/budget/itinerary/packing planning, supplied-rate currency conversion — no booking |
+| health-agent | Health Records Coordinator | Conditions/medications/allergies register, appointments, adherence log, lab trends vs user-supplied ranges, coverage/providers/documents — records/admin only, NOT medical advice, PII masked |
 
 ## Headcount summary
 
@@ -118,10 +120,10 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | Trading Desk | CIO | 7 |
 | Revenue | CRO | 7 |
 | Operations | COO | 4 |
-| Technology | CTO | 6 |
+| Technology | CTO | 7 |
 | Legal, Risk & Security | General Counsel / CISO | 2 |
-| Knowledge & Development | Chief Knowledge Officer | 4 |
-| **Total** | | **42** |
+| Knowledge & Development | Chief Knowledge Officer | 5 |
+| **Total** | | **44** |
 
 ## Verification & discrepancies
 
