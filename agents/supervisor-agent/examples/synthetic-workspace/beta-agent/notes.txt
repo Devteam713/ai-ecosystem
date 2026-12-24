@@ -1,0 +1,1 @@
+SYNTHETIC example agent with no README and no tests (deliberate gaps).

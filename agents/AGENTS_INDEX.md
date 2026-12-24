@@ -26,6 +26,11 @@ README for architecture, usage, and honest limits.
 | [options-trader-agent](options-trader-agent/) | Paper/education: Black-Scholes + Greeks, IV, strategy payoffs, risk flags |
 | [crypto-agent](crypto-agent/) | Paper portfolio: FIFO/avg cost, DCA backtest, drawdown, rebalance; no wallet/keys |
 | [stocks-etf-agent](stocks-etf-agent/) | Paper portfolio: dividends, ETF expense drag, Sharpe/beta, FIFO tax-lot estimate |
+| [backtesting-agent](backtesting-agent/) | Paper backtests on supplied OHLCV: SMA/RSI/breakout/custom rules, walk-forward, sweep overfit warnings |
+| [volatility-agent](volatility-agent/) | Realized vol estimators, rolling percentile/regime, ATR, IV spread, vol-target sizing (paper) |
+| [research-agent](research-agent/) | Cited briefs from supplied sources: claim/evidence, contradictions, quality rubric; fetch opt-in only |
+| [supervisor-agent](supervisor-agent/) | Agent registry/health/task queue/escalations over local workspace; no auto-fix or deploy |
+| [chief-of-staff-agent](chief-of-staff-agent/) | Priorities/Eisenhower board, decisions/follow-ups, meeting prep, weekly review, briefing packs |
 
 Real profile/balance data, briefs, and `.env` files are intentionally not in
 this repo; sample datasets are labeled synthetic/sample.

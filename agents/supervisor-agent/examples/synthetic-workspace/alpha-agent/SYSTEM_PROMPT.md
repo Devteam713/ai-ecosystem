@@ -1,0 +1,1 @@
+# SYNTHETIC example system prompt

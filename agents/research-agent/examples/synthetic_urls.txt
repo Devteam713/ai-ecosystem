@@ -1,0 +1,4 @@
+# SYNTHETIC example URL list. These are NOT fetched unless you pass
+# --fetch-urls explicitly; without it they are listed unavailable.
+https://example.com/remote-work-study
+https://example.org/hybrid-work-report
