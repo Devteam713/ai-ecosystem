@@ -4,12 +4,13 @@ All agents: Python stdlib, CLI, LangChain tools, tests, synthetic labeled demos.
 
 ## Continuous learning
 
-Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
+Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
 
 ## Fleet
 
 - `agents/agent-learning-core/` — learning wired ✅
 - `agents/backtesting-agent/` — learning wired ✅
+- `agents/broker-agent/` — learning wired ✅
 - `agents/business-analytics-agent/` — learning wired ✅
 - `agents/ceo-strategy-agent/` — learning wired ✅
 - `agents/cfo-finance-agent/` — learning wired ✅
@@ -20,6 +21,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/engineering-devops-agent/` — learning wired ✅
 - `agents/enterprise-data-agent/` — learning wired ✅
 - `agents/firefly-agent/` — learning wired ✅
+- `agents/forex-agent/` — learning wired ✅
 - `agents/human-resources-agent/` — learning wired ✅
 - `agents/learning-coach-agent/` — learning wired ✅
 - `agents/legal-compliance-agent/` — learning wired ✅
@@ -35,6 +37,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/research-agent/` — learning wired ✅
 - `agents/sales-crm-agent/` — learning wired ✅
 - `agents/social-media-agent/` — learning wired ✅
+- `agents/special-ops-agent/` — learning wired ✅
 - `agents/stocks-etf-agent/` — learning wired ✅
 - `agents/supervisor-agent/` — learning wired ✅
 - `agents/traffic-agent/` — learning wired ✅

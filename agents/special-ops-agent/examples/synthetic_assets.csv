@@ -1,0 +1,8 @@
+# SYNTHETIC SAMPLE DATA - generated example inventory, not Erik's real assets
+name,type,owner,exposure,criticality,controls
+public-website,web app,erik,internet,critical,mfa;logging
+api-gateway,api,erik,internet,high,mfa;patching;logging;encryption
+home-router,network,erik,internal,high,patching
+workstation,laptop,erik,internal,medium,mfa;patching;backup;encryption
+backup-nas,storage,erik,internal,critical,backup;encryption
+old-test-box,server,,internet,low,

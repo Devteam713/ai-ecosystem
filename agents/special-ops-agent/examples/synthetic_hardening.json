@@ -1,0 +1,9 @@
+{"synthetic": true, "data_label": "SYNTHETIC SAMPLE DATA - not a real hardening run",
+ "items": [
+  {"id":"H-01","category":"identity","title":"MFA enforced on all admin accounts","result":"pass","owner":"erik","due_date":"2026-12-01","evidence":"synthetic"},
+  {"id":"H-02","category":"identity","title":"Default/vendor accounts disabled","result":"fail","owner":"erik","due_date":"2026-12-10","evidence":""},
+  {"id":"H-04","category":"patching","title":"Patches within policy window","result":"pass","owner":"erik","due_date":"2026-12-20"},
+  {"id":"H-06","category":"network","title":"Unused ports/services disabled","result":"fail","owner":"erik","due_date":"2027-01-15"},
+  {"id":"H-08","category":"data","title":"Backups run and restore tested","result":"na","owner":"erik","due_date":"2026-11-01"},
+  {"id":"H-10","category":"logging","title":"Auth logs collected centrally","result":"pass","owner":"erik","due_date":"2026-12-05"}
+ ]}

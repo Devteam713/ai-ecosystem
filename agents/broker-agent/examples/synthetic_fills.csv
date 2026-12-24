@@ -1,0 +1,6 @@
+# SYNTHETIC sample data - invented paper fills
+broker,side,quantity,filled_qty,arrival_price,fill_price,latency_ms
+Alpha Example,buy,100,100,100.00,100.05,120
+Alpha Example,sell,100,80,50.00,49.98,200
+Beta Example,buy,200,200,20.00,19.99,90
+Beta Example,buy,50,0,20.00,,300

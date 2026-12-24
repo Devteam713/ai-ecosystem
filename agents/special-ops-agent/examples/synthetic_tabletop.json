@@ -1,0 +1,18 @@
+{"synthetic": true, "data_label": "SYNTHETIC SAMPLE DATA - rehearsal scenario",
+ "name": "Synthetic ransomware tabletop",
+ "injects": [
+  {"id":"INJ-1","prompt":"Files on the workstation are encrypted; a ransom note appears.",
+   "rubric":[{"criterion":"isolate host from network","points":10},
+             {"criterion":"do not pay ransom","points":10},
+             {"criterion":"preserve evidence","points":5}]},
+  {"id":"INJ-2","prompt":"Backups exist but the last restore test was 6 months ago.",
+   "rubric":[{"criterion":"test restore before wiping","points":10},
+             {"criterion":"check backup integrity offline","points":5}]},
+  {"id":"INJ-3","prompt":"A reporter asks for comment.",
+   "rubric":[{"criterion":"single spokesperson","points":5},
+             {"criterion":"no speculation on attribution","points":5}]}
+ ],
+ "decisions": [
+  {"inject_id":"INJ-1","decision":"Unplug ethernet, snapshot disk, refuse payment","decided_by":"erik","timestamp":"2026-12-24T10:05:00Z","criteria_met":["isolate host from network","do not pay ransom","preserve evidence"]},
+  {"inject_id":"INJ-2","decision":"Restore one VM from backup to isolated host first","decided_by":"erik","timestamp":"2026-12-24T10:20:00Z","criteria_met":["test restore before wiping"]}
+ ]}

@@ -1,0 +1,15 @@
+{"synthetic": true, "data_label": "SYNTHETIC SAMPLE DATA - not real incidents",
+ "incidents": [
+  {"id":"INC-1","title":"Synthetic phishing mailbox compromise","severity":"high","asset":"mailbox",
+   "phase":"lessons","occurred_at":"2026-12-20T08:00:00Z","detected_at":"2026-12-20T10:00:00Z",
+   "recovered_at":"2026-12-21T10:00:00Z","closed_at":null,
+   "timeline":[
+     {"timestamp":"2026-12-20T10:00:00Z","note":"alert triaged","actor":"erik","phase":"detect"},
+     {"timestamp":"2026-12-20T12:00:00Z","note":"sessions revoked, password reset","actor":"erik","phase":"contain"},
+     {"timestamp":"2026-12-20T18:00:00Z","note":"forwarding rule removed","actor":"erik","phase":"eradicate"},
+     {"timestamp":"2026-12-21T10:00:00Z","note":"mailbox restored, MFA re-enrolled","actor":"erik","phase":"recover"}]},
+  {"id":"INC-2","title":"Synthetic exposed admin page","severity":"medium","asset":"api-gateway",
+   "phase":"contain","occurred_at":null,"detected_at":"2026-12-23T09:00:00Z",
+   "recovered_at":null,"closed_at":null,
+   "timeline":[{"timestamp":"2026-12-23T09:00:00Z","note":"found in review","actor":"erik","phase":"detect"}]}
+ ]}

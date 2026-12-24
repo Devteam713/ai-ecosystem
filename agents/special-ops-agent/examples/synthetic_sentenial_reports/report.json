@@ -1,0 +1,6 @@
+{"synthetic": true, "data_label": "SYNTHETIC SAMPLE DATA - not real Sentenial-X output",
+ "alerts": [
+   {"id":"A1","severity":"high","status":"open"},
+   {"id":"A2","severity":"medium","status":"open"},
+   {"id":"A3","severity":"low","status":"closed"}],
+ "findings": [{"id":"F1","severity":"critical","status":"open"}]}

@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA - invented indicators, not real threat intel
+indicator,type,source,confidence,first_seen,expires_at,note
+198.51.100.23,ip,synthetic-feed-a,high,2026-12-22,2027-01-22,TEST-NET-2 documentation range
+phish-example.invalid,domain,synthetic-feed-a,medium,2026-12-01,2027-01-01,invented
+203.0.113.9,ip,synthetic-feed-b,low,2026-11-01,2026-12-01,TEST-NET-3 documentation range
+deadbeefcafe,hash,synthetic-feed-b,medium,2026-10-15,,invented hash fragment

@@ -1,0 +1,5 @@
+# SYNTHETIC sample data - fictional brokers, invented terms, not real offers
+broker,commission_per_trade,spread_bps,account_fee_monthly,margin_rate_pct,platform_score
+Alpha Example,0,8,0,8.0,7
+Beta Example,4.95,4,0,6.0,9
+Gamma Example,1.00,12,10,,5

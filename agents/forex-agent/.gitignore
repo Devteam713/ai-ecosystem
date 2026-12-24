@@ -1,0 +1,4 @@
+.learning/
+__pycache__/
+*.pyc
+forex_journal.json

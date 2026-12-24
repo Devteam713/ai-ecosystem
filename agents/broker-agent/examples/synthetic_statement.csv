@@ -1,0 +1,7 @@
+# SYNTHETIC sample data - invented fee statement
+timestamp,description,expected_fee,charged_fee,quantity,fee_per_unit
+2026-01-05,commission trade 1,4.95,4.95,,
+2026-01-06,commission trade 2,4.95,6.95,,
+2026-01-07,per-share fee,,1.00,100,0.01
+2026-01-08,monthly account fee,0,10.00,,
+2026-01-09,mystery line,,2.50,,
