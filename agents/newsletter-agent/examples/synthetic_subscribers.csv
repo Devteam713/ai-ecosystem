@@ -1,0 +1,10 @@
+# SYNTHETIC SAMPLE DATA - generated example, not Erik's records
+email,status,subscribed_date,last_activity
+alice@example.invalid,subscribed,2026-01-05,2026-12-20
+bob@example.invalid,subscribed,2026-02-01,2026-12-01
+alice@example.invalid,subscribed,2026-01-05,2026-12-20
+not-an-email,subscribed,2026-03-01,2026-12-10
+carol@example.invalid,unsubscribed,2025-01-01,2025-06-01
+dave@example.invalid,bounced,2026-04-01,2026-04-02
+info@example.invalid,subscribed,2026-05-01,2026-12-15
+erin@example.invalid,subscribed,2025-02-01,2025-03-01

@@ -1,0 +1,58 @@
+{
+  "label": "SYNTHETIC SAMPLE DATA",
+  "endpoints": [
+    {
+      "id": "EP-1",
+      "method": "GET",
+      "path": "/v2/orders",
+      "version": "v2",
+      "owner": "synthetic-owner",
+      "status": "active",
+      "deprecated_on": null,
+      "sunset_on": null,
+      "notes": ""
+    },
+    {
+      "id": "EP-2",
+      "method": "GET",
+      "path": "/v1/orders",
+      "version": "v1",
+      "owner": "synthetic-owner",
+      "status": "deprecated",
+      "deprecated_on": "2026-09-01",
+      "sunset_on": "2026-12-01",
+      "notes": ""
+    },
+    {
+      "id": "EP-3",
+      "method": "POST",
+      "path": "/v2/orders",
+      "version": "v2",
+      "owner": "unavailable",
+      "status": "active",
+      "deprecated_on": null,
+      "sunset_on": null,
+      "notes": ""
+    }
+  ],
+  "keys": [
+    {
+      "id": "KEY-1",
+      "key_ref": "vault:api/orders-prod",
+      "owner": "synthetic-owner",
+      "created_on": "2026-09-01",
+      "rotate_days": 90,
+      "scope": "orders:read",
+      "note": "reference only"
+    },
+    {
+      "id": "KEY-2",
+      "key_ref": "vault:api/billing-prod",
+      "owner": "synthetic-owner",
+      "created_on": "2026-12-01",
+      "rotate_days": 90,
+      "scope": "billing:read",
+      "note": "reference only"
+    }
+  ]
+}

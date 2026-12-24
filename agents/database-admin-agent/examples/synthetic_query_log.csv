@@ -1,0 +1,4 @@
+query,duration_ms,calls
+SELECT * FROM orders WHERE customer_id = ?,120,500
+SELECT count(*) FROM events,900,40
+UPDATE inventory SET qty = qty - 1 WHERE sku = ?,15,2000

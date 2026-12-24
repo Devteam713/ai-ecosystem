@@ -1,0 +1,5 @@
+endpoint,status,latency_ms,count
+GET /v2/orders,200,80,1000
+GET /v2/orders,500,300,20
+POST /v2/orders,201,150,200
+GET /v1/orders,200,110,50

@@ -1,0 +1,10 @@
+date,service,account,tag,cost,resource,utilization_pct
+2026-11-01,compute,prod,app-a,400.00,vm-1,62
+2026-11-01,compute,prod,app-a,120.00,vm-idle,2
+2026-11-01,storage,prod,app-a,80.00,bucket-1,
+2026-11-01,database,prod,,150.00,db-1,45
+2026-12-01,compute,prod,app-a,460.00,vm-1,58
+2026-12-01,compute,prod,app-a,120.00,vm-idle,1
+2026-12-01,compute,dev,app-b,200.00,vm-big,12
+2026-12-01,storage,prod,app-a,90.00,bucket-1,
+2026-12-01,database,prod,,165.00,db-1,47

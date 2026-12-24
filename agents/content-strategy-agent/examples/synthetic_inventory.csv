@@ -1,0 +1,7 @@
+# SYNTHETIC SAMPLE DATA - generated example, not Erik's records
+title,format,channel,topic,published_date,updated_date,views
+Synthetic fresh guide,article,blog,launch,2026-12-01,2026-12-10,1200
+Synthetic aging tutorial,video,youtube,tutorial,2026-08-01,2026-08-15,800
+Synthetic stale FAQ,article,blog,support,2025-06-01,2025-06-20,300
+Synthetic undated note,article,blog,misc,,
+Synthetic recent story,video,youtube,story,2026-11-20,2026-11-25,

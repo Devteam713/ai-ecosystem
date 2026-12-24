@@ -1,0 +1,8 @@
+# Synthetic demo episode
+Welcome to the synthetic demo show about launch lessons.
+## Opening
+00:00 - Synthetic intro and topic
+05:30 - Synthetic main discussion
+20:00 - Synthetic guest story
+27:00 - Synthetic closing and next steps
+Reference mentioned in outline: https://example.invalid/synthetic
