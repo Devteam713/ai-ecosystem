@@ -1,0 +1,274 @@
+{
+  "decisions": [
+    {
+      "context": "Synthetic example decision.",
+      "criteria": [
+        {
+          "name": "impact",
+          "weight": 3
+        },
+        {
+          "name": "cost_efficiency",
+          "weight": 2
+        },
+        {
+          "name": "risk_safety",
+          "weight": 1
+        }
+      ],
+      "date": "2026-02-01",
+      "id": "D1",
+      "options": [
+        {
+          "name": "Expand direct sales",
+          "scores": {
+            "cost_efficiency": 6,
+            "impact": 9,
+            "risk_safety": 7
+          }
+        },
+        {
+          "name": "Partner channel",
+          "scores": {
+            "cost_efficiency": 9,
+            "impact": 7,
+            "risk_safety": 8
+          }
+        },
+        {
+          "name": "Acquire a reseller",
+          "scores": {
+            "cost_efficiency": 4,
+            "impact": 8
+          }
+        }
+      ],
+      "status": "open",
+      "title": "How to expand distribution (fictional)"
+    },
+    {
+      "chosen": "Test 10% rise",
+      "criteria": [
+        {
+          "name": "impact",
+          "weight": 1
+        }
+      ],
+      "date": "2026-01-20",
+      "id": "D2",
+      "options": [
+        {
+          "name": "Test 10% rise",
+          "scores": {
+            "impact": 7
+          }
+        },
+        {
+          "name": "Hold prices",
+          "scores": {
+            "impact": 4
+          }
+        }
+      ],
+      "status": "decided",
+      "title": "Pricing change (fictional)"
+    }
+  ],
+  "initiatives": [
+    {
+      "confidence": 0.8,
+      "cost_usd": 20000,
+      "effort_weeks": 4,
+      "id": "I1",
+      "impact_score": 9,
+      "linked_okr": "O2",
+      "owner": "Product (fictional)",
+      "status": "approved",
+      "title": "Onboarding revamp (fictional)"
+    },
+    {
+      "confidence": 0.6,
+      "cost_usd": 50000,
+      "effort_weeks": 8,
+      "id": "I2",
+      "impact_score": 8,
+      "linked_okr": "O1",
+      "status": "proposed",
+      "title": "Enterprise pilot (fictional)"
+    },
+    {
+      "confidence": 0.9,
+      "cost_usd": 5000,
+      "effort_weeks": 2,
+      "id": "I3",
+      "impact_score": 6,
+      "linked_okr": "O1",
+      "status": "approved",
+      "title": "Pricing test (fictional)"
+    },
+    {
+      "effort_weeks": 6,
+      "id": "I4",
+      "impact_score": 7,
+      "status": "proposed",
+      "title": "Legacy migration (fictional)"
+    },
+    {
+      "cost_usd": 15000,
+      "effort_weeks": 3,
+      "id": "I5",
+      "impact_score": 7,
+      "linked_okr": "O2",
+      "status": "proposed",
+      "title": "Support automation (fictional)"
+    }
+  ],
+  "meta": {
+    "as_of": "2026-02-15",
+    "company": "Synthetic Example Co (fictional)",
+    "label": "SYNTHETIC SAMPLE DATA - generated example, not Erik's or any real company's records",
+    "synthetic": true
+  },
+  "okrs": [
+    {
+      "due_date": "2026-03-31",
+      "id": "O1",
+      "key_results": [
+        {
+          "baseline": 0,
+          "current": 62000,
+          "direction": "higher",
+          "id": "KR1",
+          "target": 100000,
+          "title": "Quarter revenue",
+          "unit": "USD"
+        },
+        {
+          "baseline": 100,
+          "current": 180,
+          "direction": "higher",
+          "id": "KR2",
+          "target": 300,
+          "title": "Active customers",
+          "unit": "customers"
+        }
+      ],
+      "owner": "CEO (fictional)",
+      "period": "2026-Q1",
+      "start_date": "2026-01-01",
+      "title": "Grow revenue"
+    },
+    {
+      "due_date": "2026-03-31",
+      "id": "O2",
+      "key_results": [
+        {
+          "baseline": 8.0,
+          "current": 6.5,
+          "direction": "lower",
+          "id": "KR1",
+          "target": 4.0,
+          "title": "Monthly churn rate",
+          "unit": "%"
+        }
+      ],
+      "owner": "CX lead (fictional)",
+      "period": "2026-Q1",
+      "start_date": "2026-01-01",
+      "title": "Reduce churn"
+    },
+    {
+      "due_date": "2026-03-31",
+      "id": "O3",
+      "key_results": [
+        {
+          "baseline": 0,
+          "current": 1,
+          "direction": "higher",
+          "id": "KR1",
+          "target": 4,
+          "title": "Integrations live",
+          "unit": "integrations"
+        },
+        {
+          "baseline": 0,
+          "current": null,
+          "direction": "higher",
+          "id": "KR2",
+          "target": 50000,
+          "title": "Partner-sourced pipeline",
+          "unit": "USD"
+        }
+      ],
+      "owner": "Product (fictional)",
+      "period": "2026-Q1",
+      "start_date": "2026-01-01",
+      "title": "Ship partner integrations"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "base": {
+          "drivers": "steady fictional pipeline",
+          "growth_pct_per_period": 5,
+          "margin_pct": 20,
+          "probability": 0.5
+        },
+        "bear": {
+          "drivers": "competitor entry (fictional)",
+          "growth_pct_per_period": -2,
+          "margin_pct": 10,
+          "probability": 0.3
+        },
+        "bull": {
+          "drivers": "partner channel lands (fictional)",
+          "growth_pct_per_period": 12,
+          "margin_pct": 25,
+          "probability": 0.2
+        }
+      },
+      "base_value": 100000,
+      "id": "S1",
+      "metric": "revenue",
+      "name": "Quarterly revenue scenarios (fictional)",
+      "notes": "Synthetic assumptions for demonstration only.",
+      "period_label": "quarter",
+      "periods": 4,
+      "unit": "USD"
+    }
+  ],
+  "swot": {
+    "opportunities": [
+      {
+        "impact": 4,
+        "text": "Fictional opportunity: partner distribution"
+      }
+    ],
+    "strengths": [
+      {
+        "impact": 4,
+        "text": "Fictional strength: loyal niche customer base"
+      },
+      {
+        "impact": 3,
+        "text": "Fictional strength: fast support response"
+      }
+    ],
+    "threats": [
+      {
+        "impact": 4,
+        "text": "Fictional threat: larger competitor entering niche"
+      },
+      {
+        "text": "Fictional threat: rising acquisition costs"
+      }
+    ],
+    "weaknesses": [
+      {
+        "impact": 5,
+        "text": "Fictional weakness: single sales channel"
+      }
+    ]
+  }
+}

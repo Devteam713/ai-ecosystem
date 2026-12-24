@@ -1,0 +1,4 @@
+# SYNTHETIC SAMPLE DATA - generated example, NOT a real experiment.
+variant,visitors,conversions
+A-control,5200,260
+B-new-headline,5150,309

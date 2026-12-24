@@ -1,0 +1,18 @@
+# SYNTHETIC SAMPLE DATA - generated example, NOT Erik's real content calendar.
+date,title,channel,status,owner,campaign
+2026-12-01,December product update,blog,published,Erik,winter-promo
+2026-12-03,Winter promo teaser,social,published,,winter-promo
+2026-12-05,Customer story: first winter,blog,published,,winter-promo
+2026-12-08,Promo launch email,email,sent,,winter-promo
+2026-12-10,Behind the scenes reel,social,published,,winter-promo
+2026-12-14,Gift guide roundup,blog,published,,winter-promo
+2026-12-17,Last shipping dates reminder,email,sent,,winter-promo
+2026-12-19,Holiday hours post,social,planned,,winter-promo
+2026-12-21,Year in review draft,blog,draft,,year-review
+2026-12-28,New year teaser,social,planned,,new-year
+2026-12-30,January offers email,email,planned,,new-year
+2027-01-04,2027 roadmap post,blog,planned,,new-year
+2027-01-06,Roadmap walkthrough video,video,planned,,new-year
+2027-01-08,Community Q and A,social,idea,,new-year
+2027-01-11,January newsletter,email,planned,,new-year
+2027-01-13,How-to guide: getting started,blog,idea,,evergreen

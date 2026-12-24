@@ -1,0 +1,16 @@
+# SYNTHETIC SAMPLE DATA - generated example activities, not real CRM records
+deal_id,date,type,note,owner
+D01,2026-12-23,call,Reviewed contract redlines,Erik
+D01,2026-12-18,email,Sent revised terms,Erik
+D02,2026-12-22,meeting,Proposal walkthrough,Erik
+D03,2026-12-20,call,Discovery follow-up,Erik
+D06,2026-12-15,email,Proposal sent,Erik
+D09,2026-12-21,meeting,Security review,Erik
+D11,2026-12-23,email,Answered pricing questions,Erik
+D12,2026-12-10,stage_change,negotiation -> won,Erik
+D14,2026-12-02,stage_change,negotiation -> won,Erik
+D17,2026-12-19,call,Left voicemail,Erik
+D21,2026-12-24,call,Agreed January start,Erik
+D22,2026-12-18,stage_change,proposal -> won,Erik
+D24,2026-12-13,email,Intro email sent,Erik
+D99,2026-12-01,note,Activity for a deal not in the deals file (kept to show the unknown-id count),Erik

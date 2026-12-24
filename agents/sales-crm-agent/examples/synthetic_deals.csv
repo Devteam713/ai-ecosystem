@@ -1,0 +1,26 @@
+# SYNTHETIC SAMPLE DATA - generated example deals, not real CRM records
+id,name,company,email,source,stage,value,probability,created_date,last_activity_date,expected_close_date,close_date,next_follow_up_date,owner,employees,engagement_score
+D01,Ava Reed,Northwind Traders,ava@example.com,referral,negotiation,48000,,2026-11-20,2026-12-23,2027-01-15,,2026-12-24,Erik,220,88
+D02,Ben Cole,Bluepeak Logistics,ben@example.com,web,proposal,24000,60,2026-11-28,2026-12-22,2027-01-10,,2026-12-23,Erik,85,72
+D03,Cara Diaz,Cedar Clinic,cara@example.com,partner,qualified,12000,,2026-12-05,2026-12-20,2027-02-01,,2026-12-29,Erik,45,55
+D04,Dan Fox,Delta Fitness,dan@example.com,ads,contacted,6000,,2026-12-10,2026-12-18,2027-02-15,,2026-12-21,Erik,18,40
+D05,Eli Grant,Elm Street Retail,,outbound,new,3500,,2026-12-20,2026-12-20,,,,Erik,9,
+D06,Fay Hart,Fjord Shipping,fay@example.com,referral,proposal,65000,,2026-11-10,2026-12-15,2027-01-05,,2026-12-16,Erik,640,91
+D07,Gus Irwin,Granite Works,gus@example.com,web,qualified,18000,,2026-12-01,2026-11-30,2027-01-20,,2026-12-08,Erik,120,48
+D08,Hal Jones,Harbor Dental,hal@example.com,ads,new,4500,,2026-12-22,2026-12-22,,,,Erik,12,25
+D09,Ivy King,Ironclad Security,ivy@example.com,partner,negotiation,32000,80,2026-11-15,2026-12-21,2026-12-30,,2026-12-24,Erik,300,84
+D10,Jay Lane,Juniper Hotels,jay@example.com,outbound,contacted,9000,,2026-12-08,2026-12-12,2027-02-10,,2026-12-19,Erik,55,35
+D11,Kim Moss,Kite Solar,kim@example.com,web,qualified,21000,,2026-11-25,2026-12-23,2027-01-25,,2026-12-30,Erik,75,66
+D12,Leo Nash,Lumen Legal,leo@example.com,referral,won,27000,,2026-10-20,2026-12-10,,2026-12-10,,Erik,60,95
+D13,Mia Ortiz,Metro Movers,mia@example.com,ads,won,8000,,2026-11-02,2026-11-28,,2026-11-28,,Erik,25,70
+D14,Ned Park,Nimbus Cloud,ned@example.com,partner,won,54000,,2026-10-05,2026-12-02,,2026-12-02,,Erik,480,92
+D15,Ola Quinn,Onyx Auto,ola@example.com,outbound,lost,11000,,2026-11-12,2026-12-05,,2026-12-05,,Erik,40,30
+D16,Pam Ruiz,Pinecrest Realty,pam@example.com,web,lost,15000,,2026-10-28,2026-11-20,,2026-11-20,,Erik,35,22
+D17,Quinn Shaw,Quartz Labs,quinn@example.com,referral,proposal,39000,,2026-11-18,2026-12-19,2026-12-20,,2026-12-22,Erik,150,77
+D18,Rae Tran,Riverbend Foods,rae@example.com,ads,contacted,5200,,2026-12-15,2026-12-16,,,,Erik,20,44
+D19,Sam Ueda,Summit HVAC,sam@example.com,outbound,new,, ,2026-12-23,2026-12-23,,,,Erik,,
+D20,Tia Voss,Tidewater Marine,tia@example.com,partner,qualified,26000,,2026-12-03,2026-12-09,2027-01-18,,2026-12-14,Erik,95,58
+D21,Umar Wade,Umbra Studios,umar@example.com,web,negotiation,17500,,2026-11-22,2026-12-24,2027-01-08,,2026-12-28,Erik,42,81
+D22,Val Xu,Vista Clinics,val@example.com,referral,won,19500,,2026-11-08,2026-12-18,,2026-12-18,,Erik,88,89
+D23,Wes Young,Willow Farms,wes@example.com,ads,lost,6800,,2026-11-30,2026-12-12,,2026-12-12,,Erik,15,18
+D24,Xena Zhou,Xenon Media,xena@example.com,web,contacted,13500,,2026-12-12,2026-12-13,2027-02-05,,2026-12-26,Erik,64,52

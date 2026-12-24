@@ -1,0 +1,22 @@
+# SYNTHETIC SAMPLE DATA - line-item (long) shape example, not a real company
+period,statement,account,amount,budget_amount
+2026-05,pnl,revenue,100000,105000
+2026-05,pnl,cogs,60000,58000
+2026-05,pnl,operating_expenses,30000,29000
+2026-05,balance_sheet,cash,240000,
+2026-05,balance_sheet,total_assets,500000,
+2026-05,balance_sheet,total_liabilities,200000,
+2026-05,balance_sheet,equity,300000,
+2026-05,cash_flow,operating_cash_flow,4000,
+2026-05,cash_flow,investing_cash_flow,-2000,
+2026-05,cash_flow,financing_cash_flow,0,
+2026-06,pnl,revenue,110000,108000
+2026-06,pnl,cogs,68000,62000
+2026-06,pnl,operating_expenses,31000,29500
+2026-06,balance_sheet,cash,231000,
+2026-06,balance_sheet,total_assets,495000,
+2026-06,balance_sheet,total_liabilities,205000,
+2026-06,balance_sheet,equity,290000,
+2026-06,cash_flow,operating_cash_flow,-7000,
+2026-06,cash_flow,investing_cash_flow,-2000,
+2026-06,cash_flow,financing_cash_flow,0,

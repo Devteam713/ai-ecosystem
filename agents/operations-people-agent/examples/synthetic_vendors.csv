@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA - generated example, not real vendors
+vendor,orders,on_time_orders,units_received,defective_units,fill_rate_pct,avg_lead_time_days,unit_price,benchmark_price,spend
+Alpha Supply,100,92,1000,20,98,5,10,11,52000
+Beta Parts,50,40,500,25,90,9,8,,21000
+Gamma Goods,20,19,200,2,,4,12,12,9000
+Delta Unknown,,,,,,,,

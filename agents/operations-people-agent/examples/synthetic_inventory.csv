@@ -1,0 +1,7 @@
+# SYNTHETIC SAMPLE DATA - generated example, not real inventory
+sku,name,on_hand,daily_demand,annual_demand,lead_time_days,safety_stock,demand_stddev_daily,service_z,unit_cost,ordering_cost,holding_cost_per_unit_year,holding_rate,vendor
+SKU-001,Widget A,40,10,,5,20,,,10,50,2,,Alpha Supply
+SKU-002,Widget B,500,5,,7,,2,1.65,20,40,,0.20,Alpha Supply
+SKU-003,Gadget C,12,,730,10,15,,,,25,,,Beta Parts
+SKU-004,Gadget D,0,2,,3,5,,,15,30,3,,Beta Parts
+SKU-005,Mystery E,25,,,,,,,,,,

@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA - generated example, not a real org or plan
+role,department,headcount,annual_salary,benefits_load_pct,one_time_cost,start_month,status
+Support Rep,Support,2,50000,20,1000,2027-01,planned
+Ops Lead,Operations,1,90000,25,5000,2027-02,planned
+Technician,Operations,3,60000,25,2000,2027-03,planned
+Sales Rep,Sales,1,70000,25,3000,2027-06,planned
