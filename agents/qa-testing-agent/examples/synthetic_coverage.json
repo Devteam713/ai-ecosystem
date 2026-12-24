@@ -1,0 +1,33 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA",
+  "files": {
+    "app/auth.py": {
+      "summary": {
+        "covered_lines": 92,
+        "num_statements": 100,
+        "percent_covered": 92.0
+      }
+    },
+    "app/checkout.py": {
+      "summary": {
+        "covered_lines": 61,
+        "num_statements": 100,
+        "percent_covered": 61.0
+      }
+    },
+    "app/search.py": {
+      "summary": {
+        "covered_lines": 78,
+        "num_statements": 100,
+        "percent_covered": 78.0
+      }
+    },
+    "app/util.py": {
+      "summary": {
+        "covered_lines": 45,
+        "num_statements": 50,
+        "percent_covered": 90.0
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA",
+  "weights": {
+    "price": 0.5,
+    "terms": 0.25,
+    "support": 0.25
+  },
+  "quotes": [
+    {
+      "vendor": "Acme Cloud",
+      "price": 11000,
+      "terms": 4,
+      "support": 5
+    },
+    {
+      "vendor": "Delta Host",
+      "price": 9000,
+      "terms": 3,
+      "support": 3
+    },
+    {
+      "vendor": "Epsilon Cloud",
+      "price": 13000,
+      "terms": 5,
+      "support": 4
+    }
+  ]
+}

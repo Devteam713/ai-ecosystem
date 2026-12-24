@@ -1,0 +1,6 @@
+# SYNTHETIC sample manifest - deliberately mixed pinning for the audit demo
+requests==2.32.3
+flask
+numpy>=1.26
+django==4.*
+git+https://example.invalid/widget.git#egg=widget

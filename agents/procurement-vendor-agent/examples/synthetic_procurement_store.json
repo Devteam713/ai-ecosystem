@@ -1,0 +1,71 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA",
+  "vendors": [
+    {
+      "name": "Acme Cloud",
+      "category": "hosting",
+      "contact": "sales@example.invalid",
+      "status": "active"
+    },
+    {
+      "name": "Beta SaaS",
+      "category": "software",
+      "contact": "unavailable",
+      "status": "active"
+    },
+    {
+      "name": "Gamma Supplies",
+      "category": "office",
+      "contact": "orders@example.invalid",
+      "status": "active"
+    }
+  ],
+  "contracts": [
+    {
+      "vendor": "Acme Cloud",
+      "category": "hosting",
+      "annual_spend": 12000,
+      "renewal_date": "2027-02-01",
+      "terms": "annual, auto-renew"
+    },
+    {
+      "vendor": "Beta SaaS",
+      "category": "software",
+      "annual_spend": 3600,
+      "renewal_date": "2027-08-15",
+      "terms": "annual"
+    },
+    {
+      "vendor": "Gamma Supplies",
+      "category": "office",
+      "annual_spend": 2400,
+      "renewal_date": null,
+      "terms": "monthly"
+    }
+  ],
+  "requests": [
+    {
+      "id": "PR-1",
+      "item": "10 laptops",
+      "vendor": "Gamma Supplies",
+      "estimated_cost": 9000,
+      "justification": "new hires",
+      "status": "pending",
+      "history": [
+        "draft",
+        "pending"
+      ]
+    },
+    {
+      "id": "PR-2",
+      "item": "Design tool seats",
+      "vendor": "Beta SaaS",
+      "estimated_cost": 1200,
+      "justification": "unavailable",
+      "status": "draft",
+      "history": [
+        "draft"
+      ]
+    }
+  ]
+}

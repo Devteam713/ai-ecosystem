@@ -70,6 +70,19 @@ def describe_agent(agent_dir: str | Path, zip_dir: str | Path | None = None,
         if cand.is_file():
             zip_path = str(cand)
     run = (runs or {}).get(d.name)
+    # learning metrics from local fallback log (count only, never contents beyond outcome/feedback)
+    learning_metrics={"available": False, "reason": "no .learning/experiences.jsonl yet"}
+    lf=d/".learning"/"experiences.jsonl"
+    if (d/"LEARNING.md").is_file():
+        learning_metrics={"available": True, "wired": True, "experiences": 0, "lessons": 0, "feedback_trend": "insufficient_data", "last_training": None}
+        if lf.is_file():
+            import json as _j
+            recs=[]
+            for line in lf.read_text(errors="ignore").splitlines():
+                try: recs.append(_j.loads(line))
+                except Exception: pass
+            learning_metrics["experiences"]=len(recs)
+            learning_metrics["last_training"]=recs[-1].get("timestamp") if recs else None
     return {
         "name": d.name,
         "path": str(d),
@@ -89,6 +102,7 @@ def describe_agent(agent_dir: str | Path, zip_dir: str | Path | None = None,
                            if zip_dir else "zip dir not provided"}),
         "last_modified": (_iso(newest) if newest else
                           {"available": False, "reason": "no files found"}),
+        "learning": learning_metrics,
         "last_run": (run if run else
                      {"available": False,
                       "reason": "no supervisor-recorded run in state file"}),

@@ -1,0 +1,132 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA",
+  "cases": [
+    {
+      "id": "TC-001",
+      "title": "Login with valid credentials",
+      "steps": [
+        "Open login",
+        "Enter valid user/pass",
+        "Submit"
+      ],
+      "expected": "Dashboard shown",
+      "priority": "critical",
+      "status": "pass"
+    },
+    {
+      "id": "TC-002",
+      "title": "Login rejects wrong password",
+      "steps": [
+        "Open login",
+        "Enter wrong password",
+        "Submit"
+      ],
+      "expected": "Error, no session",
+      "priority": "critical",
+      "status": "pass"
+    },
+    {
+      "id": "TC-003",
+      "title": "Checkout totals include tax",
+      "steps": [
+        "Add item",
+        "Checkout"
+      ],
+      "expected": "Total = subtotal + tax",
+      "priority": "high",
+      "status": "fail"
+    },
+    {
+      "id": "TC-004",
+      "title": "Password reset email arrives",
+      "steps": [
+        "Request reset"
+      ],
+      "expected": "Email within 5 min",
+      "priority": "medium",
+      "status": "blocked"
+    },
+    {
+      "id": "TC-005",
+      "title": "Search filters by category",
+      "steps": [
+        "Search",
+        "Filter"
+      ],
+      "expected": "Only matching items",
+      "priority": "medium",
+      "status": "not_run"
+    },
+    {
+      "id": "TC-006",
+      "title": "Logout clears session",
+      "steps": [
+        "Logout",
+        "Back button"
+      ],
+      "expected": "Login required",
+      "priority": "high",
+      "status": "pass"
+    }
+  ],
+  "bugs": [
+    {
+      "id": "BUG-1",
+      "title": "Checkout total missing tax",
+      "severity": 5,
+      "frequency": 4,
+      "impact": 5
+    },
+    {
+      "id": "BUG-2",
+      "title": "Typo on settings page",
+      "severity": 1,
+      "frequency": 2,
+      "impact": 1
+    },
+    {
+      "id": "BUG-3",
+      "title": "Intermittent search timeout",
+      "severity": 3,
+      "frequency": 3,
+      "impact": 3
+    },
+    {
+      "id": "BUG-4",
+      "title": "Untriaged crash report"
+    }
+  ],
+  "suites": [
+    {
+      "name": "smoke",
+      "cases": [
+        "TC-001",
+        "TC-002",
+        "TC-006"
+      ],
+      "last_run": {
+        "passed": 3,
+        "failed": 0,
+        "date": "2026-12-20",
+        "pass_rate_pct": 100.0
+      }
+    },
+    {
+      "name": "regression-full",
+      "cases": [
+        "TC-001",
+        "TC-002",
+        "TC-003",
+        "TC-004",
+        "TC-005",
+        "TC-006"
+      ],
+      "last_run": {
+        "passed": 3,
+        "failed": 1,
+        "date": "2026-12-20",
+        "pass_rate_pct": 75.0
+      }
+    }
+  ]
+}

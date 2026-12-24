@@ -1,0 +1,35 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA",
+  "test_login": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass"
+  ],
+  "test_checkout_tax": [
+    "fail",
+    "fail",
+    "fail",
+    "fail",
+    "fail",
+    "fail"
+  ],
+  "test_search_timeout": [
+    "pass",
+    "fail",
+    "pass",
+    "fail",
+    "pass",
+    "pass",
+    "fail",
+    "pass"
+  ],
+  "test_new_feature": [
+    "pass",
+    "fail"
+  ]
+}

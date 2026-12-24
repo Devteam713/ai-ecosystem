@@ -1,0 +1,26 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA",
+  "skills": [
+    {
+      "skill": "Sample skill A",
+      "current": 2,
+      "target": 4,
+      "priority": 5
+    },
+    {
+      "skill": "Sample skill B",
+      "current": 3,
+      "target": 4,
+      "priority": 2
+    },
+    {
+      "skill": "Sample skill C",
+      "current": 4,
+      "target": 4,
+      "priority": 3
+    },
+    {
+      "skill": "Sample skill D"
+    }
+  ]
+}
