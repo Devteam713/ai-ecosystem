@@ -1,0 +1,7 @@
+/* SYNTHETIC sample stylesheet for the consistency checker demo.
+   Deliberately contains 2 off-brand colors and 1 off-brand font. */
+body { background: #ffffff; color: #1a1a1a; font-family: "Example Sans", sans-serif; }
+h1 { color: #12355b; font-family: "Example Sans", sans-serif; }
+.cta { background: #f2a900; color: #12355B; }
+.legacy-banner { background: #ff00ff; color: #00cc66; font-family: "Comic Sans MS", cursive; }
+.muted { color: #6b7280; }

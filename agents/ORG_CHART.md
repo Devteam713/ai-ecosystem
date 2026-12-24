@@ -1,7 +1,7 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 44 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added)
-**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass, experiences logged, curriculum per agent. Feedback-driven bounded adaptation — not ML training.
+**Fleet:** 50 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added)
+**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent. Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
 ```
@@ -69,7 +69,7 @@ Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-c
 | ecommerce-agent | E-commerce Manager | Catalog, margin/pricing, inventory alerts, order analytics, listing quality |
 | community-agent | Community Manager | Growth/engagement analytics, moderation queue + announcement calendar behind approval gates |
 
-## Operations Department (COO org) — 4 staff
+## Operations Department (COO org) — 5 staff
 Reports to: Chief of Staff. Department head role: Chief Operating Officer (operations-people-agent).
 
 | Agent | Professional role | Responsibility |
@@ -78,8 +78,9 @@ Reports to: Chief of Staff. Department head role: Chief Operating Officer (opera
 | human-resources-agent | Human Resources Director | Records (PII masked), onboarding, PTO, reviews, cert expiry, turnover |
 | procurement-vendor-agent | Procurement Manager | Vendor/contracts, renewal alerts, quote scoring, purchase approval gate |
 | enterprise-data-agent | Data Governance Manager | Catalog, profiling, quality checks, lineage, PII flagging, audit log |
+| fleet-vehicle-agent | Fleet Manager | Vehicle register, maintenance by date/mileage, fuel/MPG/cost-per-mile, renewal alerts, TCO |
 
-## Technology Department (CTO org) — 7 staff
+## Technology Department (CTO org) — 10 staff
 Reports to: Chief of Staff. Department head role: Chief Technology Officer (engineering-devops-agent).
 
 | Agent | Professional role | Responsibility |
@@ -90,6 +91,9 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | project-memory-agent | Knowledge Systems Engineer | One datapack → Claude/Cursor/Codex/Gemini rules, drift check, review gate |
 | context-aware-agent | Context Engineer | Signal snapshot/freshness/conflicts, relevance context packs, suggestions |
 | agent-learning-core | Director of Agent Learning | Experience log, lesson extraction, bounded adaptation, drift, curriculum |
+| data-engineer-agent | Data Engineer | Pipeline register, ETL definitions/run log, schema changes, freshness SLA, transform catalog |
+| ai-ml-engineer-agent | AI/ML Engineer | Model registry, eval tracking/comparison, experiments, deployment gate, drift (PSI) |
+| designer-brand-agent | Brand Designer | Brand guidelines/assets, design tokens export, review checklist, consistency checker |
 | registry-agent | Registry / Asset Systems Manager | Universal entity registry (agents/assets/domains/licenses/keys-by-reference), expiry alerts, duplicate detection, audit history, fleet-sync drift — secret values refused |
 
 ## Legal, Risk & Security (General Counsel / CISO org) — 2 staff
@@ -100,7 +104,7 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 | legal-compliance-agent | General Counsel (tracking) | Contract register, renewal/notice alerts, obligations, risk register — not legal advice |
 | special-ops-agent | Chief Information Security Officer | Defensive ops: asset/exposure register, hardening, incident playbooks, tabletops |
 
-## Knowledge & Development — 5 staff
+## Knowledge & Development — 7 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
 
 | Agent | Professional role | Responsibility |
@@ -109,6 +113,8 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | learning-coach-agent | Learning & Development Coach | Study plans, SM-2 spaced repetition, quizzes from notes, skill gaps |
 | health-wellness-agent | Wellness Coordinator | Habit/workout/sleep logging, trends, streaks, goals — tracking only, no medical advice |
 | travel-agent | Travel Coordinator | Trip/budget/itinerary/packing planning, supplied-rate currency conversion — no booking |
+| events-agent | Events Manager | Event planning, budget, RSVP/capacity, vendor/task timeline, run-of-show |
+| home-agent | Household Manager | Household inventory, maintenance, bills/subscriptions, warranties, chore rotation |
 | health-agent | Health Records Coordinator | Conditions/medications/allergies register, appointments, adherence log, lab trends vs user-supplied ranges, coverage/providers/documents — records/admin only, NOT medical advice, PII masked |
 
 ## Headcount summary
@@ -119,11 +125,11 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | Finance | CFO | 8 |
 | Trading Desk | CIO | 7 |
 | Revenue | CRO | 7 |
-| Operations | COO | 4 |
-| Technology | CTO | 7 |
+| Operations | COO | 5 |
+| Technology | CTO | 10 |
 | Legal, Risk & Security | General Counsel / CISO | 2 |
-| Knowledge & Development | Chief Knowledge Officer | 5 |
-| **Total** | | **44** |
+| Knowledge & Development | Chief Knowledge Officer | 7 |
+| **Total** | | **50** |
 
 ## Verification & discrepancies
 

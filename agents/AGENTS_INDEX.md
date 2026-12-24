@@ -4,11 +4,12 @@ All agents: Python stdlib, CLI, LangChain tools, tests, synthetic labeled demos.
 
 ## Continuous learning
 
-Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
+Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Added 2026-12-24: forex-agent (17 tests), broker-agent (19), special-ops-agent (15) — initial training recorded, fleet now 34 agents. Added 2026-12-24: real-estate-agent (12 tests), tax-agent (11), insurance-agent (9), health-wellness-agent (9), travel-agent (11), ecommerce-agent (11), community-agent (10), grants-funding-agent (10) — 83 tests, initial training recorded, fleet now 42 agents. Added 2026-12-24: health-agent (13 tests), registry-agent (14) — 27 tests, initial training recorded, fleet now 44 agents. Added 2026-12-24: data-engineer-agent (16 tests), ai-ml-engineer-agent (16), designer-brand-agent (18), events-agent (16), fleet-vehicle-agent (13), home-agent (14) — 93 tests, initial training recorded, fleet now 50 agents. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
 
 ## Fleet
 
 - `agents/agent-learning-core/` — learning wired ✅
+- `agents/ai-ml-engineer-agent/` — learning wired ✅
 - `agents/backtesting-agent/` — learning wired ✅
 - `agents/broker-agent/` — learning wired ✅
 - `agents/business-analytics-agent/` — learning wired ✅
@@ -19,14 +20,19 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/context-aware-agent/` — learning wired ✅
 - `agents/crypto-agent/` — learning wired ✅
 - `agents/customer-support-agent/` — learning wired ✅
+- `agents/data-engineer-agent/` — learning wired ✅
+- `agents/designer-brand-agent/` — learning wired ✅
 - `agents/ecommerce-agent/` — learning wired ✅
 - `agents/engineering-devops-agent/` — learning wired ✅
 - `agents/enterprise-data-agent/` — learning wired ✅
+- `agents/events-agent/` — learning wired ✅
 - `agents/firefly-agent/` — learning wired ✅
+- `agents/fleet-vehicle-agent/` — learning wired ✅
 - `agents/forex-agent/` — learning wired ✅
 - `agents/grants-funding-agent/` — learning wired ✅
 - `agents/health-agent/` — learning wired ✅
 - `agents/health-wellness-agent/` — learning wired ✅
+- `agents/home-agent/` — learning wired ✅
 - `agents/human-resources-agent/` — learning wired ✅
 - `agents/insurance-agent/` — learning wired ✅
 - `agents/learning-coach-agent/` — learning wired ✅
