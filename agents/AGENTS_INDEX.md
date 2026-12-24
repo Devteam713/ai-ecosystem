@@ -39,3 +39,7 @@ Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.
 - `agents/supervisor-agent/` — learning wired ✅
 - `agents/traffic-agent/` — learning wired ✅
 - `agents/volatility-agent/` — learning wired ✅
+
+## Org chart
+
+Fleet categorized by professional staff/department: see [`agents/ORG_CHART.md`](ORG_CHART.md).

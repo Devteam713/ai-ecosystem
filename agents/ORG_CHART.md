@@ -1,0 +1,123 @@
+# Agent Org Chart — Professional Staff by Department
+
+**Fleet:** 34 agents categorized · 31 confirmed in `Devteam713/ai-ecosystem` `agents/` (verified against `agents/AGENTS_INDEX.md` at commit `3162d39`, 2026-12-24) · 3 joining (forex, broker, special-ops — built in workspace, push in parallel at time of writing)
+**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycle 2026-12-24: 31 agents, 481 tests, all pass. Feedback-driven bounded adaptation — not ML training. Joining agents get the same wiring + training cycle on arrival.
+**Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
+
+```
+Erik (Owner / CEO)
+└── Executive Office
+    ├── Chief of Staff Agent — coordination, priorities, follow-ups
+    ├── CEO Strategy Agent — OKRs, decisions, scenarios, board briefs
+    └── Supervisor Agent — fleet registry, health checks, escalations
+        ├── Finance Department (CFO)
+        ├── Trading Desk (Chief Investment Officer)
+        ├── Revenue Department (Chief Revenue Officer)
+        ├── Operations Department (Chief Operating Officer)
+        ├── Technology Department (Chief Technology Officer)
+        ├── Legal, Risk & Security (General Counsel / CISO)
+        └── Knowledge & Development (Chief Knowledge Officer)
+```
+
+## Executive Office — 3 staff
+Reports to: Erik. Department head role: Chief of Staff.
+
+| Agent | Professional role | Responsibility |
+|---|---|---|
+| chief-of-staff-agent | Chief of Staff | Priorities board, decision/follow-up tracking, weekly review, briefing packs |
+| ceo-strategy-agent | Chief Strategy Officer | OKRs, weighted decisions, initiative portfolio, scenarios, board brief |
+| supervisor-agent | Director of Agent Operations | Fleet registry/health, task queue, escalations, daily supervisor report |
+
+## Finance Department (CFO org) — 5 staff
+Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-finance-agent).
+
+| Agent | Professional role | Responsibility |
+|---|---|---|
+| cfo-finance-agent | Chief Financial Officer | P&L/balance sheet/cash flow, burn/runway, budget variance, 13-week forecast |
+| profit-loss-agent | Financial Controller | Granular P&L, margins, variance drivers, per-product/channel profitability |
+| business-analytics-agent | Business Intelligence Analyst | KPIs, cohorts/segments, anomalies, labeled forecasts, funnel |
+| firefly-agent | Personal CFO | Read-only Plaid net worth/spending/recurring briefs (Erik's personal finances) |
+| rekit-advisor | Wealth Advisor | Goals, manual assets/debt, net-worth planning, alerts (read-only, cannot trade) |
+
+## Trading Desk (CIO org) — 7 staff
+Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk lead: backtesting-agent for validation). Paper/education only — no live orders, keys, or profit promises.
+
+| Agent | Professional role | Responsibility |
+|---|---|---|
+| options-trader-agent | Options Trader | Black-Scholes/Greeks/IV, strategy payoffs, paper positions |
+| crypto-agent | Crypto Portfolio Manager | Cost basis, DCA backtest, volatility/drawdown, rebalance plan (paper) |
+| stocks-etf-agent | Equity/ETF Portfolio Manager | Allocation, dividends, expense drag, Sharpe/beta, rebalance plan (paper) |
+| forex-agent *(joining)* | FX Trader | Pip value, risk sizing, margin/swap math, session windows, paper journal |
+| broker-agent *(joining)* | Execution / Broker Relations | Broker scorecard, paper fill simulation, fee reconciliation, best execution |
+| backtesting-agent | Quantitative Researcher | Strategy backtests, walk-forward, parameter sweep + overfit warnings |
+| volatility-agent | Risk Analyst (Volatility) | Realized vol estimators, regimes, EWMA forecast, vol-target sizing |
+
+## Revenue Department (CRO org) — 5 staff
+Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-crm-agent as pipeline lead).
+
+| Agent | Professional role | Responsibility |
+|---|---|---|
+| sales-crm-agent | VP of Sales | Pipeline, lead scoring, weighted forecast, follow-ups, stale deals |
+| marketing-agent | VP of Marketing | CAC/ROAS by channel, budget allocation model, A/B significance, funnel |
+| social-media-agent | Social Media Manager | Post queue with named-approver gate, engagement/best-times analytics |
+| traffic-agent | Web Analytics Manager | Sessions, UTM attribution, anomalies, bot heuristics, funnel |
+| customer-support-agent | Customer Support Lead | Ticket queue/SLA, CSAT, canned replies behind approval, escalations |
+
+## Operations Department (COO org) — 4 staff
+Reports to: Chief of Staff. Department head role: Chief Operating Officer (operations-people-agent).
+
+| Agent | Professional role | Responsibility |
+|---|---|---|
+| operations-people-agent | Chief Operating Officer | Inventory/reorder/EOQ, vendor scorecard, SOP runs, headcount vs budget |
+| human-resources-agent | Human Resources Director | Records (PII masked), onboarding, PTO, reviews, cert expiry, turnover |
+| procurement-vendor-agent | Procurement Manager | Vendor/contracts, renewal alerts, quote scoring, purchase approval gate |
+| enterprise-data-agent | Data Governance Manager | Catalog, profiling, quality checks, lineage, PII flagging, audit log |
+
+## Technology Department (CTO org) — 6 staff
+Reports to: Chief of Staff. Department head role: Chief Technology Officer (engineering-devops-agent).
+
+| Agent | Professional role | Responsibility |
+|---|---|---|
+| engineering-devops-agent | VP of Engineering / DevOps | Repo health, incidents/postmortems, deploy gate, tech debt, dependency audit |
+| qa-testing-agent | QA Manager | Test plans/cases, coverage, bug triage, flaky-test detection |
+| product-manager-agent | Product Manager | Roadmap, RICE scoring, backlog/stories, release notes, experiments |
+| project-memory-agent | Knowledge Systems Engineer | One datapack → Claude/Cursor/Codex/Gemini rules, drift check, review gate |
+| context-aware-agent | Context Engineer | Signal snapshot/freshness/conflicts, relevance context packs, suggestions |
+| agent-learning-core | Director of Agent Learning | Experience log, lesson extraction, bounded adaptation, drift, curriculum |
+
+## Legal, Risk & Security (General Counsel / CISO org) — 2 staff
+Reports to: Chief of Staff. Department head role: General Counsel / CISO.
+
+| Agent | Professional role | Responsibility |
+|---|---|---|
+| legal-compliance-agent | General Counsel (tracking) | Contract register, renewal/notice alerts, obligations, risk register — not legal advice |
+| special-ops-agent *(joining)* | Chief Information Security Officer | Defensive ops: asset/exposure register, hardening, incident playbooks, tabletops |
+
+## Knowledge & Development — 2 staff
+Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
+
+| Agent | Professional role | Responsibility |
+|---|---|---|
+| research-agent | Research Director | Cited briefs from supplied sources, claim/evidence table, contradiction flags |
+| learning-coach-agent | Learning & Development Coach | Study plans, SM-2 spaced repetition, quizzes from notes, skill gaps |
+
+## Headcount summary
+
+| Department | Head role | Staff |
+|---|---|---|
+| Executive Office | Chief of Staff | 3 |
+| Finance | CFO | 5 |
+| Trading Desk | CIO | 7 |
+| Revenue | CRO | 5 |
+| Operations | COO | 4 |
+| Technology | CTO | 6 |
+| Legal, Risk & Security | General Counsel / CISO | 2 |
+| Knowledge & Development | Chief Knowledge Officer | 2 |
+| **Total** | | **34** (31 in repo + 3 joining) |
+
+## Verification & discrepancies
+
+- Repo `agents/AGENTS_INDEX.md` at `3162d39` lists exactly 31 agents; all 31 appear above exactly once, no invented agents.
+- forex-agent, broker-agent, special-ops-agent exist in workspace and were building/pushing in parallel; categorized above as *(joining)* — if their push landed after this chart, headcount in repo becomes 34 with no category changes.
+- Older workspace dirs (ads-agent, ai-chat-agent, sentenial-x-*, six-agent desks, etc.) are not part of this fleet/repo index and are excluded — flag if Erik wants them staffed into departments too.
+- Every agent has exactly one home department; cross-department work routes through Chief of Staff / Supervisor.
