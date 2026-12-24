@@ -1,36 +1,41 @@
-# Agents Index
+# Agents Index — Devteam713/ai-ecosystem
 
-Standalone agents added 2026-12-24. Each is Python stdlib-only with a CLI,
-LangChain tools, a system prompt, and a unittest suite. See each folder's
-README for architecture, usage, and honest limits.
+All agents: Python stdlib, CLI, LangChain tools, tests, synthetic labeled demos.
 
-| Agent | Purpose |
-|---|---|
-| [firefly-agent](firefly-agent/) | Read-only personal CFO brief from Plaid data |
-| [rekit-advisor](rekit-advisor/) | Goals/debt/tax/retirement advisor; cannot trade or move money |
-| [project-memory-agent](project-memory-agent/) | One datapack generating Claude/Cursor/Codex/Gemini rules; drift + review |
-| [business-analytics-agent](business-analytics-agent/) | KPIs, cohorts, anomalies, forecast from CSV/JSON business data |
-| [context-aware-agent](context-aware-agent/) | Local context signals, freshness, relevance packs, suggestions |
-| [enterprise-data-agent](enterprise-data-agent/) | Data catalog, profiling, quality, lineage, PII flags, audit log |
-| [ceo-strategy-agent](ceo-strategy-agent/) | OKRs, weighted decisions, portfolio, scenarios, board brief |
-| [cfo-finance-agent](cfo-finance-agent/) | P&L/cash flow, burn/runway, variance, 13-week forecast |
-| [sales-crm-agent](sales-crm-agent/) | Pipeline, lead scoring, weighted forecast, follow-ups |
-| [marketing-agent](marketing-agent/) | CAC/ROAS by channel, budget model, A/B significance |
-| [operations-people-agent](operations-people-agent/) | Inventory/reorder, vendor scorecard, SOPs, headcount plan |
-| [human-resources-agent](human-resources-agent/) | Directory, onboarding, PTO, reviews, training expiry, turnover; PII masked |
-| [traffic-agent](traffic-agent/) | Web traffic analytics: sessions, UTM attribution, anomalies, bot flags, funnel |
-| [social-media-agent](social-media-agent/) | Post queue with approval gate (no auto-posting), engagement analytics |
-| [customer-support-agent](customer-support-agent/) | Ticket queue/SLA, categorization, canned replies behind approval gate, CSAT |
-| [legal-compliance-agent](legal-compliance-agent/) | Contract/obligation/checklist/document/risk tracking; not legal advice |
-| [profit-loss-agent](profit-loss-agent/) | Granular P&L: margins, variance drivers, product/channel, break-even, cash vs accrual |
-| [options-trader-agent](options-trader-agent/) | Paper/education: Black-Scholes + Greeks, IV, strategy payoffs, risk flags |
-| [crypto-agent](crypto-agent/) | Paper portfolio: FIFO/avg cost, DCA backtest, drawdown, rebalance; no wallet/keys |
-| [stocks-etf-agent](stocks-etf-agent/) | Paper portfolio: dividends, ETF expense drag, Sharpe/beta, FIFO tax-lot estimate |
-| [backtesting-agent](backtesting-agent/) | Paper backtests on supplied OHLCV: SMA/RSI/breakout/custom rules, walk-forward, sweep overfit warnings |
-| [volatility-agent](volatility-agent/) | Realized vol estimators, rolling percentile/regime, ATR, IV spread, vol-target sizing (paper) |
-| [research-agent](research-agent/) | Cited briefs from supplied sources: claim/evidence, contradictions, quality rubric; fetch opt-in only |
-| [supervisor-agent](supervisor-agent/) | Agent registry/health/task queue/escalations over local workspace; no auto-fix or deploy |
-| [chief-of-staff-agent](chief-of-staff-agent/) | Priorities/Eisenhower board, decisions/follow-ups, meeting prep, weekly review, briefing packs |
+## Continuous learning
 
-Real profile/balance data, briefs, and `.env` files are intentionally not in
-this repo; sample datasets are labeled synthetic/sample.
+Every agent is wired to Agent Learning Core (`agent-learning-core/`): `learning.py` feedback hook + `LEARNING.md`. Initial training cycle 2026-12-24: 31 agents, 481 tests, all pass; 31 experiences logged, 0 lessons (no failures), curriculum task per agent. Feedback-driven bounded adaptation — not ML training. See `agent-learning-core/FLEET_TRAINING_REPORT.md`.
+
+## Fleet
+
+- `agents/agent-learning-core/` — learning wired ✅
+- `agents/backtesting-agent/` — learning wired ✅
+- `agents/business-analytics-agent/` — learning wired ✅
+- `agents/ceo-strategy-agent/` — learning wired ✅
+- `agents/cfo-finance-agent/` — learning wired ✅
+- `agents/chief-of-staff-agent/` — learning wired ✅
+- `agents/context-aware-agent/` — learning wired ✅
+- `agents/crypto-agent/` — learning wired ✅
+- `agents/customer-support-agent/` — learning wired ✅
+- `agents/engineering-devops-agent/` — learning wired ✅
+- `agents/enterprise-data-agent/` — learning wired ✅
+- `agents/firefly-agent/` — learning wired ✅
+- `agents/human-resources-agent/` — learning wired ✅
+- `agents/learning-coach-agent/` — learning wired ✅
+- `agents/legal-compliance-agent/` — learning wired ✅
+- `agents/marketing-agent/` — learning wired ✅
+- `agents/operations-people-agent/` — learning wired ✅
+- `agents/options-trader-agent/` — learning wired ✅
+- `agents/procurement-vendor-agent/` — learning wired ✅
+- `agents/product-manager-agent/` — learning wired ✅
+- `agents/profit-loss-agent/` — learning wired ✅
+- `agents/project-memory-agent/` — learning wired ✅
+- `agents/qa-testing-agent/` — learning wired ✅
+- `agents/rekit-advisor/` — learning wired ✅
+- `agents/research-agent/` — learning wired ✅
+- `agents/sales-crm-agent/` — learning wired ✅
+- `agents/social-media-agent/` — learning wired ✅
+- `agents/stocks-etf-agent/` — learning wired ✅
+- `agents/supervisor-agent/` — learning wired ✅
+- `agents/traffic-agent/` — learning wired ✅
+- `agents/volatility-agent/` — learning wired ✅
