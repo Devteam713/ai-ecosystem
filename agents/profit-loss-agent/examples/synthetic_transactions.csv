@@ -1,0 +1,93 @@
+# SYNTHETIC SAMPLE DATA - generated example (deterministic formulas), NOT Erik's data and not any real business's records.
+# Monthly aggregates 2026-01..2026-06. Revenue/COGS tagged accrual, most opex cash, payroll accrual: basis views are partial by construction.
+date,amount,category,line_item,product,channel,quantity,timing
+2026-01-15,4536.0,revenue,Widget sales,Widget,online,108,accrual
+2026-01-15,2494.8,cogs,Widget cost,Widget,online,108,accrual
+2026-01-15,3024.0,revenue,Widget sales,Widget,retail,72,accrual
+2026-01-15,1663.2,cogs,Widget cost,Widget,retail,72,accrual
+2026-01-15,3960.0,revenue,Service Pack sales,Service Pack,online,33,accrual
+2026-01-15,1386.0,cogs,Service Pack cost,Service Pack,online,33,accrual
+2026-01-15,2640.0,revenue,Service Pack sales,Service Pack,retail,22,accrual
+2026-01-15,924.0,cogs,Service Pack cost,Service Pack,retail,22,accrual
+2026-01-28,1800,opex,Rent,,,,cash
+2026-01-28,4200.0,opex,Payroll,,,,accrual
+2026-01-28,650.0,opex,Marketing,,,,cash
+2026-01-28,240,opex,Software,,,,cash
+2026-01-28,310.0,opex,Utilities,,,,cash
+2026-01-28,45,other_income,Interest income,,,,cash
+2026-01-28,130,other_expense,Loan interest,,,,cash
+2026-02-15,4578.0,revenue,Widget sales,Widget,online,109,accrual
+2026-02-15,2517.9,cogs,Widget cost,Widget,online,109,accrual
+2026-02-15,3066.0,revenue,Widget sales,Widget,retail,73,accrual
+2026-02-15,1686.3,cogs,Widget cost,Widget,retail,73,accrual
+2026-02-15,3960.0,revenue,Service Pack sales,Service Pack,online,33,accrual
+2026-02-15,1386.0,cogs,Service Pack cost,Service Pack,online,33,accrual
+2026-02-15,2640.0,revenue,Service Pack sales,Service Pack,retail,22,accrual
+2026-02-15,924.0,cogs,Service Pack cost,Service Pack,retail,22,accrual
+2026-02-28,1800,opex,Rent,,,,cash
+2026-02-28,4368.0,opex,Payroll,,,,accrual
+2026-02-28,655.72,opex,Marketing,,,,cash
+2026-02-28,240,opex,Software,,,,cash
+2026-02-28,300.7,opex,Utilities,,,,cash
+2026-02-28,90,other_income,Interest income,,,,cash
+2026-02-28,140,other_expense,Loan interest,,,,cash
+2026-03-15,5292.0,revenue,Widget sales,Widget,online,126,accrual
+2026-03-15,2910.6,cogs,Widget cost,Widget,online,126,accrual
+2026-03-15,3528.0,revenue,Widget sales,Widget,retail,84,accrual
+2026-03-15,1940.4,cogs,Widget cost,Widget,retail,84,accrual
+2026-03-15,4560.0,revenue,Service Pack sales,Service Pack,online,38,accrual
+2026-03-15,1596.0,cogs,Service Pack cost,Service Pack,online,38,accrual
+2026-03-15,3120.0,revenue,Service Pack sales,Service Pack,retail,26,accrual
+2026-03-15,1092.0,cogs,Service Pack cost,Service Pack,retail,26,accrual
+2026-03-28,1800,opex,Rent,,,,cash
+2026-03-28,4536.0,opex,Payroll,,,,accrual
+2026-03-28,758.16,opex,Marketing,,,,cash
+2026-03-28,240,opex,Software,,,,cash
+2026-03-28,334.8,opex,Utilities,,,,cash
+2026-03-28,135,other_income,Interest income,,,,cash
+2026-03-28,150,other_expense,Loan interest,,,,cash
+2026-04-15,5082.0,revenue,Widget sales,Widget,online,121,accrual
+2026-04-15,2795.1,cogs,Widget cost,Widget,online,121,accrual
+2026-04-15,3402.0,revenue,Widget sales,Widget,retail,81,accrual
+2026-04-15,1871.1,cogs,Widget cost,Widget,retail,81,accrual
+2026-04-15,4440.0,revenue,Service Pack sales,Service Pack,online,37,accrual
+2026-04-15,1554.0,cogs,Service Pack cost,Service Pack,online,37,accrual
+2026-04-15,3000.0,revenue,Service Pack sales,Service Pack,retail,25,accrual
+2026-04-15,1050.0,cogs,Service Pack cost,Service Pack,retail,25,accrual
+2026-04-28,1800,opex,Rent,,,,cash
+2026-04-28,4704.0,opex,Payroll,,,,accrual
+2026-04-28,728.0,opex,Marketing,,,,cash
+2026-04-28,240,opex,Software,,,,cash
+2026-04-28,310.0,opex,Utilities,,,,cash
+2026-04-28,180,other_income,Interest income,,,,cash
+2026-04-28,160,other_expense,Loan interest,,,,cash
+2026-05-15,5250.0,revenue,Widget sales,Widget,online,125,accrual
+2026-05-15,2887.5,cogs,Widget cost,Widget,online,125,accrual
+2026-05-15,3528.0,revenue,Widget sales,Widget,retail,84,accrual
+2026-05-15,1940.4,cogs,Widget cost,Widget,retail,84,accrual
+2026-05-15,4560.0,revenue,Service Pack sales,Service Pack,online,38,accrual
+2026-05-15,1596.0,cogs,Service Pack cost,Service Pack,online,38,accrual
+2026-05-15,3120.0,revenue,Service Pack sales,Service Pack,retail,26,accrual
+2026-05-15,1092.0,cogs,Service Pack cost,Service Pack,retail,26,accrual
+2026-05-28,1800,opex,Rent,,,,cash
+2026-05-28,4872.0,opex,Payroll,,,,accrual
+2026-05-28,754.0,opex,Marketing,,,,cash
+2026-05-28,240,opex,Software,,,,cash
+2026-05-28,310.0,opex,Utilities,,,,cash
+2026-05-28,225,other_income,Interest income,,,,cash
+2026-05-28,170,other_expense,Loan interest,,,,cash
+2026-06-15,5880.0,revenue,Widget sales,Widget,online,140,accrual
+2026-06-15,3234.0,cogs,Widget cost,Widget,online,140,accrual
+2026-06-15,3906.0,revenue,Widget sales,Widget,retail,93,accrual
+2026-06-15,2148.3,cogs,Widget cost,Widget,retail,93,accrual
+2026-06-15,5160.0,revenue,Service Pack sales,Service Pack,online,43,accrual
+2026-06-15,1806.0,cogs,Service Pack cost,Service Pack,online,43,accrual
+2026-06-15,3480.0,revenue,Service Pack sales,Service Pack,retail,29,accrual
+2026-06-15,1218.0,cogs,Service Pack cost,Service Pack,retail,29,accrual
+2026-06-28,1800,opex,Rent,,,,cash
+2026-06-28,5040.0,opex,Payroll,,,,accrual
+2026-06-28,842.4,opex,Marketing,,,,cash
+2026-06-28,240,opex,Software,,,,cash
+2026-06-28,334.8,opex,Utilities,,,,cash
+2026-06-28,270,other_income,Interest income,,,,cash
+2026-06-28,180,other_expense,Loan interest,,,,cash

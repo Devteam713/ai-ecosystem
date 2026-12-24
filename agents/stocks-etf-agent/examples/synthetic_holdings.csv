@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA - generated example (seed 7), NOT Erik's holdings, NOT real securities or market prices.
+ticker,shares,price,sector,annual_dividend_per_share,expense_ratio_pct,asset_type
+ALPH,50,200,Technology,2.00,0,stock
+BETA,100,50,Healthcare,1.50,0,stock
+CORE,200,80,Broad Market,1.60,0.03,ETF
+BOND,100,50,Bonds,1.80,0.05,ETF

@@ -22,6 +22,10 @@ README for architecture, usage, and honest limits.
 | [social-media-agent](social-media-agent/) | Post queue with approval gate (no auto-posting), engagement analytics |
 | [customer-support-agent](customer-support-agent/) | Ticket queue/SLA, categorization, canned replies behind approval gate, CSAT |
 | [legal-compliance-agent](legal-compliance-agent/) | Contract/obligation/checklist/document/risk tracking; not legal advice |
+| [profit-loss-agent](profit-loss-agent/) | Granular P&L: margins, variance drivers, product/channel, break-even, cash vs accrual |
+| [options-trader-agent](options-trader-agent/) | Paper/education: Black-Scholes + Greeks, IV, strategy payoffs, risk flags |
+| [crypto-agent](crypto-agent/) | Paper portfolio: FIFO/avg cost, DCA backtest, drawdown, rebalance; no wallet/keys |
+| [stocks-etf-agent](stocks-etf-agent/) | Paper portfolio: dividends, ETF expense drag, Sharpe/beta, FIFO tax-lot estimate |
 
 Real profile/balance data, briefs, and `.env` files are intentionally not in
 this repo; sample datasets are labeled synthetic/sample.

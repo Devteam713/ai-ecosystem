@@ -1,0 +1,9 @@
+# SYNTHETIC SAMPLE DATA - generated example with invented prices, NOT Erik's holdings and NOT market quotes.
+# Paper-only demo input: dates, assets, quantities, prices, fees. Never put seeds/keys in a file like this.
+date,asset,side,quantity,price,fee
+2026-01-05,BTC,buy,0.10,60000,6.00
+2026-02-05,BTC,buy,0.10,50000,5.00
+2026-03-05,ETH,buy,2.0,3000,3.00
+2026-04-05,SOL,buy,20,150,1.50
+2026-05-05,BTC,sell,0.05,70000,3.50
+2026-06-05,ETH,buy,1.0,2400,1.20
