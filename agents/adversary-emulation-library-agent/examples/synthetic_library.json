@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC SAMPLE DATA - one invented operator scenario showing the library format. Not Erik's data.",
+  "scenarios": [
+    {"scenario_id": "SYNTH-001", "name": "Synthetic mailbox forwarding-rule detection check", "technique_id": "T1114.003", "technique_name": "Email Forwarding Rule", "tactic": "collection", "platforms": ["email", "saas"], "prerequisites": ["authorization + scope reference", "test mailbox", "mailbox audit logging enabled"], "expected_detections": ["forwarding-rule creation audit event", "external-forwarding alert"], "safety_notes": "Synthetic example only; test mailbox, remove rule after.", "source": "synthetic example"}
+  ]
+}

@@ -1,0 +1,5 @@
+# SYNTHETIC SAMPLE DATA - generated example, NOT Erik's data and not any real system's posture.
+hostname,check_id,status,exposure,scan_date
+web-01.example,HC-1.2,fail,internet,2026-12-20
+web-01.example,HC-4.2,pass,internet,2026-12-20
+ws-01.example,HC-9.1,compliant,internal,2026-12-20

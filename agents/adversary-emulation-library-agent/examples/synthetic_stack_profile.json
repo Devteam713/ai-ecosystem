@@ -1,0 +1,5 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC SAMPLE DATA - invented stack weights for the demo. Not Erik's real stack.",
+  "stack": {"windows": 0.9, "linux": 0.4, "cloud": 0.7, "email": 1.0, "identity": 0.8, "network": 0.6, "saas": 0.5}
+}

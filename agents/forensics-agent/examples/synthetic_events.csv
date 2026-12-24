@@ -1,0 +1,4 @@
+# SYNTHETIC sample events; not real events
+timestamp,event,source,host
+2026-12-23T09:00:00+00:00,Synthetic artifact collected,collector note,ws-01.example
+2026-12-23T11:00:00+00:00,Synthetic analysis started,analyst notes,ws-01.example

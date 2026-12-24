@@ -1,0 +1,5 @@
+# SYNTHETIC sample data - not real assets
+hostname,type,points_to,application,team,public,ssl_expiry
+app.example,A,192.0.2.10,web app,example-owner,yes,2027-08-01
+blog.example,CNAME,example-blog.github.io,blog,,yes,
+db-01.example,A,10.0.0.50,postgres database,example-it,no,

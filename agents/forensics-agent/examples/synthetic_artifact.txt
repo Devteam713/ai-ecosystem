@@ -1,0 +1,3 @@
+SYNTHETIC artifact file for the forensics-agent demo.
+Invented sample content only; not a real artifact, log, or evidence.
+Host references are .example names and IPs would be TEST-NET ranges.

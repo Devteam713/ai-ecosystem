@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC SAMPLE DATA - invented observed results for the synthetic cases. Not real detections.",
+  "results": [
+    {"case_id": "DV-001", "outcome": "detected", "run_date": "2026-12-10", "time_to_detect_minutes": 12, "observer": "synthetic-analyst", "alert_ref": "SYNTH-ALERT-1"},
+    {"case_id": "DV-002", "outcome": "partial", "run_date": "2026-12-11", "time_to_detect_minutes": 45, "observer": "synthetic-analyst", "notes": "Synthetic: telemetry present, alert severity too low to page."},
+    {"case_id": "DV-003", "outcome": "missed", "run_date": "2026-12-12", "observer": "synthetic-analyst", "notes": "Synthetic: no alert fired."},
+    {"case_id": "DV-004", "outcome": "missed", "run_date": "2026-11-01", "observer": "synthetic-analyst", "notes": "Synthetic: first run missed (superseded by retest)."},
+    {"case_id": "DV-004", "outcome": "detected", "run_date": "2026-12-15", "time_to_detect_minutes": 5, "observer": "synthetic-analyst", "alert_ref": "SYNTH-ALERT-4"},
+    {"case_id": "DV-005", "outcome": "missed", "run_date": "2026-10-20", "observer": "synthetic-analyst"},
+    {"case_id": "DV-007", "outcome": "detected", "run_date": "2026-12-18", "observer": "synthetic-analyst", "notes": "Synthetic: detected; time-to-detect not recorded (unavailable demo)."},
+    {"case_id": "DV-999", "outcome": "detected", "run_date": "2026-12-18", "observer": "synthetic-analyst", "notes": "Synthetic: unknown case id (unmatched demo)."}
+  ]
+}

@@ -1,0 +1,5 @@
+# SYNTHETIC sample log records; not real logs
+timestamp,host,user,action,src_ip,message
+2026-12-23T08:05:00+00:00,ws-01.example,alice.example,logon_success,192.0.2.10,synthetic normal logon
+2026-12-23T08:40:00+00:00,ws-02.example,bob.example,logon_failed,192.0.2.11,synthetic failed logon
+2026-12-23T09:15:00+00:00,ws-02.example,bob.example,logon_denied,198.51.100.7,synthetic denied logon
