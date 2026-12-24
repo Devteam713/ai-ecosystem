@@ -1,0 +1,145 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented log, not Erik's health data",
+  "entries": [
+    {
+      "date": "2026-01-01",
+      "sleep_hours": 7,
+      "workout_minutes": 30,
+      "steps": 6000,
+      "habits": {
+        "meditation": true,
+        "reading": true
+      }
+    },
+    {
+      "date": "2026-01-02",
+      "sleep_hours": 8,
+      "workout_minutes": 0,
+      "steps": 6250,
+      "habits": {
+        "meditation": true,
+        "reading": false
+      }
+    },
+    {
+      "date": "2026-01-03",
+      "sleep_hours": 6.5,
+      "workout_minutes": 45,
+      "steps": 6500,
+      "habits": {
+        "meditation": true,
+        "reading": true
+      }
+    },
+    {
+      "date": "2026-01-04",
+      "sleep_hours": 7.5,
+      "workout_minutes": 20,
+      "steps": 6750,
+      "habits": {
+        "meditation": false,
+        "reading": false
+      }
+    },
+    {
+      "date": "2026-01-05",
+      "sleep_hours": 8,
+      "workout_minutes": 60,
+      "steps": 7000,
+      "habits": {
+        "meditation": true,
+        "reading": true
+      }
+    },
+    {
+      "date": "2026-01-06",
+      "sleep_hours": 7,
+      "workout_minutes": 0,
+      "steps": 7250,
+      "habits": {
+        "meditation": true,
+        "reading": false
+      }
+    },
+    {
+      "date": "2026-01-07",
+      "sleep_hours": 6,
+      "workout_minutes": 30,
+      "steps": 7500,
+      "habits": {
+        "meditation": true,
+        "reading": true
+      }
+    },
+    {
+      "date": "2026-01-08",
+      "sleep_hours": 7.5,
+      "workout_minutes": 45,
+      "steps": 7750,
+      "habits": {
+        "meditation": true,
+        "reading": false
+      }
+    },
+    {
+      "date": "2026-01-09",
+      "sleep_hours": 8,
+      "workout_minutes": 0,
+      "steps": 8000,
+      "habits": {
+        "meditation": true,
+        "reading": true
+      }
+    },
+    {
+      "date": "2026-01-10",
+      "sleep_hours": 7,
+      "workout_minutes": 30,
+      "steps": 8250,
+      "habits": {
+        "meditation": false,
+        "reading": false
+      }
+    },
+    {
+      "date": "2026-01-11",
+      "sleep_hours": 7.5,
+      "workout_minutes": 60,
+      "steps": 8500,
+      "habits": {
+        "meditation": true,
+        "reading": true
+      }
+    },
+    {
+      "date": "2026-01-12",
+      "sleep_hours": 6.5,
+      "workout_minutes": 20,
+      "steps": 8750,
+      "habits": {
+        "meditation": true,
+        "reading": false
+      }
+    },
+    {
+      "date": "2026-01-13",
+      "sleep_hours": 8,
+      "workout_minutes": 45,
+      "steps": 9000,
+      "habits": {
+        "meditation": true,
+        "reading": true
+      }
+    },
+    {
+      "date": "2026-01-14",
+      "sleep_hours": 7.5,
+      "workout_minutes": 30,
+      "steps": 9250,
+      "habits": {
+        "meditation": true,
+        "reading": false
+      }
+    }
+  ]
+}

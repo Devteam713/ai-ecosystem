@@ -1,0 +1,12 @@
+{"_label":"SYNTHETIC SAMPLE DATA - generated example, not a real trip",
+ "trip":{"name":"Synthetic Sample Trip","start":"2027-03-10","end":"2027-03-14",
+  "destinations":["Sample City","Example Town"],
+  "budget":{"lodging":600,"food":400,"transport":250,"activities":200}},
+ "expenses":[{"category":"lodging","amount":580},{"category":"food","amount":132.50},
+  {"category":"transport","amount":90},{"category":"activities","amount":45}],
+ "itinerary":[{"date":"2027-03-10","start":"09:00","end":"11:00","title":"Sample museum"},
+  {"date":"2027-03-10","start":"10:30","end":"12:00","title":"Overlapping sample tour"},
+  {"date":"2027-03-11","start":"08:00","end":"09:00","title":"Sample breakfast walk"}],
+ "packing":{"items":["passport","charger","jacket","shoes","toiletries"],
+  "packed":["passport","charger","shoes"]},
+ "currency":{"amount":100,"rate":0.92,"from":"USD","to":"EUR"}}

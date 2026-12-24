@@ -1,0 +1,21 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - example checklist state",
+  "items": [
+    {
+      "name": "1099 forms",
+      "status": "done"
+    },
+    {
+      "name": "W-2",
+      "status": "done"
+    },
+    {
+      "name": "Business expense receipts",
+      "status": "pending"
+    },
+    {
+      "name": "Mileage log",
+      "status": "missing"
+    }
+  ]
+}

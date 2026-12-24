@@ -1,0 +1,14 @@
+{"_label":"SYNTHETIC SAMPLE DATA - generated example, not real opportunities",
+ "today":"2026-12-24",
+ "opportunities":[
+  {"funder":"Sample Foundation","program":"Synthetic Community Grant","amount":10000,"deadline":"2027-01-15","status":"drafting"},
+  {"funder":"Example Trust","program":"Synthetic Small Business Fund","amount":5000,"deadline":"2026-12-20","status":"researching"},
+  {"funder":"Demo Agency","program":"Synthetic Innovation Award","amount":25000,"deadline":"2027-03-01","status":"eligible"}],
+ "eligibility":[{"name":"Registered business","met":true},
+  {"name":"Operating 1+ year","met":true},
+  {"name":"Matching funds","met":false},
+  {"name":"Audited financials","met":null}],
+ "pack":{"required":["application_form","budget","tax_return","pitch_deck"],
+  "present":["application_form","budget","pitch_deck"]},
+ "submissions":[{"funder":"Prior Sample Fund","program":"Synthetic 2026 Grant",
+  "submitted_on":"2026-11-01","amount_requested":7500,"confirmation":"SYN-CONF-001"}]}

@@ -1,7 +1,7 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 34 agents categorized · 31 confirmed in `Devteam713/ai-ecosystem` `agents/` (verified against `agents/AGENTS_INDEX.md` at commit `3162d39`, 2026-12-24) · 3 joining (forex, broker, special-ops — built in workspace, push in parallel at time of writing)
-**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycle 2026-12-24: 31 agents, 481 tests, all pass. Feedback-driven bounded adaptation — not ML training. Joining agents get the same wiring + training cycle on arrival.
+**Fleet:** 42 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added)
+**Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests — all pass, experiences logged, curriculum per agent. Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
 ```
@@ -19,7 +19,7 @@ Erik (Owner / CEO)
         └── Knowledge & Development (Chief Knowledge Officer)
 ```
 
-## Executive Office — 3 staff
+## Executive Office — 4 staff
 Reports to: Erik. Department head role: Chief of Staff.
 
 | Agent | Professional role | Responsibility |
@@ -27,8 +27,9 @@ Reports to: Erik. Department head role: Chief of Staff.
 | chief-of-staff-agent | Chief of Staff | Priorities board, decision/follow-up tracking, weekly review, briefing packs |
 | ceo-strategy-agent | Chief Strategy Officer | OKRs, weighted decisions, initiative portfolio, scenarios, board brief |
 | supervisor-agent | Director of Agent Operations | Fleet registry/health, task queue, escalations, daily supervisor report |
+| grants-funding-agent | Grants & Funding Manager | Opportunity tracker, deadline alerts, eligibility scoring, application packs — no auto-submit |
 
-## Finance Department (CFO org) — 5 staff
+## Finance Department (CFO org) — 8 staff
 Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-finance-agent).
 
 | Agent | Professional role | Responsibility |
@@ -38,6 +39,9 @@ Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-f
 | business-analytics-agent | Business Intelligence Analyst | KPIs, cohorts/segments, anomalies, labeled forecasts, funnel |
 | firefly-agent | Personal CFO | Read-only Plaid net worth/spending/recurring briefs (Erik's personal finances) |
 | rekit-advisor | Wealth Advisor | Goals, manual assets/debt, net-worth planning, alerts (read-only, cannot trade) |
+| real-estate-agent | Real Estate Analyst | Mortgage amortisation, rent-vs-buy, cap rate/cash-on-cash/NOI, down-payment plan |
+| tax-agent | Tax Planning Coordinator | Income/deduction tracking, quarterly estimates (explicit assumptions), deadlines — not tax advice |
+| insurance-agent | Insurance & Risk Coordinator | Policy register, renewal alerts, coverage-gap checklist, claim tracker |
 
 ## Trading Desk (CIO org) — 7 staff
 Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk lead: backtesting-agent for validation). Paper/education only — no live orders, keys, or profit promises.
@@ -47,12 +51,12 @@ Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk
 | options-trader-agent | Options Trader | Black-Scholes/Greeks/IV, strategy payoffs, paper positions |
 | crypto-agent | Crypto Portfolio Manager | Cost basis, DCA backtest, volatility/drawdown, rebalance plan (paper) |
 | stocks-etf-agent | Equity/ETF Portfolio Manager | Allocation, dividends, expense drag, Sharpe/beta, rebalance plan (paper) |
-| forex-agent *(joining)* | FX Trader | Pip value, risk sizing, margin/swap math, session windows, paper journal |
-| broker-agent *(joining)* | Execution / Broker Relations | Broker scorecard, paper fill simulation, fee reconciliation, best execution |
+| forex-agent | FX Trader | Pip value, risk sizing, margin/swap math, session windows, paper journal |
+| broker-agent | Execution / Broker Relations | Broker scorecard, paper fill simulation, fee reconciliation, best execution |
 | backtesting-agent | Quantitative Researcher | Strategy backtests, walk-forward, parameter sweep + overfit warnings |
 | volatility-agent | Risk Analyst (Volatility) | Realized vol estimators, regimes, EWMA forecast, vol-target sizing |
 
-## Revenue Department (CRO org) — 5 staff
+## Revenue Department (CRO org) — 7 staff
 Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-crm-agent as pipeline lead).
 
 | Agent | Professional role | Responsibility |
@@ -62,6 +66,8 @@ Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-c
 | social-media-agent | Social Media Manager | Post queue with named-approver gate, engagement/best-times analytics |
 | traffic-agent | Web Analytics Manager | Sessions, UTM attribution, anomalies, bot heuristics, funnel |
 | customer-support-agent | Customer Support Lead | Ticket queue/SLA, CSAT, canned replies behind approval, escalations |
+| ecommerce-agent | E-commerce Manager | Catalog, margin/pricing, inventory alerts, order analytics, listing quality |
+| community-agent | Community Manager | Growth/engagement analytics, moderation queue + announcement calendar behind approval gates |
 
 ## Operations Department (COO org) — 4 staff
 Reports to: Chief of Staff. Department head role: Chief Operating Officer (operations-people-agent).
@@ -91,33 +97,35 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 | Agent | Professional role | Responsibility |
 |---|---|---|
 | legal-compliance-agent | General Counsel (tracking) | Contract register, renewal/notice alerts, obligations, risk register — not legal advice |
-| special-ops-agent *(joining)* | Chief Information Security Officer | Defensive ops: asset/exposure register, hardening, incident playbooks, tabletops |
+| special-ops-agent | Chief Information Security Officer | Defensive ops: asset/exposure register, hardening, incident playbooks, tabletops |
 
-## Knowledge & Development — 2 staff
+## Knowledge & Development — 4 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
 
 | Agent | Professional role | Responsibility |
 |---|---|---|
 | research-agent | Research Director | Cited briefs from supplied sources, claim/evidence table, contradiction flags |
 | learning-coach-agent | Learning & Development Coach | Study plans, SM-2 spaced repetition, quizzes from notes, skill gaps |
+| health-wellness-agent | Wellness Coordinator | Habit/workout/sleep logging, trends, streaks, goals — tracking only, no medical advice |
+| travel-agent | Travel Coordinator | Trip/budget/itinerary/packing planning, supplied-rate currency conversion — no booking |
 
 ## Headcount summary
 
 | Department | Head role | Staff |
 |---|---|---|
-| Executive Office | Chief of Staff | 3 |
-| Finance | CFO | 5 |
+| Executive Office | Chief of Staff | 4 |
+| Finance | CFO | 8 |
 | Trading Desk | CIO | 7 |
-| Revenue | CRO | 5 |
+| Revenue | CRO | 7 |
 | Operations | COO | 4 |
 | Technology | CTO | 6 |
 | Legal, Risk & Security | General Counsel / CISO | 2 |
-| Knowledge & Development | Chief Knowledge Officer | 2 |
-| **Total** | | **34** (31 in repo + 3 joining) |
+| Knowledge & Development | Chief Knowledge Officer | 4 |
+| **Total** | | **42** |
 
 ## Verification & discrepancies
 
 - Repo `agents/AGENTS_INDEX.md` at `3162d39` lists exactly 31 agents; all 31 appear above exactly once, no invented agents.
-- forex-agent, broker-agent, special-ops-agent exist in workspace and were building/pushing in parallel; categorized above as *(joining)* — if their push landed after this chart, headcount in repo becomes 34 with no category changes.
+- forex-agent, broker-agent, special-ops-agent exist in workspace and were building/pushing in parallel; categorized above as — if their push landed after this chart, headcount in repo becomes 34 with no category changes.
 - Older workspace dirs (ads-agent, ai-chat-agent, sentenial-x-*, six-agent desks, etc.) are not part of this fleet/repo index and are excluded — flag if Erik wants them staffed into departments too.
 - Every agent has exactly one home department; cross-department work routes through Chief of Staff / Supervisor.

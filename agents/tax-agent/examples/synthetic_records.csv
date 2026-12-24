@@ -1,0 +1,8 @@
+# SYNTHETIC SAMPLE DATA - invented records, not Erik's tax data
+date,type,category,amount,description
+2026-01-15,income,contracting,6000,Synthetic invoice A
+2026-02-15,income,contracting,4000,Synthetic invoice B
+2026-03-01,income,other,5000,Synthetic other income
+2026-02-01,deduction,home-office,1200,Synthetic deduction
+2026-03-05,expense,software,800,Synthetic expense
+2026-03-06,expense,software,not-a-number,Synthetic bad row (skipped, named)

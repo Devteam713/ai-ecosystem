@@ -1,0 +1,9 @@
+{"_label":"SYNTHETIC SAMPLE DATA - generated example, not a real store",
+ "products":[
+  {"sku":"SYN-001","name":"Sample Hoodie","price":60,"cost":24,"stock":40,"reorder_point":10},
+  {"sku":"SYN-002","name":"Sample Cap","price":30,"cost":11,"stock":3,"reorder_point":10},
+  {"sku":"SYN-003","name":"Sample Mug","price":18,"cost":6,"stock":0,"reorder_point":5},
+  {"sku":"SYN-004","name":"Sample Tote","price":25,"cost":9,"stock":120,"reorder_point":20}],
+ "listing":{"title":"Sample Hoodie","description":"Synthetic listing text",
+  "images":["a.jpg","b.jpg","c.jpg"],"price":60,"sku":"SYN-001",
+  "shipping_info":"Ships in 3 days","keywords":["hoodie"],"category":"apparel"}}

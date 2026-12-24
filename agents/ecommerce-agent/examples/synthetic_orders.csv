@@ -1,0 +1,8 @@
+# SYNTHETIC SAMPLE DATA - generated example, not real orders
+order_id,sku,quantity,amount,status
+SYN-O1,SYN-001,1,60,paid
+SYN-O2,SYN-002,2,60,paid
+SYN-O3,SYN-001,1,60,paid
+SYN-O4,SYN-004,1,25,paid
+SYN-O5,SYN-003,1,18,refunded
+SYN-O6,SYN-001,2,120,paid

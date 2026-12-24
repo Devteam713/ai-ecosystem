@@ -1,0 +1,37 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented example properties, not real listings",
+  "weights": {
+    "price": 2,
+    "location": 1,
+    "condition": 1,
+    "schools": 1
+  },
+  "properties": [
+    {
+      "name": "Synthetic House A",
+      "scores": {
+        "price": 8,
+        "location": 6,
+        "condition": 7,
+        "schools": 5
+      }
+    },
+    {
+      "name": "Synthetic House B",
+      "scores": {
+        "price": 6,
+        "location": 9,
+        "condition": 8
+      }
+    },
+    {
+      "name": "Synthetic House C",
+      "scores": {
+        "price": 9,
+        "location": 4,
+        "condition": 5,
+        "schools": 6
+      }
+    }
+  ]
+}

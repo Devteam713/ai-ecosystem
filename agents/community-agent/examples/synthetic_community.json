@@ -1,0 +1,6 @@
+{"_label":"SYNTHETIC SAMPLE DATA - generated example, not a real community",
+ "moderation":[{"id":"m1","author":"sample_user_a","text":"Synthetic flagged post"},
+  {"id":"m2","author":"sample_user_b","text":"Synthetic spam-like post"}],
+ "announcements":[{"id":"a1","title":"Synthetic weekly update","body":"Sample draft text"}],
+ "engagement":[{"date":"2026-11-01","posts":20,"likes":800,"comments":150,"shares":50},
+  {"date":"2026-12-01","posts":24,"likes":960,"comments":210,"shares":70}]}

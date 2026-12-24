@@ -1,0 +1,67 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - invented policies/claims, not Erik's insurance",
+  "checklist": [
+    "auto",
+    "home",
+    "life",
+    "health"
+  ],
+  "policies": [
+    {
+      "type": "auto",
+      "provider": "Synthetic Mutual",
+      "premium": 100,
+      "premium_frequency": "monthly",
+      "renewal_date": "2026-01-31",
+      "coverage_limit": 100000,
+      "deductible": 500
+    },
+    {
+      "type": "home",
+      "provider": "Synthetic Mutual",
+      "premium": 1200,
+      "premium_frequency": "annual",
+      "renewal_date": "2026-03-15",
+      "coverage_limit": 250000,
+      "deductible": 1000
+    },
+    {
+      "type": "health",
+      "provider": "Synthetic Health Co",
+      "premium": 300,
+      "premium_frequency": "quarterly",
+      "renewal_date": "2026-02-01",
+      "coverage_limit": null,
+      "deductible": null
+    },
+    {
+      "type": "umbrella",
+      "provider": "Synthetic Mutual",
+      "premium": null,
+      "premium_frequency": "annual",
+      "renewal_date": null,
+      "coverage_limit": 1000000,
+      "deductible": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "SYN-1",
+      "type": "auto",
+      "status": "open",
+      "amount_claimed": 1000,
+      "amount_paid": 800,
+      "opened_date": "2026-01-01",
+      "closed_date": null
+    },
+    {
+      "id": "SYN-2",
+      "type": "home",
+      "status": "closed",
+      "amount_claimed": 500,
+      "amount_paid": 500,
+      "opened_date": "2025-11-01",
+      "closed_date": "2025-12-01"
+    }
+  ]
+}
