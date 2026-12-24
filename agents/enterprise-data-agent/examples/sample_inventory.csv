@@ -1,0 +1,6 @@
+sku,warehouse,units,unit_cost
+SKU-001,Houston,120,9.50
+SKU-002,Houston,45,22.00
+SKU-003,Dallas,300,4.25
+SKU-004,Dallas,0,15.75
+SKU-005,Austin,78,31.40

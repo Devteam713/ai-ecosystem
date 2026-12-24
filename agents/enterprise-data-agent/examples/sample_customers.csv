@@ -1,0 +1,11 @@
+customer_id,name,email,phone,ssn_shape,card_shape,age,status
+C001,Ada Sample,ada.sample@example.com,555-010-1001,123-45-6789,4111-1111-1111-1111,34,active
+C002,Ben Sample,ben.sample@example.com,555-010-1002,234-56-7890,4111-1111-1111-1111,41,active
+C003,Cyd Sample,cyd.sample@example.com,555-010-1003,,,29,trial
+C004,Dee Sample,,555-010-1004,,,-5,active
+C005,Eli Sample,eli.sample@example.com,,,,999,bogus-status
+C005,Eli Sample,eli.sample@example.com,,,,999,bogus-status
+C006,Fay Sample,fay.sample@example.com,555-010-1006,345-67-8901,,52,churned
+C007,Gus Sample,not-an-email,555-010-1007,,,63,active
+C008,Hal Sample,hal.sample@example.com,555-010-1008,,,,
+C009,Ida Sample,ida.sample@example.com,555-010-1009,,,47,active

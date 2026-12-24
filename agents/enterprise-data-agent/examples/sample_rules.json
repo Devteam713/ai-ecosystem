@@ -1,0 +1,1 @@
+[{"column":"age","max":120,"min":0,"type":"range"},{"column":"status","type":"allowed_values","values":["active","trial","churned"]},{"column":"email","pattern":"^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$","type":"format"}]

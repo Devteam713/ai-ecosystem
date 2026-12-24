@@ -1,0 +1,720 @@
+# SYNTHETIC SAMPLE DATA - generated example (seed 42), NOT Erik's data and not any real business's records.
+# One deliberate outlier order on 2026-03-15 demonstrates anomaly detection.
+date,revenue,cost,customer_id,product,channel,quantity,marketing_spend,churned
+2025-01-01,99.75,59.18,CUST-0001,Widget,online,2,6.89,true
+2025-01-03,263.55,142.08,CUST-0001,Service Pack,retail,1,4.67,true
+2025-01-03,46.46,25.99,CUST-0003,Widget,online,1,7.12,false
+2025-01-04,236.3,118.04,CUST-0001,Service Pack,partner,1,7.18,true
+2025-01-04,253.93,139.26,CUST-0004,Service Pack,retail,1,8.15,false
+2025-01-06,127.8,76.27,CUST-0001,Plan Pro,retail,1,4.49,true
+2025-01-07,52.35,28.85,CUST-0003,Widget,online,1,4.62,false
+2025-01-08,259.19,126.07,CUST-0002,Service Pack,retail,1,8.9,false
+2025-01-08,266.07,156.62,CUST-0001,Service Pack,online,1,7.64,true
+2025-01-12,118.53,67.83,CUST-0007,Plan Pro,retail,1,4.88,false
+2025-01-15,250.7,128.93,CUST-0001,Service Pack,retail,1,3.89,true
+2025-01-16,141.83,70.83,CUST-0002,Plan Pro,online,1,7.29,false
+2025-01-17,106.76,53.71,CUST-0002,Widget,partner,2,4.96,false
+2025-01-18,272.56,145.27,CUST-0002,Service Pack,retail,1,7.81,false
+2025-01-18,45.47,26.57,CUST-0002,Widget,retail,1,7.23,false
+2025-01-18,257.98,127.97,CUST-0002,Service Pack,retail,1,7.38,false
+2025-01-19,46.3,24.42,CUST-0004,Widget,partner,1,3.61,false
+2025-01-19,136.19,83.21,CUST-0007,Widget,partner,3,5.31,false
+2025-01-20,45.02,23.08,CUST-0001,Widget,online,1,5.93,true
+2025-01-21,158.07,82.84,CUST-0001,Widget,retail,3,4.77,true
+2025-01-22,259.6,139.11,CUST-0005,Service Pack,partner,1,4.61,false
+2025-01-24,88.26,51.29,CUST-0003,Widget,retail,2,8.8,false
+2025-01-28,118.49,58.48,CUST-0002,Plan Pro,retail,1,6.23,false
+2025-01-28,235.5,142.89,CUST-0006,Service Pack,retail,1,2.5,true
+2025-02-03,123.29,63.49,CUST-0008,Plan Pro,retail,1,7.66,false
+2025-02-04,48.59,30.12,CUST-0011,Widget,online,1,5.76,false
+2025-02-04,237.39,140.12,CUST-0011,Service Pack,retail,1,8.11,false
+2025-02-06,138.79,73.8,CUST-0003,Plan Pro,retail,1,7.84,false
+2025-02-06,119.08,73.34,CUST-0009,Plan Pro,partner,1,8.74,false
+2025-02-07,399.53,219.0,CUST-0005,Plan Pro,retail,3,3.52,false
+2025-02-08,49.93,28.69,CUST-0002,Widget,retail,1,2.84,false
+2025-02-09,47.37,23.61,CUST-0005,Widget,online,1,7.19,false
+2025-02-09,138.4,85.17,CUST-0007,Plan Pro,retail,1,6.49,false
+2025-02-10,673.47,400.31,CUST-0010,Service Pack,partner,3,2.73,false
+2025-02-10,51.38,25.78,CUST-0005,Widget,partner,1,3.47,false
+2025-02-11,249.35,142.97,CUST-0002,Service Pack,retail,1,6.88,false
+2025-02-12,245.5,119.28,CUST-0010,Service Pack,online,1,8.29,false
+2025-02-13,120.35,57.8,CUST-0004,Plan Pro,retail,1,8.49,false
+2025-02-14,51.75,31.25,CUST-0013,Widget,partner,1,7.25,false
+2025-02-17,44.66,25.09,CUST-0009,Widget,partner,1,3.1,false
+2025-02-20,134.9,70.68,CUST-0014,Plan Pro,partner,1,2.81,true
+2025-02-22,678.24,333.34,CUST-0004,Service Pack,partner,3,5.96,false
+2025-02-22,235.99,126.35,CUST-0010,Service Pack,partner,1,4.1,false
+2025-02-22,242.24,118.65,CUST-0012,Service Pack,retail,1,6.36,false
+2025-02-23,229.67,140.63,CUST-0007,Service Pack,online,1,5.82,false
+2025-02-24,52.74,25.5,CUST-0004,Widget,retail,1,7.48,false
+2025-02-25,156.88,96.58,CUST-0002,Widget,online,3,3.16,false
+2025-02-26,227.12,132.17,CUST-0006,Service Pack,online,1,3.74,true
+2025-02-26,134.39,64.54,CUST-0004,Plan Pro,partner,1,6.81,false
+2025-02-28,386.11,234.27,CUST-0012,Plan Pro,online,3,2.65,false
+2025-02-28,95.05,56.54,CUST-0004,Widget,online,2,3.56,false
+2025-03-01,235.29,119.5,CUST-0008,Service Pack,online,1,3.71,false
+2025-03-03,49.32,28.24,CUST-0019,Widget,partner,1,6.53,false
+2025-03-03,138.07,82.33,CUST-0019,Plan Pro,retail,1,8.17,false
+2025-03-04,268.55,161.25,CUST-0005,Service Pack,retail,1,3.53,false
+2025-03-07,247.26,133.99,CUST-0016,Service Pack,partner,1,5.31,false
+2025-03-09,135.5,80.97,CUST-0017,Plan Pro,partner,1,5.39,false
+2025-03-11,481.71,264.56,CUST-0026,Service Pack,online,2,5.41,false
+2025-03-13,266.77,156.64,CUST-0020,Service Pack,retail,1,2.04,false
+2025-03-13,400.73,246.11,CUST-0024,Plan Pro,partner,3,3.39,true
+2025-03-14,411.38,248.84,CUST-0011,Plan Pro,partner,3,5.12,false
+2025-03-15,139.63,83.61,CUST-0015,Widget,online,3,7.61,false
+2025-03-15,46.65,24.53,CUST-0015,Widget,retail,1,4.36,false
+2025-03-18,131.98,68.91,CUST-0015,Plan Pro,online,1,4.13,false
+2025-03-18,235.78,124.26,CUST-0018,Service Pack,online,1,2.97,false
+2025-03-18,227.3,122.07,CUST-0019,Service Pack,retail,1,4.91,false
+2025-03-19,45.34,26.01,CUST-0022,Widget,online,1,5.26,true
+2025-03-20,238.23,136.49,CUST-0006,Service Pack,retail,1,2.65,true
+2025-03-20,406.16,226.01,CUST-0013,Plan Pro,online,3,5.42,false
+2025-03-22,269.27,151.56,CUST-0020,Service Pack,online,1,2.59,false
+2025-03-22,50.93,26.6,CUST-0021,Widget,partner,1,7.64,false
+2025-03-23,277.92,155.8,CUST-0003,Plan Pro,partner,2,4.69,false
+2025-03-24,133.36,78.91,CUST-0021,Plan Pro,online,1,7.88,false
+2025-03-24,137.64,75.13,CUST-0009,Plan Pro,partner,1,2.36,false
+2025-03-25,263.01,150.24,CUST-0008,Service Pack,online,1,8.65,false
+2025-03-25,816.28,473.91,CUST-0023,Service Pack,online,3,8.75,false
+2025-03-25,254.77,155.09,CUST-0024,Service Pack,retail,1,5.25,true
+2025-03-27,127.28,67.55,CUST-0025,Plan Pro,retail,1,6.95,false
+2025-04-01,402.57,208.8,CUST-0011,Plan Pro,partner,3,8.64,false
+2025-04-01,105.15,62.62,CUST-0040,Widget,partner,2,8.09,false
+2025-04-01,277.65,152.11,CUST-0041,Plan Pro,partner,2,6.26,false
+2025-04-02,746.07,366.52,CUST-0018,Service Pack,retail,3,7.14,false
+2025-04-03,137.31,73.61,CUST-0032,Plan Pro,partner,1,6.41,true
+2025-04-05,139.88,77.1,CUST-0044,Plan Pro,online,1,3.93,false
+2025-04-07,160.26,92.41,CUST-0028,Widget,online,3,7.17,false
+2025-04-07,714.58,353.06,CUST-0029,Service Pack,retail,3,3.59,false
+2025-04-07,271.29,138.11,CUST-0034,Service Pack,retail,1,6.62,false
+2025-04-09,373.9,216.26,CUST-0012,Plan Pro,retail,3,3.76,false
+2025-04-09,455.29,233.42,CUST-0036,Service Pack,partner,2,6.13,false
+2025-04-09,130.15,74.27,CUST-0013,Plan Pro,online,1,2.5,false
+2025-04-14,282.2,154.03,CUST-0038,Plan Pro,retail,2,4.25,false
+2025-04-15,809.93,438.56,CUST-0037,Service Pack,partner,3,4.13,false
+2025-04-16,138.62,77.68,CUST-0031,Plan Pro,retail,1,5.08,false
+2025-04-17,262.1,132.24,CUST-0018,Service Pack,partner,1,5.1,false
+2025-04-18,237.76,146.56,CUST-0030,Service Pack,retail,1,6.88,true
+2025-04-18,228.34,117.54,CUST-0033,Service Pack,retail,1,6.24,false
+2025-04-19,53.53,31.96,CUST-0002,Widget,partner,1,8.66,false
+2025-04-20,44.13,23.97,CUST-0035,Widget,retail,1,4.04,false
+2025-04-21,406.98,234.7,CUST-0027,Plan Pro,partner,3,5.44,false
+2025-04-21,142.94,83.75,CUST-0004,Widget,retail,3,7.32,false
+2025-04-22,126.53,65.04,CUST-0003,Plan Pro,partner,1,4.58,false
+2025-04-27,247.07,151.29,CUST-0039,Plan Pro,partner,2,2.26,false
+2025-04-27,251.6,124.05,CUST-0042,Service Pack,online,1,5.23,false
+2025-04-27,129.23,66.98,CUST-0043,Plan Pro,retail,1,8.86,false
+2025-04-28,493.07,267.23,CUST-0015,Service Pack,partner,2,8.93,false
+2025-05-04,135.37,73.2,CUST-0046,Plan Pro,partner,1,6.93,false
+2025-05-05,159.07,76.7,CUST-0045,Widget,retail,3,8.1,false
+2025-05-05,118.61,71.67,CUST-0020,Plan Pro,retail,1,5.18,false
+2025-05-05,734.92,429.13,CUST-0048,Service Pack,retail,3,6.58,false
+2025-05-05,132.38,79.45,CUST-0022,Widget,online,3,5.78,true
+2025-05-07,227.52,133.58,CUST-0055,Service Pack,partner,1,3.51,false
+2025-05-09,48.62,25.07,CUST-0049,Widget,partner,1,2.07,false
+2025-05-10,264.96,137.67,CUST-0022,Service Pack,partner,1,6.06,true
+2025-05-10,117.29,69.37,CUST-0047,Plan Pro,retail,1,4.62,false
+2025-05-12,695.9,377.07,CUST-0019,Service Pack,partner,3,4.09,false
+2025-05-12,251.21,154.97,CUST-0007,Service Pack,online,1,4.79,false
+2025-05-13,275.82,140.09,CUST-0045,Plan Pro,retail,2,2.75,false
+2025-05-13,52.53,30.54,CUST-0005,Widget,partner,1,4.56,false
+2025-05-14,106.02,55.37,CUST-0042,Widget,online,2,2.98,false
+2025-05-15,116.94,62.2,CUST-0040,Plan Pro,retail,1,8.65,false
+2025-05-16,132.27,79.92,CUST-0035,Plan Pro,partner,1,2.25,false
+2025-05-16,98.51,57.57,CUST-0056,Widget,retail,2,7.45,false
+2025-05-17,128.88,62.53,CUST-0025,Plan Pro,partner,1,4.32,false
+2025-05-18,465.69,232.15,CUST-0053,Service Pack,retail,2,5.72,false
+2025-05-19,239.48,129.73,CUST-0052,Service Pack,retail,1,7.13,true
+2025-05-20,133.51,72.9,CUST-0041,Plan Pro,partner,1,4.3,false
+2025-05-20,133.2,75.9,CUST-0054,Plan Pro,online,1,2.35,false
+2025-05-21,124.83,72.02,CUST-0005,Plan Pro,online,1,7.96,false
+2025-05-24,50.18,28.85,CUST-0051,Widget,partner,1,6.77,false
+2025-05-24,357.87,190.24,CUST-0001,Plan Pro,partner,3,3.84,true
+2025-05-24,365.45,206.89,CUST-0007,Plan Pro,partner,3,5.65,false
+2025-05-25,385.79,203.13,CUST-0010,Plan Pro,partner,3,4.64,false
+2025-05-25,252.58,129.5,CUST-0013,Service Pack,retail,1,2.31,false
+2025-05-26,230.66,122.29,CUST-0008,Service Pack,online,1,6.12,false
+2025-05-27,273.54,142.61,CUST-0023,Service Pack,partner,1,4.77,false
+2025-05-27,269.45,157.45,CUST-0050,Service Pack,retail,1,7.43,false
+2025-05-28,232.57,114.2,CUST-0048,Service Pack,retail,1,6.34,false
+2025-05-28,282.12,147.07,CUST-0011,Plan Pro,retail,2,7.63,false
+2025-06-01,763.97,435.45,CUST-0055,Service Pack,partner,3,8.5,false
+2025-06-01,455.13,265.68,CUST-0037,Service Pack,online,2,7.22,false
+2025-06-02,239.56,130.15,CUST-0023,Service Pack,retail,1,7.82,false
+2025-06-03,235.13,138.51,CUST-0020,Service Pack,partner,1,6.43,false
+2025-06-04,104.81,56.56,CUST-0002,Widget,retail,2,6.99,false
+2025-06-06,126.55,77.86,CUST-0027,Plan Pro,partner,1,5.22,false
+2025-06-06,261.96,149.78,CUST-0061,Service Pack,partner,1,5.46,false
+2025-06-08,129.12,65.1,CUST-0064,Plan Pro,partner,1,5.06,true
+2025-06-11,46.78,27.45,CUST-0018,Widget,retail,1,2.04,false
+2025-06-12,48.28,27.67,CUST-0047,Widget,online,1,6.81,false
+2025-06-12,48.33,28.24,CUST-0006,Widget,online,1,5.89,true
+2025-06-12,148.73,85.3,CUST-0060,Widget,online,3,4.78,false
+2025-06-13,124.61,69.55,CUST-0065,Plan Pro,retail,1,3.76,false
+2025-06-14,716.36,394.55,CUST-0025,Service Pack,online,3,7.55,false
+2025-06-14,245.52,148.38,CUST-0057,Service Pack,retail,1,7.79,false
+2025-06-14,135.58,67.24,CUST-0027,Plan Pro,online,1,3.98,false
+2025-06-15,133.76,65.73,CUST-0010,Widget,partner,3,4.97,false
+2025-06-16,46.94,23.32,CUST-0059,Widget,partner,1,5.01,false
+2025-06-16,398.75,209.35,CUST-0003,Plan Pro,partner,3,3.06,false
+2025-06-19,49.98,26.45,CUST-0047,Widget,partner,1,3.49,false
+2025-06-19,106.25,63.82,CUST-0028,Widget,retail,2,6.01,false
+2025-06-19,104.75,53.85,CUST-0024,Widget,retail,2,5.67,true
+2025-06-19,149.77,79.95,CUST-0063,Widget,partner,3,8.68,false
+2025-06-20,359.78,179.05,CUST-0006,Plan Pro,partner,3,6.1,true
+2025-06-20,226.36,121.18,CUST-0032,Service Pack,online,1,2.05,true
+2025-06-21,516.04,311.42,CUST-0049,Service Pack,partner,2,8.91,false
+2025-06-21,127.45,69.54,CUST-0062,Plan Pro,retail,1,7.57,false
+2025-06-25,52.38,27.84,CUST-0015,Widget,retail,1,6.02,false
+2025-06-25,125.65,73.01,CUST-0058,Plan Pro,partner,1,6.17,false
+2025-06-25,139.78,74.68,CUST-0021,Plan Pro,retail,1,6.75,false
+2025-06-27,134.87,80.2,CUST-0013,Plan Pro,online,1,3.65,false
+2025-06-28,257.47,138.39,CUST-0036,Service Pack,partner,1,8.59,false
+2025-07-01,107.43,55.38,CUST-0061,Widget,retail,2,7.52,false
+2025-07-02,46.08,27.22,CUST-0059,Widget,retail,1,8.53,false
+2025-07-02,475.55,293.51,CUST-0046,Service Pack,online,2,6.7,false
+2025-07-02,242.14,148.41,CUST-0076,Service Pack,partner,1,3.07,true
+2025-07-03,98.04,50.3,CUST-0054,Widget,retail,2,3.57,false
+2025-07-04,136.13,69.87,CUST-0068,Plan Pro,online,1,3.67,false
+2025-07-05,242.11,150.11,CUST-0067,Plan Pro,online,2,4.07,false
+2025-07-05,230.14,116.94,CUST-0047,Service Pack,online,1,7.53,false
+2025-07-06,545.89,298.6,CUST-0023,Service Pack,online,2,2.44,false
+2025-07-08,359.7,194.69,CUST-0035,Plan Pro,retail,3,8.19,false
+2025-07-09,348.71,171.25,CUST-0071,Plan Pro,online,3,7.84,false
+2025-07-10,263.51,131.56,CUST-0070,Service Pack,retail,1,6.87,true
+2025-07-10,117.04,66.78,CUST-0070,Plan Pro,retail,1,8.03,true
+2025-07-10,425.32,214.9,CUST-0074,Plan Pro,retail,3,2.72,false
+2025-07-11,262.52,153.03,CUST-0072,Service Pack,online,1,2.31,false
+2025-07-12,131.13,65.54,CUST-0020,Plan Pro,retail,1,8.77,false
+2025-07-13,136.72,73.99,CUST-0073,Plan Pro,partner,1,5.08,false
+2025-07-13,51.31,28.21,CUST-0032,Widget,partner,1,2.82,true
+2025-07-15,156.09,78.54,CUST-0021,Widget,online,3,4.88,false
+2025-07-15,370.35,216.58,CUST-0031,Plan Pro,online,3,5.74,false
+2025-07-15,125.59,76.94,CUST-0068,Plan Pro,retail,1,7.39,false
+2025-07-15,403.85,203.27,CUST-0075,Plan Pro,retail,3,5.13,false
+2025-07-16,140.7,85.59,CUST-0058,Widget,online,3,2.86,false
+2025-07-17,686.26,393.82,CUST-0066,Service Pack,retail,3,2.13,false
+2025-07-17,420.61,243.78,CUST-0069,Plan Pro,online,3,4.0,false
+2025-07-17,271.58,152.18,CUST-0048,Plan Pro,retail,2,4.79,false
+2025-07-18,153.14,75.32,CUST-0051,Widget,retail,3,6.5,false
+2025-07-18,52.3,28.76,CUST-0059,Widget,online,1,6.42,false
+2025-07-19,232.28,122.97,CUST-0019,Plan Pro,retail,2,3.31,false
+2025-07-20,271.55,135.77,CUST-0066,Service Pack,partner,1,7.47,false
+2025-07-20,273.67,152.5,CUST-0077,Plan Pro,online,2,2.46,false
+2025-07-23,268.49,160.88,CUST-0071,Service Pack,partner,1,8.49,false
+2025-07-25,677.94,357.37,CUST-0065,Service Pack,partner,3,2.92,false
+2025-07-26,544.44,323.6,CUST-0065,Service Pack,partner,2,2.97,false
+2025-07-26,140.7,78.25,CUST-0068,Plan Pro,partner,1,5.88,false
+2025-07-26,101.76,54.08,CUST-0044,Widget,partner,2,3.87,false
+2025-07-28,107.75,63.95,CUST-0058,Widget,retail,2,6.67,false
+2025-08-02,121.65,64.4,CUST-0065,Plan Pro,retail,1,5.46,false
+2025-08-02,105.49,53.23,CUST-0005,Widget,retail,2,7.52,false
+2025-08-03,524.81,312.4,CUST-0062,Service Pack,online,2,8.81,false
+2025-08-03,132.23,74.84,CUST-0071,Plan Pro,partner,1,6.49,false
+2025-08-03,132.76,80.6,CUST-0085,Plan Pro,partner,1,6.02,false
+2025-08-04,418.79,204.27,CUST-0078,Plan Pro,partner,3,3.07,false
+2025-08-04,44.41,27.21,CUST-0049,Widget,online,1,2.13,false
+2025-08-04,138.93,71.22,CUST-0032,Widget,retail,3,4.31,true
+2025-08-05,348.93,172.74,CUST-0061,Plan Pro,retail,3,7.09,false
+2025-08-05,270.56,156.24,CUST-0026,Service Pack,online,1,6.31,false
+2025-08-06,472.93,284.3,CUST-0081,Service Pack,retail,2,8.54,false
+2025-08-06,260.03,146.06,CUST-0075,Service Pack,partner,1,6.4,false
+2025-08-07,420.97,246.56,CUST-0082,Plan Pro,partner,3,5.56,false
+2025-08-08,128.13,66.3,CUST-0014,Plan Pro,online,1,2.68,true
+2025-08-09,53.4,31.4,CUST-0004,Widget,partner,1,3.48,false
+2025-08-10,241.33,147.63,CUST-0079,Service Pack,online,1,3.75,false
+2025-08-10,107.72,58.75,CUST-0025,Widget,retail,2,2.16,false
+2025-08-10,140.8,73.08,CUST-0079,Plan Pro,online,1,8.59,false
+2025-08-12,89.2,49.83,CUST-0047,Widget,partner,2,4.02,false
+2025-08-13,260.66,156.53,CUST-0080,Service Pack,online,1,7.32,false
+2025-08-13,130.9,72.79,CUST-0036,Plan Pro,retail,1,8.68,false
+2025-08-14,133.87,67.22,CUST-0039,Plan Pro,retail,1,5.25,false
+2025-08-15,53.46,26.25,CUST-0038,Widget,partner,1,3.8,false
+2025-08-16,370.72,227.6,CUST-0004,Plan Pro,online,3,7.63,false
+2025-08-16,745.48,416.58,CUST-0065,Service Pack,online,3,4.58,false
+2025-08-16,244.54,143.91,CUST-0083,Service Pack,partner,1,7.09,false
+2025-08-16,258.47,141.76,CUST-0037,Service Pack,retail,1,5.92,false
+2025-08-17,51.09,30.27,CUST-0006,Widget,retail,1,3.04,true
+2025-08-17,141.86,81.24,CUST-0067,Widget,retail,3,4.2,false
+2025-08-20,50.56,29.37,CUST-0075,Widget,retail,1,7.9,false
+2025-08-20,265.2,150.44,CUST-0058,Service Pack,online,1,2.9,false
+2025-08-20,372.95,199.53,CUST-0018,Plan Pro,partner,3,7.9,false
+2025-08-21,161.05,80.87,CUST-0018,Widget,retail,3,5.34,false
+2025-08-23,263.78,153.4,CUST-0054,Service Pack,partner,1,2.19,false
+2025-08-24,375.72,220.95,CUST-0084,Plan Pro,partner,3,6.5,false
+2025-08-25,374.97,226.07,CUST-0058,Plan Pro,partner,3,6.48,false
+2025-09-01,157.7,92.06,CUST-0053,Widget,retail,3,5.87,false
+2025-09-02,50.51,29.14,CUST-0088,Widget,partner,1,2.83,false
+2025-09-02,129.34,70.35,CUST-0008,Plan Pro,partner,1,5.24,false
+2025-09-02,46.12,22.79,CUST-0079,Widget,retail,1,6.18,false
+2025-09-03,530.57,292.95,CUST-0086,Service Pack,retail,2,6.68,false
+2025-09-03,122.68,64.56,CUST-0018,Plan Pro,retail,1,7.93,false
+2025-09-06,256.65,135.69,CUST-0085,Service Pack,partner,1,4.75,false
+2025-09-06,488.86,255.18,CUST-0041,Service Pack,partner,2,5.31,false
+2025-09-06,119.71,66.62,CUST-0094,Plan Pro,partner,1,8.93,false
+2025-09-07,138.06,75.31,CUST-0068,Plan Pro,online,1,4.31,false
+2025-09-07,48.04,24.64,CUST-0007,Widget,online,1,2.98,false
+2025-09-08,261.29,153.01,CUST-0097,Service Pack,partner,1,6.23,false
+2025-09-10,116.46,61.4,CUST-0083,Plan Pro,partner,1,6.72,false
+2025-09-10,258.48,147.18,CUST-0089,Service Pack,retail,1,6.3,false
+2025-09-10,53.76,29.36,CUST-0092,Widget,retail,1,3.26,true
+2025-09-11,47.02,26.54,CUST-0038,Widget,retail,1,5.18,false
+2025-09-11,704.72,358.87,CUST-0096,Service Pack,retail,3,8.7,false
+2025-09-12,503.56,245.01,CUST-0081,Service Pack,partner,2,6.7,false
+2025-09-13,120.03,63.16,CUST-0093,Plan Pro,partner,1,7.83,false
+2025-09-14,102.86,58.1,CUST-0090,Widget,partner,2,5.84,false
+2025-09-15,116.28,62.06,CUST-0087,Plan Pro,retail,1,8.68,false
+2025-09-15,485.5,293.62,CUST-0093,Service Pack,retail,2,4.63,false
+2025-09-16,237.29,146.5,CUST-0099,Plan Pro,retail,2,8.4,false
+2025-09-17,135.6,80.82,CUST-0047,Widget,online,3,6.01,false
+2025-09-18,244.7,126.88,CUST-0085,Service Pack,partner,1,8.16,false
+2025-09-18,264.23,160.67,CUST-0039,Service Pack,retail,1,8.77,false
+2025-09-18,262.72,140.11,CUST-0098,Service Pack,partner,1,4.51,false
+2025-09-19,459.78,233.92,CUST-0091,Service Pack,retail,2,2.64,false
+2025-09-19,137.16,80.16,CUST-0003,Plan Pro,online,1,2.32,false
+2025-09-20,262.04,150.74,CUST-0069,Service Pack,online,1,5.68,false
+2025-09-20,46.73,26.84,CUST-0095,Widget,online,1,8.12,false
+2025-09-22,719.94,405.84,CUST-0030,Service Pack,retail,3,3.66,true
+2025-09-24,53.69,29.25,CUST-0094,Widget,partner,1,4.97,false
+2025-09-24,94.98,49.26,CUST-0030,Widget,online,2,2.23,true
+2025-09-24,236.91,140.97,CUST-0084,Service Pack,partner,1,7.18,false
+2025-09-25,53.36,30.6,CUST-0068,Widget,online,1,4.89,false
+2025-10-01,233.03,139.6,CUST-0073,Service Pack,online,1,6.11,false
+2025-10-03,146.28,71.17,CUST-0030,Widget,partner,3,8.48,true
+2025-10-03,263.47,151.89,CUST-0050,Service Pack,partner,1,7.22,false
+2025-10-03,140.98,72.53,CUST-0049,Widget,online,3,3.88,false
+2025-10-03,90.25,48.58,CUST-0045,Widget,online,2,7.82,false
+2025-10-04,260.93,136.81,CUST-0101,Service Pack,online,1,2.04,true
+2025-10-06,123.02,61.56,CUST-0018,Plan Pro,retail,1,3.93,false
+2025-10-06,45.26,23.66,CUST-0087,Widget,retail,1,6.85,false
+2025-10-07,486.93,281.77,CUST-0058,Service Pack,retail,2,7.27,false
+2025-10-08,237.67,117.36,CUST-0097,Plan Pro,partner,2,7.23,false
+2025-10-09,147.78,87.8,CUST-0100,Widget,retail,3,2.55,false
+2025-10-09,462.06,241.38,CUST-0053,Service Pack,partner,2,3.08,false
+2025-10-11,49.16,27.4,CUST-0109,Widget,partner,1,4.98,true
+2025-10-11,248.48,124.15,CUST-0023,Service Pack,retail,1,6.34,false
+2025-10-12,224.56,123.69,CUST-0009,Service Pack,online,1,6.32,false
+2025-10-12,263.92,146.52,CUST-0009,Service Pack,retail,1,3.38,false
+2025-10-13,243.97,136.0,CUST-0102,Plan Pro,retail,2,3.3,false
+2025-10-13,107.62,58.88,CUST-0049,Widget,partner,2,5.55,false
+2025-10-13,120.91,69.16,CUST-0103,Plan Pro,online,1,7.16,false
+2025-10-13,423.06,221.63,CUST-0110,Plan Pro,partner,3,4.75,false
+2025-10-14,233.01,129.21,CUST-0079,Plan Pro,online,2,2.12,false
+2025-10-14,129.06,74.56,CUST-0069,Plan Pro,online,1,2.75,false
+2025-10-15,119.52,60.51,CUST-0103,Plan Pro,partner,1,5.88,false
+2025-10-16,48.07,25.61,CUST-0098,Widget,online,1,6.46,false
+2025-10-16,140.46,81.6,CUST-0105,Plan Pro,partner,1,6.32,false
+2025-10-16,127.85,65.07,CUST-0045,Plan Pro,retail,1,5.33,false
+2025-10-16,252.73,136.28,CUST-0054,Service Pack,partner,1,5.76,false
+2025-10-18,140.15,71.19,CUST-0108,Plan Pro,online,1,6.77,false
+2025-10-19,123.82,69.21,CUST-0092,Plan Pro,retail,1,6.74,true
+2025-10-19,158.91,98.04,CUST-0104,Widget,partner,3,3.19,false
+2025-10-19,135.06,76.8,CUST-0107,Plan Pro,online,1,4.28,false
+2025-10-19,45.73,25.87,CUST-0014,Widget,partner,1,6.74,true
+2025-10-20,47.44,27.88,CUST-0101,Widget,retail,1,8.78,true
+2025-10-20,140.58,74.02,CUST-0018,Plan Pro,retail,1,7.63,false
+2025-10-22,273.41,139.88,CUST-0059,Service Pack,online,1,6.58,false
+2025-10-23,692.64,363.56,CUST-0106,Service Pack,online,3,5.35,false
+2025-10-23,127.41,66.35,CUST-0094,Plan Pro,online,1,7.73,false
+2025-10-23,351.15,216.16,CUST-0089,Plan Pro,partner,3,6.16,false
+2025-10-23,117.83,57.3,CUST-0090,Plan Pro,online,1,2.16,false
+2025-10-25,246.3,131.71,CUST-0089,Service Pack,partner,1,6.12,false
+2025-10-26,49.53,27.91,CUST-0004,Widget,retail,1,8.05,false
+2025-10-26,361.65,207.7,CUST-0111,Plan Pro,retail,3,8.43,false
+2025-10-28,265.48,139.74,CUST-0011,Plan Pro,online,2,8.26,false
+2025-11-01,257.42,126.54,CUST-0063,Plan Pro,online,2,4.04,false
+2025-11-01,281.23,147.88,CUST-0089,Plan Pro,partner,2,2.65,false
+2025-11-01,714.87,437.34,CUST-0077,Service Pack,partner,3,8.13,false
+2025-11-02,53.54,31.59,CUST-0087,Widget,retail,1,8.07,false
+2025-11-02,235.47,129.8,CUST-0126,Service Pack,online,1,3.71,false
+2025-11-02,46.29,25.56,CUST-0127,Widget,retail,1,2.48,false
+2025-11-03,45.01,23.88,CUST-0039,Widget,retail,1,6.65,false
+2025-11-03,128.42,65.76,CUST-0117,Plan Pro,partner,1,7.64,false
+2025-11-03,401.44,241.02,CUST-0020,Plan Pro,online,3,2.98,false
+2025-11-05,97.84,47.78,CUST-0128,Widget,partner,2,3.96,false
+2025-11-07,136.39,69.41,CUST-0055,Widget,online,3,5.99,false
+2025-11-07,232.23,142.62,CUST-0021,Plan Pro,partner,2,8.37,false
+2025-11-08,44.16,23.73,CUST-0102,Widget,partner,1,4.42,false
+2025-11-09,248.43,124.11,CUST-0119,Plan Pro,partner,2,2.59,false
+2025-11-10,240.22,138.98,CUST-0077,Service Pack,partner,1,3.87,false
+2025-11-10,53.4,28.61,CUST-0122,Widget,partner,1,6.99,false
+2025-11-12,250.41,154.47,CUST-0121,Service Pack,retail,1,2.92,false
+2025-11-12,128.99,72.15,CUST-0066,Plan Pro,online,1,3.79,false
+2025-11-12,118.33,64.36,CUST-0037,Plan Pro,online,1,4.04,false
+2025-11-13,266.44,157.57,CUST-0082,Service Pack,online,1,8.78,false
+2025-11-14,134.83,78.97,CUST-0007,Plan Pro,partner,1,2.64,false
+2025-11-14,226.98,111.69,CUST-0124,Service Pack,online,1,5.17,false
+2025-11-15,238.93,148.11,CUST-0113,Service Pack,retail,1,4.44,false
+2025-11-15,49.92,27.59,CUST-0116,Widget,online,1,2.06,false
+2025-11-15,673.57,384.61,CUST-0009,Service Pack,retail,3,7.06,false
+2025-11-16,99.29,58.4,CUST-0112,Widget,partner,2,5.58,false
+2025-11-16,130.2,65.65,CUST-0073,Plan Pro,online,1,2.12,false
+2025-11-16,247.2,139.13,CUST-0095,Service Pack,online,1,7.13,false
+2025-11-18,121.13,64.65,CUST-0002,Plan Pro,partner,1,6.57,false
+2025-11-18,53.23,31.94,CUST-0050,Widget,partner,1,7.18,false
+2025-11-19,137.47,72.49,CUST-0064,Plan Pro,online,1,5.96,true
+2025-11-20,456.41,253.36,CUST-0055,Service Pack,online,2,3.94,false
+2025-11-21,49.36,26.39,CUST-0123,Widget,partner,1,6.77,false
+2025-11-23,46.16,26.92,CUST-0057,Widget,retail,1,8.03,false
+2025-11-23,230.05,133.22,CUST-0040,Service Pack,online,1,3.15,false
+2025-11-23,246.23,120.39,CUST-0125,Plan Pro,partner,2,6.39,false
+2025-11-25,251.09,147.13,CUST-0035,Service Pack,partner,1,5.09,false
+2025-11-25,51.07,30.44,CUST-0114,Widget,partner,1,4.75,false
+2025-11-25,232.41,115.69,CUST-0067,Service Pack,retail,1,7.13,false
+2025-11-26,485.57,238.21,CUST-0115,Service Pack,online,2,4.82,false
+2025-11-26,93.99,45.83,CUST-0120,Widget,online,2,5.46,false
+2025-11-27,226.39,128.51,CUST-0044,Service Pack,retail,1,2.11,false
+2025-11-27,106.15,55.71,CUST-0042,Widget,online,2,6.0,false
+2025-11-28,125.97,74.81,CUST-0118,Plan Pro,online,1,6.49,false
+2025-11-28,44.11,25.23,CUST-0113,Widget,partner,1,7.09,false
+2025-12-02,232.84,113.0,CUST-0127,Service Pack,online,1,6.21,false
+2025-12-03,239.94,124.31,CUST-0101,Service Pack,online,1,2.95,true
+2025-12-03,128.05,76.75,CUST-0054,Plan Pro,online,1,7.65,false
+2025-12-03,122.94,63.31,CUST-0086,Plan Pro,retail,1,3.8,false
+2025-12-03,124.32,76.24,CUST-0009,Plan Pro,retail,1,3.19,false
+2025-12-04,90.2,53.32,CUST-0064,Widget,online,2,2.43,true
+2025-12-04,53.68,29.33,CUST-0135,Widget,retail,1,7.49,true
+2025-12-05,148.99,80.59,CUST-0101,Widget,online,3,4.04,true
+2025-12-05,234.81,140.87,CUST-0129,Service Pack,online,1,6.98,false
+2025-12-05,45.55,26.36,CUST-0083,Widget,online,1,7.93,false
+2025-12-05,137.7,76.97,CUST-0136,Plan Pro,partner,1,6.67,false
+2025-12-06,257.82,133.14,CUST-0102,Service Pack,online,1,8.66,false
+2025-12-06,241.12,122.99,CUST-0008,Plan Pro,retail,2,3.96,false
+2025-12-07,463.85,229.22,CUST-0043,Service Pack,online,2,4.86,false
+2025-12-10,505.24,259.18,CUST-0108,Service Pack,online,2,4.76,false
+2025-12-11,262.44,138.34,CUST-0019,Plan Pro,online,2,8.83,false
+2025-12-12,128.48,75.73,CUST-0005,Plan Pro,partner,1,5.52,false
+2025-12-12,157.19,93.0,CUST-0015,Widget,online,3,3.23,false
+2025-12-13,238.91,117.88,CUST-0068,Service Pack,partner,1,5.85,false
+2025-12-13,143.69,76.43,CUST-0068,Widget,retail,3,3.31,false
+2025-12-14,45.71,24.92,CUST-0028,Widget,online,1,5.75,false
+2025-12-14,270.0,166.23,CUST-0134,Plan Pro,retail,2,8.17,true
+2025-12-16,764.48,436.23,CUST-0009,Service Pack,retail,3,8.18,false
+2025-12-16,255.95,126.59,CUST-0132,Service Pack,online,1,4.32,false
+2025-12-16,240.93,148.88,CUST-0020,Service Pack,partner,1,2.22,false
+2025-12-18,512.86,258.68,CUST-0112,Service Pack,partner,2,8.23,false
+2025-12-18,544.88,306.53,CUST-0137,Service Pack,online,2,7.89,false
+2025-12-19,246.93,144.38,CUST-0106,Service Pack,online,1,5.54,false
+2025-12-19,53.33,25.98,CUST-0085,Widget,retail,1,7.75,false
+2025-12-19,259.13,137.14,CUST-0092,Service Pack,partner,1,2.99,true
+2025-12-19,730.81,452.52,CUST-0131,Service Pack,online,3,3.27,true
+2025-12-21,52.17,27.76,CUST-0057,Widget,partner,1,2.59,false
+2025-12-22,272.6,134.67,CUST-0092,Service Pack,online,1,3.87,true
+2025-12-22,127.13,66.26,CUST-0014,Plan Pro,partner,1,6.2,true
+2025-12-23,363.89,181.31,CUST-0130,Plan Pro,online,3,8.43,false
+2025-12-24,156.24,83.27,CUST-0092,Widget,partner,3,4.06,true
+2025-12-25,103.66,58.15,CUST-0097,Widget,partner,2,3.58,false
+2025-12-26,46.04,26.26,CUST-0020,Widget,online,1,2.64,false
+2025-12-26,239.28,121.54,CUST-0023,Plan Pro,partner,2,3.74,false
+2025-12-26,49.95,24.18,CUST-0047,Widget,retail,1,2.41,false
+2025-12-27,132.51,81.47,CUST-0133,Plan Pro,partner,1,6.69,false
+2026-01-01,511.49,254.39,CUST-0119,Service Pack,online,2,4.61,false
+2026-01-02,282.01,150.5,CUST-0110,Plan Pro,partner,2,3.4,false
+2026-01-02,396.53,223.31,CUST-0147,Plan Pro,partner,3,2.76,false
+2026-01-02,118.55,69.49,CUST-0081,Plan Pro,online,1,7.96,false
+2026-01-04,131.21,71.5,CUST-0085,Plan Pro,retail,1,2.38,false
+2026-01-06,128.08,63.27,CUST-0117,Plan Pro,online,1,7.97,false
+2026-01-08,233.48,128.98,CUST-0142,Service Pack,online,1,7.64,false
+2026-01-08,256.69,131.2,CUST-0047,Service Pack,partner,1,8.1,false
+2026-01-09,416.42,251.06,CUST-0026,Plan Pro,retail,3,6.58,false
+2026-01-09,117.37,64.15,CUST-0138,Plan Pro,retail,1,2.14,false
+2026-01-09,128.53,67.75,CUST-0073,Plan Pro,partner,1,4.28,false
+2026-01-09,45.06,22.44,CUST-0143,Widget,partner,1,7.66,false
+2026-01-09,139.18,85.42,CUST-0044,Plan Pro,partner,1,2.65,false
+2026-01-10,235.24,132.95,CUST-0045,Service Pack,partner,1,8.77,false
+2026-01-10,127.94,65.32,CUST-0109,Plan Pro,partner,1,5.64,true
+2026-01-10,118.75,65.37,CUST-0089,Plan Pro,online,1,2.46,false
+2026-01-10,129.3,73.25,CUST-0036,Plan Pro,online,1,7.49,false
+2026-01-12,44.42,21.64,CUST-0052,Widget,partner,1,3.39,true
+2026-01-12,49.88,25.12,CUST-0034,Widget,partner,1,6.55,false
+2026-01-13,129.01,77.59,CUST-0019,Plan Pro,partner,1,4.09,false
+2026-01-13,53.39,32.49,CUST-0092,Widget,online,1,3.6,true
+2026-01-14,52.02,25.89,CUST-0045,Widget,online,1,8.92,false
+2026-01-14,423.62,224.56,CUST-0052,Plan Pro,retail,3,3.12,true
+2026-01-15,47.46,29.34,CUST-0144,Widget,online,1,4.21,false
+2026-01-17,538.49,309.13,CUST-0137,Service Pack,retail,2,7.92,false
+2026-01-18,244.86,130.57,CUST-0013,Service Pack,retail,1,5.32,false
+2026-01-19,91.13,50.97,CUST-0108,Widget,online,2,8.47,false
+2026-01-19,461.71,276.65,CUST-0141,Service Pack,online,2,3.22,false
+2026-01-20,791.89,455.22,CUST-0129,Service Pack,online,3,2.84,false
+2026-01-20,46.8,23.41,CUST-0122,Widget,partner,1,6.86,false
+2026-01-21,258.0,149.89,CUST-0104,Service Pack,retail,1,8.98,false
+2026-01-21,132.38,66.82,CUST-0021,Plan Pro,online,1,2.03,false
+2026-01-21,363.05,208.66,CUST-0004,Plan Pro,partner,3,3.74,false
+2026-01-22,137.85,82.73,CUST-0078,Plan Pro,online,1,8.81,false
+2026-01-22,394.46,208.0,CUST-0146,Plan Pro,online,3,4.4,false
+2026-01-22,239.1,136.92,CUST-0148,Service Pack,partner,1,3.89,false
+2026-01-22,481.13,231.13,CUST-0054,Service Pack,online,2,8.35,false
+2026-01-24,525.29,275.74,CUST-0139,Service Pack,retail,2,6.23,false
+2026-01-24,51.74,25.38,CUST-0127,Widget,online,1,8.33,false
+2026-01-25,89.17,53.46,CUST-0073,Widget,online,2,8.0,false
+2026-01-25,258.69,155.49,CUST-0053,Plan Pro,partner,2,2.06,false
+2026-01-25,154.78,84.9,CUST-0145,Widget,online,3,2.91,false
+2026-01-26,240.02,139.64,CUST-0038,Service Pack,online,1,2.61,false
+2026-01-26,383.76,231.13,CUST-0084,Plan Pro,partner,3,6.36,false
+2026-01-27,271.39,163.22,CUST-0140,Plan Pro,online,2,5.61,false
+2026-01-27,390.97,206.51,CUST-0046,Plan Pro,retail,3,7.24,false
+2026-01-27,161.68,99.48,CUST-0027,Widget,retail,3,5.93,false
+2026-01-27,131.14,81.21,CUST-0143,Plan Pro,online,1,4.4,false
+2026-01-27,96.04,52.24,CUST-0047,Widget,retail,2,6.83,false
+2026-02-01,158.53,89.7,CUST-0099,Widget,partner,3,8.54,false
+2026-02-02,238.03,127.96,CUST-0034,Plan Pro,online,2,3.83,false
+2026-02-02,542.86,288.19,CUST-0053,Service Pack,online,2,7.91,false
+2026-02-02,135.43,72.23,CUST-0109,Widget,partner,3,2.4,true
+2026-02-02,51.3,25.48,CUST-0154,Widget,retail,1,3.95,false
+2026-02-02,809.54,416.21,CUST-0159,Service Pack,partner,3,8.2,false
+2026-02-03,102.25,49.62,CUST-0040,Widget,online,2,3.25,false
+2026-02-04,698.24,414.85,CUST-0046,Service Pack,retail,3,6.6,false
+2026-02-05,124.63,72.21,CUST-0155,Plan Pro,online,1,3.08,false
+2026-02-06,274.62,133.0,CUST-0113,Plan Pro,partner,2,3.54,false
+2026-02-07,92.43,55.04,CUST-0049,Widget,partner,2,4.37,false
+2026-02-08,118.03,64.78,CUST-0121,Plan Pro,retail,1,8.79,false
+2026-02-10,137.51,84.57,CUST-0001,Plan Pro,partner,1,5.65,true
+2026-02-10,356.51,210.4,CUST-0019,Plan Pro,partner,3,2.61,false
+2026-02-11,249.19,143.83,CUST-0152,Service Pack,partner,1,2.81,false
+2026-02-11,46.27,23.59,CUST-0104,Widget,retail,1,4.53,false
+2026-02-12,466.25,248.59,CUST-0124,Service Pack,partner,2,2.2,false
+2026-02-12,135.41,82.13,CUST-0022,Plan Pro,online,1,4.89,true
+2026-02-13,258.61,125.83,CUST-0061,Service Pack,retail,1,4.92,false
+2026-02-13,48.09,26.12,CUST-0161,Widget,retail,1,4.21,true
+2026-02-14,775.12,439.15,CUST-0087,Service Pack,partner,3,7.09,false
+2026-02-14,153.94,85.81,CUST-0128,Widget,partner,3,5.38,false
+2026-02-15,488.37,250.48,CUST-0150,Service Pack,retail,2,7.61,false
+2026-02-15,519.58,275.82,CUST-0151,Service Pack,online,2,2.68,false
+2026-02-15,690.71,417.77,CUST-0012,Service Pack,partner,3,6.13,false
+2026-02-17,130.04,67.57,CUST-0030,Plan Pro,retail,1,5.6,true
+2026-02-17,52.9,26.82,CUST-0125,Widget,online,1,8.64,false
+2026-02-18,132.0,75.84,CUST-0092,Plan Pro,online,1,7.2,true
+2026-02-19,786.97,441.28,CUST-0149,Service Pack,online,3,8.85,false
+2026-02-19,693.42,336.9,CUST-0003,Service Pack,partner,3,4.76,false
+2026-02-20,265.23,156.71,CUST-0143,Service Pack,partner,1,4.13,false
+2026-02-20,766.81,389.63,CUST-0081,Service Pack,partner,3,4.03,false
+2026-02-20,224.75,115.79,CUST-0081,Service Pack,retail,1,7.81,false
+2026-02-21,119.16,65.49,CUST-0128,Plan Pro,online,1,2.72,false
+2026-02-21,547.46,325.91,CUST-0158,Service Pack,online,2,2.8,false
+2026-02-22,813.14,471.15,CUST-0123,Service Pack,partner,3,8.26,false
+2026-02-22,673.4,329.4,CUST-0160,Service Pack,partner,3,7.42,false
+2026-02-23,489.9,276.92,CUST-0083,Service Pack,online,2,3.92,false
+2026-02-24,90.95,52.78,CUST-0012,Widget,retail,2,2.75,false
+2026-02-24,119.67,67.54,CUST-0076,Plan Pro,partner,1,4.09,true
+2026-02-24,782.62,397.18,CUST-0095,Service Pack,online,3,4.06,false
+2026-02-24,49.37,28.55,CUST-0109,Widget,retail,1,6.53,true
+2026-02-25,256.04,145.06,CUST-0031,Service Pack,partner,1,6.1,false
+2026-02-26,119.88,58.58,CUST-0153,Plan Pro,retail,1,3.43,false
+2026-02-26,798.27,416.83,CUST-0156,Service Pack,partner,3,5.85,true
+2026-02-26,271.76,150.25,CUST-0157,Service Pack,partner,1,3.12,false
+2026-02-26,123.79,74.79,CUST-0140,Plan Pro,partner,1,6.54,false
+2026-02-28,50.92,24.86,CUST-0043,Widget,online,1,2.73,false
+2026-03-01,116.24,67.9,CUST-0105,Plan Pro,partner,1,5.66,false
+2026-03-01,488.58,248.22,CUST-0091,Service Pack,partner,2,6.93,false
+2026-03-02,46.27,22.73,CUST-0023,Widget,partner,1,4.69,false
+2026-03-02,715.1,439.71,CUST-0158,Service Pack,online,3,6.48,false
+2026-03-03,230.77,126.96,CUST-0164,Service Pack,retail,1,4.55,false
+2026-03-03,107.11,51.49,CUST-0014,Widget,online,2,5.3,true
+2026-03-04,119.41,68.27,CUST-0162,Plan Pro,retail,1,6.34,false
+2026-03-04,48.16,25.34,CUST-0169,Widget,retail,1,6.73,false
+2026-03-04,142.77,84.1,CUST-0178,Widget,online,3,6.73,false
+2026-03-06,261.81,130.81,CUST-0165,Service Pack,online,1,5.96,false
+2026-03-06,226.88,117.11,CUST-0011,Service Pack,partner,1,8.71,false
+2026-03-06,46.44,22.29,CUST-0175,Widget,online,1,8.98,false
+2026-03-07,46.26,27.61,CUST-0037,Widget,online,1,3.27,false
+2026-03-08,116.22,59.79,CUST-0081,Plan Pro,partner,1,7.18,false
+2026-03-08,90.82,49.66,CUST-0148,Widget,online,2,3.98,false
+2026-03-09,122.03,67.36,CUST-0168,Plan Pro,online,1,3.05,false
+2026-03-09,381.08,202.43,CUST-0065,Plan Pro,partner,3,4.78,false
+2026-03-09,389.76,225.33,CUST-0176,Plan Pro,online,3,4.01,false
+2026-03-11,711.82,413.84,CUST-0047,Service Pack,retail,3,6.18,false
+2026-03-12,52.7,28.71,CUST-0093,Widget,retail,1,5.41,false
+2026-03-12,258.35,135.43,CUST-0097,Service Pack,online,1,3.08,false
+2026-03-12,159.68,87.3,CUST-0088,Widget,online,3,8.26,false
+2026-03-12,160.46,96.07,CUST-0158,Widget,partner,3,4.21,false
+2026-03-13,249.89,147.64,CUST-0166,Service Pack,retail,1,8.43,false
+2026-03-15,9500.0,5200.0,CUST-0001,Service Pack,partner,40,5.0,false
+2026-03-16,483.35,290.73,CUST-0058,Service Pack,retail,2,8.21,false
+2026-03-16,144.91,88.59,CUST-0095,Widget,retail,3,4.45,false
+2026-03-16,466.0,260.16,CUST-0174,Service Pack,retail,2,8.92,false
+2026-03-17,44.26,24.48,CUST-0171,Widget,partner,1,4.94,false
+2026-03-17,348.66,175.9,CUST-0117,Plan Pro,online,3,5.91,false
+2026-03-17,241.64,141.84,CUST-0148,Plan Pro,retail,2,4.79,false
+2026-03-18,52.52,26.24,CUST-0163,Widget,online,1,3.84,false
+2026-03-18,49.51,27.53,CUST-0152,Widget,retail,1,6.58,false
+2026-03-18,394.73,237.98,CUST-0172,Plan Pro,partner,3,7.27,true
+2026-03-18,155.8,85.22,CUST-0033,Widget,online,3,5.52,false
+2026-03-19,88.64,43.08,CUST-0152,Widget,partner,2,3.13,false
+2026-03-20,241.0,143.7,CUST-0170,Plan Pro,online,2,7.56,false
+2026-03-20,715.03,346.58,CUST-0052,Service Pack,partner,3,5.61,true
+2026-03-21,268.53,160.83,CUST-0020,Service Pack,online,1,7.69,false
+2026-03-21,229.24,141.12,CUST-0011,Service Pack,retail,1,7.84,false
+2026-03-21,101.01,53.65,CUST-0167,Widget,online,2,5.62,false
+2026-03-22,512.41,251.2,CUST-0014,Service Pack,online,2,3.75,true
+2026-03-23,249.14,142.59,CUST-0082,Plan Pro,partner,2,3.07,false
+2026-03-24,266.68,152.62,CUST-0102,Service Pack,online,1,5.13,false
+2026-03-24,248.95,126.45,CUST-0177,Service Pack,online,1,8.11,false
+2026-03-25,541.74,263.1,CUST-0038,Service Pack,retail,2,3.62,false
+2026-03-25,795.93,482.0,CUST-0173,Service Pack,partner,3,6.54,false
+2026-03-25,524.89,307.61,CUST-0097,Service Pack,retail,2,6.77,false
+2026-03-26,49.08,28.96,CUST-0042,Widget,partner,1,6.3,false
+2026-03-26,122.75,65.5,CUST-0008,Plan Pro,online,1,6.74,false
+2026-03-27,267.85,155.87,CUST-0145,Service Pack,retail,1,8.63,false
+2026-03-27,419.12,221.6,CUST-0141,Plan Pro,retail,3,3.58,false
+2026-03-27,160.43,96.68,CUST-0088,Widget,partner,3,3.75,false
+2026-04-01,126.73,63.59,CUST-0185,Plan Pro,online,1,5.66,true
+2026-04-01,143.44,72.58,CUST-0117,Widget,partner,3,8.0,false
+2026-04-02,530.07,313.37,CUST-0093,Service Pack,partner,2,3.86,false
+2026-04-03,757.7,453.75,CUST-0108,Service Pack,online,3,3.13,false
+2026-04-03,104.44,53.36,CUST-0064,Widget,retail,2,6.38,true
+2026-04-03,268.16,129.91,CUST-0128,Plan Pro,online,2,2.39,false
+2026-04-04,414.75,201.85,CUST-0181,Plan Pro,partner,3,3.14,false
+2026-04-04,234.59,125.64,CUST-0180,Service Pack,online,1,8.56,false
+2026-04-04,98.47,61.0,CUST-0014,Widget,retail,2,6.33,true
+2026-04-04,140.47,86.32,CUST-0190,Plan Pro,online,1,7.08,true
+2026-04-05,145.01,77.34,CUST-0180,Widget,partner,3,3.05,false
+2026-04-05,100.23,54.62,CUST-0115,Widget,online,2,6.48,false
+2026-04-06,44.59,24.74,CUST-0083,Widget,online,1,3.97,false
+2026-04-06,50.3,26.43,CUST-0056,Widget,retail,1,6.09,false
+2026-04-06,151.61,84.87,CUST-0049,Widget,partner,3,7.24,false
+2026-04-07,263.78,146.86,CUST-0075,Service Pack,retail,1,8.18,false
+2026-04-07,44.98,21.68,CUST-0186,Widget,retail,1,4.94,false
+2026-04-07,236.71,134.78,CUST-0141,Service Pack,retail,1,8.21,false
+2026-04-08,790.55,393.39,CUST-0040,Service Pack,retail,3,8.87,false
+2026-04-09,466.29,282.29,CUST-0019,Service Pack,retail,2,7.8,false
+2026-04-09,500.57,289.42,CUST-0100,Service Pack,online,2,4.56,false
+2026-04-10,500.34,284.96,CUST-0163,Service Pack,retail,2,5.37,false
+2026-04-10,247.65,142.5,CUST-0025,Service Pack,retail,1,3.11,false
+2026-04-11,272.87,141.85,CUST-0167,Service Pack,partner,1,5.57,false
+2026-04-11,50.6,30.38,CUST-0044,Widget,retail,1,5.27,false
+2026-04-11,140.62,75.57,CUST-0142,Widget,online,3,2.67,false
+2026-04-12,246.5,129.87,CUST-0182,Service Pack,retail,1,5.92,false
+2026-04-13,133.08,73.92,CUST-0062,Plan Pro,online,1,5.67,false
+2026-04-14,120.84,65.18,CUST-0157,Plan Pro,partner,1,7.27,false
+2026-04-15,131.72,70.52,CUST-0183,Plan Pro,retail,1,7.24,false
+2026-04-15,122.02,71.17,CUST-0184,Plan Pro,partner,1,2.88,false
+2026-04-15,45.18,24.57,CUST-0047,Widget,retail,1,6.9,false
+2026-04-15,696.26,385.98,CUST-0189,Service Pack,retail,3,7.74,false
+2026-04-16,128.21,61.69,CUST-0035,Plan Pro,retail,1,4.1,false
+2026-04-16,52.66,26.77,CUST-0012,Widget,online,1,2.69,false
+2026-04-18,131.91,68.11,CUST-0179,Plan Pro,retail,1,3.66,false
+2026-04-18,461.66,282.9,CUST-0070,Service Pack,online,2,6.14,true
+2026-04-19,241.48,120.34,CUST-0103,Plan Pro,partner,2,3.6,false
+2026-04-19,251.13,137.77,CUST-0188,Service Pack,online,1,5.81,false
+2026-04-20,374.42,188.01,CUST-0191,Plan Pro,retail,3,8.53,false
+2026-04-21,239.14,144.69,CUST-0046,Plan Pro,partner,2,5.74,false
+2026-04-22,126.72,67.05,CUST-0066,Plan Pro,partner,1,3.39,false
+2026-04-22,725.78,394.98,CUST-0028,Service Pack,retail,3,8.18,false
+2026-04-23,134.11,73.01,CUST-0045,Plan Pro,online,1,2.08,false
+2026-04-23,49.79,28.71,CUST-0063,Widget,partner,1,3.08,false
+2026-04-24,120.84,58.39,CUST-0116,Plan Pro,online,1,6.63,false
+2026-04-24,103.32,56.0,CUST-0187,Widget,online,2,3.39,false
+2026-04-24,116.65,62.16,CUST-0089,Plan Pro,online,1,3.75,false
+2026-04-25,89.99,50.99,CUST-0064,Widget,partner,2,2.42,true
+2026-04-26,238.28,139.16,CUST-0157,Service Pack,retail,1,4.89,false
+2026-04-27,50.53,30.82,CUST-0019,Widget,online,1,5.28,false
+2026-04-27,126.74,72.07,CUST-0141,Plan Pro,partner,1,4.26,false
+2026-05-01,712.83,388.56,CUST-0203,Service Pack,online,3,4.72,false
+2026-05-01,276.34,153.67,CUST-0004,Plan Pro,partner,2,8.18,false
+2026-05-02,148.11,91.49,CUST-0011,Widget,partner,3,4.71,false
+2026-05-03,45.63,26.56,CUST-0060,Widget,online,1,7.18,false
+2026-05-03,51.02,29.02,CUST-0032,Widget,partner,1,6.95,true
+2026-05-03,156.94,81.89,CUST-0211,Widget,online,3,2.76,false
+2026-05-04,44.23,25.53,CUST-0201,Widget,retail,1,5.15,false
+2026-05-04,353.33,192.89,CUST-0018,Plan Pro,partner,3,8.02,false
+2026-05-05,50.85,30.81,CUST-0052,Widget,retail,1,8.97,true
+2026-05-05,231.67,117.3,CUST-0164,Service Pack,online,1,2.18,false
+2026-05-05,132.26,65.66,CUST-0209,Plan Pro,online,1,2.02,false
+2026-05-06,51.19,30.25,CUST-0195,Widget,retail,1,7.78,false
+2026-05-06,794.83,404.62,CUST-0159,Service Pack,online,3,2.39,false
+2026-05-08,47.7,26.78,CUST-0194,Widget,retail,1,7.68,false
+2026-05-08,392.19,200.93,CUST-0158,Plan Pro,online,3,6.81,false
+2026-05-09,234.25,129.6,CUST-0202,Service Pack,partner,1,5.38,false
+2026-05-10,349.56,174.4,CUST-0192,Plan Pro,online,3,4.1,true
+2026-05-10,226.08,137.71,CUST-0205,Service Pack,retail,1,5.43,false
+2026-05-10,270.49,133.36,CUST-0212,Service Pack,retail,1,4.58,false
+2026-05-11,453.59,251.02,CUST-0003,Service Pack,partner,2,5.95,false
+2026-05-11,160.2,81.96,CUST-0100,Widget,retail,3,6.6,false
+2026-05-14,685.69,393.62,CUST-0199,Service Pack,retail,3,4.44,false
+2026-05-14,802.68,462.43,CUST-0206,Service Pack,online,3,6.01,false
+2026-05-14,51.6,31.13,CUST-0207,Widget,retail,1,4.12,false
+2026-05-14,120.33,61.57,CUST-0126,Plan Pro,online,1,8.48,false
+2026-05-15,419.98,216.53,CUST-0055,Plan Pro,retail,3,8.72,false
+2026-05-15,50.7,31.42,CUST-0196,Widget,partner,1,6.03,false
+2026-05-15,261.84,128.11,CUST-0057,Service Pack,partner,1,5.43,false
+2026-05-15,692.51,372.5,CUST-0047,Service Pack,online,3,3.25,false
+2026-05-17,252.05,156.17,CUST-0198,Service Pack,online,1,3.7,false
+2026-05-17,242.86,147.38,CUST-0037,Service Pack,online,1,3.79,false
+2026-05-17,125.27,65.43,CUST-0005,Plan Pro,retail,1,7.68,false
+2026-05-18,809.32,424.45,CUST-0038,Service Pack,partner,3,8.64,false
+2026-05-19,53.11,29.29,CUST-0193,Widget,partner,1,3.08,false
+2026-05-19,119.51,58.75,CUST-0197,Plan Pro,partner,1,2.35,false
+2026-05-20,269.11,147.43,CUST-0131,Service Pack,partner,1,2.62,true
+2026-05-20,253.36,124.43,CUST-0210,Plan Pro,online,2,3.71,false
+2026-05-20,254.53,146.82,CUST-0042,Service Pack,partner,1,7.51,false
+2026-05-21,246.47,122.85,CUST-0080,Service Pack,online,1,6.07,false
+2026-05-21,158.87,86.57,CUST-0157,Widget,retail,3,2.63,false
+2026-05-21,89.97,47.27,CUST-0183,Widget,partner,2,7.58,false
+2026-05-23,129.06,72.87,CUST-0177,Plan Pro,partner,1,4.62,false
+2026-05-23,752.4,428.71,CUST-0191,Service Pack,online,3,5.64,false
+2026-05-23,52.61,26.57,CUST-0169,Widget,online,1,4.94,false
+2026-05-24,96.14,46.71,CUST-0208,Widget,retail,2,7.04,false
+2026-05-25,381.93,220.64,CUST-0022,Plan Pro,online,3,5.37,true
+2026-05-25,48.41,29.23,CUST-0013,Widget,retail,1,5.23,false
+2026-05-25,242.96,129.57,CUST-0131,Service Pack,online,1,8.39,true
+2026-05-26,151.18,73.36,CUST-0148,Widget,partner,3,4.67,false
+2026-05-27,45.76,24.21,CUST-0200,Widget,retail,1,6.36,false
+2026-05-28,253.69,152.59,CUST-0086,Plan Pro,online,2,7.23,false
+2026-05-28,267.14,128.94,CUST-0204,Service Pack,partner,1,4.71,false
+2026-06-01,272.87,131.04,CUST-0060,Service Pack,retail,1,6.38,false
+2026-06-01,269.58,152.65,CUST-0215,Plan Pro,online,2,3.36,false
+2026-06-01,53.05,28.76,CUST-0218,Widget,retail,1,8.33,true
+2026-06-01,140.56,84.35,CUST-0065,Widget,partner,3,2.78,false
+2026-06-02,260.3,145.49,CUST-0227,Service Pack,partner,1,5.31,false
+2026-06-04,240.7,145.5,CUST-0220,Service Pack,partner,1,7.36,true
+2026-06-04,123.13,61.82,CUST-0198,Plan Pro,online,1,8.71,false
+2026-06-04,49.67,28.74,CUST-0094,Widget,partner,1,5.37,false
+2026-06-05,142.6,74.81,CUST-0027,Widget,partner,3,7.63,false
+2026-06-05,495.07,303.3,CUST-0176,Service Pack,partner,2,3.81,false
+2026-06-05,161.3,86.55,CUST-0223,Widget,retail,3,2.44,true
+2026-06-05,350.41,191.98,CUST-0228,Plan Pro,partner,3,2.54,true
+2026-06-06,133.15,77.45,CUST-0106,Plan Pro,online,1,6.04,false
+2026-06-06,261.72,129.88,CUST-0014,Service Pack,retail,1,4.79,true
+2026-06-07,255.91,130.36,CUST-0006,Service Pack,online,1,4.01,true
+2026-06-09,245.37,146.9,CUST-0213,Service Pack,partner,1,6.03,false
+2026-06-10,135.74,80.02,CUST-0217,Widget,partner,3,8.0,false
+2026-06-12,275.84,143.3,CUST-0090,Plan Pro,partner,2,6.02,false
+2026-06-13,46.85,22.69,CUST-0091,Widget,partner,1,5.74,false
+2026-06-13,47.86,23.55,CUST-0173,Widget,online,1,6.93,false
+2026-06-13,381.13,226.7,CUST-0047,Plan Pro,retail,3,3.58,false
+2026-06-14,409.78,235.68,CUST-0082,Plan Pro,partner,3,8.88,false
+2026-06-14,134.46,72.18,CUST-0224,Plan Pro,partner,1,3.48,false
+2026-06-14,532.2,282.3,CUST-0225,Service Pack,online,2,4.02,false
+2026-06-15,128.92,66.17,CUST-0070,Plan Pro,retail,1,3.51,true
+2026-06-15,50.11,26.43,CUST-0044,Widget,online,1,2.91,false
+2026-06-15,263.38,158.96,CUST-0047,Service Pack,retail,1,2.21,false
+2026-06-15,50.39,27.12,CUST-0035,Widget,partner,1,6.23,false
+2026-06-16,746.46,434.5,CUST-0034,Service Pack,retail,3,7.66,false
+2026-06-16,273.34,155.91,CUST-0173,Plan Pro,online,2,6.39,false
+2026-06-16,139.46,70.05,CUST-0106,Widget,retail,3,2.46,false
+2026-06-17,136.49,71.4,CUST-0177,Plan Pro,partner,1,4.27,false
+2026-06-17,532.54,273.27,CUST-0002,Service Pack,retail,2,4.88,false
+2026-06-18,489.44,257.8,CUST-0214,Service Pack,partner,2,3.49,false
+2026-06-19,228.61,135.88,CUST-0127,Service Pack,partner,1,7.67,false
+2026-06-19,98.61,52.72,CUST-0170,Widget,retail,2,3.37,false
+2026-06-20,797.31,395.47,CUST-0190,Service Pack,retail,3,4.28,true
+2026-06-20,53.74,33.07,CUST-0230,Widget,online,1,7.86,false
+2026-06-22,389.78,198.46,CUST-0216,Plan Pro,retail,3,7.6,false
+2026-06-22,48.73,28.45,CUST-0226,Widget,online,1,6.79,false
+2026-06-23,51.2,27.87,CUST-0174,Widget,partner,1,2.81,false
+2026-06-23,261.47,138.03,CUST-0221,Plan Pro,online,2,3.21,false
+2026-06-24,50.1,24.81,CUST-0135,Widget,partner,1,5.7,true
+2026-06-24,272.65,146.67,CUST-0138,Plan Pro,online,2,7.85,false
+2026-06-24,44.8,21.6,CUST-0033,Widget,retail,1,6.61,false
+2026-06-25,372.32,195.78,CUST-0219,Plan Pro,online,3,7.75,false
+2026-06-25,819.25,506.06,CUST-0037,Service Pack,retail,3,5.25,false
+2026-06-25,352.38,186.09,CUST-0149,Plan Pro,online,3,5.28,false
+2026-06-26,99.33,48.97,CUST-0137,Widget,partner,2,5.28,false
+2026-06-26,240.33,137.21,CUST-0104,Service Pack,retail,1,5.73,false
+2026-06-26,245.07,150.59,CUST-0121,Service Pack,retail,1,4.02,false
+2026-06-26,95.45,48.16,CUST-0229,Widget,partner,2,3.65,false
+2026-06-27,509.59,266.89,CUST-0162,Service Pack,online,2,6.99,false
+2026-06-27,235.79,116.77,CUST-0222,Plan Pro,partner,2,7.4,false
+2026-06-28,156.43,82.95,CUST-0014,Widget,retail,3,8.06,true
