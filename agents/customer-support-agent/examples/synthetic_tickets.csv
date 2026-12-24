@@ -1,0 +1,27 @@
+# SYNTHETIC SAMPLE DATA - generated example, NOT Erik's data and not any real business's customer records.
+# Demo evaluates SLA timers at fixed now=2026-01-15T12:00:00 so numbers are reproducible.
+ticket_id,created_at,subject,body,customer,priority,status,category,assignee,channel,first_response_at,resolved_at,csat
+T-001,2026-01-02T09:00:00,Charged twice for subscription,I was charged twice this month,Alice Example,high,resolved,billing,Ana,email,2026-01-02T11:00:00,2026-01-03T09:00:00,5
+T-002,2026-01-03T09:00:00,Locked out after password reset,I cannot log in with my new password,Bob Example,normal,resolved,account_access,Ben,chat,2026-01-03T12:00:00,2026-01-03T15:00:00,4
+T-003,2026-01-04T09:00:00,App crash on startup,The app crash shows an error every launch,Carol Example,high,resolved,technical_bug,Ana,email,2026-01-04T10:00:00,2026-01-06T09:00:00,3
+T-004,2026-01-05T09:00:00,Delivery tracking not updating,My package tracking has not moved,Dan Example,normal,resolved,shipping_delivery,Ben,email,2026-01-05T15:00:00,2026-01-08T09:00:00,5
+T-005,2026-01-06T09:00:00,Refund request,I want a refund and my money back,Erin Example,normal,resolved,refund,Ana,chat,2026-01-06T13:00:00,2026-01-07T09:00:00,2
+T-006,2026-01-07T09:00:00,Invoice receipt question,Where is my invoice receipt,Frank Example,low,resolved,billing,Ben,email,2026-01-07T17:00:00,2026-01-07T21:00:00,5
+T-007,2026-01-08T09:00:00,How do I set up alerts,Please send instructions,Grace Example,low,resolved,how_to,Ana,chat,2026-01-08T10:00:00,2026-01-08T13:00:00,
+T-008,2026-01-09T09:00:00,Feature request dark mode,Please add a dark mode suggestion,Heidi Example,low,closed,feature_request,Ben,email,2026-01-10T09:00:00,2026-01-13T13:00:00,4
+T-009,2026-01-10T09:00:00,Suspicious unauthorized login,This looks like phishing,Ivan Example,urgent,resolved,security,Ana,email,2026-01-10T09:30:00,2026-01-10T19:00:00,5
+T-010,2026-01-11T09:00:00,Payment failed at checkout,My billing payment failed twice,Judy Example,high,resolved,billing,Ben,chat,2026-01-11T12:00:00,2026-01-12T15:00:00,
+T-011,2026-01-15T08:00:00,App not working for checkout,Error and blank screen at payment,Karl Example,urgent,open,technical_bug,,chat,,,
+T-012,2026-01-14T09:00:00,Overcharged on annual plan,The invoice charged more than quoted,Lena Example,urgent,in_progress,billing,Ana,email,2026-01-14T09:30:00,,
+T-013,2026-01-12T10:00:00,Lost parcel delivery,Tracking says delivered but nothing arrived,Mallory Example,high,open,shipping_delivery,,email,,,
+T-014,2026-01-15T10:00:00,How to change notification settings,How do I turn these off,Niaj Example,normal,open,how_to,Ben,chat,,,
+T-015,2026-01-13T12:00:00,Password reset link expired,I cannot sign in,Olivia Example,normal,pending,account_access,Ana,email,2026-01-13T15:00:00,,
+T-016,2026-01-10T12:00:00,Please add export button,Feature request for reports,Peggy Example,low,open,feature_request,Ben,email,2026-01-11T12:00:00,,
+T-017,2026-01-15T11:30:00,Question about opening hours,What time do you open on weekends,Rupert Example,low,open,,Ana,chat,,,
+T-018,2026-01-14T18:00:00,Unauthorized suspicious activity,Someone may have hacked my account,Sybil Example,high,open,security,Ana,email,2026-01-14T19:00:00,,
+T-019,2026-01-09T09:00:00,Complaint about terrible service,I am disappointed and angry,Ted Example,normal,reopened,complaint,Ben,email,2026-01-09T12:00:00,,
+T-020,2026-01-15T09:00:00,Refund for duplicate order,Please refund the duplicate,Uma Example,high,open,refund,,chat,2026-01-15T10:00:00,,
+T-021,2026-01-14T09:00:00,Billing invoice copy,Please resend my invoice,Victor Example,,open,billing,Ana,email,2026-01-14T12:00:00,,
+T-022,,Urgent error report,The app shows an error,Wendy Example,urgent,open,technical_bug,Ben,chat,,,
+T-023,2026-01-12T09:00:00,Package arrived damaged,The delivery box was crushed,Xavier Example,normal,resolved,shipping_delivery,Ben,email,2026-01-12T13:00:00,2026-01-13T09:00:00,1
+T-024,2026-01-13T09:00:00,Timeout error on reports,Reports fail with a timeout,Yvonne Example,high,resolved,technical_bug,Ana,email,2026-01-13T11:00:00,2026-01-14T21:00:00,4

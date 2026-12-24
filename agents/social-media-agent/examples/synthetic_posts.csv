@@ -1,0 +1,122 @@
+# SYNTHETIC SAMPLE DATA - generated example (seed 42), not Erik's or any real account's records
+timestamp,platform,post_id,text,likes,comments,shares,saves,clicks,impressions,reach,campaign,hashtags,mentions
+2026-10-05 17:30,telegram,SYN-040,Synthetic sample post 40 about education. #houston #security @communityhub,11,3,2,3,2,398,308,education,#houston #security,@communityhub
+2026-10-07 20:15,x,SYN-014,Synthetic sample post 14 about launch. #buildinpublic #launch,11,3,2,3,2,436,328,launch,#buildinpublic #launch,
+2026-10-08 18:00,telegram,SYN-112,Synthetic sample post 112 about community. #smallbusiness @communityhub,24,7,4,4,11,613,542,community,#smallbusiness,@communityhub
+2026-10-10 09:45,facebook,SYN-021,Synthetic sample post 21 about education. #smallbusiness #houston @localbiz,39,11,7,6,6,723,556,education,#smallbusiness #houston,@localbiz
+2026-10-10 17:45,facebook,SYN-046,Synthetic sample post 46 about launch. #houston #buildinpublic #launch,11,3,2,2,8,552,487,launch,#houston #buildinpublic #launch,
+2026-10-10 17:45,telegram,SYN-068,Synthetic sample post 68 about education. #houston #buildinpublic @localbiz,17,5,3,3,5,555,400,education,#houston #buildinpublic,@localbiz
+2026-10-11 09:00,telegram,SYN-016,Synthetic sample post 16 about community. #security #launch,35,10,6,6,4,591,437,community,#security #launch,
+2026-10-11 12:45,facebook,SYN-042,Synthetic sample post 42 about launch. #smallbusiness #houston #launch,10,3,2,2,6,527,455,launch,#smallbusiness #houston #launch,
+2026-10-11 17:15,instagram,SYN-043,Synthetic sample post 43 about community. #security #buildinpublic,7,2,1,2,4,576,463,community,#security #buildinpublic,
+2026-10-13 12:30,x,SYN-007,Synthetic sample post 7 about community. #security #smallbusiness #launch @localbiz,24,7,4,4,9,714,617,community,#security #smallbusiness #launch,@localbiz
+2026-10-13 12:30,telegram,SYN-029,Synthetic sample post 29 about community. #buildinpublic,13,3,2,4,4,553,457,community,#buildinpublic,
+2026-10-13 12:45,facebook,SYN-066,Synthetic sample post 66 about community. #tips #launch,4,1,0,3,5,433,317,community,#tips #launch,
+2026-10-13 18:45,telegram,SYN-009,Synthetic sample post 9 about community. #launch,24,7,4,5,8,536,438,community,#launch,
+2026-10-13 18:45,facebook,SYN-039,Synthetic sample post 39 about community. #houston #tips #buildinpublic,23,6,4,5,15,959,751,community,#houston #tips #buildinpublic,
+2026-10-14 07:45,instagram,SYN-022,Synthetic sample post 22 about launch. #smallbusiness #buildinpublic,25,7,4,5,10,1023,751,launch,#smallbusiness #buildinpublic,
+2026-10-14 09:45,telegram,SYN-101,Synthetic sample post 101 about community. #launch #smallbusiness @partnerone,35,10,6,7,10,856,718,community,#launch #smallbusiness,@partnerone
+2026-10-14 17:45,telegram,SYN-098,Synthetic sample post 98 about community. #buildinpublic #smallbusiness #security,8,2,1,2,6,434,383,community,#buildinpublic #smallbusiness #security,
+2026-10-14 19:45,x,SYN-035,Synthetic sample post 35 about community. #security #buildinpublic,20,5,3,5,15,842,753,community,#security #buildinpublic,
+2026-10-16 12:15,telegram,SYN-050,Synthetic sample post 50 about community. #houston #tips,8,2,1,2,3,295,254,community,#houston #tips,
+2026-10-16 18:00,instagram,SYN-071,Synthetic sample post 71 about education. #buildinpublic @partnerone,44,12,8,7,11,1241,971,education,#buildinpublic,@partnerone
+2026-10-17 09:15,telegram,SYN-089,Synthetic sample post 89 about education. #houston #launch #buildinpublic @communityhub,37,10,7,7,14,937,733,education,#houston #launch #buildinpublic,@communityhub
+2026-10-17 20:00,facebook,SYN-108,Synthetic sample post 108 about community. #security #tips,7,2,1,2,2,365,290,community,#security #tips,
+2026-10-18 17:00,x,SYN-104,Synthetic sample post 104 about launch. #tips #launch #security,12,3,2,3,10,551,432,launch,#tips #launch #security,
+2026-10-18 17:15,instagram,SYN-117,Synthetic sample post 117 about education. #launch #houston,33,9,6,6,12,1031,763,education,#launch #houston,
+2026-10-19 07:30,x,SYN-001,Synthetic sample post 1 about launch. #tips,6,1,1,3,2,480,359,launch,#tips,
+2026-10-19 12:15,telegram,SYN-092,Synthetic sample post 92 about community. #tips,17,5,3,4,9,551,418,community,#tips,
+2026-10-19 12:45,facebook,SYN-044,Synthetic sample post 44 about education. #security,9,2,1,4,2,383,270,education,#security,
+2026-10-19 19:00,x,SYN-115,Synthetic sample post 115 about community. #security #tips,10,3,2,2,7,483,347,community,#security #tips,
+2026-10-22 09:45,instagram,SYN-118,Synthetic sample post 118 about education. #smallbusiness,74,21,14,11,16,1298,1191,education,#smallbusiness,
+2026-10-23 12:45,x,SYN-072,Synthetic sample post 72 about launch. #tips #security #houston,13,3,2,4,3,503,403,launch,#tips #security #houston,
+2026-10-23 17:30,telegram,SYN-106,Synthetic sample post 106 about launch. #tips #houston,14,4,2,4,4,418,304,launch,#tips #houston,
+2026-10-24 09:30,instagram,SYN-055,Synthetic sample post 55 about launch. #tips #houston,65,18,12,10,13,1163,1034,launch,#tips #houston,
+2026-10-24 18:15,facebook,SYN-047,Synthetic sample post 47 about community. #houston #launch #smallbusiness @partnerone,58,16,11,9,22,1267,911,community,#houston #launch #smallbusiness,@partnerone
+2026-10-24 19:00,instagram,SYN-090,Synthetic sample post 90 about launch. #security #tips @localbiz,8,2,1,3,8,623,527,launch,#security #tips,@localbiz
+2026-10-25 17:45,telegram,SYN-062,Synthetic sample post 62 about education. #houston @communityhub,9,2,1,3,4,441,402,education,#houston,@communityhub
+2026-10-26 09:00,x,SYN-100,Synthetic sample post 100 about education. #security #buildinpublic @partnerone,71,20,13,12,8,1112,815,education,#security #buildinpublic,@partnerone
+2026-10-26 09:30,facebook,SYN-034,Synthetic sample post 34 about launch. #security #launch @partnerone,70,20,13,11,11,1276,1026,launch,#security #launch,@partnerone
+2026-10-27 19:45,facebook,SYN-061,Synthetic sample post 61 about launch. #buildinpublic #houston #smallbusiness,17,5,3,4,7,798,576,launch,#buildinpublic #houston #smallbusiness,
+2026-10-28 12:30,facebook,SYN-093,Synthetic sample post 93 about education. #buildinpublic #security #launch @localbiz,9,2,1,4,2,303,240,education,#buildinpublic #security #launch,@localbiz
+2026-10-29 12:45,facebook,SYN-052,Synthetic sample post 52 about community. #buildinpublic #security @communityhub,17,5,3,4,4,594,417,community,#buildinpublic #security,@communityhub
+2026-10-30 18:00,x,SYN-058,Synthetic sample post 58 about community. #buildinpublic #launch @communityhub,29,8,5,6,12,876,772,community,#buildinpublic #launch,@communityhub
+2026-10-31 09:15,x,SYN-084,Synthetic sample post 84 about launch. #smallbusiness,31,9,6,4,7,1086,791,launch,#smallbusiness,
+2026-10-31 17:15,facebook,SYN-024,Synthetic sample post 24 about community. #buildinpublic,18,5,3,4,9,544,386,community,#buildinpublic,
+2026-11-03 17:15,x,SYN-076,Synthetic sample post 76 about community. #launch #buildinpublic,16,4,3,4,8,552,423,community,#launch #buildinpublic,
+2026-11-03 19:00,facebook,SYN-080,Synthetic sample post 80 about community. #launch #smallbusiness #houston @partnerone,5,1,1,2,7,410,314,community,#launch #smallbusiness #houston,@partnerone
+2026-11-06 09:00,instagram,SYN-085,Synthetic sample post 85 about launch. #tips #smallbusiness @communityhub,57,16,11,8,5,996,859,launch,#tips #smallbusiness,@communityhub
+2026-11-06 12:15,telegram,SYN-114,Synthetic sample post 114 about launch. #buildinpublic @localbiz,8,2,1,3,8,481,385,launch,#buildinpublic,@localbiz
+2026-11-06 19:30,instagram,SYN-073,Synthetic sample post 73 about education. #buildinpublic #houston,39,11,7,6,26,1351,1034,education,#buildinpublic #houston,
+2026-11-07 07:00,telegram,SYN-030,Synthetic sample post 30 about education. #houston,9,2,1,3,3,464,329,education,#houston,
+2026-11-08 17:00,facebook,SYN-010,Synthetic sample post 10 about education. #tips #security,4,1,0,2,2,379,317,education,#tips #security,
+2026-11-09 07:30,x,SYN-082,Synthetic sample post 82 about education. #buildinpublic #smallbusiness,11,3,2,3,13,679,528,education,#buildinpublic #smallbusiness,
+2026-11-09 07:30,instagram,SYN-102,Synthetic sample post 102 about education. #smallbusiness #buildinpublic,12,3,2,3,18,955,687,education,#smallbusiness #buildinpublic,
+2026-11-09 19:00,facebook,SYN-038,Synthetic sample post 38 about launch. #security @communityhub,8,2,1,3,6,435,372,launch,#security,@communityhub
+2026-11-09 20:00,x,SYN-049,Synthetic sample post 49 about launch. #launch #houston,11,3,2,3,6,546,477,launch,#launch #houston,
+2026-11-10 19:00,telegram,SYN-059,Synthetic sample post 59 about community. #tips #launch,6,1,1,3,1,316,223,community,#tips #launch,
+2026-11-11 07:45,facebook,SYN-075,Synthetic sample post 75 about launch. #tips,16,4,3,4,10,582,523,launch,#tips,
+2026-11-11 17:00,instagram,SYN-097,Synthetic sample post 97 about education. #tips #security #smallbusiness @localbiz,19,5,3,5,6,1212,853,education,#tips #security #smallbusiness,@localbiz
+2026-11-11 17:15,instagram,SYN-004,Synthetic sample post 4 about launch. #security,35,10,6,6,12,1135,907,launch,#security,
+2026-11-12 18:00,facebook,SYN-033,Synthetic sample post 33 about education. #houston #launch,41,12,8,6,5,729,586,education,#houston #launch,
+2026-11-13 12:00,x,SYN-012,Synthetic sample post 12 about community. #buildinpublic #tips #security @communityhub,14,4,2,3,19,1005,740,community,#buildinpublic #tips #security,@communityhub
+2026-11-13 18:45,x,SYN-045,Synthetic sample post 45 about launch. #buildinpublic #smallbusiness,82,23,15,13,19,1394,1012,launch,#buildinpublic #smallbusiness,
+2026-11-14 19:45,telegram,SYN-037,Synthetic sample post 37 about launch. #security #smallbusiness,11,3,2,2,6,470,393,launch,#security #smallbusiness,
+2026-11-15 09:00,x,SYN-088,Synthetic sample post 88 about education. #houston #tips,68,19,13,11,16,1432,1193,education,#houston #tips,
+2026-11-16 09:15,instagram,SYN-113,Synthetic sample post 113 about education. #launch #houston,106,30,20,16,12,2458,1763,education,#launch #houston,
+2026-11-16 09:30,x,SYN-025,Synthetic sample post 25 about community. #buildinpublic @localbiz,65,18,12,10,22,1218,998,community,#buildinpublic,@localbiz
+2026-11-16 17:45,facebook,SYN-051,Synthetic sample post 51 about education. #smallbusiness #buildinpublic,6,1,1,2,8,425,362,education,#smallbusiness #buildinpublic,
+2026-11-17 07:30,instagram,SYN-105,Synthetic sample post 105 about education. #smallbusiness #tips,17,5,3,4,6,625,517,education,#smallbusiness #tips,
+2026-11-17 09:00,telegram,SYN-003,Synthetic sample post 3 about launch. #buildinpublic #houston,22,6,4,4,11,604,473,launch,#buildinpublic #houston,
+2026-11-17 09:30,facebook,SYN-094,Synthetic sample post 94 about community. #buildinpublic @localbiz,53,15,10,8,4,831,596,community,#buildinpublic,@localbiz
+2026-11-20 09:00,telegram,SYN-116,Synthetic sample post 116 about education. #smallbusiness #buildinpublic,15,4,3,3,2,405,304,education,#smallbusiness #buildinpublic,
+2026-11-20 09:30,facebook,SYN-005,Synthetic sample post 5 about launch. #tips,60,17,11,10,14,1143,861,launch,#tips,
+2026-11-20 09:45,instagram,SYN-099,Synthetic sample post 99 about launch. #houston,66,19,12,11,27,1677,1255,launch,#houston,
+2026-11-21 20:00,instagram,SYN-111,Synthetic sample post 111 about education. #tips #security #houston @partnerone,9,2,1,4,10,615,550,education,#tips #security #houston,@partnerone
+2026-11-21 20:15,telegram,SYN-026,Synthetic sample post 26 about launch. #smallbusiness @partnerone,4,1,0,2,3,224,174,launch,#smallbusiness,@partnerone
+2026-11-24 09:30,telegram,SYN-070,Synthetic sample post 70 about education. #tips #buildinpublic #launch @localbiz,47,13,9,8,14,772,709,education,#tips #buildinpublic #launch,@localbiz
+2026-11-24 12:15,instagram,SYN-083,Synthetic sample post 83 about education. #buildinpublic,10,3,2,2,5,622,452,education,#buildinpublic,
+2026-11-24 20:30,instagram,SYN-079,Synthetic sample post 79 about education. #smallbusiness #launch #houston,13,3,2,4,10,552,399,education,#smallbusiness #launch #houston,
+2026-11-25 09:45,x,SYN-041,Synthetic sample post 41 about community. #buildinpublic,83,24,16,11,9,1326,1062,community,#buildinpublic,
+2026-11-25 19:45,facebook,SYN-120,Synthetic sample post 120 about launch. #buildinpublic #houston @localbiz,13,3,2,3,10,548,405,launch,#buildinpublic #houston,@localbiz
+2026-11-25 20:00,telegram,SYN-063,Synthetic sample post 63 about education. #launch #houston #buildinpublic @localbiz,5,1,1,2,1,228,174,education,#launch #houston #buildinpublic,@localbiz
+2026-11-26 09:15,x,SYN-027,Synthetic sample post 27 about launch. #houston #security @localbiz,40,11,7,7,11,1733,1545,launch,#houston #security,@localbiz
+2026-11-26 17:15,telegram,SYN-109,Synthetic sample post 109 about community. #security #tips #launch @communityhub,9,2,1,3,5,309,229,community,#security #tips #launch,@communityhub
+2026-11-26 17:45,instagram,SYN-091,Synthetic sample post 91 about education. #security #houston @partnerone,22,6,4,4,11,1080,888,education,#security #houston,@partnerone
+2026-11-28 12:00,instagram,SYN-056,Synthetic sample post 56 about launch. #security @localbiz,20,5,3,5,6,1102,772,launch,#security,@localbiz
+2026-11-28 12:15,telegram,SYN-036,Synthetic sample post 36 about launch. #houston @communityhub,13,3,2,4,6,405,371,launch,#houston,@communityhub
+2026-11-28 12:45,facebook,SYN-074,Synthetic sample post 74 about launch. #security,26,7,5,5,8,799,611,launch,#security,
+2026-11-28 18:30,x,SYN-008,Synthetic sample post 8 about launch. #buildinpublic @partnerone,34,9,6,6,21,1298,1029,launch,#buildinpublic,@partnerone
+2026-11-29 07:15,facebook,SYN-031,Synthetic sample post 31 about education. #tips #smallbusiness,9,2,1,3,2,334,299,education,#tips #smallbusiness,
+2026-11-29 17:30,instagram,SYN-060,Synthetic sample post 60 about launch. #launch,21,6,4,4,10,746,647,launch,#launch,
+2026-11-30 07:30,x,SYN-077,Synthetic sample post 77 about launch. #security #launch #tips,19,5,3,5,17,981,765,launch,#security #launch #tips,
+2026-11-30 09:45,instagram,SYN-069,Synthetic sample post 69 about community. #buildinpublic #houston,73,21,14,10,10,1205,1008,community,#buildinpublic #houston,
+2026-11-30 17:15,instagram,SYN-054,Synthetic sample post 54 about education. #houston,33,9,6,6,18,1386,1179,education,#houston,
+2026-11-30 18:45,telegram,SYN-095,Synthetic sample post 95 about education. #smallbusiness,30,8,5,6,5,550,467,education,#smallbusiness,
+2026-11-30 19:30,telegram,SYN-110,Synthetic sample post 110 about community. #tips #security,14,4,2,3,2,394,317,community,#tips #security,
+2026-12-01 12:45,telegram,SYN-048,Synthetic sample post 48 about education. #houston #security,6,1,1,3,1,220,167,education,#houston #security,
+2026-12-01 19:30,instagram,SYN-057,Synthetic sample post 57 about launch. #buildinpublic #security #smallbusiness,15,4,3,3,11,799,675,launch,#buildinpublic #security #smallbusiness,
+2026-12-03 12:00,telegram,SYN-017,Synthetic sample post 17 about community. #buildinpublic,6,1,1,3,4,244,179,community,#buildinpublic,
+2026-12-03 18:30,x,SYN-006,Synthetic sample post 6 about community. #security,60,17,11,10,18,1081,852,community,#security,
+2026-12-04 12:15,telegram,SYN-028,Synthetic sample post 28 about education. #security #buildinpublic,9,2,1,4,3,316,240,education,#security #buildinpublic,
+2026-12-06 09:00,x,SYN-064,Synthetic sample post 64 about community. #buildinpublic #security #launch,41,12,8,6,5,887,783,community,#buildinpublic #security #launch,
+2026-12-06 09:15,facebook,SYN-019,Synthetic sample post 19 about launch. #launch @partnerone,67,19,13,10,19,1411,1143,launch,#launch,@partnerone
+2026-12-06 12:15,telegram,SYN-015,Synthetic sample post 15 about launch. #buildinpublic #launch,15,4,3,3,4,484,382,launch,#buildinpublic #launch,
+2026-12-06 19:15,telegram,SYN-018,Synthetic sample post 18 about launch. #smallbusiness #houston #launch,3,0,0,2,5,267,245,launch,#smallbusiness #houston #launch,
+2026-12-06 20:30,instagram,SYN-096,Synthetic sample post 96 about launch. #security @partnerone,24,7,4,4,14,895,776,launch,#security,@partnerone
+2026-12-07 09:00,x,SYN-081,Synthetic sample post 81 about community. #tips #security #houston,36,10,7,6,15,860,718,community,#tips #security #houston,
+2026-12-07 12:30,telegram,SYN-065,Synthetic sample post 65 about education. #houston #security,9,2,1,4,6,553,494,education,#houston #security,
+2026-12-08 07:15,telegram,SYN-002,Synthetic sample post 2 about launch. #security,6,1,1,3,3,367,269,launch,#security,
+2026-12-08 12:15,facebook,SYN-011,Synthetic sample post 11 about launch. #tips @partnerone,17,5,3,4,3,569,443,launch,#tips,@partnerone
+2026-12-08 12:15,facebook,SYN-078,Synthetic sample post 78 about education. #buildinpublic #houston,14,4,2,4,5,783,714,education,#buildinpublic #houston,
+2026-12-08 12:45,facebook,SYN-032,Synthetic sample post 32 about education. #houston #launch,16,4,3,4,12,648,541,education,#houston #launch,
+2026-12-08 18:45,instagram,SYN-103,Synthetic sample post 103 about education. #smallbusiness #tips,116,33,22,17,17,2444,1744,education,#smallbusiness #tips,
+2026-12-10 12:45,instagram,SYN-087,Synthetic sample post 87 about launch. #launch #buildinpublic #houston,47,13,9,8,16,1438,1291,launch,#launch #buildinpublic #houston,
+2026-12-11 09:00,instagram,SYN-020,Synthetic sample post 20 about launch. #houston #buildinpublic,27,7,5,5,14,1083,896,launch,#houston #buildinpublic,
+2026-12-11 09:00,telegram,SYN-086,Synthetic sample post 86 about education. #houston,39,11,7,6,16,868,615,education,#houston,
+2026-12-11 09:45,facebook,SYN-107,Synthetic sample post 107 about launch. #smallbusiness #houston @partnerone,26,7,5,4,6,866,662,launch,#smallbusiness #houston,@partnerone
+2026-12-11 18:15,x,SYN-013,Synthetic sample post 13 about community. #houston #tips,70,20,13,11,9,1066,761,community,#houston #tips,
+2026-12-12 09:30,instagram,SYN-053,Synthetic sample post 53 about launch. #launch #houston @partnerone,99,28,19,15,25,1868,1500,launch,#launch #houston,@partnerone
+2026-12-12 19:30,facebook,SYN-067,Synthetic sample post 67 about community. #security #launch,14,4,2,3,5,681,592,community,#security #launch,
+2026-12-13 12:00,facebook,SYN-023,Synthetic sample post 23 about community. #buildinpublic #launch,11,3,2,3,2,351,267,community,#buildinpublic #launch,
+2026-12-13 19:30,instagram,SYN-119,Synthetic sample post 119 about community. #launch @partnerone,14,4,2,4,12,711,566,community,#launch,@partnerone

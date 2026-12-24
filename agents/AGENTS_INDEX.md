@@ -12,6 +12,16 @@ README for architecture, usage, and honest limits.
 | [business-analytics-agent](business-analytics-agent/) | KPIs, cohorts, anomalies, forecast from CSV/JSON business data |
 | [context-aware-agent](context-aware-agent/) | Local context signals, freshness, relevance packs, suggestions |
 | [enterprise-data-agent](enterprise-data-agent/) | Data catalog, profiling, quality, lineage, PII flags, audit log |
+| [ceo-strategy-agent](ceo-strategy-agent/) | OKRs, weighted decisions, portfolio, scenarios, board brief |
+| [cfo-finance-agent](cfo-finance-agent/) | P&L/cash flow, burn/runway, variance, 13-week forecast |
+| [sales-crm-agent](sales-crm-agent/) | Pipeline, lead scoring, weighted forecast, follow-ups |
+| [marketing-agent](marketing-agent/) | CAC/ROAS by channel, budget model, A/B significance |
+| [operations-people-agent](operations-people-agent/) | Inventory/reorder, vendor scorecard, SOPs, headcount plan |
+| [human-resources-agent](human-resources-agent/) | Directory, onboarding, PTO, reviews, training expiry, turnover; PII masked |
+| [traffic-agent](traffic-agent/) | Web traffic analytics: sessions, UTM attribution, anomalies, bot flags, funnel |
+| [social-media-agent](social-media-agent/) | Post queue with approval gate (no auto-posting), engagement analytics |
+| [customer-support-agent](customer-support-agent/) | Ticket queue/SLA, categorization, canned replies behind approval gate, CSAT |
+| [legal-compliance-agent](legal-compliance-agent/) | Contract/obligation/checklist/document/risk tracking; not legal advice |
 
 Real profile/balance data, briefs, and `.env` files are intentionally not in
 this repo; sample datasets are labeled synthetic/sample.
