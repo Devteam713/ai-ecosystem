@@ -1,0 +1,1848 @@
+{
+  "_label": "SYNTHETIC SAMPLE DATA - generated example, not a real organization's records",
+  "synthetic": true,
+  "as_of": "2026-12-15",
+  "campaigns": [
+    {
+      "campaign_id": "SYN-C1",
+      "date": "2026-09-15",
+      "sent": 40,
+      "opened": 27,
+      "clicked": 11,
+      "reported": 8,
+      "departments": [
+        {
+          "department": "Operations",
+          "sent": 12,
+          "opened": 9,
+          "clicked": 4,
+          "reported": 2
+        },
+        {
+          "department": "Sales",
+          "sent": 10,
+          "opened": 6,
+          "clicked": 3,
+          "reported": 2
+        },
+        {
+          "department": "Engineering",
+          "sent": 10,
+          "opened": 6,
+          "clicked": 2,
+          "reported": 2
+        },
+        {
+          "department": "Finance",
+          "sent": 8,
+          "opened": 6,
+          "clicked": 2,
+          "reported": 2
+        }
+      ],
+      "participants": [
+        {
+          "person_id": "person01@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person02@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person03@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person04@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person05@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person06@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person07@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person08@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person09@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person10@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person11@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person12@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person13@example.invalid",
+          "department": "Sales",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person14@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person15@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person16@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person17@example.invalid",
+          "department": "Sales",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person18@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person19@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person20@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person21@example.invalid",
+          "department": "Sales",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person22@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person23@example.invalid",
+          "department": "Engineering",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person24@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person25@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person26@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person27@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person28@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person29@example.invalid",
+          "department": "Engineering",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person30@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person31@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person32@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person33@example.invalid",
+          "department": "Finance",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person34@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person35@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person36@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person37@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person38@example.invalid",
+          "department": "Finance",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person39@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person40@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": true
+        }
+      ]
+    },
+    {
+      "campaign_id": "SYN-C2",
+      "date": "2026-10-15",
+      "sent": 40,
+      "opened": 21,
+      "clicked": 9,
+      "reported": 8,
+      "departments": [
+        {
+          "department": "Operations",
+          "sent": 12,
+          "opened": 6,
+          "clicked": 3,
+          "reported": 3
+        },
+        {
+          "department": "Sales",
+          "sent": 10,
+          "opened": 6,
+          "clicked": 2,
+          "reported": 2
+        },
+        {
+          "department": "Engineering",
+          "sent": 10,
+          "opened": 5,
+          "clicked": 2,
+          "reported": 2
+        },
+        {
+          "department": "Finance",
+          "sent": 8,
+          "opened": 4,
+          "clicked": 2,
+          "reported": 1
+        }
+      ],
+      "participants": [
+        {
+          "person_id": "person01@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person02@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person03@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person04@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person05@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person06@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person07@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person08@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person09@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person10@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person11@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person12@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person13@example.invalid",
+          "department": "Sales",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person14@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person15@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person16@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person17@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person18@example.invalid",
+          "department": "Sales",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person19@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person20@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person21@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person22@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person23@example.invalid",
+          "department": "Engineering",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person24@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person25@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person26@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person27@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person28@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person29@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person30@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person31@example.invalid",
+          "department": "Engineering",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person32@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person33@example.invalid",
+          "department": "Finance",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person34@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person35@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person36@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person37@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person38@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person39@example.invalid",
+          "department": "Finance",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person40@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        }
+      ]
+    },
+    {
+      "campaign_id": "SYN-C3",
+      "date": "2026-11-15",
+      "sent": 40,
+      "opened": 26,
+      "clicked": 6,
+      "reported": 12,
+      "departments": [
+        {
+          "department": "Operations",
+          "sent": 12,
+          "opened": 8,
+          "clicked": 2,
+          "reported": 4
+        },
+        {
+          "department": "Sales",
+          "sent": 10,
+          "opened": 7,
+          "clicked": 2,
+          "reported": 3
+        },
+        {
+          "department": "Engineering",
+          "sent": 10,
+          "opened": 6,
+          "clicked": 1,
+          "reported": 3
+        },
+        {
+          "department": "Finance",
+          "sent": 8,
+          "opened": 5,
+          "clicked": 1,
+          "reported": 2
+        }
+      ],
+      "participants": [
+        {
+          "person_id": "person01@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person02@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person03@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person04@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person05@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person06@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person07@example.invalid",
+          "department": "Operations",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person08@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person09@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person10@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person11@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person12@example.invalid",
+          "department": "Operations",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person13@example.invalid",
+          "department": "Sales",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person14@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person15@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person16@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person17@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person18@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person19@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person20@example.invalid",
+          "department": "Sales",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person21@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person22@example.invalid",
+          "department": "Sales",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person23@example.invalid",
+          "department": "Engineering",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person24@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person25@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person26@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person27@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person28@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person29@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person30@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person31@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person32@example.invalid",
+          "department": "Engineering",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person33@example.invalid",
+          "department": "Finance",
+          "clicked": true,
+          "reported": false
+        },
+        {
+          "person_id": "person34@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person35@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person36@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person37@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person38@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": true
+        },
+        {
+          "person_id": "person39@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        },
+        {
+          "person_id": "person40@example.invalid",
+          "department": "Finance",
+          "clicked": false,
+          "reported": false
+        }
+      ]
+    }
+  ],
+  "training": [
+    {
+      "person_id": "person01@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person01@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person02@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person02@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person03@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person03@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person04@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": false,
+      "due_date": "2026-11-30",
+      "completed_date": null
+    },
+    {
+      "person_id": "person04@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person05@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person05@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": false,
+      "due_date": "2026-12-31",
+      "completed_date": null
+    },
+    {
+      "person_id": "person06@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person06@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person07@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person07@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person08@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person08@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person09@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person09@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person10@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person10@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": false,
+      "due_date": "2026-12-31",
+      "completed_date": null
+    },
+    {
+      "person_id": "person11@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": false,
+      "due_date": "2026-11-30",
+      "completed_date": null
+    },
+    {
+      "person_id": "person11@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person12@example.invalid",
+      "department": "Operations",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person12@example.invalid",
+      "department": "Operations",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person13@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person13@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person14@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person14@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person15@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person15@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": false,
+      "due_date": "2026-12-31",
+      "completed_date": null
+    },
+    {
+      "person_id": "person16@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person16@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person17@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person17@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person18@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": false,
+      "due_date": "2026-11-30",
+      "completed_date": null
+    },
+    {
+      "person_id": "person18@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person19@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person19@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person20@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person20@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": false,
+      "due_date": "2026-12-31",
+      "completed_date": null
+    },
+    {
+      "person_id": "person21@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person21@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person22@example.invalid",
+      "department": "Sales",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person22@example.invalid",
+      "department": "Sales",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person23@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person23@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person24@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person24@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person25@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": false,
+      "due_date": "2026-11-30",
+      "completed_date": null
+    },
+    {
+      "person_id": "person25@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": false,
+      "due_date": "2026-12-31",
+      "completed_date": null
+    },
+    {
+      "person_id": "person26@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person26@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person27@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person27@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person28@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person28@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person29@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person29@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person30@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person30@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": false,
+      "due_date": "2026-12-31",
+      "completed_date": null
+    },
+    {
+      "person_id": "person31@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person31@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person32@example.invalid",
+      "department": "Engineering",
+      "course": "Phishing Basics 2026",
+      "completed": false,
+      "due_date": "2026-11-30",
+      "completed_date": null
+    },
+    {
+      "person_id": "person32@example.invalid",
+      "department": "Engineering",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person33@example.invalid",
+      "department": "Finance",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person33@example.invalid",
+      "department": "Finance",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person34@example.invalid",
+      "department": "Finance",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person34@example.invalid",
+      "department": "Finance",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person35@example.invalid",
+      "department": "Finance",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person35@example.invalid",
+      "department": "Finance",
+      "course": "Password Hygiene",
+      "completed": false,
+      "due_date": "2026-12-31",
+      "completed_date": null
+    },
+    {
+      "person_id": "person36@example.invalid",
+      "department": "Finance",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person36@example.invalid",
+      "department": "Finance",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person37@example.invalid",
+      "department": "Finance",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person37@example.invalid",
+      "department": "Finance",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person38@example.invalid",
+      "department": "Finance",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person38@example.invalid",
+      "department": "Finance",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person39@example.invalid",
+      "department": "Finance",
+      "course": "Phishing Basics 2026",
+      "completed": false,
+      "due_date": "2026-11-30",
+      "completed_date": null
+    },
+    {
+      "person_id": "person39@example.invalid",
+      "department": "Finance",
+      "course": "Password Hygiene",
+      "completed": true,
+      "due_date": "2026-12-31",
+      "completed_date": "2026-12-01"
+    },
+    {
+      "person_id": "person40@example.invalid",
+      "department": "Finance",
+      "course": "Phishing Basics 2026",
+      "completed": true,
+      "due_date": "2026-11-30",
+      "completed_date": "2026-11-20"
+    },
+    {
+      "person_id": "person40@example.invalid",
+      "department": "Finance",
+      "course": "Password Hygiene",
+      "completed": false,
+      "due_date": "2026-12-31",
+      "completed_date": null
+    }
+  ],
+  "policies": [
+    {
+      "person_id": "person01@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person02@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person03@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person04@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person05@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person06@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": false,
+      "due_date": "2026-11-30",
+      "acknowledged_date": null
+    },
+    {
+      "person_id": "person07@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person08@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person09@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person10@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person11@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person12@example.invalid",
+      "department": "Operations",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person13@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person14@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person15@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person16@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person17@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person18@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person19@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": false,
+      "due_date": "2026-11-30",
+      "acknowledged_date": null
+    },
+    {
+      "person_id": "person20@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person21@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person22@example.invalid",
+      "department": "Sales",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person23@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person24@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person25@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person26@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person27@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person28@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person29@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person30@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person31@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person32@example.invalid",
+      "department": "Engineering",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": false,
+      "due_date": "2026-11-30",
+      "acknowledged_date": null
+    },
+    {
+      "person_id": "person33@example.invalid",
+      "department": "Finance",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person34@example.invalid",
+      "department": "Finance",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person35@example.invalid",
+      "department": "Finance",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person36@example.invalid",
+      "department": "Finance",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person37@example.invalid",
+      "department": "Finance",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person38@example.invalid",
+      "department": "Finance",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person39@example.invalid",
+      "department": "Finance",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    },
+    {
+      "person_id": "person40@example.invalid",
+      "department": "Finance",
+      "policy": "Acceptable Use Policy v3",
+      "acknowledged": true,
+      "due_date": "2026-11-30",
+      "acknowledged_date": "2026-11-10"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-09-01",
+      "topic": "Spot the phish basics",
+      "channel": "intranet",
+      "audience": "all",
+      "status": "published"
+    },
+    {
+      "date": "2026-10-01",
+      "topic": "Report button refresher",
+      "channel": "email-digest",
+      "audience": "all",
+      "status": "published"
+    },
+    {
+      "date": "2026-11-01",
+      "topic": "Holiday scam awareness",
+      "channel": "intranet",
+      "audience": "all",
+      "status": "planned"
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "MFA and passkeys",
+      "channel": "lunch-and-learn",
+      "audience": "all",
+      "status": "scheduled"
+    },
+    {
+      "date": "2027-02-01",
+      "topic": "Incident reporting walkthrough",
+      "channel": "intranet",
+      "audience": "all",
+      "status": "scheduled"
+    }
+  ]
+}

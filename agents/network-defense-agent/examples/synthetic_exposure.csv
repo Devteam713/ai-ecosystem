@@ -1,0 +1,10 @@
+# SYNTHETIC SAMPLE DATA - generated example scan report, not any real network
+host,port,protocol,service,state,severity,finding,cve
+web-01,443,tcp,https,open,info,,
+web-01,80,tcp,http,open,low,HTTP without redirect to HTTPS,
+app-01,22,tcp,ssh,open,medium,SSH exposed beyond admin segment,
+app-01,8080,tcp,http-proxy,open,high,Unauthenticated admin console,CVE-0000-0000
+db-01,5432,tcp,postgresql,open,critical,Database port reachable from LAN segment,
+nas-01,445,tcp,smb,open,high,SMBv1 enabled,
+ws-01,3389,tcp,rdp,open,medium,RDP open on workstation,
+printer-01,23,tcp,telnet,closed,info,,

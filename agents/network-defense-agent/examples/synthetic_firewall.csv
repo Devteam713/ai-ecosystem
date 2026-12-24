@@ -1,0 +1,12 @@
+# SYNTHETIC SAMPLE DATA - generated example, not any real network
+rule_id,order,source,destination,protocol,destination_port,action,enabled,hit_count,description
+fw-https-in,10,any,10.10.1.0/24,tcp,443,allow,true,152340,public https to dmz
+fw-ssh-any,20,any,10.10.2.10,tcp,22,allow,true,412,
+fw-app-db,30,10.10.2.0/24,10.10.3.0/24,tcp,5432,allow,true,98210,app tier to database
+fw-app-db-narrow,40,10.10.2.10,10.10.3.10,tcp,5432,allow,true,0,old narrow db rule
+fw-block-telnet,50,any,10.10.0.0/16,tcp,23,deny,true,17,block telnet
+fw-allow-telnet-lan,60,10.10.4.0/24,10.10.4.20,tcp,23,allow,true,3,legacy nas telnet
+fw-any-any,70,any,any,any,any,allow,true,991,temporary troubleshooting - never removed
+fw-old-vendor,80,203.0.113.50,10.10.2.10,tcp,3389,allow,false,0,vendor rdp disabled
+fw-dns-out,90,10.10.0.0/16,any,udp,53,allow,true,55201,dns egress
+fw-unused-web,100,10.10.4.0/24,10.10.1.10,tcp,8080,allow,true,0,

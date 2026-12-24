@@ -1,0 +1,12 @@
+# SYNTHETIC SAMPLE DATA - generated example, not any real network
+asset,ip,segment,asset_type,owner,criticality,internet_facing,os
+web-01,10.10.1.10,dmz,server,platform,medium,true,linux
+web-02,10.10.1.11,dmz,server,platform,medium,true,linux
+app-01,10.10.2.10,internal-app,server,platform,high,false,linux
+db-01,10.10.3.10,internal-data,database,data,critical,false,linux
+db-02,10.10.3.11,internal-data,database,data,critical,false,linux
+ws-01,10.10.4.10,lan,workstation,,low,false,windows
+ws-02,10.10.4.11,lan,workstation,it,low,false,windows
+nas-01,10.10.4.20,lan,nas,,high,true,linux
+printer-01,10.10.4.30,,printer,it,low,false,embedded
+vpn-01,10.10.1.5,dmz,vpn,platform,high,true,linux

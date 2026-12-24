@@ -1,0 +1,326 @@
+{
+  "synthetic": true,
+  "data_label": "SYNTHETIC SAMPLE DATA - generated examples, not real incidents",
+  "cases": [
+    {
+      "id": "INC-2026-001",
+      "title": "Synthetic phishing mailbox compromise",
+      "severity": "high",
+      "asset": "synthetic mailbox",
+      "owner": "erik",
+      "phase": "lessons",
+      "occurred_at": "2026-12-20T08:00:00+00:00",
+      "detected_at": "2026-12-20T10:00:00+00:00",
+      "contained_at": "2026-12-20T12:00:00+00:00",
+      "eradicated_at": "2026-12-20T18:00:00+00:00",
+      "recovered_at": "2026-12-21T10:00:00+00:00",
+      "closed_at": null,
+      "timeline": [
+        {
+          "timestamp": "2026-12-20T10:00:00+00:00",
+          "note": "Alert triaged; forwarding rule found (synthetic)",
+          "actor": "erik",
+          "phase": "detect"
+        },
+        {
+          "timestamp": "2026-12-20T12:00:00+00:00",
+          "note": "Sessions revoked, account locked",
+          "actor": "erik",
+          "phase": "contain"
+        },
+        {
+          "timestamp": "2026-12-20T18:00:00+00:00",
+          "note": "Forwarding rule removed",
+          "actor": "erik",
+          "phase": "eradicate"
+        },
+        {
+          "timestamp": "2026-12-21T10:00:00+00:00",
+          "note": "Mailbox restored, MFA re-enrolled",
+          "actor": "erik",
+          "phase": "recover"
+        },
+        {
+          "timestamp": "2026-12-22T10:00:00+00:00",
+          "note": "Post-incident review held",
+          "actor": "erik",
+          "phase": "lessons"
+        }
+      ],
+      "evidence": [
+        {
+          "seq": 1,
+          "id": "EV-1",
+          "case_id": "INC-2026-001",
+          "description": "Synthetic mail audit log export",
+          "source": "mail admin console (synthetic)",
+          "collected_by": "erik",
+          "collected_at": "2026-12-20T11:00:00+00:00",
+          "content_sha256": "860bae85997c17af76c2a5fa583a6000912066464f4311ce23e2d2ff7b6be24a",
+          "hash_origin": "content hashed in memory; content not stored",
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "entry_hash": "b7a2ec29a554cc14af002c7f11839a6fd5a806ccf07bf20a84ef146d3814321c"
+        },
+        {
+          "seq": 2,
+          "id": "EV-2",
+          "case_id": "INC-2026-001",
+          "description": "Synthetic forwarding-rule screenshot notes",
+          "source": "operator notes (synthetic)",
+          "collected_by": "erik",
+          "collected_at": "2026-12-20T11:15:00+00:00",
+          "content_sha256": "e20a833267ce3c1428fcaa953987bd23dd1c2efb5cad689ace6b48d9b49010d3",
+          "hash_origin": "content hashed in memory; content not stored",
+          "prev_hash": "b7a2ec29a554cc14af002c7f11839a6fd5a806ccf07bf20a84ef146d3814321c",
+          "entry_hash": "63d8b08df28f000f2dd08a05cdf547e56cc1a54075ec44bab407d8cdcc15b2d4"
+        }
+      ],
+      "containment_runs": [
+        {
+          "run_at": "2026-12-20T12:30:00+00:00",
+          "actor": "erik",
+          "items": [
+            {
+              "id": "preserve-evidence",
+              "action": "Preserve evidence first (logs/snapshots hashed into the evidence register) before changes destroy it",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "isolate-affected",
+              "action": "Isolate affected host/account from the network/service you control, if impact allows",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "revoke-sessions",
+              "action": "Revoke active sessions/tokens for affected accounts",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "disable-compromised-accounts",
+              "action": "Disable or lock compromised accounts pending reset",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "rotate-exposed-credentials",
+              "action": "Rotate exposed credentials via the provider; record only that rotation happened, never the new value",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "block-known-bad-at-boundary",
+              "action": "Block known-bad indicators at your own boundary (firewall/DNS/mail rules you control)",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "check-backups",
+              "action": "Verify clean backups exist before eradication/recovery",
+              "result": "na",
+              "note": ""
+            },
+            {
+              "id": "notify-stakeholders",
+              "action": "Notify stakeholders/owner; log it in the comms log",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "scope-check",
+              "action": "Check for other affected assets/accounts in your own environment before declaring containment",
+              "result": "blocked",
+              "note": ""
+            }
+          ],
+          "score": {
+            "items": 9,
+            "done": 7,
+            "pending": 0,
+            "blocked": 1,
+            "na": 1,
+            "completion_pct": 87.5,
+            "completion_basis": "7/8 applicable items done (na excluded)",
+            "blocked_items": [
+              "scope-check"
+            ],
+            "pending_items": []
+          }
+        }
+      ],
+      "comms": [
+        {
+          "at": "2026-12-20T12:45:00+00:00",
+          "channel": "email",
+          "audience": "account owner",
+          "sender": "erik",
+          "summary": "Mailbox locked, reset scheduled (synthetic)"
+        }
+      ],
+      "review": {
+        "root_cause": "Synthetic: reused password, no MFA on mailbox",
+        "what_worked": "Alert fired within 2h; sessions revoked same morning",
+        "what_failed": "MFA was not enforced; scope check blocked on missing log access",
+        "action_items": [
+          {
+            "title": "Enforce MFA on all mailboxes",
+            "owner": "erik",
+            "due": "2027-01-15",
+            "status": "open"
+          },
+          {
+            "title": "Grant read-only audit log access for IR",
+            "owner": "erik",
+            "due": "2027-01-31",
+            "status": "open"
+          }
+        ],
+        "reviewed_at": "2026-12-22T10:00:00+00:00",
+        "reviewer": "erik"
+      }
+    },
+    {
+      "id": "INC-2026-002",
+      "title": "Synthetic exposed admin page",
+      "severity": "medium",
+      "asset": "synthetic api-gateway",
+      "owner": "erik",
+      "phase": "recover",
+      "occurred_at": null,
+      "detected_at": "2026-12-23T09:00:00+00:00",
+      "contained_at": "2026-12-23T10:00:00+00:00",
+      "eradicated_at": "2026-12-23T13:00:00+00:00",
+      "recovered_at": "2026-12-23T15:00:00+00:00",
+      "closed_at": null,
+      "timeline": [
+        {
+          "timestamp": "2026-12-23T09:00:00+00:00",
+          "note": "Found in config review (synthetic)",
+          "actor": "erik",
+          "phase": "detect"
+        },
+        {
+          "timestamp": "2026-12-23T10:00:00+00:00",
+          "note": "Admin page restricted to LAN",
+          "actor": "erik",
+          "phase": "contain"
+        },
+        {
+          "timestamp": "2026-12-23T13:00:00+00:00",
+          "note": "Route removed from public config",
+          "actor": "erik",
+          "phase": "eradicate"
+        },
+        {
+          "timestamp": "2026-12-23T15:00:00+00:00",
+          "note": "Service verified healthy",
+          "actor": "erik",
+          "phase": "recover"
+        }
+      ],
+      "evidence": [
+        {
+          "seq": 1,
+          "id": "EV-1",
+          "case_id": "INC-2026-002",
+          "description": "Synthetic gateway config snapshot",
+          "source": "gateway export (synthetic)",
+          "collected_by": "erik",
+          "collected_at": "2026-12-23T09:30:00+00:00",
+          "content_sha256": "b43e04cbaec6f792e956e89b649a6c14ba7f072e04fff8ff7731faac772b9412",
+          "hash_origin": "content hashed in memory; content not stored",
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "entry_hash": "9098ddf0040a2141cc9414fc083781753c21d873b60431212c770db2946afeb4"
+        }
+      ],
+      "containment_runs": [
+        {
+          "run_at": "2026-12-23T10:30:00+00:00",
+          "actor": "erik",
+          "items": [
+            {
+              "id": "preserve-evidence",
+              "action": "Preserve evidence first (logs/snapshots hashed into the evidence register) before changes destroy it",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "isolate-affected",
+              "action": "Isolate affected host/account from the network/service you control, if impact allows",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "revoke-sessions",
+              "action": "Revoke active sessions/tokens for affected accounts",
+              "result": "na",
+              "note": ""
+            },
+            {
+              "id": "disable-compromised-accounts",
+              "action": "Disable or lock compromised accounts pending reset",
+              "result": "na",
+              "note": ""
+            },
+            {
+              "id": "rotate-exposed-credentials",
+              "action": "Rotate exposed credentials via the provider; record only that rotation happened, never the new value",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "block-known-bad-at-boundary",
+              "action": "Block known-bad indicators at your own boundary (firewall/DNS/mail rules you control)",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "check-backups",
+              "action": "Verify clean backups exist before eradication/recovery",
+              "result": "pending",
+              "note": ""
+            },
+            {
+              "id": "notify-stakeholders",
+              "action": "Notify stakeholders/owner; log it in the comms log",
+              "result": "done",
+              "note": ""
+            },
+            {
+              "id": "scope-check",
+              "action": "Check for other affected assets/accounts in your own environment before declaring containment",
+              "result": "pending",
+              "note": ""
+            }
+          ],
+          "score": {
+            "items": 9,
+            "done": 5,
+            "pending": 2,
+            "blocked": 0,
+            "na": 2,
+            "completion_pct": 71.43,
+            "completion_basis": "5/7 applicable items done (na excluded)",
+            "blocked_items": [],
+            "pending_items": [
+              "check-backups",
+              "scope-check"
+            ]
+          }
+        }
+      ],
+      "comms": [
+        {
+          "at": "2026-12-23T10:15:00+00:00",
+          "channel": "chat",
+          "audience": "ops channel",
+          "sender": "erik",
+          "summary": "Admin page restricted pending fix (synthetic)"
+        }
+      ],
+      "review": null
+    }
+  ]
+}

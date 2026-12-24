@@ -1,0 +1,12 @@
+# SYNTHETIC example rule
+title: Synthetic Unusual Outbound Connection
+id: synthetic-rule-002
+status: test
+level: medium
+logsource:
+  product: network
+detection:
+  selection:
+    dst_port: 443
+  condition: selection
+tags: [attack.command_and_control, attack.t1071.001]

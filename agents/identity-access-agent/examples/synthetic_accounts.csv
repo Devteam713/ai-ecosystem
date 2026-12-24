@@ -1,0 +1,26 @@
+# SYNTHETIC SAMPLE DATA - generated example accounts, not real people or systems. References only; no credentials.
+account_id,username,system,owner,owner_status,account_type,privileged,shared,mfa_enabled,mfa_method,last_login,created_at,status,reviewer,last_review
+acct-001,alice.example,IdP,alice.example,active,human,false,false,true,totp,2026-12-23,2024-03-01,active,mgr.example,2026-11-15
+acct-002,bob.example,IdP,bob.example,active,human,false,false,true,webauthn,2026-12-20,2024-05-11,active,mgr.example,2026-11-15
+acct-003,carol.example,IdP,carol.example,active,human,false,false,false,,2026-12-22,2025-01-19,active,mgr.example,2026-11-15
+acct-004,dave.example,IdP,dave.example,active,human,true,false,true,webauthn,2026-12-24,2023-08-02,active,ciso.example,2026-12-01
+acct-005,erin.example,Cloud Console,erin.example,active,human,true,false,false,,2026-12-21,2023-09-14,active,ciso.example,2026-08-20
+acct-006,frank.example,Cloud Console,frank.example,active,human,true,false,true,totp,2026-06-15,2023-10-01,active,ciso.example,2026-09-01
+acct-007,grace.example,Cloud Console,grace.example,departed,human,false,false,true,totp,2026-03-10,2024-02-20,active,mgr.example,2026-02-01
+acct-008,heidi.example,CRM,heidi.example,active,human,false,false,true,push,2026-12-18,2025-04-07,active,mgr.example,2026-10-10
+acct-009,ivan.example,CRM,ivan.example,active,human,false,false,, ,2026-12-19,2025-06-23,active,mgr.example,2026-10-10
+acct-010,svc-backup,Cloud Console,platform-team,active,service,true,false,true,,2026-12-24,2023-01-15,active,ciso.example,2026-11-01
+acct-011,svc-reporting,Data Warehouse,,active,service,false,false,false,,2025-11-02,2023-06-30,active,,2025-10-01
+acct-012,shared-support,CRM,support-team,active,shared,false,true,false,,2026-12-23,2024-01-08,active,mgr.example,2026-09-15
+acct-013,admin,VPN,netops-team,active,shared,true,true,false,,2026-12-10,2022-11-01,active,ciso.example,
+acct-014,judy.example,VPN,judy.example,active,human,false,false,true,totp,2026-09-01,2024-07-19,active,mgr.example,2026-08-01
+acct-015,karl.example,VPN,karl.example,active,human,false,false,true,push,2026-12-15,2025-02-02,active,mgr.example,2026-11-20
+acct-016,laura.example,IdP,laura.example,active,human,true,false,true,webauthn,2026-12-23,2024-09-09,active,ciso.example,2026-12-10
+acct-017,mallory.example,CRM,mallory.example,departed,human,false,false,false,,2026-01-05,2024-04-04,active,mgr.example,2025-12-01
+acct-018,niaj.example,Data Warehouse,niaj.example,active,human,false,false,true,totp,,2026-12-01,active,mgr.example,2026-12-05
+acct-019,oscar.example,Data Warehouse,oscar.example,active,human,true,false,false,,2026-08-30,2024-10-21,active,ciso.example,2026-05-15
+acct-020,peggy.example,IdP,peggy.example,active,human,false,false,true,push,2026-12-24,2025-03-03,disabled,mgr.example,2026-11-01
+acct-021,quentin.example,CRM,quentin.example,active,human,false,false,true,totp,2026-12-17,2025-05-05,active,mgr.example,2026-10-22
+acct-022,svc-etl,Data Warehouse,data-team,active,service,false,false,true,,2026-12-24,2024-06-06,active,mgr.example,2026-11-11
+acct-023,rupert.example,Cloud Console,rupert.example,active,human,false,false,false,,2026-04-18,2024-12-12,active,mgr.example,2026-03-03
+acct-024,sybil.example,IdP,unknown,active,human,false,false,true,totp,2026-12-12,2025-07-07,active,mgr.example,2026-11-30

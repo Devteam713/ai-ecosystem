@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "iocs": [
+    {
+      "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "source": "synthetic"
+    },
+    {
+      "value": "evil.example.com",
+      "source": "synthetic"
+    },
+    {
+      "value": "192.0.2.10",
+      "source": "synthetic"
+    },
+    {
+      "value": "http://bad.example.net/path",
+      "source": "synthetic"
+    }
+  ]
+}

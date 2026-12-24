@@ -1,0 +1,3 @@
+# SYNTHETIC demo alerts - not real
+id,title,severity,confidence,asset,asset_criticality,status,rule_id,mitre
+CSV-1,SYNTHETIC csv alert,medium,0.5,ws-09,0.5,new,synthetic-rule-002,T1071.001

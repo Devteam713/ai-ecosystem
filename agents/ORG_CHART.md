@@ -103,6 +103,12 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 |---|---|---|
 | legal-compliance-agent | General Counsel (tracking) | Contract register, renewal/notice alerts, obligations, risk register — not legal advice |
 | special-ops-agent | Chief Information Security Officer | Defensive ops: asset/exposure register, hardening, incident playbooks, tabletops |
+| vulnerability-hunter-agent | Vulnerability Management Lead | Supplied-findings register, CVSS, KEV flagging, prioritization, SLA/retest — analysis only, no scanning/exploitation |
+| threat-detection-agent | SOC Manager | Alert triage, defanged IOC register, Sigma-style rule library, ATT&CK coverage, FP tuning |
+| incident-response-agent | Incident Response Lead | IR cases, hash-chained evidence register, containment checklists, post-incident lessons |
+| identity-access-agent | Identity & Access Manager | Access register (references only), MFA audit, privileged reviews, dormant/orphaned flags, recertification |
+| network-defense-agent | Network Security Lead | Asset/segment register, firewall rule review, SPF/DKIM/DMARC grading, exposure inventory from own reports |
+| security-awareness-agent | Security Awareness Manager | Authorized internal simulation results tracker (no sending), training/policy completion, dept risk trend |
 
 ## Knowledge & Development — 7 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
@@ -127,9 +133,9 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | Revenue | CRO | 7 |
 | Operations | COO | 5 |
 | Technology | CTO | 10 |
-| Legal, Risk & Security | General Counsel / CISO | 2 |
+| Legal, Risk & Security | General Counsel / CISO | 8 |
 | Knowledge & Development | Chief Knowledge Officer | 7 |
-| **Total** | | **50** |
+| **Total** | | **56** |
 
 ## Verification & discrepancies
 

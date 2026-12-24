@@ -1,0 +1,16 @@
+# SYNTHETIC example rule
+title: Synthetic Suspicious Script Interpreter
+id: synthetic-rule-001
+status: test
+level: high
+description: Synthetic example only
+logsource:
+  product: windows
+  service: powershell
+detection:
+  selection:
+    EventID: 4104
+  condition: selection
+tags:
+  - attack.execution
+  - attack.t1059.001

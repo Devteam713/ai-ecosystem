@@ -1,0 +1,98 @@
+{
+  "synthetic": true,
+  "alerts": [
+    {
+      "id": "SYN-1",
+      "title": "SYNTHETIC suspicious process on own workstation",
+      "source": "synthetic-edr",
+      "severity": "critical",
+      "confidence": 0.9,
+      "asset": "ws-01",
+      "asset_criticality": 0.8,
+      "timestamp": "2026-12-20T10:00:00+00:00",
+      "status": "investigating",
+      "assignee": "erik",
+      "rule_id": "synthetic-rule-001",
+      "mitre": [
+        "T1059.001"
+      ]
+    },
+    {
+      "id": "SYN-2",
+      "title": "SYNTHETIC unusual outbound connection (own network)",
+      "source": "synthetic-ids",
+      "severity": "high",
+      "confidence": 0.7,
+      "asset": "ws-02",
+      "asset_criticality": 0.5,
+      "timestamp": "2026-12-20T11:00:00+00:00",
+      "status": "new",
+      "rule_id": "synthetic-rule-002",
+      "mitre": [
+        "T1071.001"
+      ]
+    },
+    {
+      "id": "SYN-3",
+      "title": "SYNTHETIC known software updater noise",
+      "source": "synthetic-edr",
+      "severity": "low",
+      "confidence": 0.4,
+      "asset": "ws-03",
+      "asset_criticality": 0.2,
+      "timestamp": "2026-12-19T09:00:00+00:00",
+      "resolved_at": "2026-12-19T11:00:00+00:00",
+      "status": "closed",
+      "assignee": "erik",
+      "disposition": "false_positive",
+      "rule_id": "synthetic-rule-001",
+      "mitre": [
+        "T1059.001"
+      ]
+    },
+    {
+      "id": "SYN-4",
+      "title": "SYNTHETIC alert missing severity (fail-closed demo)",
+      "source": "synthetic-siem",
+      "timestamp": "2026-12-20T12:00:00+00:00",
+      "status": "new",
+      "rule_id": "synthetic-rule-003"
+    },
+    {
+      "id": "SYN-5",
+      "title": "SYNTHETIC confirmed benign admin tool",
+      "source": "synthetic-edr",
+      "severity": "medium",
+      "confidence": 0.6,
+      "asset": "srv-01",
+      "asset_criticality": 0.9,
+      "timestamp": "2026-12-18T08:00:00+00:00",
+      "resolved_at": "2026-12-18T12:00:00+00:00",
+      "status": "resolved",
+      "assignee": "erik",
+      "disposition": "benign",
+      "rule_id": "synthetic-rule-002",
+      "mitre": [
+        "T1071.001"
+      ]
+    },
+    {
+      "id": "SYN-6",
+      "title": "SYNTHETIC true positive example",
+      "source": "synthetic-edr",
+      "severity": "high",
+      "confidence": 0.95,
+      "asset": "srv-01",
+      "asset_criticality": 0.9,
+      "timestamp": "2026-12-17T08:00:00+00:00",
+      "resolved_at": "2026-12-17T14:00:00+00:00",
+      "status": "closed",
+      "assignee": "erik",
+      "disposition": "true_positive",
+      "rule_id": "synthetic-rule-001",
+      "mitre": [
+        "T1059.001"
+      ]
+    }
+  ]
+}
