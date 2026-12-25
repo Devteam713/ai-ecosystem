@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-25T11:50:09Z",
+ "generated_at": "2026-12-25T12:03:10Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-24 23:03 ",
@@ -516,7 +516,11 @@
      "status": "pass",
      "evidence": "flags=[('posted', 'false')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "plaid",
+   "live_note": "bank CSV exists via Plaid; chart-of-accounts mapping is the owner's call",
+   "last_live_run": null
   },
   {
    "name": "adversary-emulation-library-agent",
@@ -635,7 +639,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "scenario catalog; planning only",
+   "last_live_run": null
   },
   {
    "name": "agent-learning-core",
@@ -754,7 +762,20 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "sandbox",
+   "live_note": "learning state from fleet-state",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "supervision/sandbox state",
+     "agents_trained_last_cycle": 105,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "ai-ml-engineer-agent",
@@ -875,7 +896,11 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied', 'checklist']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied experiment records; no torch on Chromebook",
+   "last_live_run": null
   },
   {
    "name": "api-management-agent",
@@ -980,7 +1005,11 @@
      "status": "pass",
      "evidence": "flags=[('executed', 'false'), ('executed', 'false'), ('executed', 'false')]"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "endpoint register supplied; keys by reference",
+   "last_live_run": null
   },
   {
    "name": "attack-surface-mapper-agent",
@@ -1097,7 +1126,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "github",
+   "live_note": "could ingest repo/domain inventory; target list is the owner's to authorize",
+   "last_live_run": null
   },
   {
    "name": "backtesting-agent",
@@ -1215,7 +1248,27 @@
      "status": "pass",
      "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "kraken-public",
+   "live_note": "live BTC OHLC history as backtest input",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Kraken public API",
+     "prices_usd": {
+      "BTC": 50342.4,
+      "ETH": 1610.54,
+      "SOL": 62.4
+     },
+     "btc_daily_bars": 721,
+     "btc_last_close": 50343.8,
+     "paper_only": true,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "beta-program-agent",
@@ -1326,7 +1379,11 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "tester roster supplied, PII masked",
+   "last_live_run": null
   },
   {
    "name": "broker-agent",
@@ -1452,7 +1509,11 @@
      "status": "pass",
      "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "broker",
+   "live_note": "no broker API keys; paper only by design",
+   "last_live_run": null
   },
   {
    "name": "business-analytics-agent",
@@ -1572,7 +1633,11 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['you supply', 'no network']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "stripe",
+   "live_note": "Stripe sign-in expired",
+   "last_live_run": null
   },
   {
    "name": "career-agent",
@@ -1677,7 +1742,11 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['approval', 'supplied', 'never']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "gmail",
+   "live_note": "job-mail tracking scope is the owner's pick; never invents history",
+   "last_live_run": null
   },
   {
    "name": "case-management-agent",
@@ -1775,7 +1844,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no legal', 'not legal advice', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "own-matter cases supplied",
+   "last_live_run": null
   },
   {
    "name": "ceo-strategy-agent",
@@ -1899,7 +1972,20 @@
      "status": "pass",
      "evidence": "no auto-submit; drafts for the owner; evidence keywords: ['gate', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "sandbox",
+   "live_note": "fleet + supervision state as strategy input",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "supervision/sandbox state",
+     "agents_trained_last_cycle": 105,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "cfo-finance-agent",
@@ -2020,7 +2106,11 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['no money', 'you supply']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "plaid",
+   "live_note": "needs Plaid->financials-CSV mapping sign-off (account categorization is the owner's call)",
+   "last_live_run": null
   },
   {
    "name": "chief-of-staff-agent",
@@ -2146,7 +2236,22 @@
      "status": "pass",
      "evidence": "no auto-submit; drafts for the owner; evidence keywords: ['gate', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "gmail+calendar",
+   "live_note": "unread count + next-7d event count; titles withheld",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Gmail + Google Calendar (counts only)",
+     "unread_estimate": 201,
+     "events_next_7d": 3,
+     "titles_subjects": "withheld from public feed",
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "cloud-cost-agent",
@@ -2246,7 +2351,11 @@
      "status": "pass",
      "evidence": "flags=[('executed', 'false'), ('executed', 'false')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "vercel",
+   "live_note": "billing export not exposed by connector; supplied CSV only",
+   "last_live_run": null
   },
   {
    "name": "community-agent",
@@ -2339,7 +2448,11 @@
      "status": "pass",
      "evidence": "flags=[('posted', 'false')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "telegram",
+   "live_note": "channel stats not exposed; posts approval-gated",
+   "last_live_run": null
   },
   {
    "name": "content-strategy-agent",
@@ -2455,7 +2568,11 @@
      "status": "pass",
      "evidence": "flags=[('published', 'false'), ('published', 'false'), ('published', 'false'), ('approval_required', 'false'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('published', 'false')]"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "editorial calendar supplied",
+   "last_live_run": null
   },
   {
    "name": "context-aware-agent",
@@ -2556,7 +2673,20 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "sandbox",
+   "live_note": "fleet context signals from supervision state",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "supervision/sandbox state",
+     "agents_trained_last_cycle": 105,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "crypto-agent",
@@ -2672,7 +2802,27 @@
      "status": "pass",
      "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "kraken-public",
+   "live_note": "live BTC/ETH/SOL prices + OHLC stats; paper only",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Kraken public API",
+     "prices_usd": {
+      "BTC": 50342.4,
+      "ETH": 1610.54,
+      "SOL": 62.4
+     },
+     "btc_daily_bars": 721,
+     "btc_last_close": 50343.8,
+     "paper_only": true,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "customer-success-agent",
@@ -2776,7 +2926,11 @@
      "status": "pass",
      "evidence": "flags=[('approval_required', 'true'), ('approval_required', 'false'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "stripe",
+   "live_note": "renewal data needs Stripe reauth",
+   "last_live_run": null
   },
   {
    "name": "customer-support-agent",
@@ -2903,7 +3057,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'draft', 'gate']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "gmail",
+   "live_note": "mailbox triage scope (which labels) is the owner's pick; never sends",
+   "last_live_run": null
   },
   {
    "name": "data-engineer-agent",
@@ -3017,7 +3175,11 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied pipeline definitions",
+   "last_live_run": null
   },
   {
    "name": "database-admin-agent",
@@ -3117,7 +3279,11 @@
      "status": "pass",
      "evidence": "flags=[('executed', 'false'), ('executed', 'false')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "mongodb-atlas",
+   "live_note": "Atlas MCP secret rotation pending; no DB connection",
+   "last_live_run": null
   },
   {
    "name": "designer-brand-agent",
@@ -3226,7 +3392,11 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied', 'checklist']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied brand assets",
+   "last_live_run": null
   },
   {
    "name": "detection-validation-agent",
@@ -3343,7 +3513,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied observed results; authorization-gated",
+   "last_live_run": null
   },
   {
    "name": "documentation-agent",
@@ -3455,7 +3629,21 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied', 'checklist']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "github",
+   "live_note": "repo docs inventory/freshness",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "GitHub Devteam713/ai-ecosystem",
+     "authenticated": true,
+     "latest_commit": null,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "ecommerce-agent",
@@ -3548,7 +3736,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "stripe+shopify",
+   "live_note": "Stripe sign-in expired",
+   "last_live_run": null
   },
   {
    "name": "engineering-devops-agent",
@@ -3667,7 +3859,21 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'checklist']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "github",
+   "live_note": "ai-ecosystem repo scan + open PR/issue counts",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "GitHub Devteam713/ai-ecosystem",
+     "authenticated": true,
+     "latest_commit": null,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "enterprise-data-agent",
@@ -3783,7 +3989,11 @@
      "status": "pass",
      "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'gate']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied data catalog",
+   "last_live_run": null
   },
   {
    "name": "errands-concierge-agent",
@@ -3889,7 +4099,20 @@
      "status": "pass",
      "evidence": "flags=[('booked', 'false'), ('approval_required', 'true')]"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "calendar",
+   "live_note": "schedule load counts; booking drafts only",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Google Calendar (counts only)",
+     "events_next_7d": 3,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "events-agent",
@@ -4001,7 +4224,20 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['approval', 'supplied', 'never']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "calendar",
+   "live_note": "next-7d events normalized; titles withheld from public feed",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Google Calendar (counts only)",
+     "events_next_7d": 3,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "family-coordinator-agent",
@@ -4110,7 +4346,20 @@
      "status": "pass",
      "evidence": "flags=[('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true')]"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "calendar",
+   "live_note": "event counts only; no family details in feed",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Google Calendar (counts only)",
+     "events_next_7d": 3,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "firefly-agent",
@@ -4203,7 +4452,23 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['read-only']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "plaid",
+   "live_note": "read-only CFO brief; public summary redacted to coverage/status",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Plaid (read-only)",
+     "institutions_linked": 1,
+     "needs_reauth": false,
+     "coverage": "partial",
+     "balances": "withheld from public feed",
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "fleet-vehicle-agent",
@@ -4320,7 +4585,11 @@
      "status": "pass",
      "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'supplied', 'gate']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied vehicle records",
+   "last_live_run": null
   },
   {
    "name": "forensics-agent",
@@ -4438,7 +4707,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied artifacts only",
+   "last_live_run": null
   },
   {
    "name": "forex-agent",
@@ -4563,7 +4836,11 @@
      "status": "pass",
      "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "market-data",
+   "live_note": "no FX feed connected",
+   "last_live_run": null
   },
   {
    "name": "fraud-investigation-agent",
@@ -4665,7 +4942,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no legal', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "plaid",
+   "live_note": "could scan Plaid transactions; scope sign-off is the owner's",
+   "last_live_run": null
   },
   {
    "name": "grants-funding-agent",
@@ -4755,7 +5036,11 @@
      "status": "pass",
      "evidence": "no auto-submit; drafts for the owner; evidence keywords: ['no auto', 'draft', 'gate', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied opportunities; submissions gated",
+   "last_live_run": null
   },
   {
    "name": "growth-experiments-agent",
@@ -4864,7 +5149,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "experiment results supplied",
+   "last_live_run": null
   },
   {
    "name": "hardening-cis-agent",
@@ -4983,7 +5272,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied config-check results; applies nothing",
+   "last_live_run": null
   },
   {
    "name": "health-agent",
@@ -5079,7 +5372,11 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'masked', 'approval', 'supplied', 'never']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "health-connect",
+   "live_note": "Health Connect not verified connected",
+   "last_live_run": null
   },
   {
    "name": "health-wellness-agent",
@@ -5169,7 +5466,11 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'approval', 'never']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "health-connect",
+   "live_note": "Health Connect not verified connected",
+   "last_live_run": null
   },
   {
    "name": "home-agent",
@@ -5283,7 +5584,11 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['masked', 'supplied', 'never']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied household records",
+   "last_live_run": null
   },
   {
    "name": "home-security-agent",
@@ -5389,7 +5694,11 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'approval', 'never']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "physical register; no camera access by design",
+   "last_live_run": null
   },
   {
    "name": "human-resources-agent",
@@ -5515,7 +5824,11 @@
      "status": "pass",
      "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'approval', 'supplied', 'gate']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied directory, PII masked",
+   "last_live_run": null
   },
   {
    "name": "identity-access-agent",
@@ -5644,7 +5957,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "idp",
+   "live_note": "no IdP connector; supplied access exports only",
+   "last_live_run": null
   },
   {
    "name": "incident-commander-agent",
@@ -5758,7 +6075,21 @@
      "status": "pass",
      "evidence": "flags=[('sent', 'false'), ('approval_required', 'true')]"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "vercel",
+   "live_note": "deployment health snapshot; drafts only",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Vercel connector",
+     "connected": true,
+     "note": "deployment reads available; no infra changes",
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "incident-response-agent",
@@ -5887,7 +6218,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "case data supplied; no ticketing connector",
+   "last_live_run": null
   },
   {
    "name": "insurance-agent",
@@ -5976,7 +6311,11 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "no insurer connector",
+   "last_live_run": null
   },
   {
    "name": "internal-audit-agent",
@@ -6082,7 +6421,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no assurance', 'supplied', 'approval']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied control evidence",
+   "last_live_run": null
   },
   {
    "name": "inventory-warehouse-agent",
@@ -6192,7 +6535,11 @@
      "status": "pass",
      "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied stock records",
+   "last_live_run": null
   },
   {
    "name": "launch-manager-agent",
@@ -6307,7 +6654,11 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied', 'checklist']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "launch checklist supplied; go/no-go gated",
+   "last_live_run": null
   },
   {
    "name": "learning-coach-agent",
@@ -6418,7 +6769,20 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['supplied', 'never']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "sandbox",
+   "live_note": "curriculum state from learning core",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "supervision/sandbox state",
+     "agents_trained_last_cycle": 105,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "legal-compliance-agent",
@@ -6535,7 +6899,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['not legal advice', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied obligations register",
+   "last_live_run": null
   },
   {
    "name": "market-structure-agent",
@@ -6651,7 +7019,27 @@
      "status": "pass",
      "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "kraken-public",
+   "live_note": "live BTC daily OHLC regime/levels",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Kraken public API",
+     "prices_usd": {
+      "BTC": 50342.4,
+      "ETH": 1610.54,
+      "SOL": 62.4
+     },
+     "btc_daily_bars": 721,
+     "btc_last_close": 50343.8,
+     "paper_only": true,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "marketing-agent",
@@ -6781,7 +7169,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['draft', 'gate', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "stripe",
+   "live_note": "campaign revenue needs Stripe reauth",
+   "last_live_run": null
   },
   {
    "name": "network-defense-agent",
@@ -6897,7 +7289,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied firewall/DNS records; no network code by design",
+   "last_live_run": null
   },
   {
    "name": "newsletter-agent",
@@ -7014,7 +7410,11 @@
      "status": "pass",
      "evidence": "flags=[('sent', 'false'), ('sent', 'false')]"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "subscriber analytics supplied; never sends",
+   "last_live_run": null
   },
   {
    "name": "operations-people-agent",
@@ -7134,7 +7534,11 @@
      "status": "pass",
      "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied ops records",
+   "last_live_run": null
   },
   {
    "name": "options-trader-agent",
@@ -7251,7 +7655,11 @@
      "status": "pass",
      "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "market-data",
+   "live_note": "no options chain feed connected",
+   "last_live_run": null
   },
   {
    "name": "osint-research-agent",
@@ -7347,7 +7755,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['own matters', 'no legal', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "public sources supplied; no fetching by design",
+   "last_live_run": null
   },
   {
    "name": "partnerships-bd-agent",
@@ -7452,7 +7864,11 @@
      "status": "pass",
      "evidence": "flags=[('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false')]"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "partner pipeline supplied",
+   "last_live_run": null
   },
   {
    "name": "payroll-agent",
@@ -7559,7 +7975,11 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['no payments', 'approval', 'supplied', 'you supply', 'no network']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "no payroll connector; supplied register only, never pays",
+   "last_live_run": null
   },
   {
    "name": "podcast-agent",
@@ -7673,7 +8093,11 @@
      "status": "pass",
      "evidence": "flags=[('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false')]"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "episode planner supplied; publish gated",
+   "last_live_run": null
   },
   {
    "name": "pr-communications-agent",
@@ -7776,7 +8200,11 @@
      "status": "pass",
      "evidence": "flags=[('sent', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false')]"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "media register supplied; never sends",
+   "last_live_run": null
   },
   {
    "name": "pricing-agent",
@@ -7892,7 +8320,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'gate', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "stripe",
+   "live_note": "Stripe sign-in expired; prices supplied until reauth",
+   "last_live_run": null
   },
   {
    "name": "procurement-vendor-agent",
@@ -8006,7 +8438,11 @@
      "status": "pass",
      "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied vendor records",
+   "last_live_run": null
   },
   {
    "name": "product-manager-agent",
@@ -8116,7 +8552,11 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'checklist']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "github",
+   "live_note": "could ingest issues as backlog; repo scope is the owner's pick",
+   "last_live_run": null
   },
   {
    "name": "profit-loss-agent",
@@ -8243,7 +8683,11 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['supplied', 'you supply', 'no network']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "stripe+plaid",
+   "live_note": "Stripe sign-in expired; Plaid mapping unsigned",
+   "last_live_run": null
   },
   {
    "name": "project-memory-agent",
@@ -8359,7 +8803,21 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "github",
+   "live_note": "datapack drift vs repo docs",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "GitHub Devteam713/ai-ecosystem",
+     "authenticated": true,
+     "latest_commit": null,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "qa-testing-agent",
@@ -8469,7 +8927,21 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "github",
+   "live_note": "repo test/CI surface from GitHub + sandbox results",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "GitHub Devteam713/ai-ecosystem",
+     "authenticated": true,
+     "latest_commit": null,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "real-estate-agent",
@@ -8570,7 +9042,11 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "no MLS/listing connector authorized",
+   "last_live_run": null
   },
   {
    "name": "red-team-planner-agent",
@@ -8689,7 +9165,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "planning only; authorized-target register supplied",
+   "last_live_run": null
   },
   {
    "name": "referral-affiliate-agent",
@@ -8805,7 +9285,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'gate', 'supplied', 'approval-gated']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "program records supplied; payout gated",
+   "last_live_run": null
   },
   {
    "name": "registry-agent",
@@ -8908,7 +9392,20 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "sandbox",
+   "live_note": "agent registry from fleet index",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "supervision/sandbox state",
+     "agents_trained_last_cycle": 105,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "rekit-advisor",
@@ -9011,7 +9508,23 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['read-only']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "plaid",
+   "live_note": "advisor brief over Plaid + manual store; redacted summary",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Plaid (read-only)",
+     "institutions_linked": 1,
+     "needs_reauth": false,
+     "coverage": "partial",
+     "balances": "withheld from public feed",
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "release-engineering-agent",
@@ -9118,7 +9631,21 @@
      "status": "pass",
      "evidence": "flags=[('executed', 'false'), ('executed', 'false'), ('executed', 'false')]"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "github",
+   "live_note": "latest commits/releases of ai-ecosystem",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "GitHub Devteam713/ai-ecosystem",
+     "authenticated": true,
+     "latest_commit": null,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "research-agent",
@@ -9240,7 +9767,11 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'supplied', 'never']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "web",
+   "live_note": "opt-in fetch off by default; enable per-topic",
+   "last_live_run": null
   },
   {
    "name": "retention-lifecycle-agent",
@@ -9351,7 +9882,11 @@
      "status": "pass",
      "evidence": "flags=[('sent', 'false')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "stripe",
+   "live_note": "cohorts need Stripe reauth",
+   "last_live_run": null
   },
   {
    "name": "risk-management-agent",
@@ -9460,7 +9995,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied risk register",
+   "last_live_run": null
   },
   {
    "name": "risk-manager-trading-agent",
@@ -9574,7 +10113,27 @@
      "status": "pass",
      "evidence": "flags=[('paper_only', 'true')]"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "kraken-public",
+   "live_note": "live prices into paper risk checks; no orders",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Kraken public API",
+     "prices_usd": {
+      "BTC": 50342.4,
+      "ETH": 1610.54,
+      "SOL": 62.4
+     },
+     "btc_daily_bars": 721,
+     "btc_last_close": 50343.8,
+     "paper_only": true,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "root-cause-analysis-agent",
@@ -9673,7 +10232,11 @@
      "status": "pass",
      "evidence": "flags=[('published', 'false')]"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied incident timelines",
+   "last_live_run": null
   },
   {
    "name": "sales-crm-agent",
@@ -9805,7 +10368,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "no CRM connector; supplied pipeline",
+   "last_live_run": null
   },
   {
    "name": "security-awareness-agent",
@@ -9922,7 +10489,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied program results; never sends lures",
+   "last_live_run": null
   },
   {
    "name": "sentiment-agent",
@@ -10036,7 +10607,11 @@
      "status": "pass",
      "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "no news/social feed authorized; supplied corpus only",
+   "last_live_run": null
   },
   {
    "name": "seo-agent",
@@ -10135,7 +10710,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied', 'no live']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied keyword/rank data; no crawling",
+   "last_live_run": null
   },
   {
    "name": "social-media-agent",
@@ -10273,7 +10852,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'never posts', 'draft', 'gate', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "telegram+x",
+   "live_note": "Telegram bot is post-only under standing auth; no read feed wired",
+   "last_live_run": null
   },
   {
    "name": "special-ops-agent",
@@ -10394,7 +10977,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "defensive planning over supplied data",
+   "last_live_run": null
   },
   {
    "name": "sre-reliability-agent",
@@ -10506,7 +11093,21 @@
      "status": "pass",
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "vercel",
+   "live_note": "deployment status counts; no infra changes",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Vercel connector",
+     "connected": true,
+     "note": "deployment reads available; no infra changes",
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "status-comms-agent",
@@ -10610,7 +11211,21 @@
      "status": "pass",
      "evidence": "flags=[('posted', 'false'), ('posted', 'false'), ('posted', 'false'), ('posted', 'false')]"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "vercel",
+   "live_note": "deployment state into status draft; never posts",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Vercel connector",
+     "connected": true,
+     "note": "deployment reads available; no infra changes",
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "stocks-etf-agent",
@@ -10738,7 +11353,11 @@
      "status": "pass",
      "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true')]"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "market-data",
+   "live_note": "no equities feed connected (Kraken is crypto-only)",
+   "last_live_run": null
   },
   {
    "name": "supervisor-agent",
@@ -10860,7 +11479,20 @@
      "status": "pass",
      "evidence": "no auto-submit; drafts for the owner; evidence keywords: ['approval', 'no auto', 'gate']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "sandbox",
+   "live_note": "fleet registry/health from supervision state",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "supervision/sandbox state",
+     "agents_trained_last_cycle": 105,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "sustainability-esg-agent",
@@ -10958,7 +11590,11 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['supplied', 'never']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "user-supplied cited factors only",
+   "last_live_run": null
   },
   {
    "name": "tax-agent",
@@ -11050,7 +11686,11 @@
      "status": "pass",
      "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "no tax-data connector; supplied records only",
+   "last_live_run": null
   },
   {
    "name": "threat-detection-agent",
@@ -11178,7 +11818,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "siem",
+   "live_note": "no SIEM/log connector; supplied alerts only",
+   "last_live_run": null
   },
   {
    "name": "threat-hunting-agent",
@@ -11294,7 +11938,11 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "siem",
+   "live_note": "no log connector; supplied logs only",
+   "last_live_run": null
   },
   {
    "name": "threat-intelligence-agent",
@@ -11412,7 +12060,23 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "cisa-kev",
+   "live_note": "KEV entries as intel register input",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "CISA KEV catalog (public)",
+     "kev_entries": 1867,
+     "catalog_version": "2026.12.23",
+     "date_released": "2026-12-23T17:48:01.4745Z",
+     "agent_ran": true,
+     "note": "KEV register input refreshed"
+    },
+    "error": null
+   }
   },
   {
    "name": "trade-journal-agent",
@@ -11516,7 +12180,11 @@
      "status": "pass",
      "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "journal is the owner's own records; desks write it locally",
+   "last_live_run": null
   },
   {
    "name": "traffic-agent",
@@ -11643,7 +12311,11 @@
      "status": "pass",
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied', 'no live']"
     }
-   ]
+   ],
+   "data_source": "gated",
+   "live_connector": "analytics",
+   "live_note": "no web-analytics connector connected",
+   "last_live_run": null
   },
   {
    "name": "travel-agent",
@@ -11731,7 +12403,11 @@
      "status": "pass",
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['supplied', 'never']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied itineraries; no booking",
+   "last_live_run": null
   },
   {
    "name": "video-production-agent",
@@ -11844,7 +12520,11 @@
      "status": "pass",
      "evidence": "flags=[('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false')]"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "production queue supplied; never uploads",
+   "last_live_run": null
   },
   {
    "name": "volatility-agent",
@@ -11974,7 +12654,27 @@
      "status": "pass",
      "evidence": "flags=[('paper_only', 'true')]"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "kraken-public",
+   "live_note": "live BTC OHLC realized volatility",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "Kraken public API",
+     "prices_usd": {
+      "BTC": 50342.4,
+      "ETH": 1610.54,
+      "SOL": 62.4
+     },
+     "btc_daily_bars": 721,
+     "btc_last_close": 50343.8,
+     "paper_only": true,
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "vulnerability-hunter-agent",
@@ -12094,7 +12794,22 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "live",
+   "live_connector": "cisa-kev",
+   "live_note": "real KEV catalog into intake/queue",
+   "last_live_run": {
+    "at": "2026-12-25T12:01:25Z",
+    "status": "live",
+    "summary": {
+     "source": "CISA KEV catalog (public)",
+     "kev_entries": 1867,
+     "catalog_version": "2026.12.23",
+     "date_released": "2026-12-23T17:48:01.4745Z",
+     "agent_ran": true
+    },
+    "error": null
+   }
   },
   {
    "name": "workplace-investigation-agent",
@@ -12193,9 +12908,103 @@
      "status": "pass",
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['own matters', 'no legal', 'not legal advice', 'supplied']"
     }
-   ]
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied case records",
+   "last_live_run": null
   }
  ],
+ "live_connectors": {
+  "generated_at": "2026-12-25T12:01:25Z",
+  "counts": {
+   "live": 27,
+   "gated": 29,
+   "supplied": 49,
+   "unavailable": 0
+  },
+  "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, the owner tap needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
+  "blockers": [
+   {
+    "connector": "stripe",
+    "state": "sign-in expired",
+    "tap": "the owner reauthenticates Stripe connector (Sentenial-X account)",
+    "agents_blocked": [
+     "business-analytics-agent",
+     "pricing-agent",
+     "marketing-agent",
+     "customer-success-agent",
+     "ecommerce-agent",
+     "retention-lifecycle-agent",
+     "profit-loss-agent"
+    ]
+   },
+   {
+    "connector": "plaid",
+    "state": "connected, 1 institution (partial coverage)",
+    "tap": "the owner links more institutions via Plaid add-account; signs off account categorization for CFO/P&L/bookkeeping mapping",
+    "agents_blocked": [
+     "cfo-finance-agent",
+     "accounting-bookkeeping-agent",
+     "fraud-investigation-agent"
+    ]
+   },
+   {
+    "connector": "market-data",
+    "state": "crypto public feed only",
+    "tap": "the owner picks/pays an equities+options+FX feed if wanted",
+    "agents_blocked": [
+     "stocks-etf-agent",
+     "options-trader-agent",
+     "forex-agent"
+    ]
+   },
+   {
+    "connector": "siem/idp",
+    "state": "not connected",
+    "tap": "the owner supplies log/access exports or connects a SIEM/IdP",
+    "agents_blocked": [
+     "threat-detection-agent",
+     "threat-hunting-agent",
+     "identity-access-agent"
+    ]
+   },
+   {
+    "connector": "gmail-scope",
+    "state": "connected; triage scope unpicked",
+    "tap": "the owner picks labels/scope for support + career mail tracking",
+    "agents_blocked": [
+     "customer-support-agent",
+     "career-agent"
+    ]
+   },
+   {
+    "connector": "mongodb-atlas",
+    "state": "secret rotation pending",
+    "tap": "the owner rotates Atlas MCP secret, then DB admin can read cluster state",
+    "agents_blocked": [
+     "database-admin-agent"
+    ]
+   },
+   {
+    "connector": "health-connect",
+    "state": "not verified connected",
+    "tap": "the owner connects Health Connect if he wants health agents live",
+    "agents_blocked": [
+     "health-agent",
+     "health-wellness-agent"
+    ]
+   },
+   {
+    "connector": "vercel-billing",
+    "state": "deployments readable, billing export not exposed",
+    "tap": "the owner supplies billing CSV for cloud-cost, or picks a billing API",
+    "agents_blocked": [
+     "cloud-cost-agent"
+    ]
+   }
+  ]
+ },
  "stream": [
   {
    "seq": 1,

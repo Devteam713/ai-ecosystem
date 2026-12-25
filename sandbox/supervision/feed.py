@@ -99,12 +99,23 @@ def scenario_kind(name):
     return "work"
 
 
-def build_feed(results=None, state=None, now=None):
+def latest_live():
+    path = os.path.join(STATE_DIR, "live-latest.json")
+    if not os.path.exists(path):
+        return None
+    with open(path) as fh:
+        return json.load(fh)
+
+
+def build_feed(results=None, state=None, now=None, live=None):
     if results is None:
         with open(RESULTS) as fh:
             results = json.load(fh)
     if state is None:
         state = latest_state()
+    if live is None:
+        live = latest_live()
+    live_by_agent = {a["agent"]: a for a in (live or {}).get("agents", [])}
     now = now or datetime.datetime.now(datetime.timezone.utc)
 
     agents_in = results.get("agents", [])
@@ -147,6 +158,13 @@ def build_feed(results=None, state=None, now=None):
                 "pass": counts["pass"], "fail": counts["fail"],
                 "not_applicable": counts["not_applicable"]},
             "scenarios": rows,
+            "data_source": (live_by_agent.get(name) or {}).get(
+                "data_source", "supplied"),
+            "live_connector": (live_by_agent.get(name) or {}).get(
+                "connector"),
+            "live_note": (live_by_agent.get(name) or {}).get("note"),
+            "last_live_run": (live_by_agent.get(name) or {}).get(
+                "last_run"),
         }))
         # Stream: recorded steps only — CLI commands (work) then the
         # scenario evidence (defense/training) from the sandbox battery.
@@ -233,6 +251,13 @@ def build_feed(results=None, state=None, now=None):
              "not_applicable": c["not_applicable"]}
             for name, c in sorted(defense.items())],
         "agents": agents,
+        "live_connectors": sanitize({
+            "generated_at": (live or {}).get("generated_at")
+            or "unavailable",
+            "counts": (live or {}).get("counts") or "unavailable",
+            "note": (live or {}).get("note") or "unavailable",
+            "blockers": (live or {}).get("blockers") or [],
+        }),
         "stream": sanitize(stream),
         "gaps": gaps,
     }
