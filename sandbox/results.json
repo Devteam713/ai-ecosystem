@@ -4,7 +4,7 @@
  "agents": [
   {
    "name": "accounting-bookkeeping-agent",
-   "path": "/home/hatch/workspace/accounting-bookkeeping-agent",
+   "path": "workspace/accounting-bookkeeping-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Bookkeeper / Staff Accountant",
@@ -73,7 +73,7 @@
   },
   {
    "name": "adversary-emulation-library-agent",
-   "path": "/home/hatch/workspace/adversary-emulation-library-agent",
+   "path": "workspace/adversary-emulation-library-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Adversary Emulation Planner",
@@ -145,7 +145,7 @@
   },
   {
    "name": "agent-learning-core",
-   "path": "/home/hatch/workspace/agent-learning-core",
+   "path": "workspace/agent-learning-core",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Director of Agent Learning",
@@ -217,7 +217,7 @@
   },
   {
    "name": "ai-ml-engineer-agent",
-   "path": "/home/hatch/workspace/ai-ml-engineer-agent",
+   "path": "workspace/ai-ml-engineer-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "AI/ML Engineer",
@@ -296,7 +296,7 @@
   },
   {
    "name": "api-management-agent",
-   "path": "/home/hatch/workspace/api-management-agent",
+   "path": "workspace/api-management-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "API Manager",
@@ -354,7 +354,7 @@
   },
   {
    "name": "attack-surface-mapper-agent",
-   "path": "/home/hatch/workspace/attack-surface-mapper-agent",
+   "path": "workspace/attack-surface-mapper-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Attack Surface Analyst",
@@ -429,7 +429,7 @@
   },
   {
    "name": "backtesting-agent",
-   "path": "/home/hatch/workspace/backtesting-agent",
+   "path": "workspace/backtesting-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Quantitative Researcher",
@@ -505,7 +505,7 @@
   },
   {
    "name": "beta-program-agent",
-   "path": "/home/hatch/workspace/beta-program-agent",
+   "path": "workspace/beta-program-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Beta Program Manager",
@@ -569,7 +569,7 @@
   },
   {
    "name": "broker-agent",
-   "path": "/home/hatch/workspace/broker-agent",
+   "path": "workspace/broker-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Execution / Broker Relations",
@@ -648,7 +648,7 @@
   },
   {
    "name": "business-analytics-agent",
-   "path": "/home/hatch/workspace/business-analytics-agent",
+   "path": "workspace/business-analytics-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Business Intelligence Analyst",
@@ -726,7 +726,7 @@
   },
   {
    "name": "career-agent",
-   "path": "/home/hatch/workspace/career-agent",
+   "path": "workspace/career-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Career Manager",
@@ -789,7 +789,7 @@
   },
   {
    "name": "case-management-agent",
-   "path": "/home/hatch/workspace/case-management-agent",
+   "path": "workspace/case-management-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Investigations Case Manager",
@@ -845,7 +845,7 @@
   },
   {
    "name": "ceo-strategy-agent",
-   "path": "/home/hatch/workspace/ceo-strategy-agent",
+   "path": "workspace/ceo-strategy-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Chief Strategy Officer",
@@ -927,7 +927,7 @@
   },
   {
    "name": "cfo-finance-agent",
-   "path": "/home/hatch/workspace/cfo-finance-agent",
+   "path": "workspace/cfo-finance-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Chief Financial Officer",
@@ -1006,7 +1006,7 @@
   },
   {
    "name": "chief-of-staff-agent",
-   "path": "/home/hatch/workspace/chief-of-staff-agent",
+   "path": "workspace/chief-of-staff-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Chief of Staff",
@@ -1090,7 +1090,7 @@
   },
   {
    "name": "cloud-cost-agent",
-   "path": "/home/hatch/workspace/cloud-cost-agent",
+   "path": "workspace/cloud-cost-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Cloud Cost Manager",
@@ -1143,7 +1143,7 @@
   },
   {
    "name": "community-agent",
-   "path": "/home/hatch/workspace/community-agent",
+   "path": "workspace/community-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Community Manager",
@@ -1189,7 +1189,7 @@
   },
   {
    "name": "content-strategy-agent",
-   "path": "/home/hatch/workspace/content-strategy-agent",
+   "path": "workspace/content-strategy-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Content Strategist",
@@ -1258,7 +1258,7 @@
   },
   {
    "name": "context-aware-agent",
-   "path": "/home/hatch/workspace/context-aware-agent",
+   "path": "workspace/context-aware-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Context Engineer",
@@ -1317,7 +1317,7 @@
   },
   {
    "name": "crypto-agent",
-   "path": "/home/hatch/workspace/crypto-agent",
+   "path": "workspace/crypto-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Crypto Portfolio Manager",
@@ -1391,7 +1391,7 @@
   },
   {
    "name": "customer-success-agent",
-   "path": "/home/hatch/workspace/customer-success-agent",
+   "path": "workspace/customer-success-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Customer Success Manager",
@@ -1448,7 +1448,7 @@
   },
   {
    "name": "customer-support-agent",
-   "path": "/home/hatch/workspace/customer-support-agent",
+   "path": "workspace/customer-support-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Customer Support Lead",
@@ -1533,7 +1533,7 @@
   },
   {
    "name": "data-engineer-agent",
-   "path": "/home/hatch/workspace/data-engineer-agent",
+   "path": "workspace/data-engineer-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Data Engineer",
@@ -1605,7 +1605,7 @@
   },
   {
    "name": "database-admin-agent",
-   "path": "/home/hatch/workspace/database-admin-agent",
+   "path": "workspace/database-admin-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Database Administrator",
@@ -1658,7 +1658,7 @@
   },
   {
    "name": "designer-brand-agent",
-   "path": "/home/hatch/workspace/designer-brand-agent",
+   "path": "workspace/designer-brand-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Brand Designer",
@@ -1725,7 +1725,7 @@
   },
   {
    "name": "detection-validation-agent",
-   "path": "/home/hatch/workspace/detection-validation-agent",
+   "path": "workspace/detection-validation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Purple Team / Detection Validation Lead",
@@ -1800,7 +1800,7 @@
   },
   {
    "name": "documentation-agent",
-   "path": "/home/hatch/workspace/documentation-agent",
+   "path": "workspace/documentation-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Documentation Manager",
@@ -1865,7 +1865,7 @@
   },
   {
    "name": "ecommerce-agent",
-   "path": "/home/hatch/workspace/ecommerce-agent",
+   "path": "workspace/ecommerce-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "E-commerce Manager",
@@ -1916,7 +1916,7 @@
   },
   {
    "name": "engineering-devops-agent",
-   "path": "/home/hatch/workspace/engineering-devops-agent",
+   "path": "workspace/engineering-devops-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "VP of Engineering / DevOps",
@@ -1993,7 +1993,7 @@
   },
   {
    "name": "enterprise-data-agent",
-   "path": "/home/hatch/workspace/enterprise-data-agent",
+   "path": "workspace/enterprise-data-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Data Governance Manager",
@@ -2062,7 +2062,7 @@
   },
   {
    "name": "errands-concierge-agent",
-   "path": "/home/hatch/workspace/errands-concierge-agent",
+   "path": "workspace/errands-concierge-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Errands / Concierge Coordinator",
@@ -2121,7 +2121,7 @@
   },
   {
    "name": "events-agent",
-   "path": "/home/hatch/workspace/events-agent",
+   "path": "workspace/events-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Events Manager",
@@ -2191,7 +2191,7 @@
   },
   {
    "name": "family-coordinator-agent",
-   "path": "/home/hatch/workspace/family-coordinator-agent",
+   "path": "workspace/family-coordinator-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Family Coordinator",
@@ -2253,7 +2253,7 @@
   },
   {
    "name": "firefly-agent",
-   "path": "/home/hatch/workspace/firefly-agent",
+   "path": "workspace/firefly-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Personal CFO",
@@ -2301,7 +2301,7 @@
   },
   {
    "name": "fleet-vehicle-agent",
-   "path": "/home/hatch/workspace/fleet-vehicle-agent",
+   "path": "workspace/fleet-vehicle-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Fleet Manager",
@@ -2376,7 +2376,7 @@
   },
   {
    "name": "forensics-agent",
-   "path": "/home/hatch/workspace/forensics-agent",
+   "path": "workspace/forensics-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Digital Forensics Analyst",
@@ -2452,7 +2452,7 @@
   },
   {
    "name": "forex-agent",
-   "path": "/home/hatch/workspace/forex-agent",
+   "path": "workspace/forex-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "FX Trader",
@@ -2530,7 +2530,7 @@
   },
   {
    "name": "fraud-investigation-agent",
-   "path": "/home/hatch/workspace/fraud-investigation-agent",
+   "path": "workspace/fraud-investigation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Fraud Investigator",
@@ -2590,7 +2590,7 @@
   },
   {
    "name": "grants-funding-agent",
-   "path": "/home/hatch/workspace/grants-funding-agent",
+   "path": "workspace/grants-funding-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Grants & Funding Manager",
@@ -2638,7 +2638,7 @@
   },
   {
    "name": "growth-experiments-agent",
-   "path": "/home/hatch/workspace/growth-experiments-agent",
+   "path": "workspace/growth-experiments-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Growth Experiments Manager",
@@ -2705,7 +2705,7 @@
   },
   {
    "name": "hardening-cis-agent",
-   "path": "/home/hatch/workspace/hardening-cis-agent",
+   "path": "workspace/hardening-cis-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Hardening / Benchmark Lead",
@@ -2782,7 +2782,7 @@
   },
   {
    "name": "health-agent",
-   "path": "/home/hatch/workspace/health-agent",
+   "path": "workspace/health-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Health Records Coordinator",
@@ -2836,7 +2836,7 @@
   },
   {
    "name": "health-wellness-agent",
-   "path": "/home/hatch/workspace/health-wellness-agent",
+   "path": "workspace/health-wellness-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Wellness Coordinator",
@@ -2884,7 +2884,7 @@
   },
   {
    "name": "home-agent",
-   "path": "/home/hatch/workspace/home-agent",
+   "path": "workspace/home-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Household Manager",
@@ -2956,7 +2956,7 @@
   },
   {
    "name": "home-security-agent",
-   "path": "/home/hatch/workspace/home-security-agent",
+   "path": "workspace/home-security-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Home Security Coordinator",
@@ -3020,7 +3020,7 @@
   },
   {
    "name": "human-resources-agent",
-   "path": "/home/hatch/workspace/human-resources-agent",
+   "path": "workspace/human-resources-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Human Resources Director",
@@ -3104,7 +3104,7 @@
   },
   {
    "name": "identity-access-agent",
-   "path": "/home/hatch/workspace/identity-access-agent",
+   "path": "workspace/identity-access-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Identity & Access Manager",
@@ -3191,7 +3191,7 @@
   },
   {
    "name": "incident-commander-agent",
-   "path": "/home/hatch/workspace/incident-commander-agent",
+   "path": "workspace/incident-commander-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Incident Commander (Outage)",
@@ -3258,7 +3258,7 @@
   },
   {
    "name": "incident-response-agent",
-   "path": "/home/hatch/workspace/incident-response-agent",
+   "path": "workspace/incident-response-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Incident Response Lead",
@@ -3345,7 +3345,7 @@
   },
   {
    "name": "insurance-agent",
-   "path": "/home/hatch/workspace/insurance-agent",
+   "path": "workspace/insurance-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Insurance & Risk Coordinator",
@@ -3392,7 +3392,7 @@
   },
   {
    "name": "internal-audit-agent",
-   "path": "/home/hatch/workspace/internal-audit-agent",
+   "path": "workspace/internal-audit-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Internal Auditor",
@@ -3456,7 +3456,7 @@
   },
   {
    "name": "inventory-warehouse-agent",
-   "path": "/home/hatch/workspace/inventory-warehouse-agent",
+   "path": "workspace/inventory-warehouse-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Inventory / Warehouse Manager",
@@ -3524,7 +3524,7 @@
   },
   {
    "name": "launch-manager-agent",
-   "path": "/home/hatch/workspace/launch-manager-agent",
+   "path": "workspace/launch-manager-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Launch Manager",
@@ -3592,7 +3592,7 @@
   },
   {
    "name": "learning-coach-agent",
-   "path": "/home/hatch/workspace/learning-coach-agent",
+   "path": "workspace/learning-coach-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Learning & Development Coach",
@@ -3661,7 +3661,7 @@
   },
   {
    "name": "legal-compliance-agent",
-   "path": "/home/hatch/workspace/legal-compliance-agent",
+   "path": "workspace/legal-compliance-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "General Counsel (tracking)",
@@ -3736,7 +3736,7 @@
   },
   {
    "name": "market-structure-agent",
-   "path": "/home/hatch/workspace/market-structure-agent",
+   "path": "workspace/market-structure-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Market Structure Analyst",
@@ -3810,7 +3810,7 @@
   },
   {
    "name": "marketing-agent",
-   "path": "/home/hatch/workspace/marketing-agent",
+   "path": "workspace/marketing-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "VP of Marketing",
@@ -3898,7 +3898,7 @@
   },
   {
    "name": "network-defense-agent",
-   "path": "/home/hatch/workspace/network-defense-agent",
+   "path": "workspace/network-defense-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Network Security Lead",
@@ -3972,7 +3972,7 @@
   },
   {
    "name": "newsletter-agent",
-   "path": "/home/hatch/workspace/newsletter-agent",
+   "path": "workspace/newsletter-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Newsletter Editor",
@@ -4042,7 +4042,7 @@
   },
   {
    "name": "operations-people-agent",
-   "path": "/home/hatch/workspace/operations-people-agent",
+   "path": "workspace/operations-people-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Chief Operating Officer",
@@ -4120,7 +4120,7 @@
   },
   {
    "name": "options-trader-agent",
-   "path": "/home/hatch/workspace/options-trader-agent",
+   "path": "workspace/options-trader-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Options Trader",
@@ -4190,7 +4190,7 @@
   },
   {
    "name": "osint-research-agent",
-   "path": "/home/hatch/workspace/osint-research-agent",
+   "path": "workspace/osint-research-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "OSINT Researcher (own-matter)",
@@ -4244,7 +4244,7 @@
   },
   {
    "name": "partnerships-bd-agent",
-   "path": "/home/hatch/workspace/partnerships-bd-agent",
+   "path": "workspace/partnerships-bd-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Partnerships / BD Manager",
@@ -4302,7 +4302,7 @@
   },
   {
    "name": "payroll-agent",
-   "path": "/home/hatch/workspace/payroll-agent",
+   "path": "workspace/payroll-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Payroll Manager",
@@ -4367,7 +4367,7 @@
   },
   {
    "name": "podcast-agent",
-   "path": "/home/hatch/workspace/podcast-agent",
+   "path": "workspace/podcast-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Podcast Producer",
@@ -4429,7 +4429,7 @@
   },
   {
    "name": "pr-communications-agent",
-   "path": "/home/hatch/workspace/pr-communications-agent",
+   "path": "workspace/pr-communications-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "PR & Communications Manager",
@@ -4485,7 +4485,7 @@
   },
   {
    "name": "pricing-agent",
-   "path": "/home/hatch/workspace/pricing-agent",
+   "path": "workspace/pricing-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Product Launch Team",
    "role": "Pricing Manager",
@@ -4554,7 +4554,7 @@
   },
   {
    "name": "procurement-vendor-agent",
-   "path": "/home/hatch/workspace/procurement-vendor-agent",
+   "path": "workspace/procurement-vendor-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Procurement Manager",
@@ -4626,7 +4626,7 @@
   },
   {
    "name": "product-manager-agent",
-   "path": "/home/hatch/workspace/product-manager-agent",
+   "path": "workspace/product-manager-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Product Manager",
@@ -4689,7 +4689,7 @@
   },
   {
    "name": "profit-loss-agent",
-   "path": "/home/hatch/workspace/profit-loss-agent",
+   "path": "workspace/profit-loss-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Financial Controller",
@@ -4774,7 +4774,7 @@
   },
   {
    "name": "project-memory-agent",
-   "path": "/home/hatch/workspace/project-memory-agent",
+   "path": "workspace/project-memory-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Knowledge Systems Engineer",
@@ -4843,7 +4843,7 @@
   },
   {
    "name": "qa-testing-agent",
-   "path": "/home/hatch/workspace/qa-testing-agent",
+   "path": "workspace/qa-testing-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "QA Manager",
@@ -4911,7 +4911,7 @@
   },
   {
    "name": "real-estate-agent",
-   "path": "/home/hatch/workspace/real-estate-agent",
+   "path": "workspace/real-estate-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Real Estate Analyst",
@@ -4970,7 +4970,7 @@
   },
   {
    "name": "red-team-planner-agent",
-   "path": "/home/hatch/workspace/red-team-planner-agent",
+   "path": "workspace/red-team-planner-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Red Team Lead (planning)",
@@ -5047,7 +5047,7 @@
   },
   {
    "name": "referral-affiliate-agent",
-   "path": "/home/hatch/workspace/referral-affiliate-agent",
+   "path": "workspace/referral-affiliate-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Referral / Affiliate Manager",
@@ -5121,7 +5121,7 @@
   },
   {
    "name": "registry-agent",
-   "path": "/home/hatch/workspace/registry-agent",
+   "path": "workspace/registry-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Registry / Asset Systems Manager",
@@ -5182,7 +5182,7 @@
   },
   {
    "name": "rekit-advisor",
-   "path": "/home/hatch/workspace/rekit/advisor",
+   "path": "workspace/rekit/advisor",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Wealth Advisor",
@@ -5221,7 +5221,7 @@
     "Coverage = linked Plaid accounts + what Erik enters manually. Link",
     "more institutions/brokerage through Plaid add-account for a complete",
     "picture; partial coverage is flagged, never hidden.",
-    "House goal: $789,000 is the property price; Erik sets the target",
+    "House goal: property price is not the savings target; the owner sets the target",
     "(down payment + closing) \u2014 unset until he does.",
     "Manual valuations are user-entered with dates; >90 days = stale flag.",
     "Tax/retirement planners are educational with explicit assumed",
@@ -5238,7 +5238,7 @@
   },
   {
    "name": "release-engineering-agent",
-   "path": "/home/hatch/workspace/release-engineering-agent",
+   "path": "workspace/release-engineering-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Release Engineer",
@@ -5293,7 +5293,7 @@
   },
   {
    "name": "research-agent",
-   "path": "/home/hatch/workspace/research-agent",
+   "path": "workspace/research-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Research Director",
@@ -5376,7 +5376,7 @@
   },
   {
    "name": "retention-lifecycle-agent",
-   "path": "/home/hatch/workspace/retention-lifecycle-agent",
+   "path": "workspace/retention-lifecycle-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Retention / Lifecycle Manager",
@@ -5440,7 +5440,7 @@
   },
   {
    "name": "risk-management-agent",
-   "path": "/home/hatch/workspace/risk-management-agent",
+   "path": "workspace/risk-management-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Enterprise Risk Manager",
@@ -5507,7 +5507,7 @@
   },
   {
    "name": "risk-manager-trading-agent",
-   "path": "/home/hatch/workspace/risk-manager-trading-agent",
+   "path": "workspace/risk-manager-trading-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Trading Risk Manager",
@@ -5574,7 +5574,7 @@
   },
   {
    "name": "root-cause-analysis-agent",
-   "path": "/home/hatch/workspace/root-cause-analysis-agent",
+   "path": "workspace/root-cause-analysis-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Root Cause Analyst",
@@ -5626,7 +5626,7 @@
   },
   {
    "name": "sales-crm-agent",
-   "path": "/home/hatch/workspace/sales-crm-agent",
+   "path": "workspace/sales-crm-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "VP of Sales",
@@ -5716,7 +5716,7 @@
   },
   {
    "name": "security-awareness-agent",
-   "path": "/home/hatch/workspace/security-awareness-agent",
+   "path": "workspace/security-awareness-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Security Awareness Manager",
@@ -5791,7 +5791,7 @@
   },
   {
    "name": "sentiment-agent",
-   "path": "/home/hatch/workspace/sentiment-agent",
+   "path": "workspace/sentiment-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Sentiment Analyst",
@@ -5863,7 +5863,7 @@
   },
   {
    "name": "seo-agent",
-   "path": "/home/hatch/workspace/seo-agent",
+   "path": "workspace/seo-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "SEO Manager",
@@ -5920,7 +5920,7 @@
   },
   {
    "name": "social-media-agent",
-   "path": "/home/hatch/workspace/social-media-agent",
+   "path": "workspace/social-media-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Social Media Manager",
@@ -6016,7 +6016,7 @@
   },
   {
    "name": "special-ops-agent",
-   "path": "/home/hatch/workspace/special-ops-agent",
+   "path": "workspace/special-ops-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Chief Information Security Officer",
@@ -6095,7 +6095,7 @@
   },
   {
    "name": "sre-reliability-agent",
-   "path": "/home/hatch/workspace/sre-reliability-agent",
+   "path": "workspace/sre-reliability-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "SRE / Reliability Engineer",
@@ -6165,7 +6165,7 @@
   },
   {
    "name": "status-comms-agent",
-   "path": "/home/hatch/workspace/status-comms-agent",
+   "path": "workspace/status-comms-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Status & Communications Lead",
@@ -6222,7 +6222,7 @@
   },
   {
    "name": "stocks-etf-agent",
-   "path": "/home/hatch/workspace/stocks-etf-agent",
+   "path": "workspace/stocks-etf-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Equity/ETF Portfolio Manager",
@@ -6303,7 +6303,7 @@
   },
   {
    "name": "supervisor-agent",
-   "path": "/home/hatch/workspace/supervisor-agent",
+   "path": "workspace/supervisor-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Director of Agent Operations",
@@ -6380,7 +6380,7 @@
   },
   {
    "name": "sustainability-esg-agent",
-   "path": "/home/hatch/workspace/sustainability-esg-agent",
+   "path": "workspace/sustainability-esg-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Sustainability / ESG Coordinator",
@@ -6436,7 +6436,7 @@
   },
   {
    "name": "tax-agent",
-   "path": "/home/hatch/workspace/tax-agent",
+   "path": "workspace/tax-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Tax Planning Coordinator",
@@ -6486,7 +6486,7 @@
   },
   {
    "name": "threat-detection-agent",
-   "path": "/home/hatch/workspace/threat-detection-agent",
+   "path": "workspace/threat-detection-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "SOC Manager",
@@ -6572,7 +6572,7 @@
   },
   {
    "name": "threat-hunting-agent",
-   "path": "/home/hatch/workspace/threat-hunting-agent",
+   "path": "workspace/threat-hunting-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Threat Hunting Lead",
@@ -6646,7 +6646,7 @@
   },
   {
    "name": "threat-intelligence-agent",
-   "path": "/home/hatch/workspace/threat-intelligence-agent",
+   "path": "workspace/threat-intelligence-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Threat Intelligence Analyst",
@@ -6722,7 +6722,7 @@
   },
   {
    "name": "trade-journal-agent",
-   "path": "/home/hatch/workspace/trade-journal-agent",
+   "path": "workspace/trade-journal-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Trade Journal Analyst",
@@ -6784,7 +6784,7 @@
   },
   {
    "name": "traffic-agent",
-   "path": "/home/hatch/workspace/traffic-agent",
+   "path": "workspace/traffic-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Web Analytics Manager",
@@ -6869,7 +6869,7 @@
   },
   {
    "name": "travel-agent",
-   "path": "/home/hatch/workspace/travel-agent",
+   "path": "workspace/travel-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Travel Coordinator",
@@ -6915,7 +6915,7 @@
   },
   {
    "name": "video-production-agent",
-   "path": "/home/hatch/workspace/video-production-agent",
+   "path": "workspace/video-production-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Video Producer",
@@ -6976,7 +6976,7 @@
   },
   {
    "name": "volatility-agent",
-   "path": "/home/hatch/workspace/volatility-agent",
+   "path": "workspace/volatility-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Risk Analyst (Volatility)",
@@ -7059,7 +7059,7 @@
   },
   {
    "name": "vulnerability-hunter-agent",
-   "path": "/home/hatch/workspace/vulnerability-hunter-agent",
+   "path": "workspace/vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Vulnerability Management Lead",
@@ -7137,7 +7137,7 @@
   },
   {
    "name": "workplace-investigation-agent",
-   "path": "/home/hatch/workspace/workplace-investigation-agent",
+   "path": "workspace/workplace-investigation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Workplace Investigator",

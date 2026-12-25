@@ -95,7 +95,30 @@ Lifecycle Telemetry and Task Result
 
 ## Agent fleet
 
-65 learning-wired agents under `agents/` — see [`agents/AGENTS_INDEX.md`](agents/AGENTS_INDEX.md) and [`agents/ORG_CHART.md`](agents/ORG_CHART.md).
+105 learning-wired agents under `agents/` (8 departments, 10 teams), each
+with an `AGENT.md` job file stating what it is supposed to do, what it must
+never do, and when it hands off — see
+[`agents/AGENTS_INDEX.md`](agents/AGENTS_INDEX.md) and
+[`agents/ORG_CHART.md`](agents/ORG_CHART.md). Legacy modules
+(`agents/analyst/`, `builder/`, `cyber/`, `knowledge/`) predate the fleet
+and are not counted in the 105; see [`agents/README.md`](agents/README.md).
+
+Honest data labels: as of the 2026-12-25 live-connectors audit, 27 agents
+run on real data through authorized connectors/public APIs, 29 are gated on
+an owner connection/approval, and 49 use supplied-file data only. Bundled
+demo data is synthetic and labeled; missing data is reported as
+`unavailable`, never invented. Trading agents are paper-only. Security
+agents are defensive / authorized-target only: detection, triage,
+hardening, and reporting — no exploit execution, payloads, credential
+attacks, or third-party scanning.
+
+A controlled sandbox tests the whole fleet (970 scenarios: 925 pass,
+0 fail, 45 not applicable at the 2026-12-24 run) with per-agent behavior
+reports in [`sandbox/`](sandbox/). The public live feed is
+[`sandbox/fleet-live.json`](sandbox/fleet-live.json), regenerated after
+each training/supervision cycle; private values are withheld from it.
+
+See [`SECURITY.md`](SECURITY.md) for the security policy and reporting.
 
 ## Development
 

@@ -1,12 +1,12 @@
-$ pmemory generate --root /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project
+$ pmemory generate --root workspace/project-memory-agent/examples/lifecycle-demo/work/project
 {
-  "claude": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project/CLAUDE.md",
-  "cursor": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project/.cursor/rules/project-memory.mdc",
-  "codex": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project/AGENTS.md",
-  "gemini": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project/GEMINI.md"
+  "claude": "workspace/project-memory-agent/examples/lifecycle-demo/work/project/CLAUDE.md",
+  "cursor": "workspace/project-memory-agent/examples/lifecycle-demo/work/project/.cursor/rules/project-memory.mdc",
+  "codex": "workspace/project-memory-agent/examples/lifecycle-demo/work/project/AGENTS.md",
+  "gemini": "workspace/project-memory-agent/examples/lifecycle-demo/work/project/GEMINI.md"
 }
 
-$ pmemory drift --root /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project
+$ pmemory drift --root workspace/project-memory-agent/examples/lifecycle-demo/work/project
 {
   "claude": {
     "file": "CLAUDE.md",
@@ -31,7 +31,7 @@ $ pmemory drift --root /home/hatch/workspace/project-memory-agent/examples/lifec
   "in_sync": true
 }
 
-$ pmemory capture decision Invite and activation codes are credentials --text Treat invite_code and activation_code as credentials: never log them, never let them leave the tenant boundary, egress must block those kinds. --agent claude-code --session demo-2026-12-25 --root /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project
+$ pmemory capture decision Invite and activation codes are credentials --text Treat invite_code and activation_code as credentials: never log them, never let them leave the tenant boundary, egress must block those kinds. --agent claude-code --session demo-2026-12-25 --root workspace/project-memory-agent/examples/lifecycle-demo/work/project
 {
   "captured": {
     "title": "Invite and activation codes are credentials",
@@ -90,15 +90,15 @@ $ pmemory capture decision Invite and activation codes are credentials --text Tr
   }
 }
 
-$ pmemory generate --root /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project
+$ pmemory generate --root workspace/project-memory-agent/examples/lifecycle-demo/work/project
 {
-  "claude": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project/CLAUDE.md",
-  "cursor": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project/.cursor/rules/project-memory.mdc",
-  "codex": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project/AGENTS.md",
-  "gemini": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project/GEMINI.md"
+  "claude": "workspace/project-memory-agent/examples/lifecycle-demo/work/project/CLAUDE.md",
+  "cursor": "workspace/project-memory-agent/examples/lifecycle-demo/work/project/.cursor/rules/project-memory.mdc",
+  "codex": "workspace/project-memory-agent/examples/lifecycle-demo/work/project/AGENTS.md",
+  "gemini": "workspace/project-memory-agent/examples/lifecycle-demo/work/project/GEMINI.md"
 }
 
-$ pmemory drift --root /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/project
+$ pmemory drift --root workspace/project-memory-agent/examples/lifecycle-demo/work/project
 {
   "claude": {
     "file": "CLAUDE.md",
@@ -153,7 +153,7 @@ $ pmemory review bad.py (exit 1)
       "rule_id": "standard-never-log-invite-or-activation-codes-005dfe",
       "kind": "standard",
       "severity": "critical",
-      "file": "/home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/bad.py",
+      "file": "workspace/project-memory-agent/examples/lifecycle-demo/work/bad.py",
       "line": 2,
       "pattern": "(log|logger)\\w*(\\.\\w+)?\\([^)]*(invite_code|activation_code)",
       "excerpt": "logger.info(invite_code)",
@@ -171,7 +171,7 @@ $ pmemory review bad.py (exit 1)
   }
 }
 
-$ pmemory review /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/good.py
+$ pmemory review workspace/project-memory-agent/examples/lifecycle-demo/work/good.py
 {
   "files_reviewed": 1,
   "violations": [],
@@ -186,7 +186,7 @@ $ pmemory review /home/hatch/workspace/project-memory-agent/examples/lifecycle-d
   }
 }
 
-$ pmemory feature create --path /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json --name Block invite/activation code egress --task Add invite_code and activation_code to sensitive egress kinds with tests
+$ pmemory feature create --path workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json --name Block invite/activation code egress --task Add invite_code and activation_code to sensitive egress kinds with tests
 {
   "name": "Block invite/activation code egress",
   "task": "Add invite_code and activation_code to sensitive egress kinds with tests",
@@ -201,7 +201,7 @@ $ pmemory feature create --path /home/hatch/workspace/project-memory-agent/examp
   "waivers": []
 }
 
-$ pmemory feature advance --path /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json --to code
+$ pmemory feature advance --path workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json --to code
 {
   "name": "Block invite/activation code egress",
   "task": "Add invite_code and activation_code to sensitive egress kinds with tests",
@@ -229,7 +229,7 @@ Ran 2 tests in 0.001s
 
 OK
 
-$ pmemory feature advance --path /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json --to review
+$ pmemory feature advance --path workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json --to review
 {
   "name": "Block invite/activation code egress",
   "task": "Add invite_code and activation_code to sensitive egress kinds with tests",
@@ -252,7 +252,7 @@ $ pmemory feature advance --path /home/hatch/workspace/project-memory-agent/exam
   "waivers": []
 }
 
-$ pmemory review /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/sentenial/egress.py
+$ pmemory review workspace/project-memory-agent/examples/lifecycle-demo/work/sentenial/egress.py
 {
   "files_reviewed": 1,
   "violations": [],
@@ -269,13 +269,13 @@ $ pmemory review /home/hatch/workspace/project-memory-agent/examples/lifecycle-d
 
 recorded review into feature: clean=True
 
-$ pmemory feature gate --path /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json
+$ pmemory feature gate --path workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json
 {
   "allowed": true,
   "reason": "review clean"
 }
 
-$ pmemory feature advance --path /home/hatch/workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json --to merge
+$ pmemory feature advance --path workspace/project-memory-agent/examples/lifecycle-demo/work/feature.json --to merge
 {
   "name": "Block invite/activation code egress",
   "task": "Add invite_code and activation_code to sensitive egress kinds with tests",

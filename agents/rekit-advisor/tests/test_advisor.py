@@ -20,11 +20,11 @@ def snap():
                  outflow_streams=[], liabilities={}, holdings=[],
                  securities=[], coverage=Coverage(),
                  start_date="2026-09-24", end_date="2026-12-22")
-    s.accounts = [{"name":"Chime","type":"depository","subtype":"checking","mask":"1234",
+    s.accounts = [{"name":"Example Bank","type":"depository","subtype":"checking","mask":"1234",
                    "balances":{"current":1000.0}}]
     s.transactions = [{"amount":600.0,"date":"2026-12-01","merchant_name":"BigStore",
                        "personal_finance_category":{"primary":"GENERAL","detailed":"GENERAL_X"}}]
-    s.coverage = Coverage(institutions_ok=["Chime"])
+    s.coverage = Coverage(institutions_ok=["Example Bank"])
     return s
 
 class T(unittest.TestCase):
@@ -35,7 +35,7 @@ class T(unittest.TestCase):
         self.assertEqual(gp["pct"], 16.7)
         house = default_profile()["goals"][0]
         self.assertIsNone(house["target_amount"])
-        self.assertIn("789,000", house["note"])
+        self.assertIn("not the savings target", house["note"])
         self.assertEqual(goal_progress(house,0,0)["status"], "needs-target")
     def test_debt_ordering(self):
         debts=[{"name":"Card","balance":5000,"apr":24,"minimum":100},

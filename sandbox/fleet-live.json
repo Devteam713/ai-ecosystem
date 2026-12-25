@@ -9445,7 +9445,7 @@
     "Coverage = linked Plaid accounts + what the owner enters manually. Link",
     "more institutions/brokerage through Plaid add-account for a complete",
     "picture; partial coverage is flagged, never hidden.",
-    "House goal: $789,000 is the property price; the owner sets the target",
+    "House goal: property price is not the savings target; the owner sets the target",
     "(down payment + closing) \u2014 unset until he does.",
     "Manual valuations are user-entered with dates; >90 days = stale flag.",
     "Tax/retirement planners are educational with explicit assumed",

@@ -39,7 +39,7 @@ LangChain tools: `_snap_profile`, `advisor_alerts`, `advisor_brief`, `debt_statu
 
 ## How it thinks (decision rules)
 
-- Link more institutions/brokerage through Plaid add-account for a complete picture; partial coverage is flagged, never hidden. - House goal: $789,000 is the property price; Erik sets the target (down payment + closing) — unset until he does. - Manual valuations are user-entered with dates; >90 days = stale flag. - Tax/retirement planners are educational with explicit assumed inputs; no tax-law figures are asserted.
+- Link more institutions/brokerage through Plaid add-account for a complete picture; partial coverage is flagged, never hidden. - House goal: property price is not the savings target; the owner sets the target (down payment + closing) — unset until he does. - Manual valuations are user-entered with dates; >90 days = stale flag. - Tax/retirement planners are educational with explicit assumed inputs; no tax-law figures are asserted.
 - Manual valuations are user-entered with dates; flag stale ones.
 
 ## What it must never do — defenses, boundaries, gates
@@ -52,7 +52,7 @@ LangChain tools: `_snap_profile`, `advisor_alerts`, `advisor_brief`, `debt_statu
 - Educational only, not licensed financial advice.
 - Secrets, seeds, and account numbers are never stored or repeated.""" def _snap_profile(days=90): return fetch_snapshot(days=days), Store().data def advisor_brief(days: int = 90) -> str: """Unified advisor brief: CFO + goals + manual assets + debts + alerts.""" return live_brief(Store().data, days=days) def goals_status() -> list: """Goal progress vs net worth/cash, required monthly saving.""" snap, profile = _snap_profile() unw = unified_net_worth(snap, profile) return [goal_progress(g, unw["net_worth"], unw["cash"]) for g in profile["goals"]] def debt_status(extra_monthly: float = 0.0) -> dict: """Debts with avalanche vs snowball comparison (educational).""" snap, profile = _snap_profile() return debt_plan(all_debts(snap, profile), extra_monthly) def advisor_alerts() -> list: """Proactive alerts: runway, due-soon, stale values, large tx, goal drift, high APR.""" snap, profile = _snap_profile() return alerts(snap, profile, ff.analyze(snap), unified_net_worth(snap, profile)) def retirement_plan(current_balance: float, monthly: float, years: int, assumed_return_pct: float = 6.0) -> dict: """Retirement projection with explicit assumptions (educational).""" return retirement_projection(current_balance, monthly, years, assumed_return_pct) def rekit_status() -> dict: """Rekit paper-trading status, read-only.
 - Coverage = linked Plaid accounts + what Erik enters manually. Link more institutions/brokerage through Plaid add-account for a complete picture; partial coverage is flagged, never hidden.
-- House goal: $789,000 is the property price; Erik sets the target (down payment + closing) — unset until he does.
+- House goal: property price is not the savings target; the owner sets the target (down payment + closing) — unset until he does.
 - Manual valuations are user-entered with dates; >90 days = stale flag.
 - Tax/retirement planners are educational with explicit assumed inputs; no tax-law figures are asserted. Not a licensed advisor, not SOC 2 certified, no user/AUM claims. Educational only.
 - Balances are Plaid last-reported, not live.
@@ -90,7 +90,7 @@ LangChain tools: `_snap_profile`, `advisor_alerts`, `advisor_brief`, `debt_statu
 
 - Live-connected via `plaid`: advisor brief over Plaid + manual store; redacted summary. Private values are withheld from the public fleet feed.
 - Coverage = linked Plaid accounts + what Erik enters manually. Link more institutions/brokerage through Plaid add-account for a complete picture; partial coverage is flagged, never hidden.
-- House goal: $789,000 is the property price; Erik sets the target (down payment + closing) — unset until he does.
+- House goal: property price is not the savings target; the owner sets the target (down payment + closing) — unset until he does.
 - Manual valuations are user-entered with dates; >90 days = stale flag.
 - Tax/retirement planners are educational with explicit assumed inputs; no tax-law figures are asserted. Not a licensed advisor, not SOC 2 certified, no user/AUM claims. Educational only.
 - Bundled demo/example data is synthetic and labeled; missing data is `unavailable`, never invented.

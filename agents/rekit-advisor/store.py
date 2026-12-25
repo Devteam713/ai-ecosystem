@@ -17,9 +17,9 @@ def default_profile() -> dict:
         "risk_tolerance": None,
         "goals": [{
             "name": "House down payment + closing",
-            "target_amount": None,  # Erik sets: down payment + closing on a $789,000 property
+            "target_amount": None,  # Owner sets: down payment + closing costs
             "target_date": None, "priority": 1, "saved_amount": 0,
-            "note": "$789,000 is the property price, not the savings target. "
+            "note": "The property price is not the savings target. "
                     "Set target_amount to down payment + closing costs.",
         }],
         "notes": [], "manual_assets": [], "manual_debts": [], "vault": [],
