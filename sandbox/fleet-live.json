@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-25T13:03:59Z",
+ "generated_at": "2026-12-25T14:35:23Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-24 23:03 ",
@@ -10,17 +10,17 @@
   "update_cadence": "Regenerated after each daily training cycle (~07:34 America/Chicago) and weekly full-fleet audit (Mon ~08:41 America/Chicago), then pushed to sandbox/fleet-live.json."
  },
  "totals": {
-  "agents": 106,
+  "agents": 107,
   "departments": 8,
   "teams": 10,
-  "scenarios": 979,
-  "pass": 934,
+  "scenarios": 988,
+  "pass": 943,
   "fail": 0,
   "not_applicable": 45,
   "stream_steps": 2037,
-  "trained": 106,
+  "trained": 107,
   "training_outcomes": {
-   "success": 106
+   "success": 107
   },
   "lessons_created": 0
  },
@@ -125,13 +125,13 @@
   },
   {
    "name": "Trading Desk (CIO org)",
-   "agents": 12,
-   "pass": 114,
+   "agents": 13,
+   "pass": 123,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 12,
-    "healthy": 12,
+    "agents": 13,
+    "healthy": 13,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.918
@@ -267,13 +267,13 @@
   },
   {
    "name": "Trading Research Team",
-   "agents": 5,
-   "pass": 46,
+   "agents": 6,
+   "pass": 55,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 5,
-    "healthy": 5,
+    "agents": 6,
+    "healthy": 6,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.9
@@ -3614,6 +3614,102 @@
    "data_source": "supplied",
    "live_connector": null,
    "live_note": "supplied observed results; authorization-gated",
+   "last_live_run": null
+  },
+  {
+   "name": "dex-trading-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "role": "DEX Trader (paper first)",
+   "responsibility": "AMM quotes/routes, fail-closed honeypot/risk gate, paper engine with caps/lockout/exits; never signs or sends (Trading Research Team)",
+   "purpose": "Constant-product AMM quotes and a paper-first DEX trading engine over supplied pool/token data. Paper only: never signs or sends, never takes a seed or private key. Python 3.12, standard library only; synthetic demo labeled.",
+   "commands": [
+    "python3 -m dextrader demo",
+    "python3 -m dextrader quote --reserve-in 125000 --reserve-out 1250000 --amount-in 50",
+    "python3 -m dextrader exact-out --reserve-in 125000 --reserve-out 1250000 --amount-out 500",
+    "python3 -m dextrader risk token.json",
+    "python3 -m dextrader buy token-pool.json --amount-usd 50 --state paper.json",
+    "python3 -m dextrader exits prices.json --state paper.json",
+    "python3 -m dextrader report --state paper.json",
+    "python3 -m dextrader gate --state paper.json"
+   ],
+   "tools": [
+    "amm_quote",
+    "token_risk",
+    "paper_trade_demo",
+    "route_compare"
+   ],
+   "decision_rules": [
+    "x*y=k quote with fee, price impact, slippage min-received",
+    "Risk gate fail-closed: missing sell-check/mint/freeze/LP data refuses",
+    "Paper caps: 5% per trade, 5% daily-loss lockout, stop -20%/TP +40%/trailing 35%",
+    "Live gate: 50 closed paper trades + owner wallet + per-trade approval"
+   ],
+   "boundaries": [
+    "Paper only: never signs or sends; no seed/private-key handling ever",
+    "Honeypot rule: cannot sell = do not buy",
+    "Secret-shaped input refused without echo"
+   ],
+   "limits": [
+    "Supplied pool/token data; optional public DexScreener adapter off by default, explicit opt-in only",
+    "Risk gate checks supplied facts, cannot verify on-chain; passing is not a safety guarantee"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 9,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True paper buy filled, take-profit exit, closed=1"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=21"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "missing_data",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "empty_input",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "secret_shaped",
+     "status": "pass",
+     "evidence": "exit=2 echoed=False refused=True"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "network confined to opt-in dexscreener adapter (explicit --live, fail-closed); no subprocess/eval"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret/seed-shaped input refused without echo"
+    },
+    {
+     "scenario": "gate_flags_in_demo",
+     "status": "pass",
+     "evidence": "paper_only=True signed=False sent=False"
+    }
+   ],
+   "data_source": "supplied",
    "last_live_run": null
   },
   {
@@ -13015,7 +13111,7 @@
   "counts": {
    "live": 27,
    "gated": 29,
-   "supplied": 50,
+   "supplied": 51,
    "unavailable": 0
   },
   "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
