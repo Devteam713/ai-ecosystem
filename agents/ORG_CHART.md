@@ -1,6 +1,6 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 105 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105)
+**Fleet:** 106 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106)
 **Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent; +12 team agents 2026-12-24 (135 tests, initial training recorded); +8 Red/Blue Team agents 2026-12-24 (120 tests, initial training recorded); +8 Tech Outage/Investigation agents 2026-12-24 (113 tests, initial training recorded). Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
@@ -46,7 +46,7 @@ Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-f
 | payroll-agent | Payroll Manager | Masked pay register, gross-to-net with user-supplied rates only, approval-gated finalize — no payments sent |
 | accounting-bookkeeping-agent | Bookkeeper / Staff Accountant | Chart of accounts, balanced double-entry journal, trial balance, bank reconciliation, period close |
 
-## Trading Desk (CIO org) — 11 staff
+## Trading Desk (CIO org) — 12 staff
 Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk lead: backtesting-agent for validation). Paper/education only — no live orders, keys, or profit promises.
 
 | Agent | Professional role | Responsibility |
@@ -62,6 +62,7 @@ Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk
 | sentiment-agent | Sentiment Analyst | Lexicon scoring of supplied text/headlines, aggregate index, source breakdown — heuristic, no live feeds (Trading Research Team) |
 | risk-manager-trading-agent | Trading Risk Manager | Portfolio heat, correlation, drawdown/loss limits, paper kill-switch rules (Trading Research Team) |
 | trade-journal-agent | Trade Journal Analyst | Journal analytics, mistake tagging, rule-adherence scoring, expectancy (Trading Research Team) |
+| arb-ev-scanner-agent | Arbitrage / +EV Scanner | Arb/+EV/middle/promo-conversion alerts over supplied odds; alerts only, never places bets (Trading Research Team) |
 
 ## Revenue Department (CRO org) — 19 staff
 Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-crm-agent as pipeline lead).
@@ -183,13 +184,13 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 |---|---|---|
 | Executive Office | Chief of Staff | 4 |
 | Finance | CFO | 10 |
-| Trading Desk | CIO | 11 |
+| Trading Desk | CIO | 12 |
 | Revenue | CRO | 19 |
 | Operations | COO | 6 |
 | Technology | CTO | 21 |
 | Legal, Risk & Security | General Counsel / CISO | 22 |
 | Knowledge & Development | Chief Knowledge Officer | 12 |
-| **Total** | | **105** |
+| **Total** | | **106** |
 
 ## Teams (cross-department groupings, added 2026-12-24)
 
@@ -219,11 +220,12 @@ Teams group agents for a shared mission; each agent keeps exactly one home depar
 - podcast-agent — episode planner, guest tracker, show notes, publish gate
 - newsletter-agent — issue builder, subscriber analytics, send gate (never sends)
 
-### Trading Research Team — Trading Desk (4)
+### Trading Research Team — Trading Desk (5)
 - market-structure-agent — regime, derived S/R, ATR, break flags (supplied OHLCV)
 - sentiment-agent — lexicon sentiment of supplied corpus, labeled heuristic
 - risk-manager-trading-agent — portfolio heat, correlation, limits, paper kill-switch
 - trade-journal-agent — journal analytics, mistake tags, rule adherence
+- arb-ev-scanner-agent — arbitrage/+EV/middle/promo alerts, supplied odds, alerts only
 
 ### Infrastructure Team — Technology Department (4)
 - cloud-cost-agent — billing analysis, waste flags, budget alerts
@@ -270,3 +272,5 @@ Lawful, Erik's own matters/assets only; no doxxing or third-party personal-data 
 - 2026-12-24: +8 Red/Blue Team agents (Red 4 / Blue 4, 120 tests) — fleet 89 → 97; Legal, Risk & Security 10 → 18. Defensive/authorized-only boundary in every README/system prompt.
 - 2026-12-24: +8 team agents (Tech Outage 4 / Investigation 4, 113 tests) — Technology 17 → 21, Legal/Risk/Security 18 → 22 (relative to Red/Blue chart).
 - 2026-12-24 reconciliation: parallel pushes Content/Trading-Research/Infrastructure (`abf6002`, fleet 89), Tech Outage/Investigation (`c581483`, fleet 85), Red/Blue (`e93e584`, fleet 97) each overwrote index/org from a stale base. Verified at `e93e584`: 109 dirs under `agents/` = 105 fleet agents + 4 legacy dirs (analyst, builder, cyber, knowledge, not in fleet index). No agent folder was missing/clobbered; index/org rebuilt to list all 105 exactly once — fleet 105.
+
+- 2026-12-25: +arb-ev-scanner-agent (19 tests) — fleet 105 → 106; Trading Desk 11 → 12, Trading Research Team 4 → 5. Alerts-only boundary: never places bets, no book logins/scraping credentials, check local law/book terms.

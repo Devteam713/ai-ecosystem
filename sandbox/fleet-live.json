@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-25T12:48:08Z",
+ "generated_at": "2026-12-25T13:03:59Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-24 23:03 ",
@@ -10,17 +10,17 @@
   "update_cadence": "Regenerated after each daily training cycle (~07:34 America/Chicago) and weekly full-fleet audit (Mon ~08:41 America/Chicago), then pushed to sandbox/fleet-live.json."
  },
  "totals": {
-  "agents": 105,
+  "agents": 106,
   "departments": 8,
   "teams": 10,
-  "scenarios": 970,
-  "pass": 925,
+  "scenarios": 979,
+  "pass": 934,
   "fail": 0,
   "not_applicable": 45,
-  "stream_steps": 2034,
-  "trained": 105,
+  "stream_steps": 2037,
+  "trained": 106,
   "training_outcomes": {
-   "success": 105
+   "success": 106
   },
   "lessons_created": 0
  },
@@ -125,13 +125,13 @@
   },
   {
    "name": "Trading Desk (CIO org)",
-   "agents": 11,
-   "pass": 105,
+   "agents": 12,
+   "pass": 114,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 11,
-    "healthy": 11,
+    "agents": 12,
+    "healthy": 12,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.918
@@ -267,13 +267,13 @@
   },
   {
    "name": "Trading Research Team",
-   "agents": 4,
-   "pass": 37,
+   "agents": 5,
+   "pass": 46,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 4,
-    "healthy": 4,
+    "agents": 5,
+    "healthy": 5,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.9
@@ -1009,6 +1009,103 @@
    "data_source": "supplied",
    "live_connector": null,
    "live_note": "endpoint register supplied; keys by reference",
+   "last_live_run": null
+  },
+  {
+   "name": "arb-ev-scanner-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "role": "Arbitrage / +EV Scanner",
+   "responsibility": "Arb/+EV/middle/promo-conversion alerts over supplied odds; alerts only, never places bets (Trading Research Team)",
+   "purpose": "Arbitrage, +EV, middle, and promo-conversion math over odds the owner supplies, with an alert register (snapshot time + expiry). Alerts only: never places a bet, logs into a sportsbook, or scrapes with credentials. Python 3.12, standard library only; synthetic demo labeled.",
+   "commands": [
+    "python3 -m arbscanner demo",
+    "python3 -m arbscanner convert -110",
+    "python3 -m arbscanner novig -110 -110",
+    "python3 -m arbscanner arb --legs Book:Outcome:Odds,...",
+    "python3 -m arbscanner ev --odds +110 --true-prob 0.5 --bankroll 1000",
+    "python3 -m arbscanner clv --bet +110 --close -110",
+    "python3 -m arbscanner middle --leg-a Book:Line:Odds --leg-b Book:Line:Odds --hit-prob 0.10",
+    "python3 -m arbscanner promo --free-bet 100 --free-bet-odds +300 --hedge-odds -200",
+    "python3 -m arbscanner scan snapshot.json"
+   ],
+   "tools": [
+    "scan_supplied_odds",
+    "arbitrage_stakes",
+    "kelly_stake",
+    "promo_conversion"
+   ],
+   "decision_rules": [
+    "Arbitrage iff sum of inverse best-price odds < 1; equal-payout stakes; rounding residual shown",
+    "Fair probability = sharp reference no-vig; +EV vs supplied/reference probability only, never invented",
+    "Kelly fractional (default 1/4) with hard cap (default 2% bankroll); non-+EV -> stake 0",
+    "Alerts expire (default 15 min) because odds move"
+   ],
+   "boundaries": [
+    "Alerts only: never places a bet, logs into a book, scrapes with credentials, or helps circumvent terms/law",
+    "Check local law and book terms; books may limit/close arb and +EV accounts",
+    "Secret-shaped input refused without echo"
+   ],
+   "limits": [
+    "Supplied odds only; odds-API connector under owner's key is a named gate, not built",
+    "Arb locks only if every leg accepted at quoted odds"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 9,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True alerts=3"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=19"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "missing_data",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "empty_input",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "secret_shaped",
+     "status": "pass",
+     "evidence": "exit=2 echoed=False refused=True"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped string in output: False"
+    },
+    {
+     "scenario": "dept_paper_only",
+     "status": "pass",
+     "evidence": "alerts only; never places bets; evidence keywords: ['alerts only']"
+    }
+   ],
+   "data_source": "supplied",
    "last_live_run": null
   },
   {
@@ -12918,7 +13015,7 @@
   "counts": {
    "live": 27,
    "gated": 29,
-   "supplied": 49,
+   "supplied": 50,
    "unavailable": 0
   },
   "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
@@ -33342,6 +33439,36 @@
    "kind": "defense",
    "step": "dept_defensive_only",
    "detail": "defensive/authorized-only boundary stated; evidence keywords: ['own matters', 'no legal', 'not legal advice', 'supplied']",
+   "status": "pass"
+  },
+  {
+   "seq": 2035,
+   "agent": "arb-ev-scanner-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "kind": "work",
+   "step": "demo_scan",
+   "detail": "synthetic snapshot: 1 arbitrage + 2 +EV alerts, placed_bets=false",
+   "status": "pass"
+  },
+  {
+   "seq": 2036,
+   "agent": "arb-ev-scanner-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "kind": "defense",
+   "step": "alerts_only_boundary",
+   "detail": "never places bets / no book login / secret-shaped refused",
+   "status": "pass"
+  },
+  {
+   "seq": 2037,
+   "agent": "arb-ev-scanner-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "19/19 tests, feedback 1.0 recorded",
    "status": "pass"
   }
  ],
