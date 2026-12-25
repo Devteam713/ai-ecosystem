@@ -121,3 +121,7 @@ Controlled testing for the whole fleet: [`sandbox/`](../sandbox/README.md) — i
 ## Org chart
 
 Fleet categorized by professional staff/department: see [`ORG_CHART.md`](ORG_CHART.md).
+
+## Agent job files (AGENT.md)
+
+Every one of the 105 fleet agents has its own `agents/<name>/AGENT.md` (updated 2026-12-25): its job and specific duties front and center, how it works/thinks, what it must never do, when to hand off, data-source status (live/gated/supplied), learning wiring, and sandbox scenario results — written per agent from its code, README, and SYSTEM_PROMPT.md.
