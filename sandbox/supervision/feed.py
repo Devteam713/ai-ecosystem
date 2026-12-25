@@ -72,6 +72,51 @@ def sanitize(value):
     return value
 
 
+
+# Public-posture generalization: the feed is world-readable, so owner
+# account specifics (which payment/bank/database provider, sign-in
+# state wording, institution counts, rotation specifics) are mapped to
+# generic categories. Private detail stays in the local audit only.
+# Counts (live/gated/supplied) are never altered by this mapping.
+PUBLIC_GENERALIZATIONS = [
+    (re.compile(r"(?i)stripe(\+shopify|\+plaid)?"), "payment"),
+    (re.compile(r"(?i)plaid(?![\w])"), "bank-data"),
+    (re.compile(r"(?i)shopify"), "storefront"),
+    (re.compile(r"(?i)mongodb[- ]?atlas|atlas mcp"), "database"),
+    (re.compile(r"(?i)health connect"), "health-data"),
+    (re.compile(r"(?i)vercel[- ]billing"), "hosting-billing"),
+    (re.compile(r"(?i)vercel"), "hosting"),
+    (re.compile(r"(?i)gmail"), "mail"),
+    (re.compile(r"(?i)google calendar"), "calendar"),
+    (re.compile(r"(?i)telegram(\+x)?"), "social"),
+    (re.compile(r"(?i)sign-in expired"), "sign-in required"),
+    (re.compile(r"(?i)connected, \d+ institutions? \(partial coverage\)"),
+     "connected; coverage partial"),
+    (re.compile(r"(?i)\d+ institutions? linked"), "bank coverage partial"),
+    (re.compile(r"(?i)secret rotation pending"),
+     "credential rotation pending"),
+    # Personal financial specifics (e.g. a named property price) never
+    # belong in the public feed; synthetic demo amounts are unaffected
+    # because they are not tied to the owner's goals.
+    (re.compile(r"(?i)house goal: \$[\d,]+ is the property price;?"),
+     "house goal: property price is owner-private;"),
+]
+
+
+def generalize_public(value):
+    """Map owner-account specifics to generic public categories."""
+    if isinstance(value, str):
+        for pat, repl in PUBLIC_GENERALIZATIONS:
+            value = pat.sub(repl, value)
+        return value
+    if isinstance(value, list):
+        return [generalize_public(v) for v in value]
+    if isinstance(value, dict):
+        return {k: generalize_public(v) for k, v in value.items()
+                if k != "institutions_linked"}
+    return value
+
+
 def assert_no_secrets(feed):
     blob = json.dumps(feed)
     for pat in SECRET_PATTERNS:
@@ -139,7 +184,7 @@ def build_feed(results=None, state=None, now=None, live=None):
         if na:
             gaps.append({"agent": name, "not_applicable": na,
                          "reason": "no documented file-input command"})
-        agents.append(sanitize({
+        agents.append(generalize_public(sanitize({
             "name": name,
             "department": agent.get("department") or "unavailable",
             "team": agent.get("team") or None,
@@ -160,12 +205,13 @@ def build_feed(results=None, state=None, now=None, live=None):
             "scenarios": rows,
             "data_source": (live_by_agent.get(name) or {}).get(
                 "data_source", "supplied"),
-            "live_connector": (live_by_agent.get(name) or {}).get(
-                "connector"),
-            "live_note": (live_by_agent.get(name) or {}).get("note"),
-            "last_live_run": (live_by_agent.get(name) or {}).get(
-                "last_run"),
-        }))
+            "live_connector": generalize_public(
+                (live_by_agent.get(name) or {}).get("connector")),
+            "live_note": generalize_public(
+                (live_by_agent.get(name) or {}).get("note")),
+            "last_live_run": generalize_public(
+                (live_by_agent.get(name) or {}).get("last_run")),
+        })))
         # Stream: recorded steps only — CLI commands (work) then the
         # scenario evidence (defense/training) from the sandbox battery.
         for cmd in agent.get("commands", []):
@@ -251,15 +297,15 @@ def build_feed(results=None, state=None, now=None, live=None):
              "not_applicable": c["not_applicable"]}
             for name, c in sorted(defense.items())],
         "agents": agents,
-        "live_connectors": sanitize({
+        "live_connectors": generalize_public(sanitize({
             "generated_at": (live or {}).get("generated_at")
             or "unavailable",
             "counts": (live or {}).get("counts") or "unavailable",
             "note": (live or {}).get("note") or "unavailable",
             "blockers": (live or {}).get("blockers") or [],
-        }),
-        "stream": sanitize(stream),
-        "gaps": gaps,
+        })),
+        "stream": generalize_public(sanitize(stream)),
+        "gaps": generalize_public(gaps),
     }
     assert_no_secrets(feed)
     return feed

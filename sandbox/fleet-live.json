@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-25T12:03:10Z",
+ "generated_at": "2026-12-25T12:48:08Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-24 23:03 ",
@@ -518,8 +518,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "plaid",
-   "live_note": "bank CSV exists via Plaid; chart-of-accounts mapping is the owner's call",
+   "live_connector": "bank-data",
+   "live_note": "bank export available; chart-of-accounts mapping is the owner's call",
    "last_live_run": null
   },
   {
@@ -767,7 +767,7 @@
    "live_connector": "sandbox",
    "live_note": "learning state from fleet-state",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -899,7 +899,7 @@
    ],
    "data_source": "supplied",
    "live_connector": null,
-   "live_note": "supplied experiment records; no torch on Chromebook",
+   "live_note": "supplied experiment records; heavy ML runtime not available locally",
    "last_live_run": null
   },
   {
@@ -1253,17 +1253,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC history as backtest input",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 50238.3,
+      "ETH": 1608.33,
+      "SOL": 62.22
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 50237.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -1558,7 +1558,7 @@
     "Assumption stated plainly: `amount`/`cost` are **row totals**, not unit"
    ],
    "boundaries": [
-    "Real data gate:** the owner supplies the export. No Stripe/Shopify/bank/",
+    "Real data gate:** the owner supplies the export. No payment/storefront/bank/",
     "ads connectors are built or claimed; adding one is a separate,",
     "explicitly-approved step with its own credentials.",
     "Row-total assumption for amount/cost (above); multi-currency exports",
@@ -1635,8 +1635,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "stripe",
-   "live_note": "Stripe sign-in expired",
+   "live_connector": "payment",
+   "live_note": "payment connector sign-in required",
    "last_live_run": null
   },
   {
@@ -1744,7 +1744,7 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "gmail",
+   "live_connector": "mail",
    "live_note": "job-mail tracking scope is the owner's pick; never invents history",
    "last_live_run": null
   },
@@ -1977,7 +1977,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet + supervision state as strategy input",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -2027,7 +2027,7 @@
    ],
    "boundaries": [
     "Real data gate:** the owner supplies the export. No QuickBooks/bank/",
-    "Stripe connectors are built or claimed; adding one is a separate,",
+    "payment connectors are built or claimed; adding one is a separate,",
     "explicitly-approved step with its own credentials.",
     "Monthly granularity. The 13-week forecast is a planning model with",
     "stated assumptions, not a prediction; derived inflow/outflow are",
@@ -2108,8 +2108,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "plaid",
-   "live_note": "needs Plaid->financials-CSV mapping sign-off (account categorization is the owner's call)",
+   "live_connector": "bank-data",
+   "live_note": "needs bank-data-to-financials mapping sign-off (account categorization is the owner's call)",
    "last_live_run": null
   },
   {
@@ -2238,13 +2238,13 @@
     }
    ],
    "data_source": "live",
-   "live_connector": "gmail+calendar",
+   "live_connector": "mail+calendar",
    "live_note": "unread count + next-7d event count; titles withheld",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Gmail + Google Calendar (counts only)",
+     "source": "mail + calendar (counts only)",
      "unread_estimate": 201,
      "events_next_7d": 3,
      "titles_subjects": "withheld from public feed",
@@ -2353,7 +2353,7 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "vercel",
+   "live_connector": "hosting",
    "live_note": "billing export not exposed by connector; supplied CSV only",
    "last_live_run": null
   },
@@ -2381,7 +2381,7 @@
     "Missing fields are unavailable with a reason, never invented. Example"
    ],
    "boundaries": [
-    "No Telegram/Discord/etc. connection; real numbers need the owner's export,",
+    "No social/Discord/etc. connection; real numbers need the owner's export,",
     "and acting on a recorded decision (posting, removing) is the owner's tap in",
     "Churn proxy and active ratio are bounded by the supplied snapshots."
    ],
@@ -2450,7 +2450,7 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "telegram",
+   "live_connector": "social",
    "live_note": "channel stats not exposed; posts approval-gated",
    "last_live_run": null
   },
@@ -2678,7 +2678,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet context signals from supervision state",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -2807,17 +2807,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC/ETH/SOL prices + OHLC stats; paper only",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 50238.3,
+      "ETH": 1608.33,
+      "SOL": 62.22
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 50237.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -2928,8 +2928,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "stripe",
-   "live_note": "renewal data needs Stripe reauth",
+   "live_connector": "payment",
+   "live_note": "renewal data needs payment connector reauth",
    "last_live_run": null
   },
   {
@@ -3059,7 +3059,7 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "gmail",
+   "live_connector": "mail",
    "live_note": "mailbox triage scope (which labels) is the owner's pick; never sends",
    "last_live_run": null
   },
@@ -3281,8 +3281,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "mongodb-atlas",
-   "live_note": "Atlas MCP secret rotation pending; no DB connection",
+   "live_connector": "database",
+   "live_note": "database credential rotation pending; no DB connection",
    "last_live_run": null
   },
   {
@@ -3634,7 +3634,7 @@
    "live_connector": "github",
    "live_note": "repo docs inventory/freshness",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -3651,7 +3651,7 @@
    "team": null,
    "role": "E-commerce Manager",
    "responsibility": "Catalog, margin/pricing, inventory alerts, order analytics, listing quality",
-   "purpose": "Store math over data **you supply**: product catalog (SKU/price/cost/ stock, duplicate/missing-SKU issues), margin & markup calculator, price-for-target-margin including fees, inventory low-stock alerts with suggested reorder quantities, order analytics from CSV (revenue, AOV, top products, refund rate), and a listing-quality checklist score. Python 3.12, standard library only; no network. **No store connection is built or claimed** \u2014 nothing reads or changes Shopify/Amazon/etc., and nothing is ordered automatically. Missing fields are unavailable with a reason, never invented. Example data is labeled synthetic everywhere.",
+   "purpose": "Store math over data **you supply**: product catalog (SKU/price/cost/ stock, duplicate/missing-SKU issues), margin & markup calculator, price-for-target-margin including fees, inventory low-stock alerts with suggested reorder quantities, order analytics from CSV (revenue, AOV, top products, refund rate), and a listing-quality checklist score. Python 3.12, standard library only; no network. **No store connection is built or claimed** \u2014 nothing reads or changes storefront/Amazon/etc., and nothing is ordered automatically. Missing fields are unavailable with a reason, never invented. Example data is labeled synthetic everywhere.",
    "commands": [
     "python3 -m ecommerce demo",
     "python3 -m ecommerce catalog   catalog.json",
@@ -3738,8 +3738,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "stripe+shopify",
-   "live_note": "Stripe sign-in expired",
+   "live_connector": "payment+storefront",
+   "live_note": "payment connector sign-in required",
    "last_live_run": null
   },
   {
@@ -3864,7 +3864,7 @@
    "live_connector": "github",
    "live_note": "ai-ecosystem repo scan + open PR/issue counts",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -4104,10 +4104,10 @@
    "live_connector": "calendar",
    "live_note": "schedule load counts; booking drafts only",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Google Calendar (counts only)",
+     "source": "calendar (counts only)",
      "events_next_7d": 3,
      "agent_ran": true
     },
@@ -4229,10 +4229,10 @@
    "live_connector": "calendar",
    "live_note": "next-7d events normalized; titles withheld from public feed",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Google Calendar (counts only)",
+     "source": "calendar (counts only)",
      "events_next_7d": 3,
      "agent_ran": true
     },
@@ -4351,10 +4351,10 @@
    "live_connector": "calendar",
    "live_note": "event counts only; no family details in feed",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Google Calendar (counts only)",
+     "source": "calendar (counts only)",
      "events_next_7d": 3,
      "agent_ran": true
     },
@@ -4366,8 +4366,8 @@
    "department": "Finance Department (CFO org)",
    "team": null,
    "role": "Personal CFO",
-   "responsibility": "Read-only Plaid net worth/spending/recurring briefs (the owner's personal finances)",
-   "purpose": "Read-only AI CFO over the owner's Plaid-linked accounts. Connect every account, asset, and position; Firefly reports net worth, cash vs invested vs debt, liquidity runway, spending, recurring bills, upcoming due dates, concentration/anomaly flags \u2014 every figure labeled with the accounts and dates it covers.",
+   "responsibility": "Read-only bank-data net worth/spending/recurring briefs (the owner's personal finances)",
+   "purpose": "Read-only AI CFO over the owner's bank-data-linked accounts. Connect every account, asset, and position; Firefly reports net worth, cash vs invested vs debt, liquidity runway, spending, recurring bills, upcoming due dates, concentration/anomaly flags \u2014 every figure labeled with the accounts and dates it covers.",
    "commands": [
     "python3 -m firefly brief [--days 90]",
     "python3 -m firefly accounts",
@@ -4386,7 +4386,7 @@
    "decision_rules": [],
    "boundaries": [
     "Coverage = linked accounts only.** One institution linked today;",
-    "add more through Plaid's add-account flow before calling any total",
+    "add more through bank-data's add-account flow before calling any total",
     "complete. Partial coverage is flagged in every brief.",
     "Brokerage holdings** appear only if an investment account is",
     "linked; otherwise Firefly says so instead of showing zero.",
@@ -4394,7 +4394,7 @@
     "Read-only forever:** no moving money, paying bills, or trading",
     "capability exists in this package. General information, not",
     "personalized financial advice.",
-    "Recurring amounts are Plaid-detected streams (active only);",
+    "Recurring amounts are bank-data-detected streams (active only);",
     "`average_amount` can include one-offs \u2014 verify before quoting a"
    ],
    "limits": [],
@@ -4454,14 +4454,13 @@
     }
    ],
    "data_source": "live",
-   "live_connector": "plaid",
+   "live_connector": "bank-data",
    "live_note": "read-only CFO brief; public summary redacted to coverage/status",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Plaid (read-only)",
-     "institutions_linked": 1,
+     "source": "bank-data connector (read-only)",
      "needs_reauth": false,
      "coverage": "partial",
      "balances": "withheld from public feed",
@@ -4944,8 +4943,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "plaid",
-   "live_note": "could scan Plaid transactions; scope sign-off is the owner's",
+   "live_connector": "bank-data",
+   "live_note": "could scan bank transactions; scope sign-off is the owner's",
    "last_live_run": null
   },
   {
@@ -5374,8 +5373,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "health-connect",
-   "live_note": "Health Connect not verified connected",
+   "live_connector": "health-data",
+   "live_note": "health-data connector not verified connected",
    "last_live_run": null
   },
   {
@@ -5468,8 +5467,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "health-connect",
-   "live_note": "Health Connect not verified connected",
+   "live_connector": "health-data",
+   "live_note": "health-data connector not verified connected",
    "last_live_run": null
   },
   {
@@ -6077,13 +6076,13 @@
     }
    ],
    "data_source": "live",
-   "live_connector": "vercel",
+   "live_connector": "hosting",
    "live_note": "deployment health snapshot; drafts only",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Vercel connector",
+     "source": "hosting connector",
      "connected": true,
      "note": "deployment reads available; no infra changes",
      "agent_ran": true
@@ -6774,7 +6773,7 @@
    "live_connector": "sandbox",
    "live_note": "curriculum state from learning core",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -7024,17 +7023,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC daily OHLC regime/levels",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 50238.3,
+      "ETH": 1608.33,
+      "SOL": 62.22
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 50237.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -7171,8 +7170,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "stripe",
-   "live_note": "campaign revenue needs Stripe reauth",
+   "live_connector": "payment",
+   "live_note": "campaign revenue needs payment connector reauth",
    "last_live_run": null
   },
   {
@@ -8249,7 +8248,7 @@
    ],
    "boundaries": [
     "Real data gate:** the owner maintains the store, including competitor",
-    "prices and their sources. No billing/Stripe or scraping connectors",
+    "prices and their sources. No billing/payment or scraping connectors",
     "are built or claimed; adding one is a separate, explicitly-approved",
     "step with its own credentials.",
     "The elasticity model is one equation under stated assumptions. It",
@@ -8322,8 +8321,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "stripe",
-   "live_note": "Stripe sign-in expired; prices supplied until reauth",
+   "live_connector": "payment",
+   "live_note": "payment connector sign-in required; prices supplied until reauth",
    "last_live_run": null
   },
   {
@@ -8685,8 +8684,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "stripe+plaid",
-   "live_note": "Stripe sign-in expired; Plaid mapping unsigned",
+   "live_connector": "payment+bank-data",
+   "live_note": "payment connector sign-in required; bank-data mapping unsigned",
    "last_live_run": null
   },
   {
@@ -8808,7 +8807,7 @@
    "live_connector": "github",
    "live_note": "datapack drift vs repo docs",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -8932,7 +8931,7 @@
    "live_connector": "github",
    "live_note": "repo test/CI surface from GitHub + sandbox results",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -9397,7 +9396,7 @@
    "live_connector": "sandbox",
    "live_note": "agent registry from fleet index",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -9413,7 +9412,7 @@
    "team": null,
    "role": "Wealth Advisor",
    "responsibility": "Goals, manual assets/debt, net-worth planning, alerts (read-only, cannot trade)",
-   "purpose": "the owner's read-only financial advisor agent: Firefly CFO analysis (Plaid) plus durable advisor memory, manual assets, debt/goal/tax/retirement planners, proactive alerts, a document vault index, and read-only Rekit paper-trading status. Original Rekit/Firefly naming and copy.",
+   "purpose": "the owner's read-only financial advisor agent: Firefly CFO analysis (bank-data) plus durable advisor memory, manual assets, debt/goal/tax/retirement planners, proactive alerts, a document vault index, and read-only Rekit paper-trading status. Original Rekit/Firefly naming and copy.",
    "commands": [
     "python3 -m advisor brief [--days 90]",
     "python3 -m advisor goals",
@@ -9442,16 +9441,16 @@
     "pay bills, or place trades. Rekit live gates are untouched: spot-only,"
    ],
    "boundaries": [
-    "Coverage = linked Plaid accounts + what the owner enters manually. Link",
-    "more institutions/brokerage through Plaid add-account for a complete",
+    "Coverage = linked bank-data accounts + what the owner enters manually. Link",
+    "more institutions/brokerage through bank-data add-account for a complete",
     "picture; partial coverage is flagged, never hidden.",
-    "House goal: property price is not the savings target; the owner sets the target",
+    "house goal: property price is owner-private; the owner sets the target",
     "(down payment + closing) \u2014 unset until he does.",
     "Manual valuations are user-entered with dates; >90 days = stale flag.",
     "Tax/retirement planners are educational with explicit assumed",
     "inputs; no tax-law figures are asserted. Not a licensed advisor,",
     "not SOC 2 certified, no user/AUM claims. Educational only.",
-    "Balances are Plaid last-reported, not live."
+    "Balances are bank-data last-reported, not live."
    ],
    "limits": [],
    "has_demo": false,
@@ -9510,14 +9509,13 @@
     }
    ],
    "data_source": "live",
-   "live_connector": "plaid",
-   "live_note": "advisor brief over Plaid + manual store; redacted summary",
+   "live_connector": "bank-data",
+   "live_note": "advisor brief over bank data + manual store; redacted summary",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Plaid (read-only)",
-     "institutions_linked": 1,
+     "source": "bank-data connector (read-only)",
      "needs_reauth": false,
      "coverage": "partial",
      "balances": "withheld from public feed",
@@ -9636,7 +9634,7 @@
    "live_connector": "github",
    "live_note": "latest commits/releases of ai-ecosystem",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -9884,8 +9882,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "stripe",
-   "live_note": "cohorts need Stripe reauth",
+   "live_connector": "payment",
+   "live_note": "cohorts need payment connector reauth",
    "last_live_run": null
   },
   {
@@ -10118,17 +10116,17 @@
    "live_connector": "kraken-public",
    "live_note": "live prices into paper risk checks; no orders",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 50238.3,
+      "ETH": 1608.33,
+      "SOL": 62.22
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 50237.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -10854,8 +10852,8 @@
     }
    ],
    "data_source": "gated",
-   "live_connector": "telegram+x",
-   "live_note": "Telegram bot is post-only under standing auth; no read feed wired",
+   "live_connector": "social",
+   "live_note": "social bot is post-only under standing auth; no read feed wired",
    "last_live_run": null
   },
   {
@@ -11095,13 +11093,13 @@
     }
    ],
    "data_source": "live",
-   "live_connector": "vercel",
+   "live_connector": "hosting",
    "live_note": "deployment status counts; no infra changes",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Vercel connector",
+     "source": "hosting connector",
      "connected": true,
      "note": "deployment reads available; no infra changes",
      "agent_ran": true
@@ -11213,13 +11211,13 @@
     }
    ],
    "data_source": "live",
-   "live_connector": "vercel",
+   "live_connector": "hosting",
    "live_note": "deployment state into status draft; never posts",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
-     "source": "Vercel connector",
+     "source": "hosting connector",
      "connected": true,
      "note": "deployment reads available; no infra changes",
      "agent_ran": true
@@ -11484,7 +11482,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet registry/health from supervision state",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -12065,7 +12063,7 @@
    "live_connector": "cisa-kev",
    "live_note": "KEV entries as intel register input",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV catalog (public)",
@@ -12659,17 +12657,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC realized volatility",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 50238.3,
+      "ETH": 1608.33,
+      "SOL": 62.22
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 50237.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -12799,7 +12797,7 @@
    "live_connector": "cisa-kev",
    "live_note": "real KEV catalog into intake/queue",
    "last_live_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-25T12:46:28Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV catalog (public)",
@@ -12916,19 +12914,19 @@
   }
  ],
  "live_connectors": {
-  "generated_at": "2026-12-25T12:01:25Z",
+  "generated_at": "2026-12-25T12:46:28Z",
   "counts": {
    "live": 27,
    "gated": 29,
    "supplied": 49,
    "unavailable": 0
   },
-  "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, the owner tap needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
+  "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
   "blockers": [
    {
-    "connector": "stripe",
-    "state": "sign-in expired",
-    "tap": "the owner reauthenticates Stripe connector (Sentenial-X account)",
+    "connector": "payment",
+    "state": "sign-in required",
+    "tap": "Owner reauthenticates the payment connector",
     "agents_blocked": [
      "business-analytics-agent",
      "pricing-agent",
@@ -12940,9 +12938,9 @@
     ]
    },
    {
-    "connector": "plaid",
-    "state": "connected, 1 institution (partial coverage)",
-    "tap": "the owner links more institutions via Plaid add-account; signs off account categorization for CFO/P&L/bookkeeping mapping",
+    "connector": "bank-data",
+    "state": "connected; coverage partial",
+    "tap": "Owner expands bank-data coverage and signs off account categorization for finance mapping",
     "agents_blocked": [
      "cfo-finance-agent",
      "accounting-bookkeeping-agent",
@@ -12952,7 +12950,7 @@
    {
     "connector": "market-data",
     "state": "crypto public feed only",
-    "tap": "the owner picks/pays an equities+options+FX feed if wanted",
+    "tap": "Owner picks a paid equities/options/FX feed if wanted",
     "agents_blocked": [
      "stocks-etf-agent",
      "options-trader-agent",
@@ -12962,7 +12960,7 @@
    {
     "connector": "siem/idp",
     "state": "not connected",
-    "tap": "the owner supplies log/access exports or connects a SIEM/IdP",
+    "tap": "Owner supplies log/access exports or connects a SIEM/IdP",
     "agents_blocked": [
      "threat-detection-agent",
      "threat-hunting-agent",
@@ -12970,35 +12968,35 @@
     ]
    },
    {
-    "connector": "gmail-scope",
+    "connector": "mail-scope",
     "state": "connected; triage scope unpicked",
-    "tap": "the owner picks labels/scope for support + career mail tracking",
+    "tap": "Owner picks labels/scope for support + career mail tracking",
     "agents_blocked": [
      "customer-support-agent",
      "career-agent"
     ]
    },
    {
-    "connector": "mongodb-atlas",
-    "state": "secret rotation pending",
-    "tap": "the owner rotates Atlas MCP secret, then DB admin can read cluster state",
+    "connector": "database",
+    "state": "credential rotation pending",
+    "tap": "Owner rotates the database credential, then DB admin can read cluster state",
     "agents_blocked": [
      "database-admin-agent"
     ]
    },
    {
-    "connector": "health-connect",
+    "connector": "health-data",
     "state": "not verified connected",
-    "tap": "the owner connects Health Connect if he wants health agents live",
+    "tap": "Owner connects a health-data source if health agents should go live",
     "agents_blocked": [
      "health-agent",
      "health-wellness-agent"
     ]
    },
    {
-    "connector": "vercel-billing",
+    "connector": "hosting-billing",
     "state": "deployments readable, billing export not exposed",
-    "tap": "the owner supplies billing CSV for cloud-cost, or picks a billing API",
+    "tap": "Owner supplies a billing export for cloud-cost, or picks a billing API",
     "agents_blocked": [
      "cloud-cost-agent"
     ]

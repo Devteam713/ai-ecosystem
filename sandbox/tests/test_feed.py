@@ -4,7 +4,8 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from supervision.feed import assert_no_secrets, build_feed, sanitize
+from supervision.feed import (assert_no_secrets, build_feed,
+                              generalize_public, sanitize)
 
 RESULTS = {
     "generated": "2026-12-24 23:03",
@@ -52,6 +53,23 @@ class FeedTest(unittest.TestCase):
             assert_no_secrets({"x": "sk-" + "a" * 24})
         with self.assertRaises(SystemExit):
             assert_no_secrets({"x": "/home/someone/secret.txt"})
+
+    def test_generalize_public_blockers(self):
+        raw = {"connector": "stripe", "state": "sign-in expired",
+               "tap": "reauthenticate Stripe (Sentenial-X account)",
+               "nested": [{"connector": "plaid",
+                           "state": "connected, 1 institution "
+                                    "(partial coverage)",
+                           "institutions_linked": 1}],
+               "db": "Atlas MCP secret rotation pending"}
+        out = generalize_public(raw)
+        blob = str(out).lower()
+        for needle in ("stripe", "plaid", "atlas", "1 institution",
+                       "institutions_linked", "sign-in expired"):
+            self.assertNotIn(needle, blob)
+        self.assertIn("payment", blob)
+        self.assertIn("bank-data", blob)
+        self.assertIn("credential rotation pending", blob)
 
     def test_sanitize_strips_paths(self):
         self.assertEqual(sanitize("/home/someone/workspace/x/y.py"), "x/y.py")
