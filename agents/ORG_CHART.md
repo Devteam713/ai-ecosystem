@@ -1,6 +1,6 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 107 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106; +dex-trading-agent 2026-12-25, fleet 107)
+**Fleet:** 117 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106; +dex-trading-agent 2026-12-25, fleet 107; +Problem-Solving Swarm 4 + Crypto Algorithms 6 on 2026-12-25, fleet 117, 12 teams)
 **Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent; +12 team agents 2026-12-24 (135 tests, initial training recorded); +8 Red/Blue Team agents 2026-12-24 (120 tests, initial training recorded); +8 Tech Outage/Investigation agents 2026-12-24 (113 tests, initial training recorded). Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
@@ -46,7 +46,7 @@ Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-f
 | payroll-agent | Payroll Manager | Masked pay register, gross-to-net with user-supplied rates only, approval-gated finalize — no payments sent |
 | accounting-bookkeeping-agent | Bookkeeper / Staff Accountant | Chart of accounts, balanced double-entry journal, trial balance, bank reconciliation, period close |
 
-## Trading Desk (CIO org) — 13 staff
+## Trading Desk (CIO org) — 19 staff
 Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk lead: backtesting-agent for validation). Paper/education only — no live orders, keys, or profit promises.
 
 | Agent | Professional role | Responsibility |
@@ -64,6 +64,12 @@ Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk
 | trade-journal-agent | Trade Journal Analyst | Journal analytics, mistake tagging, rule-adherence scoring, expectancy (Trading Research Team) |
 | arb-ev-scanner-agent | Arbitrage / +EV Scanner | Arb/+EV/middle/promo-conversion alerts over supplied odds; alerts only, never places bets (Trading Research Team) |
 | dex-trading-agent | DEX Trader (paper first) | AMM quotes/routes, fail-closed honeypot/risk gate, paper engine with caps/lockout/exits; never signs or sends (Trading Research Team) |
+| hash-merkle-agent | Hash & Merkle Engineer | SHA-256/double/SHA3/pure-Python Keccak-256, merkle root/proof/verify (Crypto Algorithms Team) |
+| signatures-keys-agent | Signatures & Keys (verify-only) | secp256k1 ECDSA verify-only, malleability flag, fingerprint; never keys/seeds/signing (Crypto Algorithms Team) |
+| consensus-finality-agent | Consensus & Finality Analyst | PoW difficulty/retarget, PoS selection simulation labeled, 2/3 finality quorum, fork choice (Crypto Algorithms Team) |
+| encoding-addresses-agent | Encoding & Addresses Engineer | Base58Check/bech32/EIP-55/varint validation, no key handling (Crypto Algorithms Team) |
+| zk-concepts-agent | ZK Concepts Engineer | Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team) |
+| onchain-forensics-agent | On-chain Forensics Analyst | Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team) |
 
 ## Revenue Department (CRO org) — 19 staff
 Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-crm-agent as pipeline lead).
@@ -104,7 +110,7 @@ Reports to: Chief of Staff. Department head role: Chief Operating Officer (opera
 
 | inventory-warehouse-agent | Inventory / Warehouse Manager | SKU/bin stock, cycle counts, reorder alerts, ABC, shrinkage |
 
-## Technology Department (CTO org) — 21 staff
+## Technology Department (CTO org) — 25 staff
 Reports to: Chief of Staff. Department head role: Chief Technology Officer (engineering-devops-agent).
 
 | Agent | Professional role | Responsibility |
@@ -130,6 +136,10 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | sre-reliability-agent | SRE / Reliability Engineer | SLO/error-budget from supplied metrics, toil log, reliability backlog (Tech Outage Team) |
 | root-cause-analysis-agent | Root Cause Analyst | 5-whys/fishbone, contributing factors, corrective actions, blameless postmortem draft (Tech Outage Team) |
 | status-comms-agent | Status & Communications Lead | Status page update drafts, customer impact summary, cadence tracker — never posts without approver (Tech Outage Team) |
+| swarm-coordinator-agent | Swarm Coordinator | Decomposes problems, assigns tasks, dependency/cycle/blocker escalation on shared board (Problem-Solving Swarm) |
+| swarm-researcher-agent | Swarm Researcher | Evidence gathering/scoring, gap detection on shared board (Problem-Solving Swarm) |
+| swarm-critic-agent | Swarm Critic / Verifier | Rubric critique, verification, debate scoring on shared board (Problem-Solving Swarm) |
+| swarm-synthesizer-agent | Swarm Synthesizer | Weighted consensus + synthesis from done tasks/evidence (Problem-Solving Swarm) |
 
 ## Legal, Risk & Security (General Counsel / CISO org) — 22 staff
 Reports to: Chief of Staff. Department head role: General Counsel / CISO.
@@ -185,13 +195,13 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 |---|---|---|
 | Executive Office | Chief of Staff | 4 |
 | Finance | CFO | 10 |
-| Trading Desk | CIO | 13 |
+| Trading Desk | CIO | 19 |
 | Revenue | CRO | 19 |
 | Operations | COO | 6 |
-| Technology | CTO | 21 |
+| Technology | CTO | 25 |
 | Legal, Risk & Security | General Counsel / CISO | 22 |
 | Knowledge & Development | Chief Knowledge Officer | 12 |
-| **Total** | | **107** |
+| **Total** | | **117** |
 
 ## Teams (cross-department groupings, added 2026-12-24)
 
@@ -277,3 +287,21 @@ Lawful, Erik's own matters/assets only; no doxxing or third-party personal-data 
 
 - 2026-12-25: +arb-ev-scanner-agent (19 tests) — fleet 105 → 106; Trading Desk 11 → 12, Trading Research Team 4 → 5. Alerts-only boundary: never places bets, no book logins/scraping credentials, check local law/book terms.
 - 2026-12-25: +dex-trading-agent (21 tests) — fleet 106 → 107; Trading Desk 12 → 13, Trading Research Team 5 → 6. Paper-only boundary: never signs/sends, no seed/private-key handling, live gate 50 closed paper trades + owner wallet + per-trade approval.
+
+### Problem-Solving Swarm — Technology Department (4)
+Agents collaborate via one shared JSON task board: coordinator decomposes/assigns/escalates blockers, researcher adds scored evidence, critic verifies/debates, synthesizer reaches weighted consensus and synthesizes only from done tasks + cited evidence. Team demo runs 22 sequential CLI steps on one board.
+- swarm-coordinator-agent — decomposition, assignment, ready/cycle/blocker escalation
+- swarm-researcher-agent — evidence, source-quality scoring, gaps
+- swarm-critic-agent — rubric critique, verification, debate scoring
+- swarm-synthesizer-agent — weighted consensus, synthesis, blockers
+
+### Crypto Algorithms Team — Trading Desk (6)
+Blockchain/crypto algorithm agents, supplied data only. Verify-only signatures (never generate/store private keys or seeds, no signing), ZK concepts with no fake proofs, forensics heuristics labeled not proof, no live chain fetching.
+- hash-merkle-agent — SHA-256/double/SHA3/Keccak-256, merkle proofs
+- signatures-keys-agent — secp256k1 ECDSA verify-only, malleability, fingerprint
+- consensus-finality-agent — PoW/PoS/finality quorum/fork choice
+- encoding-addresses-agent — Base58Check/bech32/EIP-55/varint validation
+- zk-concepts-agent — circuit witness check, cost model, soundness
+- onchain-forensics-agent — supplied-graph fan/peel/cluster/trace heuristics
+
+- 2026-12-25: +Problem-Solving Swarm 4 + Crypto Algorithms 6 (129 tests) — fleet 107 → 117; Technology 21 → 25, Trading Desk 13 → 19, teams 10 → 12.

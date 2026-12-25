@@ -1,0 +1,82 @@
+{
+  "_synthetic": true,
+  "label": "SYNTHETIC demo tx graph -- invented addresses/amounts, not real chain data",
+  "transactions": [
+    {
+      "id": "synthetic-tx-1",
+      "inputs": [
+        {
+          "address": "synthetic-addr-A",
+          "amount": 10.0
+        }
+      ],
+      "outputs": [
+        {
+          "address": "synthetic-addr-pay1",
+          "amount": 1.0
+        },
+        {
+          "address": "synthetic-addr-change1",
+          "amount": 8.99
+        }
+      ]
+    },
+    {
+      "id": "synthetic-tx-2",
+      "inputs": [
+        {
+          "address": "synthetic-addr-change1",
+          "amount": 8.99
+        }
+      ],
+      "outputs": [
+        {
+          "address": "synthetic-addr-pay2",
+          "amount": 1.0
+        },
+        {
+          "address": "synthetic-addr-change2",
+          "amount": 7.98
+        }
+      ]
+    },
+    {
+      "id": "synthetic-tx-3",
+      "inputs": [
+        {
+          "address": "synthetic-addr-change2",
+          "amount": 7.98
+        }
+      ],
+      "outputs": [
+        {
+          "address": "synthetic-addr-pay3",
+          "amount": 1.0
+        },
+        {
+          "address": "synthetic-addr-change3",
+          "amount": 6.97
+        }
+      ]
+    },
+    {
+      "id": "synthetic-tx-4",
+      "inputs": [
+        {
+          "address": "synthetic-addr-X",
+          "amount": 2.0
+        },
+        {
+          "address": "synthetic-addr-Y",
+          "amount": 3.0
+        }
+      ],
+      "outputs": [
+        {
+          "address": "synthetic-addr-Z",
+          "amount": 4.99
+        }
+      ]
+    }
+  ]
+}

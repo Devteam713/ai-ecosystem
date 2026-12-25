@@ -1,0 +1,162 @@
+{
+  "board_id": "board-edb86c406650",
+  "problem": "Synthetic demo: choose a caching approach for a slow dashboard",
+  "synthetic": true,
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Measure the baseline",
+      "owner": "swarm-researcher-agent",
+      "status": "done",
+      "depends_on": [],
+      "evidence": [
+        {
+          "claim": "Synthetic baseline latency is 900ms",
+          "source": "synthetic measurement log",
+          "confidence": 0.8
+        }
+      ],
+      "critiques": [
+        {
+          "by": "swarm-critic-agent",
+          "score": 8.0,
+          "note": "Synthetic critique: baseline is clear"
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Profile and find the bottleneck",
+      "owner": "swarm-researcher-agent",
+      "status": "todo",
+      "depends_on": [
+        "T1"
+      ],
+      "evidence": [
+        {
+          "claim": "Synthetic cache hit rate would be 70%",
+          "source": "synthetic benchmark",
+          "confidence": 0.7
+        }
+      ],
+      "critiques": []
+    },
+    {
+      "id": "T3",
+      "title": "Propose an optimization",
+      "owner": "swarm-coordinator-agent",
+      "status": "todo",
+      "depends_on": [
+        "T2"
+      ],
+      "evidence": [],
+      "critiques": []
+    },
+    {
+      "id": "T4",
+      "title": "Critique trade-offs of the optimization",
+      "owner": "swarm-critic-agent",
+      "status": "todo",
+      "depends_on": [
+        "T3"
+      ],
+      "evidence": [],
+      "critiques": []
+    },
+    {
+      "id": "T5",
+      "title": "Verify improvement and synthesize result",
+      "owner": "swarm-critic-agent",
+      "status": "todo",
+      "depends_on": [
+        "T4"
+      ],
+      "evidence": [],
+      "critiques": []
+    }
+  ],
+  "proposals": [
+    {
+      "id": "P1",
+      "by": "swarm-researcher-agent",
+      "text": "Synthetic proposal: add a read-through cache",
+      "votes": {
+        "swarm-researcher-agent": 9.0,
+        "swarm-critic-agent": 8.0,
+        "swarm-synthesizer-agent": 8.0
+      }
+    },
+    {
+      "id": "P2",
+      "by": "swarm-coordinator-agent",
+      "text": "Synthetic proposal: rewrite the dashboard",
+      "votes": {
+        "swarm-researcher-agent": 4.0,
+        "swarm-critic-agent": 3.0
+      }
+    }
+  ],
+  "blockers": [],
+  "log": [
+    {
+      "agent": "swarm-coordinator-agent",
+      "action": "init",
+      "detail": "decomposed via performance template into 5 tasks"
+    },
+    {
+      "agent": "swarm-researcher-agent",
+      "action": "evidence",
+      "detail": "T1: claim added (source quality synthetic 0.25)"
+    },
+    {
+      "agent": "swarm-researcher-agent",
+      "action": "evidence",
+      "detail": "T2: claim added (source quality synthetic 0.25)"
+    },
+    {
+      "agent": "swarm-coordinator-agent",
+      "action": "update",
+      "detail": "T1: todo -> done"
+    },
+    {
+      "agent": "swarm-critic-agent",
+      "action": "critique",
+      "detail": "T1: score 8.0"
+    },
+    {
+      "agent": "swarm-researcher-agent",
+      "action": "propose",
+      "detail": "P1 proposed"
+    },
+    {
+      "agent": "swarm-coordinator-agent",
+      "action": "propose",
+      "detail": "P2 proposed"
+    },
+    {
+      "agent": "swarm-researcher-agent",
+      "action": "vote",
+      "detail": "P1: 9.0"
+    },
+    {
+      "agent": "swarm-critic-agent",
+      "action": "vote",
+      "detail": "P1: 8.0"
+    },
+    {
+      "agent": "swarm-synthesizer-agent",
+      "action": "vote",
+      "detail": "P1: 8.0"
+    },
+    {
+      "agent": "swarm-researcher-agent",
+      "action": "vote",
+      "detail": "P2: 4.0"
+    },
+    {
+      "agent": "swarm-critic-agent",
+      "action": "vote",
+      "detail": "P2: 3.0"
+    }
+  ]
+}

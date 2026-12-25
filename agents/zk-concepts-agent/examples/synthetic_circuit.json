@@ -1,0 +1,31 @@
+{
+  "_synthetic": true,
+  "label": "SYNTHETIC demo circuit: out = x^2 + x + 5 with x=3 -- not a real statement or witness",
+  "gates": [
+    {
+      "op": "mul",
+      "a": "x",
+      "b": "x",
+      "c": "x2"
+    },
+    {
+      "op": "add",
+      "a": "x2",
+      "b": "x",
+      "c": "y"
+    },
+    {
+      "op": "add",
+      "a": "y",
+      "b": "five",
+      "c": "out"
+    }
+  ],
+  "witness": {
+    "x": 3,
+    "x2": 9,
+    "y": 12,
+    "five": 5,
+    "out": 17
+  }
+}

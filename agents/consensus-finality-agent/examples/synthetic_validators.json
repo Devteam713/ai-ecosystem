@@ -1,0 +1,18 @@
+{
+  "_synthetic": true,
+  "label": "SYNTHETIC demo validators -- not a real validator set",
+  "validators": [
+    {
+      "id": "synthetic-validator-a",
+      "stake": 32
+    },
+    {
+      "id": "synthetic-validator-b",
+      "stake": 64
+    },
+    {
+      "id": "synthetic-validator-c",
+      "stake": 32
+    }
+  ]
+}

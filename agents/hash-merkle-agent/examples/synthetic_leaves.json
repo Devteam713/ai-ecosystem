@@ -1,0 +1,11 @@
+{
+  "_synthetic": true,
+  "label": "SYNTHETIC demo leaves -- not real data",
+  "leaves": [
+    "synthetic-leaf-alpha",
+    "synthetic-leaf-beta",
+    "synthetic-leaf-gamma",
+    "synthetic-leaf-delta",
+    "synthetic-leaf-epsilon"
+  ]
+}

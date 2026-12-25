@@ -1,0 +1,6 @@
+{
+  "_synthetic": true,
+  "label": "Public spec test vectors (EIP-55, BIP173) -- not Erik's addresses, not funded by him",
+  "eip55_example": "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
+  "bech32_example": "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4"
+}

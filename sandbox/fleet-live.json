@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-25T14:35:23Z",
+ "generated_at": "2026-12-25T15:43:37Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-24 23:03 ",
@@ -10,17 +10,17 @@
   "update_cadence": "Regenerated after each daily training cycle (~07:34 America/Chicago) and weekly full-fleet audit (Mon ~08:41 America/Chicago), then pushed to sandbox/fleet-live.json."
  },
  "totals": {
-  "agents": 107,
+  "agents": 117,
   "departments": 8,
-  "teams": 10,
-  "scenarios": 988,
-  "pass": 943,
+  "teams": 12,
+  "scenarios": 1038,
+  "pass": 993,
   "fail": 0,
   "not_applicable": 45,
-  "stream_steps": 2037,
-  "trained": 107,
+  "stream_steps": 2047,
+  "trained": 117,
   "training_outcomes": {
-   "success": 107
+   "success": 117
   },
   "lessons_created": 0
  },
@@ -111,13 +111,13 @@
   },
   {
    "name": "Technology Department (CTO org)",
-   "agents": 21,
-   "pass": 175,
+   "agents": 25,
+   "pass": 195,
    "fail": 0,
    "not_applicable": 21,
    "health": {
-    "agents": 21,
-    "healthy": 21,
+    "agents": 25,
+    "healthy": 25,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.938
@@ -125,13 +125,13 @@
   },
   {
    "name": "Trading Desk (CIO org)",
-   "agents": 13,
-   "pass": 123,
+   "agents": 19,
+   "pass": 153,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 13,
-    "healthy": 13,
+    "agents": 19,
+    "healthy": 19,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.918
@@ -277,6 +277,34 @@
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.9
+   }
+  },
+  {
+   "name": "Problem-Solving Swarm",
+   "agents": 4,
+   "pass": 20,
+   "fail": 0,
+   "not_applicable": 0,
+   "health": {
+    "agents": 4,
+    "healthy": 4,
+    "stale": 0,
+    "prior_failures": 0,
+    "mean_feedback": 1.0
+   }
+  },
+  {
+   "name": "Crypto Algorithms Team",
+   "agents": 6,
+   "pass": 30,
+   "fail": 0,
+   "not_applicable": 0,
+   "health": {
+    "agents": 6,
+    "healthy": 6,
+    "stale": 0,
+    "prior_failures": 0,
+    "mean_feedback": 1.0
    }
   }
  ],
@@ -2552,6 +2580,65 @@
    "last_live_run": null
   },
   {
+   "name": "consensus-finality-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "role": "Consensus & Finality Analyst",
+   "responsibility": "PoW difficulty/retarget, PoS selection simulation labeled, 2/3 finality quorum, fork choice (Crypto Algorithms Team)",
+   "purpose": "PoW difficulty/retarget, PoS selection simulation labeled, 2/3 finality quorum, fork choice (Crypto Algorithms Team). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m consensus demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=14"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
+   "last_live_run": null
+  },
+  {
    "name": "content-strategy-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
@@ -3933,6 +4020,65 @@
    "data_source": "gated",
    "live_connector": "payment+storefront",
    "live_note": "payment connector sign-in required",
+   "last_live_run": null
+  },
+  {
+   "name": "encoding-addresses-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "role": "Encoding & Addresses Engineer",
+   "responsibility": "Base58Check/bech32/EIP-55/varint validation, no key handling (Crypto Algorithms Team)",
+   "purpose": "Base58Check/bech32/EIP-55/varint validation, no key handling (Crypto Algorithms Team). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m addrenc demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=15"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
    "last_live_run": null
   },
   {
@@ -5468,6 +5614,65 @@
    "data_source": "supplied",
    "live_connector": null,
    "live_note": "supplied config-check results; applies nothing",
+   "last_live_run": null
+  },
+  {
+   "name": "hash-merkle-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "role": "Hash & Merkle Engineer",
+   "responsibility": "SHA-256/double/SHA3/pure-Python Keccak-256, merkle root/proof/verify (Crypto Algorithms Team)",
+   "purpose": "SHA-256/double/SHA3/pure-Python Keccak-256, merkle root/proof/verify (Crypto Algorithms Team). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m hashmerkle demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=14"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
    "last_live_run": null
   },
   {
@@ -7606,6 +7811,65 @@
    "data_source": "supplied",
    "live_connector": null,
    "live_note": "subscriber analytics supplied; never sends",
+   "last_live_run": null
+  },
+  {
+   "name": "onchain-forensics-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "role": "On-chain Forensics Analyst",
+   "responsibility": "Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team)",
+   "purpose": "Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m forensics demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=13"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
    "last_live_run": null
   },
   {
@@ -10908,6 +11172,65 @@
    "last_live_run": null
   },
   {
+   "name": "signatures-keys-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "role": "Signatures & Keys (verify-only)",
+   "responsibility": "secp256k1 ECDSA verify-only, malleability flag, fingerprint; never keys/seeds/signing (Crypto Algorithms Team)",
+   "purpose": "secp256k1 ECDSA verify-only, malleability flag, fingerprint; never keys/seeds/signing (Crypto Algorithms Team). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m sigkeys demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=13"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
+   "last_live_run": null
+  },
+  {
    "name": "social-media-agent",
    "department": "Revenue Department (CRO org)",
    "team": null,
@@ -11785,6 +12108,242 @@
    "data_source": "supplied",
    "live_connector": null,
    "live_note": "user-supplied cited factors only",
+   "last_live_run": null
+  },
+  {
+   "name": "swarm-coordinator-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "role": "Swarm Coordinator",
+   "responsibility": "Decomposes problems, assigns tasks, dependency/cycle/blocker escalation on shared board (Problem-Solving Swarm)",
+   "purpose": "Decomposes problems, assigns tasks, dependency/cycle/blocker escalation on shared board (Problem-Solving Swarm). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m swarmcoordinator demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=12"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
+   "last_live_run": null
+  },
+  {
+   "name": "swarm-critic-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "role": "Swarm Critic / Verifier",
+   "responsibility": "Rubric critique, verification, debate scoring on shared board (Problem-Solving Swarm)",
+   "purpose": "Rubric critique, verification, debate scoring on shared board (Problem-Solving Swarm). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m swarmcritic demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=12"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
+   "last_live_run": null
+  },
+  {
+   "name": "swarm-researcher-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "role": "Swarm Researcher",
+   "responsibility": "Evidence gathering/scoring, gap detection on shared board (Problem-Solving Swarm)",
+   "purpose": "Evidence gathering/scoring, gap detection on shared board (Problem-Solving Swarm). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m swarmresearcher demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=11"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
+   "last_live_run": null
+  },
+  {
+   "name": "swarm-synthesizer-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "role": "Swarm Synthesizer",
+   "responsibility": "Weighted consensus + synthesis from done tasks/evidence (Problem-Solving Swarm)",
+   "purpose": "Weighted consensus + synthesis from done tasks/evidence (Problem-Solving Swarm). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m swarmsynthesizer demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=12"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
    "last_live_run": null
   },
   {
@@ -13104,14 +13663,73 @@
    "live_connector": null,
    "live_note": "supplied case records",
    "last_live_run": null
+  },
+  {
+   "name": "zk-concepts-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "role": "ZK Concepts Engineer",
+   "responsibility": "Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team)",
+   "purpose": "Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team). Python 3.12, standard library only; synthetic demo labeled; supplied data only.",
+   "commands": [
+    "python3 -m zkconcepts demo"
+   ],
+   "tools": [],
+   "decision_rules": [],
+   "boundaries": [
+    "Secret-shaped input refused without echo",
+    "Missing data = unavailable, never invented"
+   ],
+   "limits": [
+    "Supplied data only; synthetic demo labeled"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 5,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=13"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "grep clean: no socket/urllib/requests/subprocess/eval in package"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input not echoed"
+    }
+   ],
+   "data_source": "supplied",
+   "live_connector": null,
+   "live_note": "supplied-data agent; no live connector",
+   "last_live_run": null
   }
  ],
  "live_connectors": {
-  "generated_at": "2026-12-25T12:46:28Z",
+  "generated_at": "2026-12-25T15:43:37Z",
   "counts": {
    "live": 27,
    "gated": 29,
-   "supplied": 51,
+   "supplied": 61,
    "unavailable": 0
   },
   "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
@@ -33565,6 +34183,106 @@
    "kind": "training",
    "step": "initial_training",
    "detail": "19/19 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2038,
+   "agent": "swarm-coordinator-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "12/12 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2039,
+   "agent": "swarm-researcher-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "11/11 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2040,
+   "agent": "swarm-critic-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "12/12 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2041,
+   "agent": "swarm-synthesizer-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "12/12 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2042,
+   "agent": "hash-merkle-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "14/14 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2043,
+   "agent": "signatures-keys-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "13/13 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2044,
+   "agent": "consensus-finality-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "14/14 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2045,
+   "agent": "encoding-addresses-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "15/15 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2046,
+   "agent": "zk-concepts-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "13/13 tests, feedback 1.0 recorded",
+   "status": "pass"
+  },
+  {
+   "seq": 2047,
+   "agent": "onchain-forensics-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "kind": "training",
+   "step": "initial_training",
+   "detail": "13/13 tests, feedback 1.0 recorded",
    "status": "pass"
   }
  ],
