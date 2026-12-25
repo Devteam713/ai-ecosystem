@@ -1,4 +1,4 @@
-# Agent Sandbox — controlled testing for Erik's 105-agent fleet
+# Agent Sandbox — controlled testing for the 105-agent fleet
 
 A controlled sandbox that tests **every** agent in
 `Devteam713/ai-ecosystem` and documents everything they do: how they
@@ -27,10 +27,10 @@ finance agents), reported honestly instead of counted as a pass.
 - **Environment rebuilt from scratch**: PATH + temp HOME + Python
   hygiene. No API keys, tokens, or account variables pass through.
 - CPU / memory / file-size rlimits, wall-clock timeouts, stdin closed.
-- Live-gated agents (Firefly, Rekit Advisor — real Plaid accounts) run
-  only `--help` and their mocked test suites. Nothing touches real
-  accounts, money, sends, posts, scans, or deploys.
-- Honest limit: this is process isolation for Erik's own stdlib code,
+- Live-gated agents (the two personal-finance agents with real account
+  connections) run only `--help` and their mocked test suites. Nothing
+  touches real accounts, money, sends, posts, scans, or deploys.
+- Honest limit: this is process isolation for the fleet's own stdlib code,
   not a kernel/VM sandbox. It is paired with a static scan for
   socket/urllib.request/requests/subprocess/eval; any such capability
   must be documented and gated or the scenario fails. Three agents
@@ -57,7 +57,7 @@ the demo exposes them.
 ## Run it
 
 ```bash
-cd ~/workspace/agent-sandbox
+cd sandbox
 python3 -m sandbox discover                 # fleet metadata as JSON
 python3 -m sandbox run                      # full battery + reports
 python3 -m sandbox run --only seo-agent,red-team-planner-agent
@@ -67,3 +67,22 @@ python3 -m unittest discover -s tests -v    # sandbox's own tests
 Discovery reads the reconciled fleet index + org chart (paths are
 flags: `--index`, `--org`, `--workspace`) and each agent's README /
 SYSTEM_PROMPT / source. Python 3.12, standard library only.
+
+## Supervision, training, and the public feed
+
+`supervision/` runs the standing loop over all 105 agents and 10 teams:
+
+- `cycle.py` — registry consolidation, health snapshot per
+  agent/team/department, scenario training (daily rotating shard, prior
+  failures always retested; weekly full fleet), lessons, bounded
+  adaptation with audit, drift check, curriculum. Honest label:
+  feedback-driven adaptation, not ML training.
+- `live.py` — live-connectors layer: pulls real data through authorized
+  connectors/public APIs for connectable agents (read-only, fail-closed;
+  connector down = `unavailable`, never invented) and labels every agent
+  `live | gated | supplied | unavailable`.
+- `feed.py` — exports [`fleet-live.json`](fleet-live.json), the public
+  feed the dashboard polls. Private values are withheld and generation
+  fails closed on any secret-shaped string.
+
+Latest supervision report: `supervision/reports/`.
