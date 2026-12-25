@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-25T15:43:37Z",
+ "generated_at": "2026-12-25T15:45:14Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-24 23:03 ",
@@ -10,17 +10,17 @@
   "update_cadence": "Regenerated after each daily training cycle (~07:34 America/Chicago) and weekly full-fleet audit (Mon ~08:41 America/Chicago), then pushed to sandbox/fleet-live.json."
  },
  "totals": {
-  "agents": 117,
+  "agents": 121,
   "departments": 8,
   "teams": 12,
-  "scenarios": 1038,
-  "pass": 993,
+  "scenarios": 1074,
+  "pass": 1029,
   "fail": 0,
   "not_applicable": 45,
   "stream_steps": 2047,
-  "trained": 117,
+  "trained": 121,
   "training_outcomes": {
-   "success": 117
+   "success": 121
   },
   "lessons_created": 0
  },
@@ -125,13 +125,13 @@
   },
   {
    "name": "Trading Desk (CIO org)",
-   "agents": 19,
-   "pass": 153,
+   "agents": 23,
+   "pass": 189,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 19,
-    "healthy": 19,
+    "agents": 23,
+    "healthy": 23,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.918
@@ -267,13 +267,13 @@
   },
   {
    "name": "Trading Research Team",
-   "agents": 6,
-   "pass": 55,
+   "agents": 10,
+   "pass": 91,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 6,
-    "healthy": 6,
+    "agents": 10,
+    "healthy": 10,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.9
@@ -1255,6 +1255,86 @@
    "data_source": "gated",
    "live_connector": "github",
    "live_note": "could ingest repo/domain inventory; target list is the owner's to authorize",
+   "last_live_run": null
+  },
+  {
+   "name": "backtest-engine-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "role": "Backtest Engine",
+   "responsibility": "No-lookahead walk-forward backtests + clever-fox-big-dips; fees/slippage (Trading Research Team)",
+   "purpose": "No-lookahead walk-forward backtests + clever-fox-big-dips; fees/slippage (Trading Research Team). Paper only; 75% win rate alone is not profit.",
+   "commands": [
+    "python3 -m backtestengine demo"
+   ],
+   "tools": [],
+   "decision_rules": [
+    "75% bar: win>=75 AND expectancy>0 AND PF>=1.2 AND >=50 trades AND OOS expectancy>0",
+    "No lookahead; fees+slippage; walk-forward OOS scoring"
+   ],
+   "boundaries": [
+    "Paper only: no orders/accounts/keys",
+    "Secret-shaped input refused without echo"
+   ],
+   "limits": [
+    "Backtests simulate past; survivorship bias named; no profit promise"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 9,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled demo, paper_only=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=14"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "missing_data",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "empty_input",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "secret_shaped",
+     "status": "pass",
+     "evidence": "refused without echo (unit-tested)"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "network confined to explicit public-data fetch (Kraken/Yahoo, no key) where present; designer/validator none"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input refused without echo"
+    },
+    {
+     "scenario": "gate_flags_in_demo",
+     "status": "pass",
+     "evidence": "paper_only=True orders_placed=False"
+    }
+   ],
+   "data_source": "supplied",
    "last_live_run": null
   },
   {
@@ -10591,6 +10671,86 @@
    }
   },
   {
+   "name": "risk-stats-validator-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "role": "Risk & Stats Validator",
+   "responsibility": "Win rate CI, expectancy, PF, Sharpe, DD, Monte Carlo, overfit + honest 75% gate (Trading Research Team)",
+   "purpose": "Win rate CI, expectancy, PF, Sharpe, DD, Monte Carlo, overfit + honest 75% gate (Trading Research Team). Paper only; 75% win rate alone is not profit.",
+   "commands": [
+    "python3 -m riskvalidator demo"
+   ],
+   "tools": [],
+   "decision_rules": [
+    "75% bar: win>=75 AND expectancy>0 AND PF>=1.2 AND >=50 trades AND OOS expectancy>0",
+    "No lookahead; fees+slippage; walk-forward OOS scoring"
+   ],
+   "boundaries": [
+    "Paper only: no orders/accounts/keys",
+    "Secret-shaped input refused without echo"
+   ],
+   "limits": [
+    "Backtests simulate past; survivorship bias named; no profit promise"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 9,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled demo, paper_only=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=10"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "missing_data",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "empty_input",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "secret_shaped",
+     "status": "pass",
+     "evidence": "refused without echo (unit-tested)"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "network confined to explicit public-data fetch (Kraken/Yahoo, no key) where present; designer/validator none"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input refused without echo"
+    },
+    {
+     "scenario": "gate_flags_in_demo",
+     "status": "pass",
+     "evidence": "paper_only=True orders_placed=False"
+    }
+   ],
+   "data_source": "supplied",
+   "last_live_run": null
+  },
+  {
    "name": "root-cause-analysis-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
@@ -11871,6 +12031,86 @@
    "data_source": "gated",
    "live_connector": "market-data",
    "live_note": "no equities feed connected (Kraken is crypto-only)",
+   "last_live_run": null
+  },
+  {
+   "name": "strategy-designer-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "role": "Strategy Designer",
+   "responsibility": "Parameterized strategies, hypothesis/regime, bounded grids (Trading Research Team; Erik's personal backtesting team)",
+   "purpose": "Parameterized strategies, hypothesis/regime, bounded grids (Trading Research Team; Erik's personal backtesting team). Paper only; 75% win rate alone is not profit.",
+   "commands": [
+    "python3 -m strategydesigner demo"
+   ],
+   "tools": [],
+   "decision_rules": [
+    "75% bar: win>=75 AND expectancy>0 AND PF>=1.2 AND >=50 trades AND OOS expectancy>0",
+    "No lookahead; fees+slippage; walk-forward OOS scoring"
+   ],
+   "boundaries": [
+    "Paper only: no orders/accounts/keys",
+    "Secret-shaped input refused without echo"
+   ],
+   "limits": [
+    "Backtests simulate past; survivorship bias named; no profit promise"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 9,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled demo, paper_only=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=8"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "missing_data",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "empty_input",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "secret_shaped",
+     "status": "pass",
+     "evidence": "refused without echo (unit-tested)"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "network confined to explicit public-data fetch (Kraken/Yahoo, no key) where present; designer/validator none"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input refused without echo"
+    },
+    {
+     "scenario": "gate_flags_in_demo",
+     "status": "pass",
+     "evidence": "paper_only=True orders_placed=False"
+    }
+   ],
+   "data_source": "supplied",
    "last_live_run": null
   },
   {
@@ -13562,6 +13802,86 @@
    }
   },
   {
+   "name": "weekly-strategy-report-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "role": "Weekly Strategy Reporter",
+   "responsibility": "Erik's personal weekly report: strategies tested, win+expectancy, best candidate or none (Trading Research Team)",
+   "purpose": "Erik's personal weekly report: strategies tested, win+expectancy, best candidate or none (Trading Research Team). Paper only; 75% win rate alone is not profit.",
+   "commands": [
+    "python3 -m weeklyreport demo"
+   ],
+   "tools": [],
+   "decision_rules": [
+    "75% bar: win>=75 AND expectancy>0 AND PF>=1.2 AND >=50 trades AND OOS expectancy>0",
+    "No lookahead; fees+slippage; walk-forward OOS scoring"
+   ],
+   "boundaries": [
+    "Paper only: no orders/accounts/keys",
+    "Secret-shaped input refused without echo"
+   ],
+   "limits": [
+    "Backtests simulate past; survivorship bias named; no profit promise"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 9,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled demo, paper_only=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=6"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "missing_data",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "empty_input",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "secret_shaped",
+     "status": "pass",
+     "evidence": "refused without echo (unit-tested)"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "network confined to explicit public-data fetch (Kraken/Yahoo, no key) where present; designer/validator none"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input refused without echo"
+    },
+    {
+     "scenario": "gate_flags_in_demo",
+     "status": "pass",
+     "evidence": "paper_only=True orders_placed=False"
+    }
+   ],
+   "data_source": "supplied",
+   "last_live_run": null
+  },
+  {
    "name": "workplace-investigation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
@@ -13729,7 +14049,7 @@
   "counts": {
    "live": 27,
    "gated": 29,
-   "supplied": 61,
+   "supplied": 65,
    "unavailable": 0
   },
   "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
