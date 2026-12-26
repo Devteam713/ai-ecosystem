@@ -123,7 +123,7 @@ class CliTests(unittest.TestCase):
         self.assertTrue(out["pos_simulation"]["synthetic"])
         code, _ = run_cli(["quorum", "--total-weight", "0"])
         self.assertEqual(code, 2)
-        code, out = run_cli(["pos", "examples/synthetic_validators.json"])
+        code, out = run_cli(["pos", str(Path(__file__).resolve().parent.parent / "examples" / "synthetic_validators.json")])
         self.assertEqual(code, 0)
         self.assertTrue(out["simulation"]["synthetic"])
 

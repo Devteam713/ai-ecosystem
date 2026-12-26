@@ -65,8 +65,11 @@ class CloudCost(unittest.TestCase):
         fn = analyze_billing.fn if hasattr(analyze_billing, "fn") else analyze_billing
         self.assertEqual(json.loads(fn(str(CSV)))["total_cost"], 1785.0)
     def test_learning_secret_refusal(self):
-        sys.path.insert(0, str(ROOT))
-        import learning
+        import importlib.util
+        _spec = importlib.util.spec_from_file_location(
+            "cloud_cost_agent_learning", ROOT / "learning.py")
+        learning = importlib.util.module_from_spec(_spec)
+        _spec.loader.exec_module(learning)
         with self.assertRaises(ValueError):
             learning.record_feedback("task", "success", notes="password=hunter2example")
 

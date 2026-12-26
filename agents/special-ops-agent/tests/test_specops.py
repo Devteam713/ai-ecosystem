@@ -264,8 +264,11 @@ class TestCLIAndDemo(unittest.TestCase):
         result = json.loads(fn(str(ROOT / "examples" /
                                    "synthetic_assets.csv")))
         self.assertTrue(result["synthetic"])
-        sys.path.insert(0, str(ROOT))
-        import learning
+        import importlib.util
+        _spec = importlib.util.spec_from_file_location(
+            "special_ops_agent_learning", ROOT / "learning.py")
+        learning = importlib.util.module_from_spec(_spec)
+        _spec.loader.exec_module(learning)
         self.assertEqual(learning.AGENT, "special-ops-agent")
 
 

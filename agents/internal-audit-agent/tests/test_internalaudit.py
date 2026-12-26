@@ -4,7 +4,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from internalaudit.core import (action_tracking, evidence_inventory,
                                 findings_register, load_audit,
                                 plan_coverage, render_markdown,
-                                testing_checklist, universe_summary)
+                                testing_checklist as _testing_checklist, universe_summary)
 from internalaudit.cli import main
 
 EX = Path(__file__).resolve().parent.parent / "examples" / \
@@ -31,7 +31,7 @@ class TestAudit(unittest.TestCase):
         self.assertEqual(len(p["plan_items_for_unknown_entities"]), 1)
 
     def test_checklist_results(self):
-        c = testing_checklist(self.data)
+        c = _testing_checklist(self.data)
         self.assertEqual(c["by_result"],
                          {"pass": 1, "fail": 1, "unavailable": 1})
         self.assertEqual(c["failed_tests"], ["T-002"])
@@ -40,7 +40,7 @@ class TestAudit(unittest.TestCase):
     def test_invalid_result_rejected(self):
         bad = dict(self.data, tests=[{"id": "T", "result": "probably"}])
         with self.assertRaises(ValueError):
-            testing_checklist(bad)
+            _testing_checklist(bad)
 
     def test_findings(self):
         f = findings_register(self.data, as_of="2026-02-01")

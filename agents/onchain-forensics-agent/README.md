@@ -47,11 +47,11 @@ Amounts are in the supplier's units, labeled as supplied.
 ## Quick start
 
 ```bash
-cd agents/onchain-forensics-agent
-python3 -m forensics demo
-python3 -m forensics analyze examples/synthetic_graph.json
-python3 -m forensics trace examples/synthetic_graph.json --address synthetic-addr-A
-python3 -m forensics clusters examples/synthetic_graph.json
+cd ~/workspace/onchain-forensics-agent
+python3 -m onchain_forensics demo
+python3 -m onchain_forensics analyze examples/synthetic_graph.json
+python3 -m onchain_forensics trace examples/synthetic_graph.json --address synthetic-addr-A
+python3 -m onchain_forensics clusters examples/synthetic_graph.json
 python3 -m unittest discover -s tests -v
 ```
 

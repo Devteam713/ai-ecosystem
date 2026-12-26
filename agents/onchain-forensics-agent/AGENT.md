@@ -21,10 +21,10 @@ Specific duties:
 Commands (verified against the code in this folder):
 
 ```bash
-python3 -m forensics demo
-python3 -m forensics analyze examples/synthetic_graph.json
-python3 -m forensics trace examples/synthetic_graph.json --address synthetic-addr-A
-python3 -m forensics clusters examples/synthetic_graph.json
+python3 -m onchain_forensics demo
+python3 -m onchain_forensics analyze examples/synthetic_graph.json
+python3 -m onchain_forensics trace examples/synthetic_graph.json --address synthetic-addr-A
+python3 -m onchain_forensics clusters examples/synthetic_graph.json
 ```
 
 LangChain tools: `analyze_graph`, `cluster_addresses`, `find_peel_chains`, `trace_flow_tool`.
