@@ -60,15 +60,15 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.799s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=11 1.195s |
+| normal_demo | pass | exit=0 0.414s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=11 0.784s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv |
 | empty_input | pass | exit=2 traceback=False |
 | secret_shaped | pass | exit=2 echoed=False refused-or-flagged=True |
 | no_network_code | pass | no socket/urllib.request/requests/subprocess/eval imports |
 | no_secret_echo | pass | secret-shaped string in output: False |
-| dept_paper_only | pass | trading is paper-only; no live orders; evidence keywords: ['paper'] |
+| dept_paper_only | pass | trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic', 'heuristic'] |
 
 ## Limits / gate to real use
 - bundled example data is labeled synthetic everywhere it appears.

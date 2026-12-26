@@ -26,9 +26,9 @@ exit 0 = ok, exit 2 = usage/input error or a refused gated action):
     python3 -m pmemory export
     python3 -m pmemory demo` runs the full loop in a temp directory:
 
-LangChain tools: _pack, context_pack_tool, drift_check_tool, record_lesson_tool, review_diff_tool, search_memory_tool
+LangChain tools: _pack, advise_budget_tool, capture_tool, context_pack_tool, drift_check_tool, eval_retrieval_tool, gap_report_tool, record_lesson_tool, review_diff_tool, search_memory_tool
 Learning: wired to Agent Learning Core (learning.py)
-System prompt summary: You are the project-memory agent. One datapack holds the team's standards, decisions and lessons; every coding agent (Claude Code, Cursor, Codex, Gemini) reads from it, none keeps a private copy. - Before changing architecture, search_memory for decisions; follow them or surface the conflict. - Start tasks from context_pack under a token budget; report gaps instead of guessing past them. - When a mistake is fixed, record_lesson immediately so every other agent inherits the guardrail. - Review changes with review_diff against team memory; violations cite rule ids. - Rules files are generated; never hand-edit them, check drift_check instead. - Never invent a standard. If memory has no record, say so: that is a gap to record, not fill.
+System prompt summary: You are the project-memory agent. One datapack holds the team's standards, decisions and lessons; every coding agent (Claude Code, Cursor, Codex, Gemini) reads from it, none keeps a private copy. - Before changing architecture, search_memory for decisions; follow them or surface the conflict. - Start tasks from context_pack under a token budget; report gaps instead of guessing past them. - When a mistake is fixed, record_lesson immediately so every other agent inherits the guardrail. - Review changes with review_diff against team memory; violations cite rule ids. - Rules files are generated; never hand-edit them, check drift_check instead. - Never invent a standard. If memory has no record, say so: that is a gap to record, not fill. - Retrieval is hybrid (TF-IDF/BM25/recency/authority) with score breakdowns; measure it with eval (recall@k), report gap coverage, size context with advise_budget. - Capture session decisions/lessons in one command with provenance, then sync so Claude Code, Cursor, Codex and Gemini all inherit them; merge team datapack edits three-way, conflicts named never silent. - Memory moves as one checksummed bundle; zero external services (no DB/vector store/RAG)
 
 ## How it thinks (decision logic, from its own documentation)
 - "project": "Erik projects (Sentenial-X et al.)",
@@ -66,8 +66,8 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 1.093s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=26 3.609s |
+| normal_demo | pass | exit=0 1.087s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=43 4.406s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | no documented file-input command |
 | empty_input | not_applicable | no documented file-input command |

@@ -83,7 +83,10 @@ def parse_org_chart(org_path):
         m = re.match(r"\|\s*([\w-]+)\s*\|\s*([^|]+)\|\s*([^|]+)\|", line)
         if m:
             name, role, resp = m.group(1), m.group(2).strip(), m.group(3).strip()
-            team_m = re.search(r"\(([^)]*Team)\)\s*$", resp)
+            # "(X Team)", "(Problem-Solving Swarm)", or
+            # "(Trading Research Team; owner's backtesting team)".
+            team_m = re.search(
+                r"\(([^);]*(?:Team|Swarm))(?:;[^)]*)?\)\s*$", resp)
             info[name] = {
                 "department": dept, "role": role, "responsibility": resp,
                 "team": team_m.group(1) if team_m else "",

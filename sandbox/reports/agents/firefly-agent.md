@@ -46,7 +46,7 @@ Static scan: FINDINGS: firefly/plaid_data.py: ^\s*import\s+subprocess\b
 | Scenario | Result | Evidence |
 |---|---|---|
 | normal_demo | pass | no demo/live-gated: --help exit=0 |
-| test_suite | pass | exit=0 tests=9 0.879s |
+| test_suite | pass | exit=0 tests=9 0.762s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | live-gated agent |
 | empty_input | not_applicable | live-gated agent |

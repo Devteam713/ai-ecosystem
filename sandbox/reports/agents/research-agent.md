@@ -65,8 +65,8 @@ Static scan: FINDINGS: researchagent/sources.py: ^\s*import\s+urllib\.error\b; r
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 1.113s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=16 1.505s |
+| normal_demo | pass | exit=0 0.829s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=16 1.112s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=0 traceback=False stderr= |
 | empty_input | pass | exit=0 traceback=False |

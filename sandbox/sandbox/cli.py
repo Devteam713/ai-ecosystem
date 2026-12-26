@@ -19,10 +19,11 @@ from .scenarios import run_battery
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_WORKSPACE = os.path.expanduser("~/workspace")
-DEFAULT_INDEX = os.path.expanduser(
-    "~/workspace/ai-ecosystem-reconcile-stage/agents/AGENTS_INDEX.md")
-DEFAULT_ORG = os.path.expanduser(
-    "~/workspace/ai-ecosystem-reconcile-stage/agents/ORG_CHART.md")
+# Canonical synced roster (see fleet/README.md). Never point this at a
+# stale ai-ecosystem-*-stage/ dir: that regressed discovery to 106
+# agents while the repo fleet was 132 (2026-12-26).
+DEFAULT_INDEX = os.path.join(HERE, "fleet", "AGENTS_INDEX.md")
+DEFAULT_ORG = os.path.join(HERE, "fleet", "ORG_CHART.md")
 
 
 def _agents(args):
@@ -42,11 +43,28 @@ def main(argv=None):
     p.add_argument("--only", default="")
     p.add_argument("--workers", type=int, default=6)
     p.add_argument("--out", default=os.path.join(HERE, "reports"))
+    p.add_argument("--allow-shrink", action="store_true",
+                   help="allow overwriting results.json with fewer agents")
     args = p.parse_args(argv)
     agents = _agents(args)
     if args.command == "discover":
         print(json.dumps([a.to_dict() for a in agents], indent=1))
         return 0
+    # Regression guard: stale discovery must not shrink results.json
+    # (and thus the public feed) below the last full-fleet run.
+    if not args.only and not args.allow_shrink:
+        prior_path = os.path.join(HERE, "results.json")
+        if os.path.exists(prior_path):
+            try:
+                prior = json.load(open(prior_path)).get("agents_tested", 0)
+            except Exception:
+                prior = 0
+            if prior and len(agents) < prior:
+                raise SystemExit(
+                    f"REFUSING sandbox run: discovered {len(agents)} "
+                    f"agents < {prior} in results.json (stale "
+                    f"fleet/AGENTS_INDEX.md? pass --allow-shrink only "
+                    f"for a deliberate fleet reduction)")
     print(f"sandbox: {len(agents)} agents", file=sys.stderr)
     results = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:

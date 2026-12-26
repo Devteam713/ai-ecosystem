@@ -69,8 +69,8 @@ Static scan: FINDINGS: supervisor/health.py: ^\s*import\s+subprocess\b
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.607s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=13 2.476s |
+| normal_demo | pass | exit=0 0.315s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=13 1.871s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | no documented file-input command |
 | empty_input | not_applicable | no documented file-input command |

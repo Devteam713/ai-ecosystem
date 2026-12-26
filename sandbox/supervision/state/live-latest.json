@@ -1,19 +1,19 @@
 {
  "schema": "fleet-live-connectors/1",
- "generated_at": "2026-12-25T12:01:25Z",
- "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, Erik tap needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
+ "generated_at": "2026-12-26T15:09:55Z",
+ "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
  "counts": {
   "live": 27,
   "gated": 29,
-  "supplied": 49,
+  "supplied": 76,
   "unavailable": 0
  },
  "agents": [
   {
    "agent": "accounting-bookkeeping-agent",
    "data_source": "gated",
-   "connector": "plaid",
-   "note": "bank CSV exists via Plaid; chart-of-accounts mapping is Erik's call",
+   "connector": "bank-data",
+   "note": "bank export available; chart-of-accounts mapping is the owner's call",
    "last_run": null
   },
   {
@@ -29,11 +29,11 @@
    "connector": "sandbox",
    "note": "learning state from fleet-state",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
-     "agents_trained_last_cycle": 105,
+     "agents_trained_last_cycle": 132,
      "agent_ran": true
     },
     "error": null
@@ -43,7 +43,7 @@
    "agent": "ai-ml-engineer-agent",
    "data_source": "supplied",
    "connector": null,
-   "note": "supplied experiment records; no torch on Chromebook",
+   "note": "supplied experiment records; heavy ML runtime not available locally",
    "last_run": null
   },
   {
@@ -54,10 +54,24 @@
    "last_run": null
   },
   {
+   "agent": "arb-ev-scanner-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
    "agent": "attack-surface-mapper-agent",
    "data_source": "gated",
    "connector": "github",
-   "note": "could ingest repo/domain inventory; target list is Erik's to authorize",
+   "note": "could ingest repo/domain inventory; target list is the owner's to authorize",
+   "last_run": null
+  },
+  {
+   "agent": "backtest-engine-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
    "last_run": null
   },
   {
@@ -66,17 +80,17 @@
    "connector": "kraken-public",
    "note": "live BTC OHLC history as backtest input",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 49270.9,
+      "ETH": 1575.27,
+      "SOL": 60.05
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 49270.9,
      "paper_only": true,
      "agent_ran": true
     },
@@ -100,15 +114,15 @@
   {
    "agent": "business-analytics-agent",
    "data_source": "gated",
-   "connector": "stripe",
-   "note": "Stripe sign-in expired",
+   "connector": "payment",
+   "note": "payment connector sign-in required",
    "last_run": null
   },
   {
    "agent": "career-agent",
    "data_source": "gated",
-   "connector": "gmail",
-   "note": "job-mail tracking scope is Erik's pick; never invents history",
+   "connector": "mail",
+   "note": "job-mail tracking scope is the owner's pick; never invents history",
    "last_run": null
   },
   {
@@ -124,11 +138,11 @@
    "connector": "sandbox",
    "note": "fleet + supervision state as strategy input",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
-     "agents_trained_last_cycle": 105,
+     "agents_trained_last_cycle": 132,
      "agent_ran": true
     },
     "error": null
@@ -137,22 +151,22 @@
   {
    "agent": "cfo-finance-agent",
    "data_source": "gated",
-   "connector": "plaid",
-   "note": "needs Plaid->financials-CSV mapping sign-off (account categorization is Erik's call)",
+   "connector": "bank-data",
+   "note": "needs bank-data-to-financials mapping sign-off (account categorization is the owner's call)",
    "last_run": null
   },
   {
    "agent": "chief-of-staff-agent",
    "data_source": "live",
-   "connector": "gmail+calendar",
+   "connector": "mail+calendar",
    "note": "unread count + next-7d event count; titles withheld",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Gmail + Google Calendar (counts only)",
+     "source": "mail + calendar (counts only)",
      "unread_estimate": 201,
-     "events_next_7d": 3,
+     "events_next_7d": 2,
      "titles_subjects": "withheld from public feed",
      "agent_ran": true
     },
@@ -162,15 +176,22 @@
   {
    "agent": "cloud-cost-agent",
    "data_source": "gated",
-   "connector": "vercel",
+   "connector": "hosting",
    "note": "billing export not exposed by connector; supplied CSV only",
    "last_run": null
   },
   {
    "agent": "community-agent",
    "data_source": "gated",
-   "connector": "telegram",
+   "connector": "social",
    "note": "channel stats not exposed; posts approval-gated",
+   "last_run": null
+  },
+  {
+   "agent": "consensus-finality-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
    "last_run": null
   },
   {
@@ -186,11 +207,11 @@
    "connector": "sandbox",
    "note": "fleet context signals from supervision state",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
-     "agents_trained_last_cycle": 105,
+     "agents_trained_last_cycle": 132,
      "agent_ran": true
     },
     "error": null
@@ -202,17 +223,17 @@
    "connector": "kraken-public",
    "note": "live BTC/ETH/SOL prices + OHLC stats; paper only",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 49270.9,
+      "ETH": 1575.27,
+      "SOL": 60.05
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 49270.9,
      "paper_only": true,
      "agent_ran": true
     },
@@ -222,15 +243,15 @@
   {
    "agent": "customer-success-agent",
    "data_source": "gated",
-   "connector": "stripe",
-   "note": "renewal data needs Stripe reauth",
+   "connector": "payment",
+   "note": "renewal data needs payment connector reauth",
    "last_run": null
   },
   {
    "agent": "customer-support-agent",
    "data_source": "gated",
-   "connector": "gmail",
-   "note": "mailbox triage scope (which labels) is Erik's pick; never sends",
+   "connector": "mail",
+   "note": "mailbox triage scope (which labels) is the owner's pick; never sends",
    "last_run": null
   },
   {
@@ -243,8 +264,8 @@
   {
    "agent": "database-admin-agent",
    "data_source": "gated",
-   "connector": "mongodb-atlas",
-   "note": "Atlas MCP secret rotation pending; no DB connection",
+   "connector": "database",
+   "note": "database credential rotation pending; no DB connection",
    "last_run": null
   },
   {
@@ -255,10 +276,87 @@
    "last_run": null
   },
   {
+   "agent": "desk-chief-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-exit-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-journal-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-risk-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-rug-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-scout-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-sentiment-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-signal-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-sniper-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "desk-whale-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
    "agent": "detection-validation-agent",
    "data_source": "supplied",
    "connector": null,
    "note": "supplied observed results; authorization-gated",
+   "last_run": null
+  },
+  {
+   "agent": "dex-trading-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
    "last_run": null
   },
   {
@@ -267,7 +365,7 @@
    "connector": "github",
    "note": "repo docs inventory/freshness",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -281,8 +379,15 @@
   {
    "agent": "ecommerce-agent",
    "data_source": "gated",
-   "connector": "stripe+shopify",
-   "note": "Stripe sign-in expired",
+   "connector": "payment+storefront",
+   "note": "payment connector sign-in required",
+   "last_run": null
+  },
+  {
+   "agent": "encoding-addresses-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
    "last_run": null
   },
   {
@@ -291,7 +396,7 @@
    "connector": "github",
    "note": "ai-ecosystem repo scan + open PR/issue counts",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -315,11 +420,11 @@
    "connector": "calendar",
    "note": "schedule load counts; booking drafts only",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Google Calendar (counts only)",
-     "events_next_7d": 3,
+     "source": "calendar (counts only)",
+     "events_next_7d": 2,
      "agent_ran": true
     },
     "error": null
@@ -331,11 +436,11 @@
    "connector": "calendar",
    "note": "next-7d events normalized; titles withheld from public feed",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Google Calendar (counts only)",
-     "events_next_7d": 3,
+     "source": "calendar (counts only)",
+     "events_next_7d": 2,
      "agent_ran": true
     },
     "error": null
@@ -347,11 +452,11 @@
    "connector": "calendar",
    "note": "event counts only; no family details in feed",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Google Calendar (counts only)",
-     "events_next_7d": 3,
+     "source": "calendar (counts only)",
+     "events_next_7d": 2,
      "agent_ran": true
     },
     "error": null
@@ -360,14 +465,13 @@
   {
    "agent": "firefly-agent",
    "data_source": "live",
-   "connector": "plaid",
+   "connector": "bank-data",
    "note": "read-only CFO brief; public summary redacted to coverage/status",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Plaid (read-only)",
-     "institutions_linked": 1,
+     "source": "bank-data connector (read-only)",
      "needs_reauth": false,
      "coverage": "partial",
      "balances": "withheld from public feed",
@@ -400,8 +504,8 @@
   {
    "agent": "fraud-investigation-agent",
    "data_source": "gated",
-   "connector": "plaid",
-   "note": "could scan Plaid transactions; scope sign-off is Erik's",
+   "connector": "bank-data",
+   "note": "could scan bank transactions; scope sign-off is the owner's",
    "last_run": null
   },
   {
@@ -426,17 +530,24 @@
    "last_run": null
   },
   {
+   "agent": "hash-merkle-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
    "agent": "health-agent",
    "data_source": "gated",
-   "connector": "health-connect",
-   "note": "Health Connect not verified connected",
+   "connector": "health-data",
+   "note": "health-data connector not verified connected",
    "last_run": null
   },
   {
    "agent": "health-wellness-agent",
    "data_source": "gated",
-   "connector": "health-connect",
-   "note": "Health Connect not verified connected",
+   "connector": "health-data",
+   "note": "health-data connector not verified connected",
    "last_run": null
   },
   {
@@ -470,13 +581,13 @@
   {
    "agent": "incident-commander-agent",
    "data_source": "live",
-   "connector": "vercel",
+   "connector": "hosting",
    "note": "deployment health snapshot; drafts only",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Vercel connector",
+     "source": "hosting connector",
      "connected": true,
      "note": "deployment reads available; no infra changes",
      "agent_ran": true
@@ -525,11 +636,11 @@
    "connector": "sandbox",
    "note": "curriculum state from learning core",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
-     "agents_trained_last_cycle": 105,
+     "agents_trained_last_cycle": 132,
      "agent_ran": true
     },
     "error": null
@@ -548,17 +659,17 @@
    "connector": "kraken-public",
    "note": "live BTC daily OHLC regime/levels",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 49270.9,
+      "ETH": 1575.27,
+      "SOL": 60.05
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 49270.9,
      "paper_only": true,
      "agent_ran": true
     },
@@ -568,8 +679,8 @@
   {
    "agent": "marketing-agent",
    "data_source": "gated",
-   "connector": "stripe",
-   "note": "campaign revenue needs Stripe reauth",
+   "connector": "payment",
+   "note": "campaign revenue needs payment connector reauth",
    "last_run": null
   },
   {
@@ -587,10 +698,24 @@
    "last_run": null
   },
   {
+   "agent": "onchain-forensics-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
    "agent": "operations-people-agent",
    "data_source": "supplied",
    "connector": null,
    "note": "supplied ops records",
+   "last_run": null
+  },
+  {
+   "agent": "opportunity-scanner-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
    "last_run": null
   },
   {
@@ -638,8 +763,8 @@
   {
    "agent": "pricing-agent",
    "data_source": "gated",
-   "connector": "stripe",
-   "note": "Stripe sign-in expired; prices supplied until reauth",
+   "connector": "payment",
+   "note": "payment connector sign-in required; prices supplied until reauth",
    "last_run": null
   },
   {
@@ -653,14 +778,14 @@
    "agent": "product-manager-agent",
    "data_source": "gated",
    "connector": "github",
-   "note": "could ingest issues as backlog; repo scope is Erik's pick",
+   "note": "could ingest issues as backlog; repo scope is the owner's pick",
    "last_run": null
   },
   {
    "agent": "profit-loss-agent",
    "data_source": "gated",
-   "connector": "stripe+plaid",
-   "note": "Stripe sign-in expired; Plaid mapping unsigned",
+   "connector": "payment+bank-data",
+   "note": "payment connector sign-in required; bank-data mapping unsigned",
    "last_run": null
   },
   {
@@ -669,7 +794,7 @@
    "connector": "github",
    "note": "datapack drift vs repo docs",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -686,7 +811,7 @@
    "connector": "github",
    "note": "repo test/CI surface from GitHub + sandbox results",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -724,11 +849,11 @@
    "connector": "sandbox",
    "note": "agent registry from fleet index",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
-     "agents_trained_last_cycle": 105,
+     "agents_trained_last_cycle": 132,
      "agent_ran": true
     },
     "error": null
@@ -737,14 +862,13 @@
   {
    "agent": "rekit-advisor",
    "data_source": "live",
-   "connector": "plaid",
-   "note": "advisor brief over Plaid + manual store; redacted summary",
+   "connector": "bank-data",
+   "note": "advisor brief over bank data + manual store; redacted summary",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Plaid (read-only)",
-     "institutions_linked": 1,
+     "source": "bank-data connector (read-only)",
      "needs_reauth": false,
      "coverage": "partial",
      "balances": "withheld from public feed",
@@ -759,7 +883,7 @@
    "connector": "github",
    "note": "latest commits/releases of ai-ecosystem",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -780,8 +904,8 @@
   {
    "agent": "retention-lifecycle-agent",
    "data_source": "gated",
-   "connector": "stripe",
-   "note": "cohorts need Stripe reauth",
+   "connector": "payment",
+   "note": "cohorts need payment connector reauth",
    "last_run": null
   },
   {
@@ -797,22 +921,29 @@
    "connector": "kraken-public",
    "note": "live prices into paper risk checks; no orders",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 49270.9,
+      "ETH": 1575.27,
+      "SOL": 60.05
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 49270.9,
      "paper_only": true,
      "agent_ran": true
     },
     "error": null
    }
+  },
+  {
+   "agent": "risk-stats-validator-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
   },
   {
    "agent": "root-cause-analysis-agent",
@@ -850,10 +981,17 @@
    "last_run": null
   },
   {
+   "agent": "signatures-keys-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
    "agent": "social-media-agent",
    "data_source": "gated",
-   "connector": "telegram+x",
-   "note": "Telegram bot is post-only under standing auth; no read feed wired",
+   "connector": "social",
+   "note": "social bot is post-only under standing auth; no read feed wired",
    "last_run": null
   },
   {
@@ -866,13 +1004,13 @@
   {
    "agent": "sre-reliability-agent",
    "data_source": "live",
-   "connector": "vercel",
+   "connector": "hosting",
    "note": "deployment status counts; no infra changes",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Vercel connector",
+     "source": "hosting connector",
      "connected": true,
      "note": "deployment reads available; no infra changes",
      "agent_ran": true
@@ -883,13 +1021,13 @@
   {
    "agent": "status-comms-agent",
    "data_source": "live",
-   "connector": "vercel",
+   "connector": "hosting",
    "note": "deployment state into status draft; never posts",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
-     "source": "Vercel connector",
+     "source": "hosting connector",
      "connected": true,
      "note": "deployment reads available; no infra changes",
      "agent_ran": true
@@ -905,16 +1043,23 @@
    "last_run": null
   },
   {
+   "agent": "strategy-designer-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
    "agent": "supervisor-agent",
    "data_source": "live",
    "connector": "sandbox",
    "note": "fleet registry/health from supervision state",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
-     "agents_trained_last_cycle": 105,
+     "agents_trained_last_cycle": 132,
      "agent_ran": true
     },
     "error": null
@@ -925,6 +1070,34 @@
    "data_source": "supplied",
    "connector": null,
    "note": "user-supplied cited factors only",
+   "last_run": null
+  },
+  {
+   "agent": "swarm-coordinator-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "swarm-critic-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "swarm-researcher-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
+   "agent": "swarm-synthesizer-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
    "last_run": null
   },
   {
@@ -954,7 +1127,7 @@
    "connector": "cisa-kev",
    "note": "KEV entries as intel register input",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV catalog (public)",
@@ -971,7 +1144,7 @@
    "agent": "trade-journal-agent",
    "data_source": "supplied",
    "connector": null,
-   "note": "journal is Erik's own records; desks write it locally",
+   "note": "journal is the owner's own records; desks write it locally",
    "last_run": null
   },
   {
@@ -1001,17 +1174,17 @@
    "connector": "kraken-public",
    "note": "live BTC OHLC realized volatility",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 50342.4,
-      "ETH": 1610.54,
-      "SOL": 62.4
+      "BTC": 49270.9,
+      "ETH": 1575.27,
+      "SOL": 60.05
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 50343.8,
+     "btc_last_close": 49270.9,
      "paper_only": true,
      "agent_ran": true
     },
@@ -1024,7 +1197,7 @@
    "connector": "cisa-kev",
    "note": "real KEV catalog into intake/queue",
    "last_run": {
-    "at": "2026-12-25T12:01:25Z",
+    "at": "2026-12-26T15:09:55Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV catalog (public)",
@@ -1037,18 +1210,32 @@
    }
   },
   {
+   "agent": "weekly-strategy-report-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
+  },
+  {
    "agent": "workplace-investigation-agent",
    "data_source": "supplied",
    "connector": null,
    "note": "supplied case records",
    "last_run": null
+  },
+  {
+   "agent": "zk-concepts-agent",
+   "data_source": "supplied",
+   "connector": null,
+   "note": "no live source; supplied-file data only",
+   "last_run": null
   }
  ],
  "blockers": [
   {
-   "connector": "stripe",
-   "state": "sign-in expired",
-   "tap": "Erik reauthenticates Stripe connector (Sentenial-X account)",
+   "connector": "payment",
+   "state": "sign-in required",
+   "tap": "Owner reauthenticates the payment connector",
    "agents_blocked": [
     "business-analytics-agent",
     "pricing-agent",
@@ -1060,9 +1247,9 @@
    ]
   },
   {
-   "connector": "plaid",
-   "state": "connected, 1 institution (partial coverage)",
-   "tap": "Erik links more institutions via Plaid add-account; signs off account categorization for CFO/P&L/bookkeeping mapping",
+   "connector": "bank-data",
+   "state": "connected; coverage partial",
+   "tap": "Owner expands bank-data coverage and signs off account categorization for finance mapping",
    "agents_blocked": [
     "cfo-finance-agent",
     "accounting-bookkeeping-agent",
@@ -1072,7 +1259,7 @@
   {
    "connector": "market-data",
    "state": "crypto public feed only",
-   "tap": "Erik picks/pays an equities+options+FX feed if wanted",
+   "tap": "Owner picks a paid equities/options/FX feed if wanted",
    "agents_blocked": [
     "stocks-etf-agent",
     "options-trader-agent",
@@ -1082,7 +1269,7 @@
   {
    "connector": "siem/idp",
    "state": "not connected",
-   "tap": "Erik supplies log/access exports or connects a SIEM/IdP",
+   "tap": "Owner supplies log/access exports or connects a SIEM/IdP",
    "agents_blocked": [
     "threat-detection-agent",
     "threat-hunting-agent",
@@ -1090,35 +1277,35 @@
    ]
   },
   {
-   "connector": "gmail-scope",
+   "connector": "mail-scope",
    "state": "connected; triage scope unpicked",
-   "tap": "Erik picks labels/scope for support + career mail tracking",
+   "tap": "Owner picks labels/scope for support + career mail tracking",
    "agents_blocked": [
     "customer-support-agent",
     "career-agent"
    ]
   },
   {
-   "connector": "mongodb-atlas",
-   "state": "secret rotation pending",
-   "tap": "Erik rotates Atlas MCP secret, then DB admin can read cluster state",
+   "connector": "database",
+   "state": "credential rotation pending",
+   "tap": "Owner rotates the database credential, then DB admin can read cluster state",
    "agents_blocked": [
     "database-admin-agent"
    ]
   },
   {
-   "connector": "health-connect",
+   "connector": "health-data",
    "state": "not verified connected",
-   "tap": "Erik connects Health Connect if he wants health agents live",
+   "tap": "Owner connects a health-data source if health agents should go live",
    "agents_blocked": [
     "health-agent",
     "health-wellness-agent"
    ]
   },
   {
-   "connector": "vercel-billing",
+   "connector": "hosting-billing",
    "state": "deployments readable, billing export not exposed",
-   "tap": "Erik supplies billing CSV for cloud-cost, or picks a billing API",
+   "tap": "Owner supplies a billing export for cloud-cost, or picks a billing API",
    "agents_blocked": [
     "cloud-cost-agent"
    ]

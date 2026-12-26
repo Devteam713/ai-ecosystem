@@ -5,7 +5,7 @@ import unittest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from supervision.feed import (assert_no_secrets, build_feed,
-                              generalize_public, sanitize)
+                              generalize_public, guard_no_shrink, sanitize)
 
 RESULTS = {
     "generated": "2026-12-24 23:03",
@@ -70,6 +70,19 @@ class FeedTest(unittest.TestCase):
         self.assertIn("payment", blob)
         self.assertIn("bank-data", blob)
         self.assertIn("credential rotation pending", blob)
+
+    def test_guard_no_shrink_refuses_regression(self):
+        import json
+        import tempfile
+        with tempfile.NamedTemporaryFile(
+                "w", suffix=".json", delete=False) as fh:
+            json.dump({"totals": {"agents": 132}}, fh)
+            path = fh.name
+        with self.assertRaises(SystemExit):
+            guard_no_shrink({"totals": {"agents": 106}}, path)
+        guard_no_shrink({"totals": {"agents": 132}}, path)  # equal ok
+        guard_no_shrink({"totals": {"agents": 106}}, path,
+                        allow_shrink=True)  # explicit override ok
 
     def test_sanitize_strips_paths(self):
         self.assertEqual(sanitize("/home/someone/workspace/x/y.py"), "x/y.py")

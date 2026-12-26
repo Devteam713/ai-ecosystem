@@ -72,8 +72,8 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.716s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=13 1.584s |
+| normal_demo | pass | exit=0 0.432s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=13 0.496s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=usage: incident_response timeline [-h] --at AT --note NOTE [--actor ACTOR]
                                   [--phase PHASE]

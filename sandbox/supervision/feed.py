@@ -152,6 +152,40 @@ def latest_live():
         return json.load(fh)
 
 
+def load_trading_desk():
+    """Ten-agent desk paper state (public-safe: paper $ only)."""
+    path = os.path.expanduser(
+        "~/workspace/ten-agent-desk/workspace/state.json")
+    try:
+        with open(path) as fh:
+            d = json.load(fh)
+    except Exception:
+        return {"status": "unavailable"}
+    journal = []
+    for e in (d.get("journal") or [])[-40:]:
+        ev = e.get("event") or {}
+        journal.append({
+            "ts": e.get("ts"), "type": ev.get("type"),
+            "symbol": ev.get("symbol"),
+            "chief_ok": ev.get("chief_ok"),
+            "reasons": [str(r)[:240] for r in (ev.get("reasons") or [])],
+            "hash": (e.get("hash") or "")[:16],
+        })
+    return {
+        "status": "paper_only", "name": "Ten-Agent Trading Desk",
+        "roles": ["Chief","Scout","Rug","Whale","Sniper","Risk (veto)",
+                  "Exit","Sentiment","Signal","Journal"],
+        "equity_usd": d.get("equity_usd"), "cash_usd": d.get("cash_usd"),
+        "realized_today_usd": d.get("realized_today_usd"),
+        "realized_total_usd": d.get("realized_total_usd"),
+        "positions": d.get("positions") or [],
+        "date": d.get("date"), "journal": journal,
+        "journal_entries": len(d.get("journal") or []),
+        "note": "Paper portfolio, simulated fills, no real money. "
+                "Entry scan every 2h, exit watch every 30m.",
+    }
+
+
 def build_feed(results=None, state=None, now=None, live=None):
     if results is None:
         with open(RESULTS) as fh:
@@ -306,16 +340,41 @@ def build_feed(results=None, state=None, now=None, live=None):
         })),
         "stream": generalize_public(sanitize(stream)),
         "gaps": generalize_public(gaps),
+        "trading_desk": sanitize(load_trading_desk()),
     }
     assert_no_secrets(feed)
     return feed
 
 
+def guard_no_shrink(feed, out_path, allow_shrink=False):
+    """Refuse to overwrite a larger fleet feed with a smaller one.
+
+    Stale local discovery once regenerated 105 agents over the
+    132-agent public feed; fail closed instead of regressing.
+    """
+    if allow_shrink or not os.path.exists(out_path):
+        return
+    try:
+        with open(out_path) as fh:
+            prior = json.load(fh).get("totals", {}).get("agents", 0)
+    except Exception:
+        return
+    new = feed["totals"]["agents"]
+    if prior and new < prior:
+        raise SystemExit(
+            f"REFUSING to write feed: {new} agents < existing "
+            f"{prior} in {out_path} (stale discovery? sync "
+            f"fleet/AGENTS_INDEX.md; pass --allow-shrink only for a "
+            f"deliberate fleet reduction)")
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", default=DEFAULT_OUT)
+    parser.add_argument("--allow-shrink", action="store_true")
     args = parser.parse_args(argv)
     feed = build_feed()
+    guard_no_shrink(feed, args.out, args.allow_shrink)
     with open(args.out, "w") as fh:
         json.dump(feed, fh, indent=1)
         fh.write("\n")

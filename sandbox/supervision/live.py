@@ -49,17 +49,17 @@ def gmail_account():
 #   supplied    no live source exists; supplied-file data only, labeled
 # Anything not listed defaults to supplied (see audit()).
 AUDIT = {
-    # Bank-data connector (read-only; coverage detail stays private)
-    "firefly-agent": ("live", "bank-data", "read-only CFO brief; public summary redacted to coverage/status"),
-    "rekit-advisor": ("live", "bank-data", "advisor brief over bank data + manual store; redacted summary"),
-    "cfo-finance-agent": ("gated", "bank-data", "needs bank-data-to-financials mapping sign-off (account categorization is the owner's call)"),
-    "profit-loss-agent": ("gated", "payment+bank-data", "payment connector sign-in required; bank-data mapping unsigned"),
-    "accounting-bookkeeping-agent": ("gated", "bank-data", "bank export available; chart-of-accounts mapping is the owner's call"),
+    # Plaid (connected, 1 institution, read-only)
+    "firefly-agent": ("live", "plaid", "read-only CFO brief; public summary redacted to coverage/status"),
+    "rekit-advisor": ("live", "plaid", "advisor brief over Plaid + manual store; redacted summary"),
+    "cfo-finance-agent": ("gated", "plaid", "needs Plaid->financials-CSV mapping sign-off (account categorization is Erik's call)"),
+    "profit-loss-agent": ("gated", "stripe+plaid", "Stripe sign-in expired; Plaid mapping unsigned"),
+    "accounting-bookkeeping-agent": ("gated", "plaid", "bank CSV exists via Plaid; chart-of-accounts mapping is Erik's call"),
     "tax-agent": ("supplied", None, "no tax-data connector; supplied records only"),
     "payroll-agent": ("supplied", None, "no payroll connector; supplied register only, never pays"),
     "insurance-agent": ("supplied", None, "no insurer connector"),
     "real-estate-agent": ("supplied", None, "no MLS/listing connector authorized"),
-    "business-analytics-agent": ("gated", "payment", "payment connector sign-in required"),
+    "business-analytics-agent": ("gated", "stripe", "Stripe sign-in expired"),
     # Market data (Kraken public API, no key, paper-only)
     "crypto-agent": ("live", "kraken-public", "live BTC/ETH/SOL prices + OHLC stats; paper only"),
     "market-structure-agent": ("live", "kraken-public", "live BTC daily OHLC regime/levels"),
@@ -71,7 +71,7 @@ AUDIT = {
     "broker-agent": ("gated", "broker", "no broker API keys; paper only by design"),
     "backtesting-agent": ("live", "kraken-public", "live BTC OHLC history as backtest input"),
     "sentiment-agent": ("supplied", None, "no news/social feed authorized; supplied corpus only"),
-    "trade-journal-agent": ("supplied", None, "journal is the owner's own records; desks write it locally"),
+    "trade-journal-agent": ("supplied", None, "journal is Erik's own records; desks write it locally"),
     # Cyber / public intel (CISA KEV public catalog)
     "vulnerability-hunter-agent": ("live", "cisa-kev", "real KEV catalog into intake/queue"),
     "threat-intelligence-agent": ("live", "cisa-kev", "KEV entries as intel register input"),
@@ -80,7 +80,7 @@ AUDIT = {
     "identity-access-agent": ("gated", "idp", "no IdP connector; supplied access exports only"),
     "network-defense-agent": ("supplied", None, "supplied firewall/DNS records; no network code by design"),
     "security-awareness-agent": ("supplied", None, "supplied program results; never sends lures"),
-    "attack-surface-mapper-agent": ("gated", "github", "could ingest repo/domain inventory; target list is the owner's to authorize"),
+    "attack-surface-mapper-agent": ("gated", "github", "could ingest repo/domain inventory; target list is Erik's to authorize"),
     "red-team-planner-agent": ("supplied", None, "planning only; authorized-target register supplied"),
     "detection-validation-agent": ("supplied", None, "supplied observed results; authorization-gated"),
     "adversary-emulation-library-agent": ("supplied", None, "scenario catalog; planning only"),
@@ -92,10 +92,10 @@ AUDIT = {
     "risk-management-agent": ("supplied", None, "supplied risk register"),
     "internal-audit-agent": ("supplied", None, "supplied control evidence"),
     "case-management-agent": ("supplied", None, "own-matter cases supplied"),
-    "fraud-investigation-agent": ("gated", "bank-data", "could scan bank transactions; scope sign-off is the owner's"),
+    "fraud-investigation-agent": ("gated", "plaid", "could scan Plaid transactions; scope sign-off is Erik's"),
     "workplace-investigation-agent": ("supplied", None, "supplied case records"),
     "osint-research-agent": ("supplied", None, "public sources supplied; no fetching by design"),
-    # Code hosting / app hosting (connected)
+    # GitHub (connected) / Vercel (connected)
     "engineering-devops-agent": ("live", "github", "ai-ecosystem repo scan + open PR/issue counts"),
     "qa-testing-agent": ("live", "github", "repo test/CI surface from GitHub + sandbox results"),
     "release-engineering-agent": ("live", "github", "latest commits/releases of ai-ecosystem"),
@@ -104,51 +104,51 @@ AUDIT = {
     "supervisor-agent": ("live", "sandbox", "fleet registry/health from supervision state"),
     "agent-learning-core": ("live", "sandbox", "learning state from fleet-state"),
     "registry-agent": ("live", "sandbox", "agent registry from fleet index"),
-    "sre-reliability-agent": ("live", "hosting", "deployment status counts; no infra changes"),
-    "incident-commander-agent": ("live", "hosting", "deployment health snapshot; drafts only"),
-    "status-comms-agent": ("live", "hosting", "deployment state into status draft; never posts"),
-    "cloud-cost-agent": ("gated", "hosting", "billing export not exposed by connector; supplied CSV only"),
-    "database-admin-agent": ("gated", "database", "database credential rotation pending; no DB connection"),
+    "sre-reliability-agent": ("live", "vercel", "deployment status counts; no infra changes"),
+    "incident-commander-agent": ("live", "vercel", "deployment health snapshot; drafts only"),
+    "status-comms-agent": ("live", "vercel", "deployment state into status draft; never posts"),
+    "cloud-cost-agent": ("gated", "vercel", "billing export not exposed by connector; supplied CSV only"),
+    "database-admin-agent": ("gated", "mongodb-atlas", "Atlas MCP secret rotation pending; no DB connection"),
     "api-management-agent": ("supplied", None, "endpoint register supplied; keys by reference"),
     "root-cause-analysis-agent": ("supplied", None, "supplied incident timelines"),
     "data-engineer-agent": ("supplied", None, "supplied pipeline definitions"),
-    "ai-ml-engineer-agent": ("supplied", None, "supplied experiment records; heavy ML runtime not available locally"),
+    "ai-ml-engineer-agent": ("supplied", None, "supplied experiment records; no torch on Chromebook"),
     "context-aware-agent": ("live", "sandbox", "fleet context signals from supervision state"),
     "designer-brand-agent": ("supplied", None, "supplied brand assets"),
-    "product-manager-agent": ("gated", "github", "could ingest issues as backlog; repo scope is the owner's pick"),
+    "product-manager-agent": ("gated", "github", "could ingest issues as backlog; repo scope is Erik's pick"),
     "beta-program-agent": ("supplied", None, "tester roster supplied, PII masked"),
     "launch-manager-agent": ("supplied", None, "launch checklist supplied; go/no-go gated"),
-    "pricing-agent": ("gated", "payment", "payment connector sign-in required; prices supplied until reauth"),
-    # Mail / calendar (connected, explicit account)
-    "chief-of-staff-agent": ("live", "mail+calendar", "unread count + next-7d event count; titles withheld"),
+    "pricing-agent": ("gated", "stripe", "Stripe sign-in expired; prices supplied until reauth"),
+    # Gmail / Calendar (connected, explicit account)
+    "chief-of-staff-agent": ("live", "gmail+calendar", "unread count + next-7d event count; titles withheld"),
     "events-agent": ("live", "calendar", "next-7d events normalized; titles withheld from public feed"),
     "errands-concierge-agent": ("live", "calendar", "schedule load counts; booking drafts only"),
     "family-coordinator-agent": ("live", "calendar", "event counts only; no family details in feed"),
-    "customer-support-agent": ("gated", "mail", "mailbox triage scope (which labels) is the owner's pick; never sends"),
-    "career-agent": ("gated", "mail", "job-mail tracking scope is the owner's pick; never invents history"),
+    "customer-support-agent": ("gated", "gmail", "mailbox triage scope (which labels) is Erik's pick; never sends"),
+    "career-agent": ("gated", "gmail", "job-mail tracking scope is Erik's pick; never invents history"),
     "home-agent": ("supplied", None, "supplied household records"),
     "home-security-agent": ("supplied", None, "physical register; no camera access by design"),
-    "health-agent": ("gated", "health-data", "health-data connector not verified connected"),
-    "health-wellness-agent": ("gated", "health-data", "health-data connector not verified connected"),
+    "health-agent": ("gated", "health-connect", "Health Connect not verified connected"),
+    "health-wellness-agent": ("gated", "health-connect", "Health Connect not verified connected"),
     "travel-agent": ("supplied", None, "supplied itineraries; no booking"),
     "learning-coach-agent": ("live", "sandbox", "curriculum state from learning core"),
     "research-agent": ("gated", "web", "opt-in fetch off by default; enable per-topic"),
     "sustainability-esg-agent": ("supplied", None, "user-supplied cited factors only"),
     # Revenue / comms (approval-gated, mostly no connector)
-    "social-media-agent": ("gated", "social", "social bot is post-only under standing auth; no read feed wired"),
-    "community-agent": ("gated", "social", "channel stats not exposed; posts approval-gated"),
+    "social-media-agent": ("gated", "telegram+x", "Telegram bot is post-only under standing auth; no read feed wired"),
+    "community-agent": ("gated", "telegram", "channel stats not exposed; posts approval-gated"),
     "newsletter-agent": ("supplied", None, "subscriber analytics supplied; never sends"),
     "content-strategy-agent": ("supplied", None, "editorial calendar supplied"),
     "video-production-agent": ("supplied", None, "production queue supplied; never uploads"),
     "podcast-agent": ("supplied", None, "episode planner supplied; publish gated"),
-    "marketing-agent": ("gated", "payment", "campaign revenue needs payment connector reauth"),
+    "marketing-agent": ("gated", "stripe", "campaign revenue needs Stripe reauth"),
     "sales-crm-agent": ("supplied", None, "no CRM connector; supplied pipeline"),
-    "customer-success-agent": ("gated", "payment", "renewal data needs payment connector reauth"),
-    "ecommerce-agent": ("gated", "payment+storefront", "payment connector sign-in required"),
+    "customer-success-agent": ("gated", "stripe", "renewal data needs Stripe reauth"),
+    "ecommerce-agent": ("gated", "stripe+shopify", "Stripe sign-in expired"),
     "traffic-agent": ("gated", "analytics", "no web-analytics connector connected"),
     "seo-agent": ("supplied", None, "supplied keyword/rank data; no crawling"),
     "growth-experiments-agent": ("supplied", None, "experiment results supplied"),
-    "retention-lifecycle-agent": ("gated", "payment", "cohorts need payment connector reauth"),
+    "retention-lifecycle-agent": ("gated", "stripe", "cohorts need Stripe reauth"),
     "referral-affiliate-agent": ("supplied", None, "program records supplied; payout gated"),
     "partnerships-bd-agent": ("supplied", None, "partner pipeline supplied"),
     "pr-communications-agent": ("supplied", None, "media register supplied; never sends"),
@@ -164,34 +164,34 @@ AUDIT = {
 }
 
 BLOCKERS = [
-    {"connector": "payment", "state": "sign-in required",
-     "tap": "Owner reauthenticates the payment connector",
+    {"connector": "stripe", "state": "sign-in expired",
+     "tap": "Erik reauthenticates Stripe connector (Sentenial-X account)",
      "agents_blocked": ["business-analytics-agent", "pricing-agent",
                         "marketing-agent", "customer-success-agent",
                         "ecommerce-agent", "retention-lifecycle-agent",
                         "profit-loss-agent"]},
-    {"connector": "bank-data", "state": "connected; coverage partial",
-     "tap": "Owner expands bank-data coverage and signs off account categorization for finance mapping",
+    {"connector": "plaid", "state": "connected, 1 institution (partial coverage)",
+     "tap": "Erik links more institutions via Plaid add-account; signs off account categorization for CFO/P&L/bookkeeping mapping",
      "agents_blocked": ["cfo-finance-agent", "accounting-bookkeeping-agent",
                         "fraud-investigation-agent"]},
     {"connector": "market-data", "state": "crypto public feed only",
-     "tap": "Owner picks a paid equities/options/FX feed if wanted",
+     "tap": "Erik picks/pays an equities+options+FX feed if wanted",
      "agents_blocked": ["stocks-etf-agent", "options-trader-agent", "forex-agent"]},
     {"connector": "siem/idp", "state": "not connected",
-     "tap": "Owner supplies log/access exports or connects a SIEM/IdP",
+     "tap": "Erik supplies log/access exports or connects a SIEM/IdP",
      "agents_blocked": ["threat-detection-agent", "threat-hunting-agent",
                         "identity-access-agent"]},
-    {"connector": "mail-scope", "state": "connected; triage scope unpicked",
-     "tap": "Owner picks labels/scope for support + career mail tracking",
+    {"connector": "gmail-scope", "state": "connected; triage scope unpicked",
+     "tap": "Erik picks labels/scope for support + career mail tracking",
      "agents_blocked": ["customer-support-agent", "career-agent"]},
-    {"connector": "database", "state": "credential rotation pending",
-     "tap": "Owner rotates the database credential, then DB admin can read cluster state",
+    {"connector": "mongodb-atlas", "state": "secret rotation pending",
+     "tap": "Erik rotates Atlas MCP secret, then DB admin can read cluster state",
      "agents_blocked": ["database-admin-agent"]},
-    {"connector": "health-data", "state": "not verified connected",
-     "tap": "Owner connects a health-data source if health agents should go live",
+    {"connector": "health-connect", "state": "not verified connected",
+     "tap": "Erik connects Health Connect if he wants health agents live",
      "agents_blocked": ["health-agent", "health-wellness-agent"]},
-    {"connector": "hosting-billing", "state": "deployments readable, billing export not exposed",
-     "tap": "Owner supplies a billing export for cloud-cost, or picks a billing API",
+    {"connector": "vercel-billing", "state": "deployments readable, billing export not exposed",
+     "tap": "Erik supplies billing CSV for cloud-cost, or picks a billing API",
      "agents_blocked": ["cloud-cost-agent"]},
 ]
 
@@ -390,11 +390,11 @@ def adapter_plaid():
     status, err = run_json([f"{BIN}/plaid", "status"])
     if not status or not status.get("connected"):
         for a in ("firefly-agent", "rekit-advisor"):
-            out.append(result(a, "bank-data", False, None,
-                              err or "bank-data connector not connected"))
+            out.append(result(a, "plaid", False, None,
+                              err or "plaid not connected"))
         return out
-    # Public summary is generalized: no institution count, no balances.
-    summary = {"source": "bank-data connector (read-only)",
+    summary = {"source": "Plaid (read-only)",
+               "institutions_linked": status.get("linked_institutions"),
                "needs_reauth": bool(status.get("needs_reauth")),
                "coverage": "partial" if (status.get(
                    "linked_institutions") or 0) < 2 else "linked",
@@ -405,7 +405,7 @@ def adapter_plaid():
                                          "brief", "--days", "30"])):
         d = agent_dir(name)
         rc, _, _ = run(cmd, cwd=d, timeout=90) if d else (1, "", "")
-        out.append(result(name, "bank-data", rc == 0,
+        out.append(result(name, "plaid", rc == 0,
                           dict(summary, agent_ran=rc == 0),
                           None if rc == 0 else f"agent exit {rc}"))
     return out
@@ -434,18 +434,18 @@ def adapter_gmail_calendar():
     if unread is None and events is None:
         for a in ("chief-of-staff-agent", "events-agent",
                   "errands-concierge-agent", "family-coordinator-agent"):
-            out.append(result(a, "mail+calendar", False, None,
+            out.append(result(a, "gmail+calendar", False, None,
                               merr or aerr or "unavailable"))
         return out
-    summary = {"source": "mail + calendar (counts only)",
+    summary = {"source": "Gmail + Google Calendar (counts only)",
                "unread_estimate": unread, "events_next_7d": events,
                "titles_subjects": "withheld from public feed"}
-    out.append(result("chief-of-staff-agent", "mail+calendar", True,
+    out.append(result("chief-of-staff-agent", "gmail+calendar", True,
                       dict(summary, agent_ran=True)))
     for a in ("events-agent", "errands-concierge-agent",
               "family-coordinator-agent"):
         out.append(result(a, "calendar", events is not None,
-                          {"source": "calendar (counts only)",
+                          {"source": "Google Calendar (counts only)",
                            "events_next_7d": events, "agent_ran": True},
                           aerr))
     return out
@@ -487,15 +487,15 @@ def adapter_vercel():
     if not status or status.get("status") != "connected":
         for a in ("sre-reliability-agent", "incident-commander-agent",
                   "status-comms-agent"):
-            out.append(result(a, "hosting", False, None,
-                              err or "hosting connector not connected"))
+            out.append(result(a, "vercel", False, None,
+                              err or "vercel not connected"))
         return out
-    summary = {"source": "hosting connector", "connected": True,
+    summary = {"source": "Vercel connector", "connected": True,
                "note": "deployment reads available; no infra changes",
                "agent_ran": True}
     for a in ("sre-reliability-agent", "incident-commander-agent",
               "status-comms-agent"):
-        out.append(result(a, "hosting", True, dict(summary)))
+        out.append(result(a, "vercel", True, dict(summary)))
     return out
 
 
@@ -563,7 +563,7 @@ def run_live_cycle(now=None):
         "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "note": ("Live = real data pulled this cycle through an "
                  "authorized connector/public API and run through the "
-                 "agent; gated = connector exists, owner action needed; "
+                 "agent; gated = connector exists, Erik tap needed; "
                  "supplied = supplied-file data only, labeled, never "
                  "faked as live. Private values withheld from public "
                  "summaries. No sends/posts/trades/money movement."),

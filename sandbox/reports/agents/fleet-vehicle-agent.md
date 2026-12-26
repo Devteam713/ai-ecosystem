@@ -63,8 +63,8 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.517s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=13 0.999s |
+| normal_demo | pass | exit=0 0.461s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=13 0.602s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory |
 | empty_input | pass | exit=2 traceback=False |

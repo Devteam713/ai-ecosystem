@@ -41,10 +41,10 @@ from collections import Counter, defaultdict
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # agent-sandbox/
 WORKSPACE = os.path.expanduser("~/workspace")
 LEARNCORE_HOME = os.path.join(WORKSPACE, "agent-learning-core", "fleet-state")
-INDEX = os.path.join(WORKSPACE, "ai-ecosystem-reconcile-stage",
-                     "agents", "AGENTS_INDEX.md")
-ORG = os.path.join(WORKSPACE, "ai-ecosystem-reconcile-stage",
-                   "agents", "ORG_CHART.md")
+# Canonical synced roster (see fleet/README.md); a stale stage dir here
+# regressed discovery to 106 vs the 132-agent repo fleet (2026-12-26).
+INDEX = os.path.join(HERE, "fleet", "AGENTS_INDEX.md")
+ORG = os.path.join(HERE, "fleet", "ORG_CHART.md")
 REPORTS = os.path.join(HERE, "supervision", "reports")
 STATE = os.path.join(HERE, "supervision", "state")
 
@@ -181,8 +181,19 @@ def run_cycle(mode="daily", dry_run=False, workers=6):
     agents = discover(WORKSPACE, INDEX, ORG)
     prior = {}
     results_path = os.path.join(HERE, "results.json")
+    prior_agents = 0
     if os.path.exists(results_path):
-        prior = json.load(open(results_path)).get("results", {})
+        payload = json.load(open(results_path))
+        prior = payload.get("results", {})
+        prior_agents = payload.get("agents_tested", 0) or 0
+    # Regression guard: stale discovery (106 vs 132, 2026-12-26) must
+    # fail loudly, never train/report/feed a shrunken fleet.
+    if prior_agents and len(agents) < prior_agents:
+        raise SystemExit(
+            f"REFUSING supervision cycle: discovered {len(agents)} "
+            f"agents < {prior_agents} in results.json — sync "
+            f"fleet/AGENTS_INDEX.md + ORG_CHART.md with the repo "
+            f"roster before running")
 
     # 1. Registry consolidation (gap: agents missing from fleet registry)
     registered = {a["name"] for a in read_fleet(LEARNCORE_HOME)}

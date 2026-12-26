@@ -68,8 +68,8 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.604s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=13 1.221s |
+| normal_demo | pass | exit=0 0.519s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=13 0.886s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=usage: forensics artifact-add [-h] [--source-host SOURCE_HOST]
                               (--sha256 SHA256 / --file FILE)

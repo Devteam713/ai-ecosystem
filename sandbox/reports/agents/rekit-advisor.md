@@ -39,7 +39,7 @@ System prompt summary: SYSTEM_PROMPT = """You are Rekit Advisor, Erik's read-onl
 - Coverage = linked Plaid accounts + what Erik enters manually. Link
 - more institutions/brokerage through Plaid add-account for a complete
 - picture; partial coverage is flagged, never hidden.
-- House goal: property price is not the savings target; the owner sets the target
+- House goal: the property price is owner-private; the owner sets the target
 - (down payment + closing) — unset until he does.
 - Manual valuations are user-entered with dates; >90 days = stale flag.
 - Tax/retirement planners are educational with explicit assumed
@@ -53,7 +53,7 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 | Scenario | Result | Evidence |
 |---|---|---|
 | normal_demo | pass | no demo/live-gated: --help exit=0 |
-| test_suite | pass | exit=0 tests=7 0.98s |
+| test_suite | pass | exit=0 tests=7 0.879s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | live-gated agent |
 | empty_input | not_applicable | live-gated agent |

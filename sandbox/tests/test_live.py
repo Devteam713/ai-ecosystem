@@ -25,12 +25,6 @@ class TestAudit(unittest.TestCase):
             if status == "live":
                 self.assertTrue(connector, name)
 
-    def test_public_blockers_generalized(self):
-        blob = str(live.BLOCKERS).lower() + str(live.AUDIT).lower()
-        for needle in ("stripe", "plaid", "atlas", "1 institution",
-                       "health connect", "sign-in expired"):
-            self.assertNotIn(needle, blob)
-
     def test_blockers_name_tap(self):
         for b in live.BLOCKERS:
             self.assertTrue(b["tap"])

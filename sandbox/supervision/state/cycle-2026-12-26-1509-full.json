@@ -1,0 +1,2208 @@
+{
+ "cycle": "2026-12-26-1509",
+ "mode": "full",
+ "dry_run": false,
+ "fleet_agents": 132,
+ "teams": 13,
+ "departments": {
+  "Executive Office": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.969
+  },
+  "Finance Department (CFO org)": {
+   "agents": 10,
+   "healthy": 10,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.969
+  },
+  "Knowledge & Development": {
+   "agents": 12,
+   "healthy": 12,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.992
+  },
+  "Legal, Risk & Security (General Counsel / CISO org)": {
+   "agents": 22,
+   "healthy": 22,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.999
+  },
+  "Operations Department (COO org)": {
+   "agents": 6,
+   "healthy": 6,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.967
+  },
+  "Revenue Department (CRO org)": {
+   "agents": 19,
+   "healthy": 19,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.963
+  },
+  "Technology Department (CTO org)": {
+   "agents": 25,
+   "healthy": 21,
+   "stale": 4,
+   "prior_failures": 0,
+   "mean_feedback": 0.971
+  },
+  "Trading Desk (CIO org)": {
+   "agents": 34,
+   "healthy": 14,
+   "stale": 20,
+   "prior_failures": 0,
+   "mean_feedback": 0.97
+  }
+ },
+ "team_health": {
+  "Blue Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 1.0
+  },
+  "Content & Media Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.95
+  },
+  "Crypto Algorithms Team": {
+   "agents": 6,
+   "healthy": 0,
+   "stale": 6,
+   "prior_failures": 0,
+   "mean_feedback": null
+  },
+  "Growth Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.95
+  },
+  "Infrastructure Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.95
+  },
+  "Investigation Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 1.0
+  },
+  "Personal Life Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 1.0
+  },
+  "Problem-Solving Swarm": {
+   "agents": 4,
+   "healthy": 0,
+   "stale": 4,
+   "prior_failures": 0,
+   "mean_feedback": null
+  },
+  "Product Launch Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 0.956
+  },
+  "Red Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 1.0
+  },
+  "Tech Outage Team": {
+   "agents": 4,
+   "healthy": 4,
+   "stale": 0,
+   "prior_failures": 0,
+   "mean_feedback": 1.0
+  },
+  "Ten-Agent Trading Desk Team": {
+   "agents": 10,
+   "healthy": 0,
+   "stale": 10,
+   "prior_failures": 0,
+   "mean_feedback": null
+  },
+  "Trading Research Team": {
+   "agents": 11,
+   "healthy": 7,
+   "stale": 4,
+   "prior_failures": 0,
+   "mean_feedback": 0.971
+  }
+ },
+ "newly_registered": [
+  "backtest-engine-agent",
+  "consensus-finality-agent",
+  "desk-chief-agent",
+  "desk-exit-agent",
+  "desk-journal-agent",
+  "desk-risk-agent",
+  "desk-rug-agent",
+  "desk-scout-agent",
+  "desk-sentiment-agent",
+  "desk-signal-agent",
+  "desk-sniper-agent",
+  "desk-whale-agent",
+  "dex-trading-agent",
+  "encoding-addresses-agent",
+  "hash-merkle-agent",
+  "onchain-forensics-agent",
+  "risk-stats-validator-agent",
+  "signatures-keys-agent",
+  "strategy-designer-agent",
+  "swarm-coordinator-agent",
+  "swarm-critic-agent",
+  "swarm-researcher-agent",
+  "swarm-synthesizer-agent",
+  "weekly-strategy-report-agent",
+  "zk-concepts-agent"
+ ],
+ "trained": 132,
+ "training_outcomes": {
+  "success": 132
+ },
+ "scenario_totals": {
+  "pass": 1147,
+  "not_applicable": 81
+ },
+ "lessons_created": 0,
+ "gaps": [
+  "25 agents were missing from the learning fleet registry \u2014 registered this cycle: backtest-engine-agent, consensus-finality-agent, desk-chief-agent, desk-exit-agent, desk-journal-agent, desk-risk-agent, desk-rug-agent, desk-scout-agent, desk-sentiment-agent, desk-signal-agent, desk-sniper-agent, desk-whale-agent, dex-trading-agent, encoding-addresses-agent, hash-merkle-agent, onchain-forensics-agent, risk-stats-validator-agent, signatures-keys-agent, strategy-designer-agent, swarm-coordinator-agent, swarm-critic-agent, swarm-researcher-agent, swarm-synthesizer-agent, weekly-strategy-report-agent, zk-concepts-agent",
+  "27 agents have N/A scenario coverage (no documented file-input command): adversary-emulation-library-agent, agent-learning-core, backtest-engine-agent, beta-program-agent, desk-exit-agent, desk-journal-agent, desk-risk-agent, desk-sentiment-agent, desk-signal-agent, documentation-agent, encoding-addresses-agent, enterprise-data-agent, firefly-agent, launch-manager-agent, opportunity-scanner-agent, podcast-agent, pricing-agent, product-manager-agent, project-memory-agent, rekit-advisor, release-engineering-agent, risk-stats-validator-agent, signatures-keys-agent, strategy-designer-agent, supervisor-agent, video-production-agent, weekly-strategy-report-agent",
+  "24 agents stale (no experience >14d)"
+ ],
+ "trained_detail": [
+  {
+   "agent": "accounting-bookkeeping-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "adversary-emulation-library-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Red Team",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "agent-learning-core",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "ai-ml-engineer-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "api-management-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Infrastructure Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "arb-ev-scanner-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "attack-surface-mapper-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Red Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "backtest-engine-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "backtesting-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "beta-program-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Product Launch Team",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "broker-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "business-analytics-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "career-agent",
+   "department": "Knowledge & Development",
+   "team": "Personal Life Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "case-management-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Investigation Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "ceo-strategy-agent",
+   "department": "Executive Office",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.112833,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "cfo-finance-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "chief-of-staff-agent",
+   "department": "Executive Office",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "cloud-cost-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Infrastructure Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "community-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "consensus-finality-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "content-strategy-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Content & Media Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "context-aware-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "crypto-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.112833,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "customer-success-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "customer-support-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "data-engineer-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "database-admin-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Infrastructure Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "designer-brand-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-chief-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-exit-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-journal-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-risk-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-rug-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-scout-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-sentiment-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-signal-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-sniper-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "desk-whale-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Ten-Agent Trading Desk Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "detection-validation-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Red Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "dex-trading-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "documentation-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Product Launch Team",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.112833,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "ecommerce-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "encoding-addresses-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "engineering-devops-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "enterprise-data-agent",
+   "department": "Operations Department (COO org)",
+   "team": "",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "errands-concierge-agent",
+   "department": "Knowledge & Development",
+   "team": "Personal Life Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "events-agent",
+   "department": "Knowledge & Development",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "family-coordinator-agent",
+   "department": "Knowledge & Development",
+   "team": "Personal Life Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "firefly-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.127832,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "fleet-vehicle-agent",
+   "department": "Operations Department (COO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "forensics-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Blue Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "forex-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "fraud-investigation-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Investigation Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "grants-funding-agent",
+   "department": "Executive Office",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "growth-experiments-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Growth Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "hardening-cis-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Blue Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "hash-merkle-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "health-agent",
+   "department": "Knowledge & Development",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "health-wellness-agent",
+   "department": "Knowledge & Development",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "home-agent",
+   "department": "Knowledge & Development",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "home-security-agent",
+   "department": "Knowledge & Development",
+   "team": "Personal Life Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "human-resources-agent",
+   "department": "Operations Department (COO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "identity-access-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "incident-commander-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Tech Outage Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "incident-response-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "insurance-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "internal-audit-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "inventory-warehouse-agent",
+   "department": "Operations Department (COO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "launch-manager-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Product Launch Team",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "learning-coach-agent",
+   "department": "Knowledge & Development",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "legal-compliance-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.112833,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "market-structure-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "marketing-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "network-defense-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "newsletter-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Content & Media Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "onchain-forensics-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "operations-people-agent",
+   "department": "Operations Department (COO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "opportunity-scanner-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "options-trader-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "osint-research-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Investigation Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "partnerships-bd-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "payroll-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "podcast-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Content & Media Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "pr-communications-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "pricing-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Product Launch Team",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "procurement-vendor-agent",
+   "department": "Operations Department (COO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "product-manager-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.112833,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "profit-loss-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "project-memory-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "qa-testing-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "real-estate-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "red-team-planner-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Red Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "referral-affiliate-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Growth Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "registry-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "rekit-advisor",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "release-engineering-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Infrastructure Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "research-agent",
+   "department": "Knowledge & Development",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "retention-lifecycle-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Growth Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "risk-management-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "risk-manager-trading-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "risk-stats-validator-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "root-cause-analysis-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Tech Outage Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "sales-crm-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "security-awareness-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "sentiment-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "seo-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Growth Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "signatures-keys-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "social-media-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "special-ops-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "sre-reliability-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Tech Outage Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "status-comms-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Tech Outage Team",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "stocks-etf-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "strategy-designer-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "supervisor-agent",
+   "department": "Executive Office",
+   "team": "",
+   "counts": {
+    "pass": 6,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "sustainability-esg-agent",
+   "department": "Knowledge & Development",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "swarm-coordinator-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "swarm-critic-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "swarm-researcher-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "swarm-synthesizer-agent",
+   "department": "Technology Department (CTO org)",
+   "team": "Problem-Solving Swarm",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "tax-agent",
+   "department": "Finance Department (CFO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "threat-detection-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "threat-hunting-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Blue Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "threat-intelligence-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Blue Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "trade-journal-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "traffic-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "travel-agent",
+   "department": "Knowledge & Development",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "video-production-agent",
+   "department": "Revenue Department (CRO org)",
+   "team": "Content & Media Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "volatility-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "",
+   "counts": {
+    "pass": 10
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.308333,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "vulnerability-hunter-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.1,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "weekly-strategy-report-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "counts": {
+    "pass": 7,
+    "not_applicable": 3
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "workplace-investigation-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
+   "team": "Investigation Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.3,
+   "drift": "insufficient_data"
+  },
+  {
+   "agent": "zk-concepts-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Crypto Algorithms Team",
+   "counts": {
+    "pass": 9
+   },
+   "feedback": 1.0,
+   "outcome": "success",
+   "failures": [],
+   "lessons_created": 0,
+   "adaptation": "adapted",
+   "retest_priority": 0.4,
+   "drift": "insufficient_data"
+  }
+ ]
+}
