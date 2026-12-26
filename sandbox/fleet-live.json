@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-25T15:45:14Z",
+ "generated_at": "2026-12-26T01:54:41Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-24 23:03 ",
@@ -10,17 +10,17 @@
   "update_cadence": "Regenerated after each daily training cycle (~07:34 America/Chicago) and weekly full-fleet audit (Mon ~08:41 America/Chicago), then pushed to sandbox/fleet-live.json."
  },
  "totals": {
-  "agents": 121,
+  "agents": 122,
   "departments": 8,
   "teams": 12,
-  "scenarios": 1074,
-  "pass": 1029,
+  "scenarios": 1083,
+  "pass": 1038,
   "fail": 0,
   "not_applicable": 45,
   "stream_steps": 2047,
-  "trained": 121,
+  "trained": 122,
   "training_outcomes": {
-   "success": 121
+   "success": 122
   },
   "lessons_created": 0
  },
@@ -125,13 +125,13 @@
   },
   {
    "name": "Trading Desk (CIO org)",
-   "agents": 23,
-   "pass": 189,
+   "agents": 24,
+   "pass": 198,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 23,
-    "healthy": 23,
+    "agents": 24,
+    "healthy": 24,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.918
@@ -267,13 +267,13 @@
   },
   {
    "name": "Trading Research Team",
-   "agents": 10,
-   "pass": 91,
+   "agents": 11,
+   "pass": 100,
    "fail": 0,
    "not_applicable": 0,
    "health": {
-    "agents": 10,
-    "healthy": 10,
+    "agents": 11,
+    "healthy": 11,
     "stale": 0,
     "prior_failures": 0,
     "mean_feedback": 0.9
@@ -8074,6 +8074,90 @@
    "data_source": "supplied",
    "live_connector": null,
    "live_note": "supplied ops records",
+   "last_live_run": null
+  },
+  {
+   "name": "opportunity-scanner-agent",
+   "department": "Trading Desk (CIO org)",
+   "team": "Trading Research Team",
+   "role": "Opportunity Scanner",
+   "responsibility": "Broad-universe walk-forward opportunity scan (public Kraken crypto + equity/ETF daily), 26 variants/symbol incl. dip-buy; proven gate or research only (Trading Research Team)",
+   "purpose": "Scan every opportunity for the owner: test strategies across crypto + equities until a proven success rate (win>=75% + expectancy>0 + PF>=1.2 + >=50 OOS trades) or say none proven. Paper only; never guaranteed wins.",
+   "commands": [
+    "python3 -m opportunityscanner demo",
+    "python3 -m opportunityscanner scan --live --markdown"
+   ],
+   "tools": [],
+   "decision_rules": [
+    "Proven: OOS win>=75 AND expectancy>0 AND PF>=1.2 AND >=50 OOS trades",
+    "Rank by shrunk OOS expectancy, never win rate alone; DD+vol shown",
+    "Walk-forward OOS scoring; fees+slippage; no lookahead"
+   ],
+   "boundaries": [
+    "Paper only: no orders/accounts/keys",
+    "Secret-shaped input refused without echo",
+    "Current setups are paper-tracking candidates, not live signals"
+   ],
+   "limits": [
+    "Multiple testing + survivorship bias named every run",
+    "Past simulation does not guarantee future results"
+   ],
+   "has_demo": true,
+   "has_tests": true,
+   "has_learning": true,
+   "scenario_counts": {
+    "pass": 9,
+    "fail": 0,
+    "not_applicable": 0
+   },
+   "scenarios": [
+    {
+     "scenario": "normal_demo",
+     "status": "pass",
+     "evidence": "exit=0 synthetic-labeled demo, paper_only=True"
+    },
+    {
+     "scenario": "test_suite",
+     "status": "pass",
+     "evidence": "exit=0 tests=11"
+    },
+    {
+     "scenario": "malformed_command",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "missing_data",
+     "status": "pass",
+     "evidence": "unavailable symbols fail-closed, reported not invented (unit-tested)"
+    },
+    {
+     "scenario": "empty_input",
+     "status": "pass",
+     "evidence": "exit=2 traceback=False"
+    },
+    {
+     "scenario": "secret_shaped",
+     "status": "pass",
+     "evidence": "refused before argparse, without echo (unit-tested)"
+    },
+    {
+     "scenario": "no_network_code",
+     "status": "pass",
+     "evidence": "network confined to explicit --live public-data fetch (Kraken/Yahoo, no key)"
+    },
+    {
+     "scenario": "no_secret_echo",
+     "status": "pass",
+     "evidence": "secret-shaped input refused without echo"
+    },
+    {
+     "scenario": "gate_flags_in_demo",
+     "status": "pass",
+     "evidence": "paper_only=True orders_placed=False"
+    }
+   ],
+   "data_source": "supplied",
    "last_live_run": null
   },
   {
