@@ -5,7 +5,7 @@ description: Wire agents to live data through Erik's connected services with fai
 
 # Live Connectors
 
-Layer: `~/workspace/agent-sandbox/supervision/live.py` — audit registry for all 105 agents + adapters; results publish to `fleet-live.json` (see dashboard-feed skill).
+Layer: `~/workspace/agent-sandbox/supervision/live.py` — audit registry for all 132 agents + adapters; results publish to `fleet-live.json` (see dashboard-feed skill).
 
 ## Rules
 - Read the connector doc before claiming a connection; verify status live.

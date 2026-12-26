@@ -63,7 +63,7 @@ LangChain tools: `payroll_calculate`, `payroll_finalize`, `payroll_register`, `p
 ## When to hand off
 
 - **To Erik (owner):** any approval-gated action, any connector/account tap, and any decision the README names as the owner's call.
-- **To teammates (Finance Department (CFO org)):** `accounting-bookkeeping-agent` (Bookkeeper / Staff Accountant); `business-analytics-agent` (Business Intelligence Analyst); `cfo-finance-agent` (Chief Financial Officer); `firefly-agent` (Personal CFO); `insurance-agent` (Insurance & Risk Coordinator); `profit-loss-agent` (Financial Controller); `real-estate-agent` (Real Estate Analyst); `rekit-advisor` (Wealth Advisor).
+- **To teammates (Finance Department (CFO org)):** `accounting-bookkeeping-agent` (Bookkeeper / Staff Accountant); `business-analytics-agent` (Business Intelligence Analyst); `cfo-finance-agent` (Chief Financial Officer); `firefly-agent` (Personal CFO); `insurance-agent` (Insurance & Risk Coordinator); `profit-loss-agent` (Financial Controller); `real-estate-agent` (Real Estate Analyst); `rekit-advisor` (Wealth Advisor); `tax-agent` (Tax Planning Coordinator).
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures, or work that spans departments.
 - **Stop and report** instead of guessing when input is missing, malformed, secret-shaped, or outside its authorized scope.
 

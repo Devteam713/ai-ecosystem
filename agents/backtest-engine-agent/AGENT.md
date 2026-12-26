@@ -45,3 +45,31 @@ JSON on stdout, exit 0 ok / 2 input error. LangChain tools in
   hard loss limit, trading-only keys, withdrawals disabled).
 - Handoffs: Strategy Designer -> Backtest Engine -> Risk/Stats
   Validator -> Weekly Strategy Report (to Erik, weekly).
+
+## When to hand off
+
+- **To teammates (Trading Research Team):** `risk-stats-validator-agent` (validates results), `weekly-strategy-report-agent` (reports to Erik), `strategy-designer-agent` (new variants).
+- **To Erik (owner):** any paper-promotion decision, live-trading approval, or account/key tap — never auto-promote.
+- **To Supervisor / Chief of Staff:** fleet health, repeated failures, or work that spans departments.
+- **Stop and report** instead of guessing when data is missing, malformed, secret-shaped, or outside paper-only scope.
+
+## Learning wiring
+
+`learning.py` feedback hook + `LEARNING.md`, wired to Agent Learning Core (`agent-learning-core`). Feedback-driven bounded adaptation — not ML training.
+
+## Sandbox scenario results
+
+Covered by the fleet sandbox battery + supervision cycle (see
+`sandbox/fleet-live.json` in Devteam713/ai-ecosystem for current
+pass/N-A counts). Missing-data scenarios are N/A where no documented
+file-input command exists — labeled, never faked.
+
+## Limits + gate to real use
+
+Paper/research only. Gate to any live use: 50+ closed paper trades,
+Erik's explicit approval, Rekit rules. Backtest results are not a
+live signal; multiple-testing and survivorship warnings apply.
+
+## Related files
+
+`README.md`, `SYSTEM_PROMPT.md`, `LEARNING.md`, `learning.py`, `tests/`.

@@ -46,7 +46,7 @@ Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-f
 | payroll-agent | Payroll Manager | Masked pay register, gross-to-net with user-supplied rates only, approval-gated finalize — no payments sent |
 | accounting-bookkeeping-agent | Bookkeeper / Staff Accountant | Chart of accounts, balanced double-entry journal, trial balance, bank reconciliation, period close |
 
-## Trading Desk (CIO org) — 34 staff
+## Trading Desk (CIO org) — 28 staff
 Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk lead: backtesting-agent for validation). Paper/education only — no live orders, keys, or profit promises.
 
 | Agent | Professional role | Responsibility |
@@ -79,14 +79,8 @@ Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk
 | desk-sentiment-agent | Sentiment Analyst (analysis only) | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
 | desk-signal-agent | Signal Scorer | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
 | desk-journal-agent | Journal Keeper | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
-| hash-merkle-agent | Hash & Merkle Engineer | SHA-256/double/SHA3/pure-Python Keccak-256, merkle root/proof/verify (Crypto Algorithms Team) |
-| signatures-keys-agent | Signatures & Keys (verify-only) | secp256k1 ECDSA verify-only, malleability flag, fingerprint; never keys/seeds/signing (Crypto Algorithms Team) |
-| consensus-finality-agent | Consensus & Finality Analyst | PoW difficulty/retarget, PoS selection simulation labeled, 2/3 finality quorum, fork choice (Crypto Algorithms Team) |
-| encoding-addresses-agent | Encoding & Addresses Engineer | Base58Check/bech32/EIP-55/varint validation, no key handling (Crypto Algorithms Team) |
-| zk-concepts-agent | ZK Concepts Engineer | Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team) |
-| onchain-forensics-agent | On-chain Forensics Analyst | Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team) |
 
-## Revenue Department (CRO org) — 19 staff
+## Revenue Department (CRO org) — 20 staff
 Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-crm-agent as pipeline lead).
 
 | Agent | Professional role | Responsibility |
@@ -111,6 +105,7 @@ Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-c
 | video-production-agent | Video Producer | Script/shot list, production checklist, publish queue approval-gated, never uploads (Content & Media Team) |
 | podcast-agent | Podcast Producer | Episode planner, guest tracker PII-masked, show notes, publish gate (Content & Media Team) |
 | newsletter-agent | Newsletter Editor | Issue builder, subscriber analytics import, send approval gate, never sends (Content & Media Team) |
+| designer-brand-agent | Brand Designer | Brand guidelines/assets, design tokens export, review checklist, consistency checker |
 
 ## Operations Department (COO org) — 6 staff
 Reports to: Chief of Staff. Department head role: Chief Operating Officer (operations-people-agent).
@@ -120,12 +115,12 @@ Reports to: Chief of Staff. Department head role: Chief Operating Officer (opera
 | operations-people-agent | Chief Operating Officer | Inventory/reorder/EOQ, vendor scorecard, SOP runs, headcount vs budget |
 | human-resources-agent | Human Resources Director | Records (PII masked), onboarding, PTO, reviews, cert expiry, turnover |
 | procurement-vendor-agent | Procurement Manager | Vendor/contracts, renewal alerts, quote scoring, purchase approval gate |
-| enterprise-data-agent | Data Governance Manager | Catalog, profiling, quality checks, lineage, PII flagging, audit log |
 | fleet-vehicle-agent | Fleet Manager | Vehicle register, maintenance by date/mileage, fuel/MPG/cost-per-mile, renewal alerts, TCO |
 
 | inventory-warehouse-agent | Inventory / Warehouse Manager | SKU/bin stock, cycle counts, reorder alerts, ABC, shrinkage |
+| sustainability-esg-agent | Sustainability / ESG Coordinator | Emissions estimates from user-supplied factors, energy/water/waste, goals, disclosure checklist |
 
-## Technology Department (CTO org) — 25 staff
+## Technology Department (CTO org) — 31 staff
 Reports to: Chief of Staff. Department head role: Chief Technology Officer (engineering-devops-agent).
 
 | Agent | Professional role | Responsibility |
@@ -138,7 +133,6 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | agent-learning-core | Director of Agent Learning | Experience log, lesson extraction, bounded adaptation, drift, curriculum |
 | data-engineer-agent | Data Engineer | Pipeline register, ETL definitions/run log, schema changes, freshness SLA, transform catalog |
 | ai-ml-engineer-agent | AI/ML Engineer | Model registry, eval tracking/comparison, experiments, deployment gate, drift (PSI) |
-| designer-brand-agent | Brand Designer | Brand guidelines/assets, design tokens export, review checklist, consistency checker |
 | registry-agent | Registry / Asset Systems Manager | Universal entity registry (agents/assets/domains/licenses/keys-by-reference), expiry alerts, duplicate detection, audit history, fleet-sync drift — secret values refused |
 | launch-manager-agent | Launch Manager | Launch checklist runs, go/no-go gate with named approver, timeline/milestones, risk/blocker register, approval-gated comms drafts (Product Launch Team) |
 | beta-program-agent | Beta Program Manager | Tester roster (PII masked), cohort/invite waves with capacity, feedback triage, bug severity scoring, exit criteria (Product Launch Team) |
@@ -155,15 +149,22 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | swarm-researcher-agent | Swarm Researcher | Evidence gathering/scoring, gap detection on shared board (Problem-Solving Swarm) |
 | swarm-critic-agent | Swarm Critic / Verifier | Rubric critique, verification, debate scoring on shared board (Problem-Solving Swarm) |
 | swarm-synthesizer-agent | Swarm Synthesizer | Weighted consensus + synthesis from done tasks/evidence (Problem-Solving Swarm) |
+| enterprise-data-agent | Data Governance Manager | Catalog, profiling, quality checks, lineage, PII flagging, audit log |
+| hash-merkle-agent | Hash & Merkle Engineer | SHA-256/double/SHA3/pure-Python Keccak-256, merkle root/proof/verify (Crypto Algorithms Team) |
+| signatures-keys-agent | Signatures & Keys (verify-only) | secp256k1 ECDSA verify-only, malleability flag, fingerprint; never keys/seeds/signing (Crypto Algorithms Team) |
+| consensus-finality-agent | Consensus & Finality Analyst | PoW difficulty/retarget, PoS selection simulation labeled, 2/3 finality quorum, fork choice (Crypto Algorithms Team) |
+| encoding-addresses-agent | Encoding & Addresses Engineer | Base58Check/bech32/EIP-55/varint validation, no key handling (Crypto Algorithms Team) |
+| zk-concepts-agent | ZK Concepts Engineer | Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team) |
+| onchain-forensics-agent | On-chain Forensics Analyst | Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team) |
 
-## Legal, Risk & Security (General Counsel / CISO org) — 22 staff
+## Legal, Risk & Security (General Counsel / CISO org) — 23 staff
 Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 
 | Agent | Professional role | Responsibility |
 |---|---|---|
 | legal-compliance-agent | General Counsel (tracking) | Contract register, renewal/notice alerts, obligations, risk register — not legal advice |
 | special-ops-agent | Chief Information Security Officer | Defensive ops: asset/exposure register, hardening, incident playbooks, tabletops |
-| vulnerability-hunter-agent | Vulnerability Management Lead | Supplied-findings register, CVSS, KEV flagging, prioritization, SLA/retest — analysis only, no scanning/exploitation |
+| vulnerability-hunter-agent | Vulnerability Management Lead | Supplied-findings register, CVSS, KEV flagging, prioritization, SLA/retest — analysis only, no scanning/exploitation (Blue Team) |
 | threat-detection-agent | SOC Manager | Alert triage, defanged IOC register, Sigma-style rule library, ATT&CK coverage, FP tuning |
 | incident-response-agent | Incident Response Lead | IR cases, hash-chained evidence register, containment checklists, post-incident lessons |
 | identity-access-agent | Identity & Access Manager | Access register (references only), MFA audit, privileged reviews, dormant/orphaned flags, recertification |
@@ -184,8 +185,9 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 | fraud-investigation-agent | Fraud Investigator | Supplied-transaction anomaly heuristics, pattern analysis, loss quantification, referral draft (Investigation Team) |
 | workplace-investigation-agent | Workplace Investigator | HR-adjacent case tracker, masked interview register, findings draft — no legal conclusions (Investigation Team) |
 | osint-research-agent | OSINT Researcher (own-matter) | Source provenance/reliability, claim verification log, timeline — public sources only, no harvesting/fetching (Investigation Team) |
+| home-security-agent | Home Security Coordinator | Physical security register (locks/cameras/lights/alarm/sensors), hardening checklist runs, incident log, maintenance reminders (Personal Life Team) |
 
-## Knowledge & Development — 12 staff
+## Knowledge & Development — 10 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
 
 | Agent | Professional role | Responsibility |
@@ -198,10 +200,8 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | home-agent | Household Manager | Household inventory, maintenance, bills/subscriptions, warranties, chore rotation |
 | health-agent | Health Records Coordinator | Conditions/medications/allergies register, appointments, adherence log, lab trends vs user-supplied ranges, coverage/providers/documents — records/admin only, NOT medical advice, PII masked |
 
-| sustainability-esg-agent | Sustainability / ESG Coordinator | Emissions estimates from user-supplied factors, energy/water/waste, goals, disclosure checklist |
 | family-coordinator-agent | Family Coordinator | Family events calendar (annual recurrence), gift tracker, contact-cadence reminders, family notes — local supplied data only (Personal Life Team) |
 | career-agent | Career Manager | Job application tracker, resume version register, interview prep log, skills/certification expiry alerts (Personal Life Team) |
-| home-security-agent | Home Security Coordinator | Physical security register (locks/cameras/lights/alarm/sensors), hardening checklist runs, incident log, maintenance reminders (Personal Life Team) |
 | errands-concierge-agent | Errands / Concierge Coordinator | Errand queue with priority/due dates, shopping list with supplied-price budget estimate, approval-gated booking drafts (no auto-book), recurring errands (Personal Life Team) |
 
 ## Headcount summary
@@ -210,12 +210,12 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 |---|---|---|
 | Executive Office | Chief of Staff | 4 |
 | Finance | CFO | 10 |
-| Trading Desk | CIO | 34 |
-| Revenue | CRO | 19 |
+| Trading Desk | CIO | 28 |
+| Revenue | CRO | 20 |
 | Operations | COO | 6 |
-| Technology | CTO | 25 |
-| Legal, Risk & Security | General Counsel / CISO | 22 |
-| Knowledge & Development | Chief Knowledge Officer | 12 |
+| Technology | CTO | 31 |
+| Legal, Risk & Security | General Counsel / CISO | 23 |
+| Knowledge & Development | Chief Knowledge Officer | 10 |
 | **Total** | | **132** |
 
 ## Teams (cross-department groupings, added 2026-12-24)
@@ -229,12 +229,12 @@ Teams group agents for a shared mission; each agent keeps exactly one home depar
 - referral-affiliate-agent — referral/affiliate register, commissions, payout gate, fraud flags
 
 ### Product Launch Team — Technology + Revenue (4)
-- launch-manager-agent (Technology) — checklist, go/no-go gate, timeline, blockers
-- beta-program-agent (Technology) — tester cohorts, feedback triage, exit criteria
-- documentation-agent (Technology) — docs inventory/freshness, changelog, coverage
-- pricing-agent (Revenue) — pricing models, elasticity scenarios, discount gate
+- launch-manager-agent — Technology — checklist, go/no-go gate, timeline, blockers
+- beta-program-agent — Technology — tester cohorts, feedback triage, exit criteria
+- documentation-agent — Technology — docs inventory/freshness, changelog, coverage
+- pricing-agent — Revenue — pricing models, elasticity scenarios, discount gate
 
-### Personal Life Team — Knowledge & Development (4)
+### Personal Life Team — Knowledge & Development + Legal, Risk & Security (4)
 - family-coordinator-agent — family events, gifts, contact cadence, notes
 - career-agent — applications, resume versions, interview prep, cert expiry
 - home-security-agent — physical security register, hardening checklists, incidents
@@ -272,12 +272,13 @@ Defensive/authorized-only: adversary-emulation **planning** + detection validati
 - detection-validation-agent — purple-team cases, gap scoring, retest scheduling (supplied results)
 - adversary-emulation-library-agent — ATT&CK scenario catalog, relevance scoring, validation packs
 
-### Blue Team — Legal, Risk & Security (4)
+### Blue Team — Legal, Risk & Security (5)
 Complements the cybersecurity defense team (vulnerability hunter / SOC / IR / identity / network defense / awareness); supplied data only, IOCs defanged.
 - threat-hunting-agent — hypotheses, supplied-log analysis, findings, hunt coverage
 - forensics-agent — artifacts, hash verification, timeline, custody chain
 - hardening-cis-agent — benchmark scoring from supplied checks, remediation backlog, trend
 - threat-intelligence-agent — intel register, IOC lifecycle, relevance, defanged drafts
+- vulnerability-hunter-agent — supplied-findings register, CVSS, KEV flagging, prioritization, SLA/retest
 
 ### Tech Outage Team — Technology Department (4)
 SRE boundary: no infra changes/restarts/rollbacks without explicit authorization; no invented telemetry — supplied data only, actions drafted for approval.
@@ -315,7 +316,7 @@ Agents collaborate via one shared JSON task board: coordinator decomposes/assign
 - swarm-critic-agent — rubric critique, verification, debate scoring
 - swarm-synthesizer-agent — weighted consensus, synthesis, blockers
 
-### Crypto Algorithms Team — Trading Desk (6)
+### Crypto Algorithms Team — Technology Department (6)
 Blockchain/crypto algorithm agents, supplied data only. Verify-only signatures (never generate/store private keys or seeds, no signing), ZK concepts with no fake proofs, forensics heuristics labeled not proof, no live chain fetching.
 - hash-merkle-agent — SHA-256/double/SHA3/Keccak-256, merkle proofs
 - signatures-keys-agent — secp256k1 ECDSA verify-only, malleability, fingerprint
@@ -340,3 +341,5 @@ Blockchain/crypto algorithm agents, supplied data only. Verify-only signatures (
 - desk-signal-agent — Signal Scorer, paper-only
 - desk-journal-agent — Journal Keeper, paper-only
 - 2026-12-25: +Ten-Agent Trading Desk (135 tests) — fleet 122 → 132; Trading Desk 24 → 34. Risk veto absolute; Sentiment never posts; live gate 50 closed paper trades + Erik approval.
+
+- 2026-12-26 category audit (Erik: agents matched to respective category): designer-brand-agent Technology→Revenue; enterprise-data-agent Operations→Technology; sustainability-esg-agent Knowledge→Operations; Crypto Algorithms Team (6) Trading Desk→Technology (offline crypto primitives, not trading); home-security-agent Knowledge→Legal, Risk & Security (Personal Life Team kept); vulnerability-hunter-agent assigned Blue Team (was orphaned, zero inbound handoffs). Counts: Executive 4 · Finance 10 · Trading 28 · Revenue 20 · Operations 6 · Technology 31 · Legal/Risk/Security 23 · Knowledge 10 = 132. Knowledge & Development also houses personal-life staff (health/home/travel/events) by design.

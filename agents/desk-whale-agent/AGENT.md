@@ -2,8 +2,8 @@
 
 **Agent:** `desk-whale-agent`
 **Role:** Desk Whale — whale flow, concentration, wash heuristics
-**Department:** Trading Desk
-**Team:** Ten-Agent Trading Desk
+**Department:** Trading Desk (CIO org)  
+**Team:** Ten-Agent Trading Desk Team  
 **Data source:** supplied — Erik (or a teammate agent) supplies the input
 JSON; any live feed/API under Erik's own key is a named gate, not built
 **Last live run:** none recorded (not live-connected yet)
@@ -63,7 +63,7 @@ LangChain tools: `whale_flow`.
 
 ## When to hand off
 
-- - **To teammates (Ten-Agent Trading Desk):** verdict/score to `desk-chief-agent`; wash-high or distribution should weigh against scout enthusiasm.
+- **To teammates (Ten-Agent Trading Desk Team):** verdict/score to `desk-chief-agent`; wash-high or distribution should weigh against scout enthusiasm.
 - **To Erik (owner):** any decision to act with real money, any
   API-key/account tap, any cap/floor change.
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures,

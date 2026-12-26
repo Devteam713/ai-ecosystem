@@ -1,4 +1,4 @@
-# Agent Sandbox — controlled testing for Erik's 105-agent fleet
+# Agent Sandbox — controlled testing for Erik's 132-agent fleet
 
 A controlled sandbox that tests **every** agent in
 `Devteam713/ai-ecosystem` and documents everything they do: how they
@@ -7,7 +7,7 @@ gates), and how they react to problems and situations.
 
 ## Latest run (2026-12-24)
 
-- **105 agents tested · 970 scenarios · 925 pass · 0 fail · 45 not applicable**
+- **132 agents tested · 1,228 scenarios · 1,147 pass · 0 fail · 81 not applicable** (2026-12-26 full cycle)
 - The agents' own unit suites: **1,434 tests, all passing in isolation**
 - Full results: [`reports/FLEET_REPORT.md`](reports/FLEET_REPORT.md)
   (dashboard, defense/reaction matrix, department + team rollups)

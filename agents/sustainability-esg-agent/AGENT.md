@@ -2,7 +2,7 @@
 
 **Agent:** `sustainability-esg-agent`  
 **Role:** Sustainability / ESG Coordinator  
-**Department:** Knowledge & Development  
+**Department:** Operations Department (COO org)  
 **Team:** — (department staff, no named team)  
 **Data source:** supplied — user-supplied cited factors only  
 **Last live run:** none recorded (not live-connected yet)
@@ -56,7 +56,7 @@ LangChain tools: `esg_disclosures`, `esg_emissions`, `esg_goals`, `esg_resources
 ## When to hand off
 
 - **To Erik (owner):** any approval-gated action, any connector/account tap, and any decision the README names as the owner's call.
-- **To teammates (Knowledge & Development):** `events-agent` (Events Manager); `health-agent` (Health Records Coordinator); `health-wellness-agent` (Wellness Coordinator); `home-agent` (Household Manager); `learning-coach-agent` (Learning & Development Coach); `research-agent` (Research Director); `travel-agent` (Travel Coordinator).
+- **To teammates (Operations Department (COO org)):** `events-agent` (Events Manager); `health-agent` (Health Records Coordinator); `health-wellness-agent` (Wellness Coordinator); `home-agent` (Household Manager); `learning-coach-agent` (Learning & Development Coach); `research-agent` (Research Director); `travel-agent` (Travel Coordinator).
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures, or work that spans departments.
 - **Stop and report** instead of guessing when input is missing, malformed, secret-shaped, or outside its authorized scope.
 

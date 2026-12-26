@@ -74,7 +74,7 @@ LangChain tools: `check_ioc`, `rule_coverage`, `sentenial_check`, `soc_demo`, `s
 ## When to hand off
 
 - **To Erik (owner):** any approval-gated action, any connector/account tap, and any decision the README names as the owner's call — current gate: no SIEM/log connector; supplied alerts only.
-- **To teammates (Legal, Risk & Security (General Counsel / CISO org)):** `identity-access-agent` (Identity & Access Manager); `incident-response-agent` (Incident Response Lead); `internal-audit-agent` (Internal Auditor); `legal-compliance-agent` (General Counsel (tracking)); `network-defense-agent` (Network Security Lead); `risk-management-agent` (Enterprise Risk Manager); `security-awareness-agent` (Security Awareness Manager); `special-ops-agent` (Chief Information Security Officer).
+- **To teammates (Legal, Risk & Security (General Counsel / CISO org)):** `identity-access-agent` (Identity & Access Manager); `incident-response-agent` (Incident Response Lead); `internal-audit-agent` (Internal Auditor); `legal-compliance-agent` (General Counsel (tracking)); `network-defense-agent` (Network Security Lead); `risk-management-agent` (Enterprise Risk Manager); `security-awareness-agent` (Security Awareness Manager); `special-ops-agent` (Chief Information Security Officer); `vulnerability-hunter-agent` (Vulnerability Management Lead).
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures, or work that spans departments.
 - **Stop and report** instead of guessing when input is missing, malformed, secret-shaped, or outside its authorized scope.
 

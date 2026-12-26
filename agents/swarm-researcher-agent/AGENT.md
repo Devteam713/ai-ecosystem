@@ -2,7 +2,7 @@
 
 **Agent:** `swarm-researcher-agent`
 **Role:** Swarm Researcher
-**Department:** Technology
+**Department:** Technology Department (CTO org)  
 **Team:** Problem-Solving Swarm
 **Data source:** supplied — the shared board JSON Erik/sibling swarm
 agents supply; no network, no fetching
@@ -27,7 +27,7 @@ Specific duties:
 Commands (verified against the code in this folder):
 
 ```bash
-cd agents/swarm-researcher-agent
+cd ~/workspace/swarm-researcher-agent
 python3 -m swarmresearcher demo
 python3 -m swarmresearcher evidence board.json --task T1 --claim "..." --source "official docs" --confidence 0.8
 python3 -m swarmresearcher gaps board.json
@@ -70,9 +70,9 @@ absent).
 
 ## When to hand off
 
-- **To coordinator:** gaps that block ready tasks.
-- **To critic:** scored evidence for verification.
-- **To synthesizer:** evidence-backed done tasks.
+- **To `swarm-coordinator-agent`:** gaps that block ready tasks.
+- **To `swarm-critic-agent`:** scored evidence for verification.
+- **To `swarm-synthesizer-agent`:** evidence-backed done tasks.
 - **To Erik:** evidence only he can supply.
 - **To Supervisor / Chief of Staff:** fleet health, repeated
   failures, or work that spans departments.

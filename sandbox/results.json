@@ -4,6 +4,7 @@
  "agents": [
   {
    "name": "accounting-bookkeeping-agent",
+   "path": "/home/hatch/workspace/accounting-bookkeeping-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Bookkeeper / Staff Accountant",
@@ -20,6 +21,12 @@
     "python3 -m bookkeeping close-checklist books.json --period-end 2026-01-31 [--bank-csv bank.csv --book-csv book.csv]",
     "python3 -m bookkeeping propose-close books.json --period-end 2026-01-31",
     "python3 -m bookkeeping demo` \u2014 **invented books**, January 2026."
+   ],
+   "file_command": [
+    "-m",
+    "bookkeeping",
+    "chart",
+    "{file}"
    ],
    "tools": [
     "bookkeeping_chart",
@@ -66,6 +73,7 @@
   },
   {
    "name": "adversary-emulation-library-agent",
+   "path": "/home/hatch/workspace/adversary-emulation-library-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Adversary Emulation Planner",
@@ -88,6 +96,7 @@
     "python3 -m adversary_library report --profile stack.json",
     "python3 -m adversary_library add-scenario --library my-library.json"
    ],
+   "file_command": [],
    "tools": [
     "build_validation_pack",
     "gap_analysis",
@@ -136,6 +145,7 @@
   },
   {
    "name": "agent-learning-core",
+   "path": "/home/hatch/workspace/agent-learning-core",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Director of Agent Learning",
@@ -156,6 +166,7 @@
     "python3 -m learncore fleet",
     "python3 -m learncore demo` \u2014 **invented agents and feedback, not Erik's"
    ],
+   "file_command": [],
    "tools": [
     "_home",
     "adapt_agent",
@@ -206,6 +217,7 @@
   },
   {
    "name": "ai-ml-engineer-agent",
+   "path": "/home/hatch/workspace/ai-ml-engineer-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "AI/ML Engineer",
@@ -223,6 +235,12 @@
     "python3 -m mleng drift       registry.json [--feature session_minutes]",
     "python3 -m mleng report      registry.json",
     "python3 -m mleng demo` runs on `examples/synthetic_registry.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "mleng",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_registry",
@@ -278,6 +296,7 @@
   },
   {
    "name": "api-management-agent",
+   "path": "/home/hatch/workspace/api-management-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "API Manager",
@@ -295,6 +314,12 @@
     "python3 -m apimgmt usage usage_log.csv",
     "python3 -m apimgmt list",
     "python3 -m apimgmt demo` \u2014 **generated sample data, not any real API's"
+   ],
+   "file_command": [
+    "-m",
+    "apimgmt",
+    "usage",
+    "{file}"
    ],
    "tools": [
     "deprecations",
@@ -329,6 +354,7 @@
   },
   {
    "name": "arb-ev-scanner-agent",
+   "path": "/home/hatch/workspace/arb-ev-scanner-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Arbitrage / +EV Scanner",
@@ -345,6 +371,12 @@
     "python3 -m arbscanner middle --leg-a \"BookOne:-3.5:-110\" --leg-b \"BookTwo:4.5:-110\" --hit-prob 0.10",
     "python3 -m arbscanner promo --free-bet 100 --free-bet-odds +300 --hedge-odds -200",
     "python3 -m arbscanner scan snapshot.json --stake 100 --min-arb-roi 0.5 --min-ev 2 --bankroll 1000"
+   ],
+   "file_command": [
+    "-m",
+    "arbscanner",
+    "scan",
+    "{file}"
    ],
    "tools": [
     "arbitrage_stakes",
@@ -392,6 +424,7 @@
   },
   {
    "name": "attack-surface-mapper-agent",
+   "path": "/home/hatch/workspace/attack-surface-mapper-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Attack Surface Analyst",
@@ -408,6 +441,12 @@
     "python3 -m attack_surface report    assets.json --format json --out r.json",
     "python3 -m attack_surface diff      snapshot-old.json snapshot-new.json",
     "python3 -m attack_surface inventory odd.csv --map asset=hostname"
+   ],
+   "file_command": [
+    "-m",
+    "attack_surface",
+    "inventory",
+    "{file}"
    ],
    "tools": [
     "analyze_assets",
@@ -460,6 +499,7 @@
   },
   {
    "name": "backtest-engine-agent",
+   "path": "/home/hatch/workspace/backtest-engine-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Backtest Engine",
@@ -469,6 +509,7 @@
    "commands": [
     "python3 -m backtestengine demo"
    ],
+   "file_command": [],
    "tools": [
     "demo_backtest",
     "list_strategies",
@@ -490,6 +531,7 @@
   },
   {
    "name": "backtesting-agent",
+   "path": "/home/hatch/workspace/backtesting-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Quantitative Researcher",
@@ -507,6 +549,12 @@
     "python3 -m backtesting sweep     path/to/ohlcv.csv",
     "python3 -m backtesting backtest odd.csv --map close=last_price,date=when",
     "python3 -m backtesting demo` runs all four strategies plus a sweep and"
+   ],
+   "file_command": [
+    "-m",
+    "backtesting",
+    "backtest",
+    "{file}"
    ],
    "tools": [
     "_loads",
@@ -559,6 +607,7 @@
   },
   {
    "name": "beta-program-agent",
+   "path": "/home/hatch/workspace/beta-program-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Beta Program Manager",
@@ -577,6 +626,7 @@
     "python3 -m betaprog report [--format json] [--out report.md]",
     "python3 -m betaprog demo` runs on `examples/synthetic_beta.json` \u2014"
    ],
+   "file_command": [],
    "tools": [
     "beta_exit_readiness",
     "beta_report",
@@ -621,6 +671,7 @@
   },
   {
    "name": "broker-agent",
+   "path": "/home/hatch/workspace/broker-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Execution / Broker Relations",
@@ -638,6 +689,12 @@
     "python3 -m broker reconcile  statement.csv --tolerance 0.01",
     "python3 -m broker bestexec   fills.csv",
     "python3 -m broker demo` \u2014 **invented sample data** (fictional"
+   ],
+   "file_command": [
+    "-m",
+    "broker",
+    "scorecard",
+    "{file}"
    ],
    "tools": [
     "best_execution",
@@ -693,6 +750,7 @@
   },
   {
    "name": "business-analytics-agent",
+   "path": "/home/hatch/workspace/business-analytics-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Business Intelligence Analyst",
@@ -711,6 +769,12 @@
     "python3 -m bizanalytics report   path/to/export.csv --format json --out report.json",
     "python3 -m bizanalytics kpis odd.csv --map amount=total_usd,date=when,customer_id=buyer",
     "python3 -m bizanalytics demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "bizanalytics",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_dataset",
@@ -764,6 +828,7 @@
   },
   {
    "name": "career-agent",
+   "path": "/home/hatch/workspace/career-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Career Manager",
@@ -779,6 +844,12 @@
     "python3 -m careeragent skills       path/to/career.json --window-days 30",
     "python3 -m careeragent report       path/to/career.json",
     "python3 -m careeragent demo` on `examples/synthetic_career.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "careeragent",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "application_tracker",
@@ -820,6 +891,7 @@
   },
   {
    "name": "case-management-agent",
+   "path": "/home/hatch/workspace/case-management-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Investigations Case Manager",
@@ -834,6 +906,12 @@
     "python3 -m casemgmt custody   custody.csv",
     "python3 -m casemgmt deadlines cases.csv [--today 2026-12-24]",
     "python3 -m casemgmt demo` on the synthetic examples (**synthetic sample"
+   ],
+   "file_command": [
+    "-m",
+    "casemgmt",
+    "cases",
+    "{file}"
    ],
    "tools": [
     "case_register",
@@ -869,6 +947,7 @@
   },
   {
    "name": "ceo-strategy-agent",
+   "path": "/home/hatch/workspace/ceo-strategy-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Chief Strategy Officer",
@@ -891,6 +970,12 @@
     "python3 -m ceostrategy add-swot my-store.json --quadrant strengths --text \"...\" --impact 4",
     "python3 -m ceostrategy add-initiative my-store.json --json '{\"id\":\"I1\",\"title\":\"...\",\"cost_usd\":5000,\"impact_score\":7,\"effort_weeks\":3}'",
     "python3 -m ceostrategy demo` runs everything on"
+   ],
+   "file_command": [
+    "-m",
+    "ceostrategy",
+    "okrs",
+    "{file}"
    ],
    "tools": [
     "decision_ranking",
@@ -944,6 +1029,7 @@
   },
   {
    "name": "cfo-finance-agent",
+   "path": "/home/hatch/workspace/cfo-finance-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Chief Financial Officer",
@@ -963,6 +1049,12 @@
     "python3 -m cfofinance report         path/to/financials.csv",
     "python3 -m cfofinance report         path/to/financials.csv --format json --out report.json",
     "python3 -m cfofinance demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "cfofinance",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_financials",
@@ -1016,6 +1108,7 @@
   },
   {
    "name": "chief-of-staff-agent",
+   "path": "/home/hatch/workspace/chief-of-staff-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Chief of Staff",
@@ -1034,6 +1127,12 @@
     "python3 -m chiefofstaff report       path/to/workspace.json --format json --out report.json",
     "python3 -m chiefofstaff board path/to/workspace.json --as-of 2026-12-24",
     "python3 -m chiefofstaff demo` runs every feature on"
+   ],
+   "file_command": [
+    "-m",
+    "chiefofstaff",
+    "board",
+    "{file}"
    ],
    "tools": [
     "_ws",
@@ -1093,6 +1192,7 @@
   },
   {
    "name": "cloud-cost-agent",
+   "path": "/home/hatch/workspace/cloud-cost-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Cloud Cost Manager",
@@ -1105,6 +1205,12 @@
     "python3 -m cloudcost waste billing.csv",
     "python3 -m cloudcost variance billing.csv",
     "python3 -m cloudcost demo` on `examples/synthetic_billing.csv` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "cloudcost",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_billing",
@@ -1139,6 +1245,7 @@
   },
   {
    "name": "community-agent",
+   "path": "/home/hatch/workspace/community-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Community Manager",
@@ -1151,6 +1258,12 @@
     "python3 -m community engagement engagement.csv",
     "python3 -m community moderate queue.json m1 reject --approver Erik",
     "python3 -m community announce drafts.json a1 --approver Erik --schedule 2027-01-05T09:00:00"
+   ],
+   "file_command": [
+    "-m",
+    "community",
+    "members",
+    "{file}"
    ],
    "tools": [
     "engagement_report_csv",
@@ -1178,7 +1291,8 @@
   },
   {
    "name": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "path": "/home/hatch/workspace/consensus-finality-agent",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Consensus & Finality Analyst",
    "responsibility": "PoW difficulty/retarget, PoS selection simulation labeled, 2/3 finality quorum, fork choice (Crypto Algorithms Team)",
@@ -1192,6 +1306,12 @@
     "python3 -m consensus quorum --total-weight 128 --attested-weight 90",
     "python3 -m consensus pos examples/synthetic_validators.json --slots 20",
     "python3 -m consensus slashing"
+   ],
+   "file_command": [
+    "-m",
+    "consensus",
+    "pos",
+    "{file}"
    ],
    "tools": [
     "finality_quorum",
@@ -1234,6 +1354,7 @@
   },
   {
    "name": "content-strategy-agent",
+   "path": "/home/hatch/workspace/content-strategy-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Content Strategist",
@@ -1249,6 +1370,12 @@
     "python3 -m contentstrategy calendar-list --from 2026-12-01 --to 2027-01-31",
     "python3 -m contentstrategy calendar-status cal-0001 --status ready",
     "python3 -m contentstrategy demo` \u2014 **generated sample data, not"
+   ],
+   "file_command": [
+    "-m",
+    "contentstrategy",
+    "score-topics",
+    "{file}"
    ],
    "tools": [
     "calendar_status",
@@ -1296,6 +1423,7 @@
   },
   {
    "name": "context-aware-agent",
+   "path": "/home/hatch/workspace/context-aware-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Context Engineer",
@@ -1315,6 +1443,12 @@
     "python3 -m ctxagent suggest",
     "python3 -m ctxagent demo",
     "python3 -m ctxagent demo` builds a throwaway store from fictional"
+   ],
+   "file_command": [
+    "-m",
+    "ctxagent",
+    "ingest",
+    "{file}"
    ],
    "tools": [
     "_store",
@@ -1348,6 +1482,7 @@
   },
   {
    "name": "crypto-agent",
+   "path": "/home/hatch/workspace/crypto-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Crypto Portfolio Manager",
@@ -1365,6 +1500,12 @@
     "python3 -m cryptoagent rebalance tx.csv --prices prices.csv",
     "python3 -m cryptoagent rebalance --values BTC=8000,ETH=2000",
     "python3 -m cryptoagent demo` \u2014 **generated sample data with invented"
+   ],
+   "file_command": [
+    "-m",
+    "cryptoagent",
+    "portfolio",
+    "{file}"
    ],
    "tools": [
     "backtest_dca",
@@ -1415,6 +1556,7 @@
   },
   {
    "name": "customer-success-agent",
+   "path": "/home/hatch/workspace/customer-success-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Customer Success Manager",
@@ -1430,6 +1572,12 @@
     "python3 -m customersuccess playbook examples/synthetic_accounts.json --as-of 2026-01-01",
     "python3 -m customersuccess qbr examples/synthetic_accounts.json --as-of 2026-01-01",
     "python3 -m customersuccess demo` \u2014 **4 invented accounts**, as-of 2026-01-01:"
+   ],
+   "file_command": [
+    "-m",
+    "customersuccess",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "cs_health",
@@ -1465,6 +1613,7 @@
   },
   {
    "name": "customer-support-agent",
+   "path": "/home/hatch/workspace/customer-support-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Customer Support Lead",
@@ -1486,6 +1635,12 @@
     "python3 -m supportagent reject  draft.json --reviewer Erik --reason \"needs detail\"",
     "python3 -m supportagent queue odd.csv --map ticket_id=case_id,csat=rating --sla urgent:1:4,high:4:24",
     "python3 -m supportagent demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "supportagent",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_tickets",
@@ -1543,6 +1698,7 @@
   },
   {
    "name": "data-engineer-agent",
+   "path": "/home/hatch/workspace/data-engineer-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Data Engineer",
@@ -1560,6 +1716,12 @@
     "python3 -m dataeng transforms register.json",
     "python3 -m dataeng report     register.json",
     "python3 -m dataeng demo` runs on `examples/synthetic_register.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "dataeng",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_register",
@@ -1608,6 +1770,7 @@
   },
   {
    "name": "database-admin-agent",
+   "path": "/home/hatch/workspace/database-admin-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Database Administrator",
@@ -1625,6 +1788,12 @@
     "python3 -m dbadmin capacity --schema orders --capacity-gb 100",
     "python3 -m dbadmin list",
     "python3 -m dbadmin demo` \u2014 **generated sample data, not any real"
+   ],
+   "file_command": [
+    "-m",
+    "dbadmin",
+    "slowlog",
+    "{file}"
    ],
    "tools": [
     "backup_status",
@@ -1654,7 +1823,8 @@
   },
   {
    "name": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "path": "/home/hatch/workspace/designer-brand-agent",
+   "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Brand Designer",
    "responsibility": "Brand guidelines/assets, design tokens export, review checklist, consistency checker",
@@ -1673,6 +1843,12 @@
     "python3 -m branddesign add-guideline brand.json --category voice --rule \"Plain copy\"",
     "python3 -m branddesign add-asset brand.json --name logo-primary --type logo --path assets/logo.svg --version 2.1.0",
     "python3 -m branddesign demo` on `examples/synthetic_brand.json` +"
+   ],
+   "file_command": [
+    "-m",
+    "branddesign",
+    "guidelines",
+    "{file}"
    ],
    "tools": [
     "brand_summary",
@@ -1714,6 +1890,7 @@
   },
   {
    "name": "detection-validation-agent",
+   "path": "/home/hatch/workspace/detection-validation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Purple Team / Detection Validation Lead",
@@ -1731,6 +1908,12 @@
     "python3 -m detection_validation report   cases.json --format json --out report.json",
     "python3 -m detection_validation add-case --register reg.json --id DV-100",
     "python3 -m detection_validation record-result --register reg.json"
+   ],
+   "file_command": [
+    "-m",
+    "detection_validation",
+    "register",
+    "{file}"
    ],
    "tools": [
     "analyze_register",
@@ -1782,6 +1965,7 @@
   },
   {
    "name": "dex-trading-agent",
+   "path": "/home/hatch/workspace/dex-trading-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "DEX Trader (paper first)",
@@ -1797,6 +1981,12 @@
     "python3 -m dextrader exits prices.json --state paper.json",
     "python3 -m dextrader report --state paper.json",
     "python3 -m dextrader gate --state paper.json"
+   ],
+   "file_command": [
+    "-m",
+    "dextrader",
+    "risk",
+    "{file}"
    ],
    "tools": [
     "amm_quote",
@@ -1839,6 +2029,7 @@
   },
   {
    "name": "documentation-agent",
+   "path": "/home/hatch/workspace/documentation-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Documentation Manager",
@@ -1859,6 +2050,7 @@
     "python3 -m docmgr report [--links-dir path/to/docs] [--format json]",
     "python3 -m docmgr demo` runs on `examples/synthetic_docs.json` plus"
    ],
+   "file_command": [],
    "tools": [
     "changelog_from_git_log",
     "docs_freshness",
@@ -1902,6 +2094,7 @@
   },
   {
    "name": "ecommerce-agent",
+   "path": "/home/hatch/workspace/ecommerce-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "E-commerce Manager",
@@ -1916,6 +2109,12 @@
     "python3 -m ecommerce listing   listing.json",
     "python3 -m ecommerce margin 60 24 --fee-pct 3 --fee-flat 0.30",
     "python3 -m ecommerce price-for-margin 24 50 --fee-pct 3 --fee-flat 0.30"
+   ],
+   "file_command": [
+    "-m",
+    "ecommerce",
+    "catalog",
+    "{file}"
    ],
    "tools": [
     "margin_calc_tool",
@@ -1946,7 +2145,8 @@
   },
   {
    "name": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "path": "/home/hatch/workspace/encoding-addresses-agent",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Encoding & Addresses Engineer",
    "responsibility": "Base58Check/bech32/EIP-55/varint validation, no key handling (Crypto Algorithms Team)",
@@ -1960,6 +2160,7 @@
     "python3 -m addrenc varint-encode --value 253",
     "python3 -m addrenc detect 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa"
    ],
+   "file_command": [],
    "tools": [
     "base58_decode_tool",
     "base58_encode_tool",
@@ -1990,6 +2191,7 @@
   },
   {
    "name": "engineering-devops-agent",
+   "path": "/home/hatch/workspace/engineering-devops-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "VP of Engineering / DevOps",
@@ -2009,6 +2211,12 @@
     "python3 -m engdevops postmortem INC-1",
     "python3 -m engdevops report --scan path/to/repo --manifest path/to/requirements.txt",
     "python3 -m engdevops demo` scans `examples/synthetic_sample_repo/` and"
+   ],
+   "file_command": [
+    "-m",
+    "engdevops",
+    "audit",
+    "{file}"
    ],
    "tools": [
     "audit_dependencies",
@@ -2060,7 +2268,8 @@
   },
   {
    "name": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "path": "/home/hatch/workspace/enterprise-data-agent",
+   "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Data Governance Manager",
    "responsibility": "Catalog, profiling, quality checks, lineage, PII flagging, audit log",
@@ -2078,6 +2287,7 @@
     "python3 -m edata audit --limit 20",
     "python3 -m edata demo` registers the three sample files plus a temp"
    ],
+   "file_command": [],
    "tools": [
     "_audit",
     "_catalog",
@@ -2127,6 +2337,7 @@
   },
   {
    "name": "errands-concierge-agent",
+   "path": "/home/hatch/workspace/errands-concierge-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Errands / Concierge Coordinator",
@@ -2142,6 +2353,12 @@
     "python3 -m errandsagent recurring    path/to/errands.json",
     "python3 -m errandsagent report       path/to/errands.json",
     "python3 -m errandsagent demo` on `examples/synthetic_errands.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "errandsagent",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "errand_queue",
@@ -2179,6 +2396,7 @@
   },
   {
    "name": "events-agent",
+   "path": "/home/hatch/workspace/events-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Events Manager",
@@ -2201,6 +2419,12 @@
     "python3 -m events add-task  events.json --title \"Book AV\" --due 2026-04-01 --vendor \"Example AV\"",
     "python3 -m events add-schedule events.json --time 17:00 --title \"Doors\" --duration-min 30",
     "python3 -m events demo` on `examples/synthetic_events.json` \u2014 **one"
+   ],
+   "file_command": [
+    "-m",
+    "events",
+    "list",
+    "{file}"
    ],
    "tools": [
     "event_budget",
@@ -2242,6 +2466,7 @@
   },
   {
    "name": "family-coordinator-agent",
+   "path": "/home/hatch/workspace/family-coordinator-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Family Coordinator",
@@ -2257,6 +2482,12 @@
     "python3 -m familycoord notes    path/to/family.json",
     "python3 -m familycoord report   path/to/family.json",
     "python3 -m familycoord demo` on `examples/synthetic_family.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "familycoord",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "contact_reminders",
@@ -2297,6 +2528,7 @@
   },
   {
    "name": "firefly-agent",
+   "path": "/home/hatch/workspace/firefly-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Personal CFO",
@@ -2310,6 +2542,7 @@
     "python3 -m firefly recurring",
     "python3 -m firefly due"
    ],
+   "file_command": [],
    "tools": [
     "_snapshot",
     "cfo_brief",
@@ -2343,6 +2576,7 @@
   },
   {
    "name": "fleet-vehicle-agent",
+   "path": "/home/hatch/workspace/fleet-vehicle-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Fleet Manager",
@@ -2361,6 +2595,12 @@
     "python3 -m fleetvehicle report      path/to/fleet.json",
     "python3 -m fleetvehicle summary     path/to/fleet.json --vehicle truck-1 --as-of 2026-12-24",
     "python3 -m fleetvehicle demo` on `examples/synthetic_fleet.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "fleetvehicle",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "fleet_summary",
@@ -2411,6 +2651,7 @@
   },
   {
    "name": "forensics-agent",
+   "path": "/home/hatch/workspace/forensics-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Digital Forensics Analyst",
@@ -2435,6 +2676,12 @@
     "python3 -m forensics summary",
     "python3 -m forensics report",
     "python3 -m forensics report --format json"
+   ],
+   "file_command": [
+    "-m",
+    "forensics",
+    "artifact-add",
+    "{file}"
    ],
    "tools": [
     "build_supplied_timeline",
@@ -2480,6 +2727,7 @@
   },
   {
    "name": "forex-agent",
+   "path": "/home/hatch/workspace/forex-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "FX Trader",
@@ -2503,6 +2751,12 @@
     "python3 -m forex journal list --status open",
     "python3 -m forex journal summary",
     "python3 -m forex demo` \u2014 **every price invented**, chosen round so the"
+   ],
+   "file_command": [
+    "-m",
+    "forex",
+    "correlation",
+    "{file}"
    ],
    "tools": [
     "calculate_pip_value",
@@ -2551,6 +2805,7 @@
   },
   {
    "name": "fraud-investigation-agent",
+   "path": "/home/hatch/workspace/fraud-investigation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Fraud Investigator",
@@ -2564,6 +2819,12 @@
     "python3 -m fraudinv loss     transactions.csv",
     "python3 -m fraudinv referral transactions.csv",
     "python3 -m fraudinv demo` on the synthetic examples (**synthetic sample"
+   ],
+   "file_command": [
+    "-m",
+    "fraudinv",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "anomaly_flags",
@@ -2604,6 +2865,7 @@
   },
   {
    "name": "grants-funding-agent",
+   "path": "/home/hatch/workspace/grants-funding-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Grants & Funding Manager",
@@ -2617,6 +2879,12 @@
     "python3 -m grants eligibility grants.json",
     "python3 -m grants pack        grants.json",
     "python3 -m grants submissions grants.json"
+   ],
+   "file_command": [
+    "-m",
+    "grants",
+    "tracker",
+    "{file}"
    ],
    "tools": [
     "application_pack_json",
@@ -2645,6 +2913,7 @@
   },
   {
    "name": "growth-experiments-agent",
+   "path": "/home/hatch/workspace/growth-experiments-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Growth Experiments Manager",
@@ -2660,6 +2929,12 @@
     "python3 -m growthexp significance --control-conv 120 --control-n 2000 --variant-conv 150 --variant-n 2000",
     "python3 -m growthexp sample-size --baseline 0.10 --mde 0.10",
     "python3 -m growthexp demo` on `examples/synthetic_experiments.csv`"
+   ],
+   "file_command": [
+    "-m",
+    "growthexp",
+    "backlog",
+    "{file}"
    ],
    "tools": [
     "conversion_significance",
@@ -2705,6 +2980,7 @@
   },
   {
    "name": "hardening-cis-agent",
+   "path": "/home/hatch/workspace/hardening-cis-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Hardening / Benchmark Lead",
@@ -2723,6 +2999,12 @@
     "python3 -m hardening_cis report  results.json --baseline baseline.json",
     "python3 -m hardening_cis report  results.json --format json --out report.json",
     "python3 -m hardening_cis intake odd.csv --map host=box,control_id=ref"
+   ],
+   "file_command": [
+    "-m",
+    "hardening_cis",
+    "intake",
+    "{file}"
    ],
    "tools": [
     "analyze_results",
@@ -2775,7 +3057,8 @@
   },
   {
    "name": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "path": "/home/hatch/workspace/hash-merkle-agent",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Hash & Merkle Engineer",
    "responsibility": "SHA-256/double/SHA3/pure-Python Keccak-256, merkle root/proof/verify (Crypto Algorithms Team)",
@@ -2788,6 +3071,12 @@
     "python3 -m hashmerkle root --leaves alpha beta gamma",
     "python3 -m hashmerkle proof --file examples/synthetic_leaves.json --index 2",
     "python3 -m hashmerkle verify proof.json"
+   ],
+   "file_command": [
+    "-m",
+    "hashmerkle",
+    "verify",
+    "{file}"
    ],
    "tools": [
     "hash_everything",
@@ -2818,6 +3107,7 @@
   },
   {
    "name": "health-agent",
+   "path": "/home/hatch/workspace/health-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Health Records Coordinator",
@@ -2833,6 +3123,12 @@
     "python3 -m health documents records.json",
     "python3 -m health providers records.json",
     "python3 -m health demo` \u2014 **invented records**, fixed as-of dates."
+   ],
+   "file_command": [
+    "-m",
+    "health",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "document_inventory_report",
@@ -2865,6 +3161,7 @@
   },
   {
    "name": "health-wellness-agent",
+   "path": "/home/hatch/workspace/health-wellness-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Wellness Coordinator",
@@ -2879,6 +3176,12 @@
     "python3 -m wellness goal mylog.json --metric workout_minutes --target 600 --window-days 30",
     "python3 -m wellness goal mylog.json --metric sleep_hours --target 7.5 --mode average",
     "python3 -m wellness demo` \u2014 **invented 14-day log**. Rerun 2026-12-24:"
+   ],
+   "file_command": [
+    "-m",
+    "wellness",
+    "log",
+    "{file}"
    ],
    "tools": [
     "goal_status",
@@ -2906,6 +3209,7 @@
   },
   {
    "name": "home-agent",
+   "path": "/home/hatch/workspace/home-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Household Manager",
@@ -2922,6 +3226,12 @@
     "python3 -m homeagent chores      path/to/home.json --days 14",
     "python3 -m homeagent report      path/to/home.json",
     "python3 -m homeagent demo` on `examples/synthetic_home.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "homeagent",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "bill_alerts",
@@ -2971,7 +3281,8 @@
   },
   {
    "name": "home-security-agent",
-   "department": "Knowledge & Development",
+   "path": "/home/hatch/workspace/home-security-agent",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "role": "Home Security Coordinator",
    "responsibility": "Physical security register (locks/cameras/lights/alarm/sensors), hardening checklist runs, incident log, maintenance reminders (Personal Life Team)",
@@ -2986,6 +3297,12 @@
     "python3 -m homesec maintenance path/to/security.json --window-days 30",
     "python3 -m homesec report      path/to/security.json",
     "python3 -m homesec demo` on `examples/synthetic_security.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "homesec",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "checklist_status",
@@ -3028,6 +3345,7 @@
   },
   {
    "name": "human-resources-agent",
+   "path": "/home/hatch/workspace/human-resources-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Human Resources Director",
@@ -3048,6 +3366,12 @@
     "python3 -m hragent report     path/to/hr.json",
     "python3 -m hragent report     path/to/hr.json --format json --out report.json",
     "python3 -m hragent demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "hragent",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "_as_of",
@@ -3105,6 +3429,7 @@
   },
   {
    "name": "identity-access-agent",
+   "path": "/home/hatch/workspace/identity-access-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Identity & Access Manager",
@@ -3127,6 +3452,12 @@
     "python3 -m identityaccess campaign decide --register register.json",
     "python3 -m identityaccess campaign status --register register.json",
     "python3 -m identityaccess demo` runs the full audit on"
+   ],
+   "file_command": [
+    "-m",
+    "identityaccess",
+    "audit",
+    "{file}"
    ],
    "tools": [
     "_as_of",
@@ -3185,6 +3516,7 @@
   },
   {
    "name": "incident-commander-agent",
+   "path": "/home/hatch/workspace/incident-commander-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Incident Commander (Outage)",
@@ -3198,6 +3530,12 @@
     "python3 -m incidentcmd timeline events.json [--gap-minutes 30]",
     "python3 -m incidentcmd update   incident.json [--audience executives]",
     "python3 -m incidentcmd demo` on the synthetic examples (**synthetic"
+   ],
+   "file_command": [
+    "-m",
+    "incidentcmd",
+    "declare",
+    "{file}"
    ],
    "tools": [
     "build_timeline",
@@ -3245,6 +3583,7 @@
   },
   {
    "name": "incident-response-agent",
+   "path": "/home/hatch/workspace/incident-response-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Incident Response Lead",
@@ -3268,6 +3607,12 @@
     "python3 -m incident_response metrics cases.json",
     "python3 -m incident_response report cases.json INC-1",
     "python3 -m incident_response demo` runs over"
+   ],
+   "file_command": [
+    "-m",
+    "incident_response",
+    "timeline",
+    "{file}"
    ],
    "tools": [
     "case_report",
@@ -3325,6 +3670,7 @@
   },
   {
    "name": "insurance-agent",
+   "path": "/home/hatch/workspace/insurance-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Insurance & Risk Coordinator",
@@ -3338,6 +3684,12 @@
     "python3 -m insurance gaps policies.json --checklist auto,home,life,health",
     "python3 -m insurance claims policies.json [--as-of 2026-01-31]",
     "python3 -m insurance demo` \u2014 **invented policies/claims**. Rerun"
+   ],
+   "file_command": [
+    "-m",
+    "insurance",
+    "register",
+    "{file}"
    ],
    "tools": [
     "_pols",
@@ -3365,6 +3717,7 @@
   },
   {
    "name": "internal-audit-agent",
+   "path": "/home/hatch/workspace/internal-audit-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Internal Auditor",
@@ -3382,6 +3735,12 @@
     "python3 -m internalaudit report    path/to/audit.json",
     "python3 -m internalaudit report    path/to/audit.json --format json --out r.json",
     "python3 -m internalaudit demo` on `examples/synthetic_audit.json`"
+   ],
+   "file_command": [
+    "-m",
+    "internalaudit",
+    "universe",
+    "{file}"
    ],
    "tools": [
     "audit_actions",
@@ -3422,6 +3781,7 @@
   },
   {
    "name": "inventory-warehouse-agent",
+   "path": "/home/hatch/workspace/inventory-warehouse-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Inventory / Warehouse Manager",
@@ -3437,6 +3797,12 @@
     "python3 -m inventory shrinkage inventory.json",
     "python3 -m inventory adjustment-plan inventory.json --approve --approved-by Erik",
     "python3 -m inventory demo` \u2014 **invented SKUs/bins/movements/counts**."
+   ],
+   "file_command": [
+    "-m",
+    "inventory",
+    "stock",
+    "{file}"
    ],
    "tools": [
     "inventory_abc",
@@ -3483,6 +3849,7 @@
   },
   {
    "name": "launch-manager-agent",
+   "path": "/home/hatch/workspace/launch-manager-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Launch Manager",
@@ -3503,6 +3870,7 @@
     "python3 -m launchmgr report [--format json] [--out report.md]",
     "python3 -m launchmgr demo` runs on `examples/synthetic_launch.json`"
    ],
+   "file_command": [],
    "tools": [
     "checklist_run",
     "gate_evaluation",
@@ -3549,6 +3917,7 @@
   },
   {
    "name": "learning-coach-agent",
+   "path": "/home/hatch/workspace/learning-coach-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Learning & Development Coach",
@@ -3567,6 +3936,12 @@
     "python3 -m learncoach progress learn.json",
     "python3 -m learncoach gaps skills.json",
     "python3 -m learncoach demo` on `examples/` \u2014 **generated sample data,"
+   ],
+   "file_command": [
+    "-m",
+    "learncoach",
+    "quiz",
+    "{file}"
    ],
    "tools": [
     "due_today",
@@ -3611,6 +3986,7 @@
   },
   {
    "name": "legal-compliance-agent",
+   "path": "/home/hatch/workspace/legal-compliance-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "General Counsel (tracking)",
@@ -3629,6 +4005,12 @@
     "python3 -m legalcompliance report      path/to/register.json --format json --out report.json",
     "python3 -m legalcompliance analyze     path/to/register.json --as-of 2027-01-15",
     "python3 -m legalcompliance demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "legalcompliance",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_register",
@@ -3679,6 +4061,7 @@
   },
   {
    "name": "market-structure-agent",
+   "path": "/home/hatch/workspace/market-structure-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Market Structure Analyst",
@@ -3696,6 +4079,12 @@
     "python3 -m marketstructure report   path/to/ohlcv.csv",
     "python3 -m marketstructure analyze odd.csv --map close=last_px,date=when,high=hi,low=lo",
     "python3 -m marketstructure demo` on `examples/synthetic_ohlcv.csv` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "marketstructure",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_structure",
@@ -3746,6 +4135,7 @@
   },
   {
    "name": "marketing-agent",
+   "path": "/home/hatch/workspace/marketing-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "VP of Marketing",
@@ -3767,6 +4157,12 @@
     "python3 -m marketingagent report   path/to/campaigns.csv --format json --out report.json",
     "python3 -m marketingagent metrics odd.csv --map spend=amount_spent_usd,channel=platform",
     "python3 -m marketingagent demo` runs the full pipeline on the three"
+   ],
+   "file_command": [
+    "-m",
+    "marketingagent",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "ab_test",
@@ -3827,6 +4223,7 @@
   },
   {
    "name": "network-defense-agent",
+   "path": "/home/hatch/workspace/network-defense-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Network Security Lead",
@@ -3843,6 +4240,12 @@
     "python3 -m netdefense report --assets inventory.csv --firewall fw-export.csv",
     "python3 -m netdefense report --firewall fw-export.csv --format json --out r.json",
     "python3 -m netdefense demo` runs all sections on `examples/` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "netdefense",
+    "assets",
+    "{file}"
    ],
    "tools": [
     "asset_and_segmentation",
@@ -3894,6 +4297,7 @@
   },
   {
    "name": "newsletter-agent",
+   "path": "/home/hatch/workspace/newsletter-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Newsletter Editor",
@@ -3909,6 +4313,12 @@
     "python3 -m newsletteragent issue-approve issue-0001 --by Erik",
     "python3 -m newsletteragent issue-ready issue-0001",
     "python3 -m newsletteragent demo` \u2014 **generated sample data, not"
+   ],
+   "file_command": [
+    "-m",
+    "newsletteragent",
+    "analytics",
+    "{file}"
    ],
    "tools": [
     "analytics_report",
@@ -3957,7 +4367,8 @@
   },
   {
    "name": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "path": "/home/hatch/workspace/onchain-forensics-agent",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "On-chain Forensics Analyst",
    "responsibility": "Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team)",
@@ -3968,6 +4379,12 @@
     "python3 -m forensics analyze examples/synthetic_graph.json",
     "python3 -m forensics trace examples/synthetic_graph.json --address synthetic-addr-A",
     "python3 -m forensics clusters examples/synthetic_graph.json"
+   ],
+   "file_command": [
+    "-m",
+    "forensics",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "_txs",
@@ -4001,6 +4418,7 @@
   },
   {
    "name": "operations-people-agent",
+   "path": "/home/hatch/workspace/operations-people-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Chief Operating Officer",
@@ -4018,6 +4436,12 @@
     "python3 -m opspeople org        path/to/plan.csv --other-costs path/to/other.csv",
     "python3 -m opspeople report --inventory inv.csv --vendors ven.csv",
     "python3 -m opspeople demo` runs all six modules on `examples/` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "opspeople",
+    "inventory",
+    "{file}"
    ],
    "tools": [
     "headcount_plan",
@@ -4072,6 +4496,7 @@
   },
   {
    "name": "opportunity-scanner-agent",
+   "path": "/home/hatch/workspace/opportunity-scanner-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Opportunity Scanner",
@@ -4082,6 +4507,7 @@
     "python3 -m opportunityscanner demo",
     "python3 -m opportunityscanner scan --live --markdown"
    ],
+   "file_command": [],
    "tools": [
     "opportunity_scan_markdown",
     "opportunity_scan_tool"
@@ -4108,6 +4534,7 @@
   },
   {
    "name": "options-trader-agent",
+   "path": "/home/hatch/workspace/options-trader-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Options Trader",
@@ -4124,6 +4551,12 @@
     "python3 -m optionstrader risk --strategy straddle",
     "python3 -m optionstrader positions examples/synthetic_positions.json",
     "python3 -m optionstrader demo` \u2014 **invented underlying \"SYNTH\" at"
+   ],
+   "file_command": [
+    "-m",
+    "optionstrader",
+    "positions",
+    "{file}"
    ],
    "tools": [
     "_floats",
@@ -4171,6 +4604,7 @@
   },
   {
    "name": "osint-research-agent",
+   "path": "/home/hatch/workspace/osint-research-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "OSINT Researcher (own-matter)",
@@ -4184,6 +4618,12 @@
     "python3 -m osintagent contradictions claims.csv",
     "python3 -m osintagent timeline       events.csv",
     "python3 -m osintagent demo` runs on the labeled synthetic examples in"
+   ],
+   "file_command": [
+    "-m",
+    "osintagent",
+    "sources",
+    "{file}"
    ],
    "tools": [
     "claim_log",
@@ -4218,6 +4658,7 @@
   },
   {
    "name": "partnerships-bd-agent",
+   "path": "/home/hatch/workspace/partnerships-bd-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Partnerships / BD Manager",
@@ -4233,6 +4674,12 @@
     "python3 -m partnerships renewals examples/synthetic_partners.json --as-of 2026-01-01",
     "python3 -m partnerships scorecard examples/synthetic_partners.json --as-of 2026-01-01",
     "python3 -m partnerships demo` \u2014 **4 invented partners** (reseller/technology/"
+   ],
+   "file_command": [
+    "-m",
+    "partnerships",
+    "partners",
+    "{file}"
    ],
    "tools": [
     "bd_partners",
@@ -4269,6 +4716,7 @@
   },
   {
    "name": "payroll-agent",
+   "path": "/home/hatch/workspace/payroll-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Payroll Manager",
@@ -4283,6 +4731,12 @@
     "python3 -m payroll schedule --frequency biweekly --first-pay-date 2026-01-16 --count 6",
     "python3 -m payroll finalize payroll.json --approve --approved-by Erik",
     "python3 -m payroll demo` \u2014 **invented employees and invented"
+   ],
+   "file_command": [
+    "-m",
+    "payroll",
+    "register",
+    "{file}"
    ],
    "tools": [
     "payroll_calculate",
@@ -4327,6 +4781,7 @@
   },
   {
    "name": "podcast-agent",
+   "path": "/home/hatch/workspace/podcast-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Podcast Producer",
@@ -4345,6 +4800,7 @@
     "python3 -m podcastagent episode-ready ep-0001",
     "python3 -m podcastagent demo` \u2014 **generated sample data, not Erik's"
    ],
+   "file_command": [],
    "tools": [
     "episode_plan",
     "episode_queue_status",
@@ -4387,6 +4843,7 @@
   },
   {
    "name": "pr-communications-agent",
+   "path": "/home/hatch/workspace/pr-communications-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "PR & Communications Manager",
@@ -4401,6 +4858,12 @@
     "python3 -m prcomms talking-points examples/synthetic_pr.json --as-of 2026-01-01",
     "python3 -m prcomms crisis --type outage --severity medium",
     "python3 -m prcomms demo` \u2014 **3 invented media contacts** (2 technology,"
+   ],
+   "file_command": [
+    "-m",
+    "prcomms",
+    "contacts",
+    "{file}"
    ],
    "tools": [
     "pr_contacts",
@@ -4436,6 +4899,7 @@
   },
   {
    "name": "pricing-agent",
+   "path": "/home/hatch/workspace/pricing-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Product Launch Team",
    "role": "Pricing Manager",
@@ -4457,6 +4921,7 @@
     "python3 -m pricing report [--own-plan PLAN-2] [--format json] [--out report.md]",
     "python3 -m pricing demo` runs on `examples/synthetic_pricing.json` \u2014"
    ],
+   "file_command": [],
    "tools": [
     "competitor_prices",
     "elasticity_estimate",
@@ -4503,6 +4968,7 @@
   },
   {
    "name": "procurement-vendor-agent",
+   "path": "/home/hatch/workspace/procurement-vendor-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Procurement Manager",
@@ -4523,6 +4989,12 @@
     "python3 -m procurement reject-request  --store proc.json --id PR-1 --approver Erik",
     "python3 -m procurement list-requests --store proc.json",
     "python3 -m procurement demo` on `examples/` \u2014 **generated sample data,"
+   ],
+   "file_command": [
+    "-m",
+    "procurement",
+    "compare-quotes",
+    "{file}"
    ],
    "tools": [
     "compare_quote_file",
@@ -4568,6 +5040,7 @@
   },
   {
    "name": "product-manager-agent",
+   "path": "/home/hatch/workspace/product-manager-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Product Manager",
@@ -4586,6 +5059,7 @@
     "python3 -m productmgr report [--format json] [--out report.md]",
     "python3 -m productmgr demo` runs on `examples/synthetic_product.json` \u2014"
    ],
+   "file_command": [],
    "tools": [
     "make_release_notes",
     "metrics_and_experiments",
@@ -4629,6 +5103,7 @@
   },
   {
    "name": "profit-loss-agent",
+   "path": "/home/hatch/workspace/profit-loss-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Financial Controller",
@@ -4651,6 +5126,12 @@
     "python3 -m profitloss build odd.csv --category-map \"Truck Payment=opex,Job Income=revenue\"",
     "python3 -m profitloss build ledger.csv --expenses-negative",
     "python3 -m profitloss demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "profitloss",
+    "build",
+    "{file}"
    ],
    "tools": [
     "_load",
@@ -4707,6 +5188,7 @@
   },
   {
    "name": "project-memory-agent",
+   "path": "/home/hatch/workspace/project-memory-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Knowledge Systems Engineer",
@@ -4726,6 +5208,7 @@
     "python3 -m pmemory export",
     "python3 -m pmemory demo` runs the full loop in a temp directory:"
    ],
+   "file_command": [],
    "tools": [
     "_pack",
     "advise_budget_tool",
@@ -4778,6 +5261,7 @@
   },
   {
    "name": "qa-testing-agent",
+   "path": "/home/hatch/workspace/qa-testing-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "QA Manager",
@@ -4795,6 +5279,12 @@
     "python3 -m qaagent record-run --store qa.json --suite smoke --passed 3 --failed 1 --date 2026-12-24",
     "python3 -m qaagent suites --store qa.json",
     "python3 -m qaagent demo` on `examples/` \u2014 **generated sample data, not"
+   ],
+   "file_command": [
+    "-m",
+    "qaagent",
+    "triage",
+    "{file}"
    ],
    "tools": [
     "coverage_from_file",
@@ -4839,6 +5329,7 @@
   },
   {
    "name": "real-estate-agent",
+   "path": "/home/hatch/workspace/real-estate-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Real Estate Analyst",
@@ -4854,6 +5345,12 @@
     "python3 -m realestate savings --target 60000 --saved 10000 --months 36",
     "python3 -m realestate score examples/synthetic_properties.json",
     "python3 -m realestate demo` \u2014 **generic example figures, not a real"
+   ],
+   "file_command": [
+    "-m",
+    "realestate",
+    "score",
+    "{file}"
    ],
    "tools": [
     "down_payment_plan",
@@ -4891,6 +5388,7 @@
   },
   {
    "name": "red-team-planner-agent",
+   "path": "/home/hatch/workspace/red-team-planner-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Red Team Lead (planning)",
@@ -4909,6 +5407,12 @@
     "python3 -m redteam_planner analyze  engagement.json",
     "python3 -m redteam_planner report   engagement.json",
     "python3 -m redteam_planner approve  engagement.json"
+   ],
+   "file_command": [
+    "-m",
+    "redteam_planner",
+    "register",
+    "{file}"
    ],
    "tools": [
     "approval_gate",
@@ -4961,6 +5465,7 @@
   },
   {
    "name": "referral-affiliate-agent",
+   "path": "/home/hatch/workspace/referral-affiliate-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Referral / Affiliate Manager",
@@ -4976,6 +5481,12 @@
     "python3 -m referralagent payouts     referrals.csv --rate 0.10 --approved-by \"Erik\"",
     "python3 -m referralagent fraud       referrals.csv [--velocity-per-day 10]",
     "python3 -m referralagent demo` on the synthetic examples (**synthetic"
+   ],
+   "file_command": [
+    "-m",
+    "referralagent",
+    "program",
+    "{file}"
    ],
    "tools": [
     "commission_report",
@@ -5028,6 +5539,7 @@
   },
   {
    "name": "registry-agent",
+   "path": "/home/hatch/workspace/registry-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Registry / Asset Systems Manager",
@@ -5047,6 +5559,12 @@
     "python3 -m registry update store.json domain-example-com --changes '{\"status\":\"retired\"}'",
     "python3 -m registry audit store.json",
     "python3 -m registry demo` \u2014 **invented entities**, fixed as-of"
+   ],
+   "file_command": [
+    "-m",
+    "registry",
+    "list",
+    "{file}"
    ],
    "tools": [
     "_ents",
@@ -5082,6 +5600,7 @@
   },
   {
    "name": "rekit-advisor",
+   "path": "/home/hatch/workspace/rekit/advisor",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Wealth Advisor",
@@ -5103,6 +5622,7 @@
     "python3 -m advisor vault [query]",
     "python3 -m advisor rekit-status"
    ],
+   "file_command": [],
    "tools": [
     "_snap_profile",
     "advisor_alerts",
@@ -5136,6 +5656,7 @@
   },
   {
    "name": "release-engineering-agent",
+   "path": "/home/hatch/workspace/release-engineering-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Release Engineer",
@@ -5153,6 +5674,7 @@
     "python3 -m releaseeng list",
     "python3 -m releaseeng demo` \u2014 **generated sample data, not any real"
    ],
+   "file_command": [],
    "tools": [
     "changelog",
     "plan_train",
@@ -5189,6 +5711,7 @@
   },
   {
    "name": "research-agent",
+   "path": "/home/hatch/workspace/research-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Research Director",
@@ -5205,6 +5728,12 @@
     "python3 -m researchagent contradictions notes.md report.txt",
     "python3 -m researchagent quality        notes.md report.txt",
     "python3 -m researchagent demo` runs the pipeline on the four"
+   ],
+   "file_command": [
+    "-m",
+    "researchagent",
+    "brief",
+    "{file}"
    ],
    "tools": [
     "_paths",
@@ -5265,6 +5794,7 @@
   },
   {
    "name": "retention-lifecycle-agent",
+   "path": "/home/hatch/workspace/retention-lifecycle-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Retention / Lifecycle Manager",
@@ -5279,6 +5809,12 @@
     "python3 -m retentionagent winback   activity.csv --segment dormant",
     "python3 -m retentionagent winback   activity.csv --segment dormant --approved-by \"Erik\"",
     "python3 -m retentionagent demo` on `examples/synthetic_activity.csv`"
+   ],
+   "file_command": [
+    "-m",
+    "retentionagent",
+    "cohorts",
+    "{file}"
    ],
    "tools": [
     "churn_risk_flags",
@@ -5322,6 +5858,7 @@
   },
   {
    "name": "risk-management-agent",
+   "path": "/home/hatch/workspace/risk-management-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Enterprise Risk Manager",
@@ -5339,6 +5876,12 @@
     "python3 -m riskmgmt report   path/to/register.json",
     "python3 -m riskmgmt report   path/to/register.json --format json --out r.json",
     "python3 -m riskmgmt demo` on `examples/synthetic_risk_register.json`"
+   ],
+   "file_command": [
+    "-m",
+    "riskmgmt",
+    "summary",
+    "{file}"
    ],
    "tools": [
     "risk_appetite",
@@ -5382,6 +5925,7 @@
   },
   {
    "name": "risk-manager-trading-agent",
+   "path": "/home/hatch/workspace/risk-manager-trading-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Trading Risk Manager",
@@ -5397,6 +5941,12 @@
     "python3 -m riskmanager losses pnl.csv --equity 50000 --daily-limit-pct 2 --weekly-limit-pct 5",
     "python3 -m riskmanager report book.json",
     "python3 -m riskmanager demo` on `examples/synthetic_book.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "riskmanager",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_supplied_book",
@@ -5442,6 +5992,7 @@
   },
   {
    "name": "risk-stats-validator-agent",
+   "path": "/home/hatch/workspace/risk-stats-validator-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Risk & Stats Validator",
@@ -5451,6 +6002,7 @@
    "commands": [
     "python3 -m riskvalidator demo"
    ],
+   "file_command": [],
    "tools": [
     "check_75_gate",
     "monte_carlo_returns",
@@ -5474,6 +6026,7 @@
   },
   {
    "name": "root-cause-analysis-agent",
+   "path": "/home/hatch/workspace/root-cause-analysis-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Root Cause Analyst",
@@ -5487,6 +6040,12 @@
     "python3 -m rcaagent actions    incident.json [--as-of 2026-12-24]",
     "python3 -m rcaagent postmortem incident.json [--as-of 2026-12-24]",
     "python3 -m rcaagent demo` on the synthetic example (**synthetic sample"
+   ],
+   "file_command": [
+    "-m",
+    "rcaagent",
+    "whys",
+    "{file}"
    ],
    "tools": [
     "action_tracker",
@@ -5519,6 +6078,7 @@
   },
   {
    "name": "sales-crm-agent",
+   "path": "/home/hatch/workspace/sales-crm-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "VP of Sales",
@@ -5545,6 +6105,12 @@
     "python3 -m salescrm list   --store crm.json --stage proposal",
     "python3 -m salescrm activities --store crm.json --id D25",
     "python3 -m salescrm demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "salescrm",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "_as_of",
@@ -5602,6 +6168,7 @@
   },
   {
    "name": "security-awareness-agent",
+   "path": "/home/hatch/workspace/security-awareness-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Security Awareness Manager",
@@ -5620,6 +6187,12 @@
     "python3 -m secaware report    path/to/bundle.json",
     "python3 -m secaware report    path/to/bundle.json --format json --out report.json",
     "python3 -m secaware demo` runs `examples/synthetic_awareness.json` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "secaware",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_awareness",
@@ -5670,6 +6243,7 @@
   },
   {
    "name": "sentiment-agent",
+   "path": "/home/hatch/workspace/sentiment-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Sentiment Analyst",
@@ -5685,6 +6259,12 @@
     "python3 -m sentiment lexicon",
     "python3 -m sentiment lexicon`).",
     "python3 -m sentiment demo` on `examples/synthetic_headlines.csv` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "sentiment",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_supplied_corpus",
@@ -5735,6 +6315,7 @@
   },
   {
    "name": "seo-agent",
+   "path": "/home/hatch/workspace/seo-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "SEO Manager",
@@ -5748,6 +6329,12 @@
     "python3 -m seoagent ranks    rank_export.csv",
     "python3 -m seoagent links    page1.html page2.html [--domain example.com]",
     "python3 -m seoagent demo` on the synthetic examples (**synthetic"
+   ],
+   "file_command": [
+    "-m",
+    "seoagent",
+    "keywords",
+    "{file}"
    ],
    "tools": [
     "audit_pages",
@@ -5785,7 +6372,8 @@
   },
   {
    "name": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "path": "/home/hatch/workspace/signatures-keys-agent",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Signatures & Keys (verify-only)",
    "responsibility": "secp256k1 ECDSA verify-only, malleability flag, fingerprint; never keys/seeds/signing (Crypto Algorithms Team)",
@@ -5797,6 +6385,7 @@
     "python3 -m sigkeys fingerprint --public-key 0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
     "python3 -m sigkeys explain s-malleability"
    ],
+   "file_command": [],
    "tools": [
     "explain_concept",
     "fingerprint_public_key",
@@ -5825,6 +6414,7 @@
   },
   {
    "name": "social-media-agent",
+   "path": "/home/hatch/workspace/social-media-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Social Media Manager",
@@ -5854,6 +6444,12 @@
     "python3 -m socialmedia report      posts.csv --audience audience.csv",
     "python3 -m socialmedia performance odd.csv --map likes=like_count,impressions=views",
     "python3 -m socialmedia demo` \u2014 **generated sample data (seed 42), not"
+   ],
+   "file_command": [
+    "-m",
+    "socialmedia",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_posts",
@@ -5914,6 +6510,7 @@
   },
   {
    "name": "special-ops-agent",
+   "path": "/home/hatch/workspace/special-ops-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Chief Information Security Officer",
@@ -5930,6 +6527,12 @@
     "python3 -m specops tabletop  scenario.json --decisions decisions.json",
     "python3 -m specops sentenial path/to/sentenial-reports/",
     "python3 -m specops demo` runs every module on `examples/` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "specops",
+    "assets",
+    "{file}"
    ],
    "tools": [
     "asset_exposure",
@@ -5986,6 +6589,7 @@
   },
   {
    "name": "sre-reliability-agent",
+   "path": "/home/hatch/workspace/sre-reliability-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "SRE / Reliability Engineer",
@@ -5998,6 +6602,12 @@
     "python3 -m srerel toil    toil.json",
     "python3 -m srerel backlog backlog.json",
     "python3 -m srerel demo` on the synthetic examples (**synthetic sample"
+   ],
+   "file_command": [
+    "-m",
+    "srerel",
+    "slo",
+    "{file}"
    ],
    "tools": [
     "prioritize_backlog",
@@ -6049,6 +6659,7 @@
   },
   {
    "name": "status-comms-agent",
+   "path": "/home/hatch/workspace/status-comms-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Status & Communications Lead",
@@ -6061,6 +6672,12 @@
     "python3 -m statuscomms impact  incident.json",
     "python3 -m statuscomms cadence incident.json [--as-of 2026-12-20T16:20:00Z]",
     "python3 -m statuscomms demo` on the synthetic example (**synthetic"
+   ],
+   "file_command": [
+    "-m",
+    "statuscomms",
+    "draft",
+    "{file}"
    ],
    "tools": [
     "customer_impact",
@@ -6099,6 +6716,7 @@
   },
   {
    "name": "stocks-etf-agent",
+   "path": "/home/hatch/workspace/stocks-etf-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Equity/ETF Portfolio Manager",
@@ -6119,6 +6737,12 @@
     "python3 -m stocksetf taxlots    transactions.csv",
     "python3 -m stocksetf report     holdings.csv [--format json] [--out report.md]",
     "python3 -m stocksetf demo` \u2014 **generated sample data (seed 7), invented"
+   ],
+   "file_command": [
+    "-m",
+    "stocksetf",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_portfolio",
@@ -6173,6 +6797,7 @@
   },
   {
    "name": "strategy-designer-agent",
+   "path": "/home/hatch/workspace/strategy-designer-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Strategy Designer",
@@ -6182,6 +6807,7 @@
    "commands": [
     "python3 -m strategydesigner demo"
    ],
+   "file_command": [],
    "tools": [
     "design_strategy",
     "list_strategies",
@@ -6204,6 +6830,7 @@
   },
   {
    "name": "supervisor-agent",
+   "path": "/home/hatch/workspace/supervisor-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Director of Agent Operations",
@@ -6225,6 +6852,7 @@
     "python3 -m supervisor report --format json --out report.json",
     "python3 -m supervisor demo` scanned Erik's actual `~/workspace`"
    ],
+   "file_command": [],
    "tools": [
     "agent_health",
     "scan_agents",
@@ -6279,7 +6907,8 @@
   },
   {
    "name": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "path": "/home/hatch/workspace/sustainability-esg-agent",
+   "department": "Operations Department (COO org)",
    "team": "",
    "role": "Sustainability / ESG Coordinator",
    "responsibility": "Emissions estimates from user-supplied factors, energy/water/waste, goals, disclosure checklist",
@@ -6294,6 +6923,12 @@
     "python3 -m esg report      path/to/esg.json",
     "python3 -m esg report      path/to/esg.json --format json --out r.json",
     "python3 -m esg demo` on `examples/synthetic_esg.json` (invented data,"
+   ],
+   "file_command": [
+    "-m",
+    "esg",
+    "emissions",
+    "{file}"
    ],
    "tools": [
     "esg_disclosures",
@@ -6328,6 +6963,7 @@
   },
   {
    "name": "swarm-coordinator-agent",
+   "path": "/home/hatch/workspace/swarm-coordinator-agent",
    "department": "Technology Department (CTO org)",
    "team": "Problem-Solving Swarm",
    "role": "Swarm Coordinator",
@@ -6344,6 +6980,12 @@
     "python3 -m swarmcoordinator update board.json --task T1 --status done",
     "python3 -m swarmcoordinator escalate board.json",
     "python3 -m swarmcoordinator status board.json"
+   ],
+   "file_command": [
+    "-m",
+    "swarmcoordinator",
+    "assign",
+    "{file}"
    ],
    "tools": [
     "_board",
@@ -6387,6 +7029,7 @@
   },
   {
    "name": "swarm-critic-agent",
+   "path": "/home/hatch/workspace/swarm-critic-agent",
    "department": "Technology Department (CTO org)",
    "team": "Problem-Solving Swarm",
    "role": "Swarm Critic / Verifier",
@@ -6399,6 +7042,12 @@
     "python3 -m swarmcritic critique board.json --task T1 --evidence-score 8 --logic-score 6 --risk-score 5 --note \"...\"",
     "python3 -m swarmcritic verify board.json",
     "python3 -m swarmcritic debate board.json"
+   ],
+   "file_command": [
+    "-m",
+    "swarmcritic",
+    "critique",
+    "{file}"
    ],
    "tools": [
     "_board",
@@ -6442,6 +7091,7 @@
   },
   {
    "name": "swarm-researcher-agent",
+   "path": "/home/hatch/workspace/swarm-researcher-agent",
    "department": "Technology Department (CTO org)",
    "team": "Problem-Solving Swarm",
    "role": "Swarm Researcher",
@@ -6453,6 +7103,12 @@
     "python3 -m swarmresearcher evidence board.json --task T1 --claim \"...\" --source \"official docs\" --confidence 0.8",
     "python3 -m swarmresearcher gaps board.json",
     "python3 -m swarmresearcher score board.json"
+   ],
+   "file_command": [
+    "-m",
+    "swarmresearcher",
+    "evidence",
+    "{file}"
    ],
    "tools": [
     "_board",
@@ -6497,6 +7153,7 @@
   },
   {
    "name": "swarm-synthesizer-agent",
+   "path": "/home/hatch/workspace/swarm-synthesizer-agent",
    "department": "Technology Department (CTO org)",
    "team": "Problem-Solving Swarm",
    "role": "Swarm Synthesizer",
@@ -6510,6 +7167,12 @@
     "python3 -m swarmsynthesizer consensus board.json",
     "python3 -m swarmsynthesizer synthesize board.json",
     "python3 -m swarmsynthesizer blockers board.json"
+   ],
+   "file_command": [
+    "-m",
+    "swarmsynthesizer",
+    "propose",
+    "{file}"
    ],
    "tools": [
     "_board",
@@ -6553,6 +7216,7 @@
   },
   {
    "name": "tax-agent",
+   "path": "/home/hatch/workspace/tax-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Tax Planning Coordinator",
@@ -6566,6 +7230,12 @@
     "python3 -m taxagent checklist docs.json",
     "python3 -m taxagent deadlines --year 2026 [--as-of 2026-01-01] [--user-file extra.json]",
     "python3 -m taxagent demo` \u2014 **invented records**. Rerun 2026-12-24:"
+   ],
+   "file_command": [
+    "-m",
+    "taxagent",
+    "track",
+    "{file}"
    ],
    "tools": [
     "deadline_calendar",
@@ -6596,6 +7266,7 @@
   },
   {
    "name": "threat-detection-agent",
+   "path": "/home/hatch/workspace/threat-detection-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "SOC Manager",
@@ -6621,6 +7292,12 @@
     "python3 -m threatdetection report --state soc.json [--format json]",
     "python3 -m threatdetection sentenial-check",
     "python3 -m threatdetection demo` \u2014 **synthetic sample data**"
+   ],
+   "file_command": [
+    "-m",
+    "threatdetection",
+    "import-alerts",
+    "{file}"
    ],
    "tools": [
     "check_ioc",
@@ -6675,6 +7352,7 @@
   },
   {
    "name": "threat-hunting-agent",
+   "path": "/home/hatch/workspace/threat-hunting-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Threat Hunting Lead",
@@ -6694,6 +7372,12 @@
     "python3 -m threat_hunting summary",
     "python3 -m threat_hunting report",
     "python3 -m threat_hunting report --format json"
+   ],
+   "file_command": [
+    "-m",
+    "threat_hunting",
+    "analyze-logs",
+    "{file}"
    ],
    "tools": [
     "analyze_supplied_logs",
@@ -6742,6 +7426,7 @@
   },
   {
    "name": "threat-intelligence-agent",
+   "path": "/home/hatch/workspace/threat-intelligence-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Threat Intelligence Analyst",
@@ -6759,6 +7444,12 @@
     "python3 -m threat_intel draft     intel.json --out draft.md",
     "python3 -m threat_intel report    intel.json --format json --out report.json",
     "python3 -m threat_intel intake odd.csv --map indicator_value=ioc"
+   ],
+   "file_command": [
+    "-m",
+    "threat_intel",
+    "intake",
+    "{file}"
    ],
    "tools": [
     "analyze_intel",
@@ -6811,6 +7502,7 @@
   },
   {
    "name": "trade-journal-agent",
+   "path": "/home/hatch/workspace/trade-journal-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Trade Journal Analyst",
@@ -6827,6 +7519,12 @@
     "python3 -m tradejournal taxonomy",
     "python3 -m tradejournal taxonomy`).",
     "python3 -m tradejournal demo` on `examples/synthetic_journal.csv` \u2014"
+   ],
+   "file_command": [
+    "-m",
+    "tradejournal",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_supplied_journal",
@@ -6866,6 +7564,7 @@
   },
   {
    "name": "traffic-agent",
+   "path": "/home/hatch/workspace/traffic-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Web Analytics Manager",
@@ -6888,6 +7587,12 @@
     "python3 -m traffic report      path/to/log.csv --format json --out report.json",
     "python3 -m traffic metrics odd.csv --map timestamp=when,page=where,visitor_id=uid",
     "python3 -m traffic demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "traffic",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_dataset",
@@ -6944,6 +7649,7 @@
   },
   {
    "name": "travel-agent",
+   "path": "/home/hatch/workspace/travel-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Travel Coordinator",
@@ -6958,6 +7664,12 @@
     "python3 -m travel packing   trip.json",
     "python3 -m travel convert 100 --rate 0.92 --from USD --to EUR",
     "python3 -m travel convert 100"
+   ],
+   "file_command": [
+    "-m",
+    "travel",
+    "plan",
+    "{file}"
    ],
    "tools": [
     "budget_tracker_json",
@@ -6983,6 +7695,7 @@
   },
   {
    "name": "video-production-agent",
+   "path": "/home/hatch/workspace/video-production-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Video Producer",
@@ -7001,6 +7714,7 @@
     "python3 -m videoproduction asset-list",
     "python3 -m videoproduction demo` \u2014 **generated sample data, not"
    ],
+   "file_command": [],
    "tools": [
     "asset_register",
     "checklist_status",
@@ -7042,6 +7756,7 @@
   },
   {
    "name": "volatility-agent",
+   "path": "/home/hatch/workspace/volatility-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Risk Analyst (Volatility)",
@@ -7063,6 +7778,12 @@
     "python3 -m volatility report   path/to/ohlcv.csv --format json --out report.json",
     "python3 -m volatility analyze odd.csv --map close=last_px,date=when,high=hi,low=lo",
     "python3 -m volatility demo` runs the full pipeline on"
+   ],
+   "file_command": [
+    "-m",
+    "volatility",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "analyze_dataset",
@@ -7118,10 +7839,11 @@
   },
   {
    "name": "vulnerability-hunter-agent",
+   "path": "/home/hatch/workspace/vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": "",
+   "team": "Blue Team",
    "role": "Vulnerability Management Lead",
-   "responsibility": "Supplied-findings register, CVSS, KEV flagging, prioritization, SLA/retest \u2014 analysis only, no scanning/exploitation",
+   "responsibility": "Supplied-findings register, CVSS, KEV flagging, prioritization, SLA/retest \u2014 analysis only, no scanning/exploitation (Blue Team)",
    "package": "vulnhunter",
    "purpose": "Defensive vulnerability **triage over scanner reports you supply** (JSON/CSV): intake/register with dedupe, CVSS v3.1 base-score calculation from vector strings, KEV-style known-exploited flagging from a catalog file **you supply**, a prioritization queue (severity \u00d7 exposure \u00d7 exploitability), remediation SLA tracking with overdue flags, a retest verification log, and a Markdown report. Coverage is reported first; every missing field is **unavailable**, never invented. Python 3.12, standard library only; no database, no connectors, no network.",
    "commands": [
@@ -7137,6 +7859,12 @@
     "python3 -m vulnhunter retest-add --log retests.json --asset web-01",
     "python3 -m vulnhunter retest  findings.json --log retests.json",
     "python3 -m vulnhunter intake odd.csv --map asset=host,vuln_id=cve_id"
+   ],
+   "file_command": [
+    "-m",
+    "vulnhunter",
+    "intake",
+    "{file}"
    ],
    "tools": [
     "analyze_findings",
@@ -7189,6 +7917,7 @@
   },
   {
    "name": "weekly-strategy-report-agent",
+   "path": "/home/hatch/workspace/weekly-strategy-report-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Weekly Strategy Reporter",
@@ -7198,6 +7927,7 @@
    "commands": [
     "python3 -m weeklyreport demo"
    ],
+   "file_command": [],
    "tools": [
     "weekly_report_markdown",
     "weekly_report_tool"
@@ -7218,6 +7948,7 @@
   },
   {
    "name": "workplace-investigation-agent",
+   "path": "/home/hatch/workspace/workplace-investigation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Workplace Investigator",
@@ -7232,6 +7963,12 @@
     "python3 -m workplaceinv findings   matrix.csv",
     "python3 -m workplaceinv timeline   events.csv",
     "python3 -m workplaceinv demo` runs on the labeled synthetic examples in"
+   ],
+   "file_command": [
+    "-m",
+    "workplaceinv",
+    "cases",
+    "{file}"
    ],
    "tools": [
     "allegation_matrix",
@@ -7268,7 +8005,8 @@
   },
   {
    "name": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "path": "/home/hatch/workspace/zk-concepts-agent",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "ZK Concepts Engineer",
    "responsibility": "Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team)",
@@ -7281,6 +8019,12 @@
     "python3 -m zkconcepts cost --mul-gates 100000 --add-gates 50000",
     "python3 -m zkconcepts soundness --field-bits 254 --degree 2",
     "python3 -m zkconcepts setups"
+   ],
+   "file_command": [
+    "-m",
+    "zkconcepts",
+    "check",
+    "{file}"
    ],
    "tools": [
     "check_circuit_tool",
@@ -7316,6 +8060,7 @@
   },
   {
    "name": "desk-chief-agent",
+   "path": "/home/hatch/workspace/desk-chief-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Desk Chief",
@@ -7326,6 +8071,12 @@
     "python3 -m deskchief demo",
     "python3 -m deskchief rules",
     "python3 -m deskchief decide verdicts.json --quorum 7 --min-approvals 6 --min-score 70"
+   ],
+   "file_command": [
+    "-m",
+    "deskchief",
+    "decide",
+    "{file}"
    ],
    "tools": [
     "desk_decision",
@@ -7363,6 +8114,7 @@
   },
   {
    "name": "desk-scout-agent",
+   "path": "/home/hatch/workspace/desk-scout-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Desk Scout",
@@ -7374,6 +8126,12 @@
     "python3 -m deskscout scan pairs.json",
     "python3 -m deskscout scan pairs.json --strict",
     "python3 -m deskscout scan pairs.json --min-age-hours 6 --now 2026-12-25T12:00:00Z"
+   ],
+   "file_command": [
+    "-m",
+    "deskscout",
+    "scan",
+    "{file}"
    ],
    "tools": [
     "scout_scan"
@@ -7418,6 +8176,7 @@
   },
   {
    "name": "desk-rug-agent",
+   "path": "/home/hatch/workspace/desk-rug-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Rug Checker",
@@ -7428,6 +8187,12 @@
     "python3 -m deskrug demo",
     "python3 -m deskrug check contract_facts.json",
     "python3 -m deskrug check contract_facts.json --min-lp-secured-pct 95 --max-sell-tax-pct 5"
+   ],
+   "file_command": [
+    "-m",
+    "deskrug",
+    "check",
+    "{file}"
    ],
    "tools": [
     "rug_check"
@@ -7467,6 +8232,7 @@
   },
   {
    "name": "desk-whale-agent",
+   "path": "/home/hatch/workspace/desk-whale-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Whale Tracker",
@@ -7477,6 +8243,12 @@
     "python3 -m deskwhale demo",
     "python3 -m deskwhale analyze transactions.json",
     "python3 -m deskwhale analyze transactions.json --whale-trade-usd 25000"
+   ],
+   "file_command": [
+    "-m",
+    "deskwhale",
+    "analyze",
+    "{file}"
    ],
    "tools": [
     "whale_flow"
@@ -7513,6 +8285,7 @@
   },
   {
    "name": "desk-sniper-agent",
+   "path": "/home/hatch/workspace/desk-sniper-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Entry Sniper",
@@ -7523,6 +8296,12 @@
     "python3 -m desksniper demo",
     "python3 -m desksniper quote entry_request.json",
     "python3 -m desksniper quote entry_request.json --max-price-impact-pct 2 --max-premium-pct 20"
+   ],
+   "file_command": [
+    "-m",
+    "desksniper",
+    "quote",
+    "{file}"
    ],
    "tools": [
     "sniper_quote"
@@ -7560,6 +8339,7 @@
   },
   {
    "name": "desk-risk-agent",
+   "path": "/home/hatch/workspace/desk-risk-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Risk Veto",
@@ -7572,6 +8352,7 @@
     "python3 -m deskrisk evaluate --file proposal.json",
     "python3 -m deskrisk evaluate --bankroll 10000 --symbol SYNTH --sector memes --notional 400 --stop-loss-pct 20 --daily-pnl-pct -0.5 --correlation 0.2 --existing-json '[]'"
    ],
+   "file_command": [],
    "tools": [
     "desk_limits",
     "evaluate_proposal"
@@ -7601,6 +8382,7 @@
   },
   {
    "name": "desk-exit-agent",
+   "path": "/home/hatch/workspace/desk-exit-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Exit Manager",
@@ -7613,6 +8395,7 @@
     "python3 -m deskexit evaluate --symbol SYNTH --entry 1.00 --current 1.45 --peak 1.60 --qty 100 --held-hours 10",
     "python3 -m deskexit plan --entry 1.00 --qty 100"
    ],
+   "file_command": [],
    "tools": [
     "evaluate_exit",
     "scale_out_plan_tool"
@@ -7642,6 +8425,7 @@
   },
   {
    "name": "desk-sentiment-agent",
+   "path": "/home/hatch/workspace/desk-sentiment-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Sentiment Analyst (analysis only)",
@@ -7653,6 +8437,7 @@
     "python3 -m desksentiment evaluate --file metrics.json",
     "python3 -m desksentiment evaluate --symbol SYNTH --mentions 1200 --mentions-baseline 400 --unique-authors 700 --total-posts 1200 --bot-share-pct 8 --positive 500 --negative 200"
    ],
+   "file_command": [],
    "tools": [
     "evaluate_sentiment"
    ],
@@ -7680,6 +8465,7 @@
   },
   {
    "name": "desk-signal-agent",
+   "path": "/home/hatch/workspace/desk-signal-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Signal Scorer",
@@ -7691,6 +8477,7 @@
     "python3 -m desksignal evaluate --file candidate.json",
     "python3 -m desksignal evaluate --symbol SYNTH --price 1.20 --momentum-pct 24 --volume-ratio 2.6 --liquidity-usd 250000 --liquidity-trend-pct 16 --age-minutes 5"
    ],
+   "file_command": [],
    "tools": [
     "evaluate_signal"
    ],
@@ -7719,6 +8506,7 @@
   },
   {
    "name": "desk-journal-agent",
+   "path": "/home/hatch/workspace/desk-journal-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Journal Keeper",
@@ -7732,6 +8520,7 @@
     "python3 -m deskjournal verify --file journal.jsonl",
     "python3 -m deskjournal pnl --file journal.jsonl"
    ],
+   "file_command": [],
    "tools": [
     "append_journal_entry",
     "journal_pnl",

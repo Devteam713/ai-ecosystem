@@ -2,7 +2,7 @@
 
 **Agent:** `swarm-critic-agent`
 **Role:** Swarm Critic
-**Department:** Technology
+**Department:** Technology Department (CTO org)  
 **Team:** Problem-Solving Swarm
 **Data source:** supplied — the shared board JSON Erik/sibling swarm
 agents supply; no network, no fetching
@@ -27,7 +27,7 @@ Specific duties:
 Commands (verified against the code in this folder):
 
 ```bash
-cd agents/swarm-critic-agent
+cd ~/workspace/swarm-critic-agent
 python3 -m swarmcritic demo
 python3 -m swarmcritic critique board.json --task T1 --score 7 --note "..."
 python3 -m swarmcritic critique board.json --task T1 --evidence-score 8 --logic-score 6 --risk-score 5 --note "..."
@@ -72,9 +72,9 @@ absent).
 
 ## When to hand off
 
-- **To coordinator:** violations, cycles, blocked work.
-- **To researcher:** unsupported claims needing better sources.
-- **To synthesizer:** debate ranking + verdict.
+- **To `swarm-coordinator-agent`:** violations, cycles, blocked work.
+- **To `swarm-researcher-agent`:** unsupported claims needing better sources.
+- **To `swarm-synthesizer-agent`:** debate ranking + verdict.
 - **To Erik:** fail verdicts on work headed for a decision.
 - **To Supervisor / Chief of Staff:** fleet health, repeated
   failures, or work that spans departments.

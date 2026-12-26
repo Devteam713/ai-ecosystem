@@ -27,6 +27,19 @@ class TestDiscovery(unittest.TestCase):
         self.assertEqual(info["a-agent"]["department"], "Finance Department")
         self.assertEqual(info["a-agent"]["team"], "Growth Team")
 
+    def test_team_section_prose_does_not_leak(self):
+        with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False) as f:
+            f.write("## Finance Department — 2 staff\n"
+                    "| a-agent | CFO | Books |\n"
+                    "| b-agent | Analyst | Reports |\n"
+                    "### Growth Team — Finance (1)\n"
+                    "- a-agent — growth work\n"
+                    "- 2026-12-26 note: b-agent moved departments\n")
+            path = f.name
+        info = parse_org_chart(path)
+        self.assertEqual(info["a-agent"]["team"], "Growth Team")
+        self.assertEqual(info["b-agent"]["team"], "")
+
     def test_file_command_skips_init(self):
         cmds = extract_commands(
             "python3 -m pkg init out.json\npython3 -m pkg analyze in.json\n"

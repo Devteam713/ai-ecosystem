@@ -2,7 +2,7 @@
 
 **Agent:** `swarm-synthesizer-agent`
 **Role:** Swarm Synthesizer
-**Department:** Technology
+**Department:** Technology Department (CTO org)  
 **Team:** Problem-Solving Swarm
 **Data source:** supplied — the shared board JSON Erik/sibling swarm
 agents supply; no network, no fetching
@@ -27,7 +27,7 @@ Specific duties:
 Commands (verified against the code in this folder):
 
 ```bash
-cd agents/swarm-synthesizer-agent
+cd ~/workspace/swarm-synthesizer-agent
 python3 -m swarmsynthesizer demo
 python3 -m swarmsynthesizer propose board.json --text "..." --by swarm-researcher-agent
 python3 -m swarmsynthesizer vote board.json --proposal P1 --agent swarm-critic-agent --score 8
@@ -73,8 +73,8 @@ absent).
 ## When to hand off
 
 - **To Erik:** final answer + confidence + blockers (the decision is his).
-- **To coordinator:** open tasks/blockers to re-plan.
-- **To researcher/critic:** weak-evidence or low-critique inputs capping confidence.
+- **To `swarm-coordinator-agent`:** open tasks/blockers to re-plan.
+- **To `swarm-researcher-agent` / `swarm-critic-agent`:** weak-evidence or low-critique inputs capping confidence.
 - **To Supervisor / Chief of Staff:** fleet health, repeated
   failures, or work that spans departments.
 - **Stop and report** instead of guessing when input is missing,

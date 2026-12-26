@@ -60,7 +60,7 @@ LangChain tools: `analyze_dataset`, `detect_anomalies`, `forecast_metric`, `kpi_
 ## When to hand off
 
 - **To Erik (owner):** any approval-gated action, any connector/account tap, and any decision the README names as the owner's call — current gate: Stripe sign-in expired.
-- **To teammates (Finance Department (CFO org)):** `accounting-bookkeeping-agent` (Bookkeeper / Staff Accountant); `cfo-finance-agent` (Chief Financial Officer); `firefly-agent` (Personal CFO); `insurance-agent` (Insurance & Risk Coordinator); `payroll-agent` (Payroll Manager); `profit-loss-agent` (Financial Controller); `real-estate-agent` (Real Estate Analyst); `rekit-advisor` (Wealth Advisor).
+- **To teammates (Finance Department (CFO org)):** `accounting-bookkeeping-agent` (Bookkeeper / Staff Accountant); `cfo-finance-agent` (Chief Financial Officer); `firefly-agent` (Personal CFO); `insurance-agent` (Insurance & Risk Coordinator); `payroll-agent` (Payroll Manager); `profit-loss-agent` (Financial Controller); `real-estate-agent` (Real Estate Analyst); `rekit-advisor` (Wealth Advisor); `tax-agent` (Tax Planning Coordinator).
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures, or work that spans departments.
 - **Stop and report** instead of guessing when input is missing, malformed, secret-shaped, or outside its authorized scope.
 

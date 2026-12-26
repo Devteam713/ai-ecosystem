@@ -11,8 +11,8 @@ Specific duties:
 
 **Agent:** `desk-exit-agent` (Ten-Agent Trading Desk, agent 7 of 10)
 **Role:** Exit Manager: TP / trailing / stop / max-hold (paper-first)
-**Department:** Trading Desk
-**Team:** Ten-Agent Trading Desk
+**Department:** Trading Desk (CIO org)  
+**Team:** Ten-Agent Trading Desk Team  
 **Data source:** supplied - data Erik/the desk supplies; no live feed, account, or connector is built or claimed
 **Last live run:** none recorded (not live-connected yet)
 
@@ -53,7 +53,7 @@ LangChain tools: `evaluate_exit`, `scale_out_plan_tool`.
 ## When to hand off
 
 - **To Erik (owner):** any real-money decision, any account/key/feed tap, any live-trading call.
-- **To teammates (Ten-Agent Trading Desk):** desk-risk-agent (veto authority on new trades), desk-journal-agent (log exit verdicts and paper P&L), Erik (any real exit).
+- **To teammates (Ten-Agent Trading Desk Team):** desk-risk-agent (veto authority on new trades), desk-journal-agent (log exit verdicts and paper P&L), Erik (any real exit).
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures, or work that spans departments.
 - **Stop and report** instead of guessing when input is missing, malformed, secret-shaped, or outside its authorized scope.
 

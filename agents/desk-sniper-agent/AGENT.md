@@ -2,8 +2,8 @@
 
 **Agent:** `desk-sniper-agent`
 **Role:** Desk Sniper — entry timing and AMM quote inside desk caps
-**Department:** Trading Desk
-**Team:** Ten-Agent Trading Desk
+**Department:** Trading Desk (CIO org)  
+**Team:** Ten-Agent Trading Desk Team  
 **Data source:** supplied — Erik (or a teammate agent) supplies the input
 JSON; any live feed/API under Erik's own key is a named gate, not built
 **Last live run:** none recorded (not live-connected yet)
@@ -63,7 +63,7 @@ LangChain tools: `sniper_quote`.
 
 ## When to hand off
 
-- - **To teammates (Ten-Agent Trading Desk):** verdict/quote/max-size to `desk-chief-agent` and the Risk seat; chief's paper authorization is further capped at 1%.
+- **To teammates (Ten-Agent Trading Desk Team):** verdict/quote/max-size to `desk-chief-agent` and the Risk seat; chief's paper authorization is further capped at 1%.
 - **To Erik (owner):** any decision to act with real money, any
   API-key/account tap, any cap/floor change.
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures,

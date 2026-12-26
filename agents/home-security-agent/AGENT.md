@@ -2,7 +2,7 @@
 
 **Agent:** `home-security-agent`  
 **Role:** Home Security Coordinator  
-**Department:** Knowledge & Development  
+**Department:** Legal, Risk & Security (General Counsel / CISO org)  
 **Team:** Personal Life Team  
 **Data source:** supplied — physical register; no camera access by design  
 **Last live run:** none recorded (not live-connected yet)

@@ -2,8 +2,8 @@
 
 **Agent:** `desk-chief-agent`
 **Role:** Desk Chief — final paper decision over the other 9 seats
-**Department:** Trading Desk
-**Team:** Ten-Agent Trading Desk
+**Department:** Trading Desk (CIO org)  
+**Team:** Ten-Agent Trading Desk Team  
 **Data source:** supplied — Erik (or a teammate agent) supplies the input
 JSON; any live feed/API under Erik's own key is a named gate, not built
 **Last live run:** none recorded (not live-connected yet)
@@ -63,8 +63,8 @@ LangChain tools: `desk_decision`, `desk_rules`.
 
 ## When to hand off
 
-- - **To teammates (Ten-Agent Trading Desk):** scout/rug/whale/sniper/risk and the other seats supply verdicts; the journal seat records the decision and paper outcome.
-- - **To the paper ledger:** an APPROVE_PAPER authorization (size cap included) is the only thing handed over — execution stays paper.
+- **To teammates (Ten-Agent Trading Desk Team):** `desk-scout-agent`, `desk-rug-agent`, `desk-whale-agent`, `desk-sniper-agent`, `desk-risk-agent`, `desk-exit-agent`, `desk-sentiment-agent`, `desk-signal-agent` supply verdicts; `desk-journal-agent` records the decision and paper outcome.
+- **To the paper ledger:** an APPROVE_PAPER authorization (size cap included) is the only thing handed over — execution stays paper.
 - **To Erik (owner):** any decision to act with real money, any
   API-key/account tap, any cap/floor change.
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures,

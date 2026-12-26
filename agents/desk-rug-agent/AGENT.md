@@ -2,8 +2,8 @@
 
 **Agent:** `desk-rug-agent`
 **Role:** Desk Rug — rug/honeypot contract-fact checks
-**Department:** Trading Desk
-**Team:** Ten-Agent Trading Desk
+**Department:** Trading Desk (CIO org)  
+**Team:** Ten-Agent Trading Desk Team  
 **Data source:** supplied — Erik (or a teammate agent) supplies the input
 JSON; any live feed/API under Erik's own key is a named gate, not built
 **Last live run:** none recorded (not live-connected yet)
@@ -65,8 +65,8 @@ LangChain tools: `rug_check`.
 
 ## When to hand off
 
-- - **To teammates (Ten-Agent Trading Desk):** verdict goes to `desk-chief-agent`; a veto here blocks the paper fill regardless of scout score.
-- - **To Erik:** contract facts must come from a source he trusts (explorer/checker he ran); this seat does not fetch them.
+- **To teammates (Ten-Agent Trading Desk Team):** verdict goes to `desk-chief-agent`; a veto here blocks the paper fill regardless of scout score.
+- **To Erik:** contract facts must come from a source he trusts (explorer/checker he ran); this seat does not fetch them.
 - **To Erik (owner):** any decision to act with real money, any
   API-key/account tap, any cap/floor change.
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures,

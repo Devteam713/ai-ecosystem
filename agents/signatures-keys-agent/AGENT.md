@@ -2,7 +2,7 @@
 
 **Agent:** `signatures-keys-agent`
 **Role:** Verify-only signatures/keys
-**Department:** Trading Desk (CIO org)
+**Department:** Technology Department (CTO org)  
 **Team:** Crypto Algorithms Team
 **Data source:** supplied — inputs Erik supplies; no network, no live chain
 **Last live run:** none recorded (offline computation only)

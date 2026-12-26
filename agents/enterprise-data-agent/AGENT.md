@@ -2,7 +2,7 @@
 
 **Agent:** `enterprise-data-agent`  
 **Role:** Data Governance Manager  
-**Department:** Operations Department (COO org)  
+**Department:** Technology Department (CTO org)  
 **Team:** — (department staff, no named team)  
 **Data source:** supplied — supplied data catalog  
 **Last live run:** none recorded (not live-connected yet)
@@ -71,7 +71,7 @@ LangChain tools: `_audit`, `_catalog`, `catalog_list`, `profile_dataset`, `quali
 ## When to hand off
 
 - **To Erik (owner):** any approval-gated action, any connector/account tap, and any decision the README names as the owner's call.
-- **To teammates (Operations Department (COO org)):** `fleet-vehicle-agent` (Fleet Manager); `human-resources-agent` (Human Resources Director); `inventory-warehouse-agent` (Inventory / Warehouse Manager); `operations-people-agent` (Chief Operating Officer); `procurement-vendor-agent` (Procurement Manager).
+- **To teammates (Technology Department (CTO org)):** `fleet-vehicle-agent` (Fleet Manager); `human-resources-agent` (Human Resources Director); `inventory-warehouse-agent` (Inventory / Warehouse Manager); `operations-people-agent` (Chief Operating Officer); `procurement-vendor-agent` (Procurement Manager).
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures, or work that spans departments.
 - **Stop and report** instead of guessing when input is missing, malformed, secret-shaped, or outside its authorized scope.
 

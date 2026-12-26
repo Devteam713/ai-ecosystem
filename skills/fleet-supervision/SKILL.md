@@ -1,11 +1,11 @@
 ---
 name: fleet-supervision
-description: Supervise, train, and sandbox-test Erik's 105-agent fleet in Devteam713/ai-ecosystem. Use for training cycles, scenario batteries, health reports, gap fixes, and supervision over all teams.
+description: Supervise, train, and sandbox-test Erik's 132-agent fleet in Devteam713/ai-ecosystem. Use for training cycles, scenario batteries, health reports, gap fixes, and supervision over all teams.
 ---
 
 # Fleet Supervision
 
-Fleet: 105 agents, 8 departments, 10 teams, in Devteam713/ai-ecosystem `agents/<name>/`. Sandbox + supervision in `~/workspace/agent-sandbox/` (`supervision/cycle.py`, `live.py`, `feed.py`).
+Fleet: 132 agents, 8 departments, 13 teams, in Devteam713/ai-ecosystem `agents/<name>/`. Sandbox + supervision in `~/workspace/agent-sandbox/` (`supervision/cycle.py`, `live.py`, `feed.py`).
 
 ## Standing order
 Constantly build, learn, train all agents; always supervise all teams. Daily training ~07:34 America/Chicago (quiet unless failure/gap/fix), weekly Monday ~08:41 full battery + one gap fixed/pushed + summary.

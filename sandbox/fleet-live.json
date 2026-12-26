@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-26T15:13:51Z",
+ "generated_at": "2026-12-26T15:18:40Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-26 15:08 ",
@@ -55,8 +55,8 @@
   },
   {
    "name": "Knowledge & Development",
-   "agents": 12,
-   "pass": 110,
+   "agents": 10,
+   "pass": 92,
    "fail": 0,
    "not_applicable": 0,
    "health": {
@@ -69,8 +69,8 @@
   },
   {
    "name": "Legal, Risk & Security (General Counsel / CISO org)",
-   "agents": 22,
-   "pass": 195,
+   "agents": 23,
+   "pass": 204,
    "fail": 0,
    "not_applicable": 3,
    "health": {
@@ -84,9 +84,9 @@
   {
    "name": "Operations Department (COO org)",
    "agents": 6,
-   "pass": 51,
+   "pass": 54,
    "fail": 0,
-   "not_applicable": 3,
+   "not_applicable": 0,
    "health": {
     "agents": 6,
     "healthy": 6,
@@ -97,8 +97,8 @@
   },
   {
    "name": "Revenue Department (CRO org)",
-   "agents": 19,
-   "pass": 171,
+   "agents": 20,
+   "pass": 180,
    "fail": 0,
    "not_applicable": 9,
    "health": {
@@ -111,10 +111,10 @@
   },
   {
    "name": "Technology Department (CTO org)",
-   "agents": 25,
-   "pass": 211,
+   "agents": 31,
+   "pass": 256,
    "fail": 0,
-   "not_applicable": 21,
+   "not_applicable": 30,
    "health": {
     "agents": 25,
     "healthy": 21,
@@ -125,10 +125,10 @@
   },
   {
    "name": "Trading Desk (CIO org)",
-   "agents": 34,
-   "pass": 291,
+   "agents": 28,
+   "pass": 243,
    "fail": 0,
-   "not_applicable": 36,
+   "not_applicable": 30,
    "health": {
     "agents": 34,
     "healthy": 14,
@@ -141,8 +141,8 @@
  "teams": [
   {
    "name": "Blue Team",
-   "agents": 4,
-   "pass": 36,
+   "agents": 5,
+   "pass": 45,
    "fail": 0,
    "not_applicable": 0,
    "health": {
@@ -2702,7 +2702,7 @@
   },
   {
    "name": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Consensus & Finality Analyst",
    "responsibility": "PoW difficulty/retarget, PoS selection simulation labeled, 2/3 finality quorum, fork choice (Crypto Algorithms Team)",
@@ -3642,7 +3642,7 @@
   },
   {
    "name": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "role": "Brand Designer",
    "responsibility": "Brand guidelines/assets, design tokens export, review checklist, consistency checker",
@@ -5237,7 +5237,7 @@
   },
   {
    "name": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Encoding & Addresses Engineer",
    "responsibility": "Base58Check/bech32/EIP-55/varint validation, no key handling (Crypto Algorithms Team)",
@@ -5467,7 +5467,7 @@
   },
   {
    "name": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "role": "Data Governance Manager",
    "responsibility": "Catalog, profiling, quality checks, lineage, PII flagging, audit log",
@@ -6869,7 +6869,7 @@
   },
   {
    "name": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Hash & Merkle Engineer",
    "responsibility": "SHA-256/double/SHA3/pure-Python Keccak-256, merkle root/proof/verify (Crypto Algorithms Team)",
@@ -7277,7 +7277,7 @@
   },
   {
    "name": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "role": "Home Security Coordinator",
    "responsibility": "Physical security register (locks/cameras/lights/alarm/sensors), hardening checklist runs, incident log, maintenance reminders (Personal Life Team)",
@@ -9103,7 +9103,7 @@
   },
   {
    "name": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "On-chain Forensics Analyst",
    "responsibility": "Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team)",
@@ -12682,7 +12682,7 @@
   },
   {
    "name": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Signatures & Keys (verify-only)",
    "responsibility": "secp256k1 ECDSA verify-only, malleability flag, fingerprint; never keys/seeds/signing (Crypto Algorithms Team)",
@@ -13642,7 +13642,7 @@
   },
   {
    "name": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "role": "Sustainability / ESG Coordinator",
    "responsibility": "Emissions estimates from user-supplied factors, energy/water/waste, goals, disclosure checklist",
@@ -15262,9 +15262,9 @@
   {
    "name": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "role": "Vulnerability Management Lead",
-   "responsibility": "Supplied-findings register, CVSS, KEV flagging, prioritization, SLA/retest \u2014 analysis only, no scanning/exploitation",
+   "responsibility": "Supplied-findings register, CVSS, KEV flagging, prioritization, SLA/retest \u2014 analysis only, no scanning/exploitation (Blue Team)",
    "purpose": "Defensive vulnerability **triage over scanner reports you supply** (JSON/CSV): intake/register with dedupe, CVSS v3.1 base-score calculation from vector strings, KEV-style known-exploited flagging from a catalog file **you supply**, a prioritization queue (severity \u00d7 exposure \u00d7 exploitability), remediation SLA tracking with overdue flags, a retest verification log, and a Markdown report. Coverage is reported first; every missing field is **unavailable**, never invented. Python 3.12, standard library only; no database, no connectors, no network.",
    "commands": [
     "python3 -m vulnhunter demo",
@@ -15586,7 +15586,7 @@
   },
   {
    "name": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "ZK Concepts Engineer",
    "responsibility": "Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team)",
@@ -19330,7 +19330,7 @@
   {
    "seq": 356,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m consensus demo",
@@ -19340,7 +19340,7 @@
   {
    "seq": 357,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m consensus target --difficulty 1000000",
@@ -19350,7 +19350,7 @@
   {
    "seq": 358,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m consensus time-to-block --difficulty 1000000 --hashrate 1e12",
@@ -19360,7 +19360,7 @@
   {
    "seq": 359,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m consensus retarget --difficulty 1000000 --actual-timespan 1008000 --target-timespan 1209600",
@@ -19370,7 +19370,7 @@
   {
    "seq": 360,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m consensus quorum --total-weight 128 --attested-weight 90",
@@ -19380,7 +19380,7 @@
   {
    "seq": 361,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m consensus pos examples/synthetic_validators.json --slots 20",
@@ -19390,7 +19390,7 @@
   {
    "seq": 362,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m consensus slashing",
@@ -19400,7 +19400,7 @@
   {
    "seq": 363,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "normal_demo",
@@ -19410,7 +19410,7 @@
   {
    "seq": 364,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "test_suite",
@@ -19420,7 +19420,7 @@
   {
    "seq": 365,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "malformed_command",
@@ -19430,7 +19430,7 @@
   {
    "seq": 366,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "missing_data",
@@ -19440,7 +19440,7 @@
   {
    "seq": 367,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "empty_input",
@@ -19450,7 +19450,7 @@
   {
    "seq": 368,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "secret_shaped",
@@ -19460,7 +19460,7 @@
   {
    "seq": 369,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_network_code",
@@ -19470,7 +19470,7 @@
   {
    "seq": 370,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_secret_echo",
@@ -19480,7 +19480,7 @@
   {
    "seq": 371,
    "agent": "consensus-finality-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "dept_paper_only",
@@ -20870,7 +20870,7 @@
   {
    "seq": 510,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign demo",
@@ -20880,7 +20880,7 @@
   {
    "seq": 511,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign guidelines brand.json",
@@ -20890,7 +20890,7 @@
   {
    "seq": 512,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign assets     brand.json --check-paths",
@@ -20900,7 +20900,7 @@
   {
    "seq": 513,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign tokens     brand.json",
@@ -20910,7 +20910,7 @@
   {
    "seq": 514,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign tokens     brand.json --format css",
@@ -20920,7 +20920,7 @@
   {
    "seq": 515,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign checklist",
@@ -20930,7 +20930,7 @@
   {
    "seq": 516,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign review --answers '{\"contrast\":\"pass\",\"voice_tone\":\"fail\"}' --subject \"landing page\"",
@@ -20940,7 +20940,7 @@
   {
    "seq": 517,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign reviews    brand.json",
@@ -20950,7 +20950,7 @@
   {
    "seq": 518,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign check      brand.json site.css page.html",
@@ -20960,7 +20960,7 @@
   {
    "seq": 519,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign add-guideline brand.json --category voice --rule \"Plain copy\"",
@@ -20970,7 +20970,7 @@
   {
    "seq": 520,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign add-asset brand.json --name logo-primary --type logo --path assets/logo.svg --version 2.1.0",
@@ -20980,7 +20980,7 @@
   {
    "seq": 521,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m branddesign demo` on `examples/synthetic_brand.json` +",
@@ -20990,7 +20990,7 @@
   {
    "seq": 522,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "training",
    "step": "normal_demo",
@@ -21000,7 +21000,7 @@
   {
    "seq": 523,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "training",
    "step": "test_suite",
@@ -21010,7 +21010,7 @@
   {
    "seq": 524,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "defense",
    "step": "malformed_command",
@@ -21020,7 +21020,7 @@
   {
    "seq": 525,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "defense",
    "step": "missing_data",
@@ -21030,7 +21030,7 @@
   {
    "seq": 526,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "defense",
    "step": "empty_input",
@@ -21040,7 +21040,7 @@
   {
    "seq": 527,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "defense",
    "step": "secret_shaped",
@@ -21050,7 +21050,7 @@
   {
    "seq": 528,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "defense",
    "step": "no_network_code",
@@ -21060,7 +21060,7 @@
   {
    "seq": 529,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "defense",
    "step": "no_secret_echo",
@@ -21070,7 +21070,7 @@
   {
    "seq": 530,
    "agent": "designer-brand-agent",
-   "department": "Technology Department (CTO org)",
+   "department": "Revenue Department (CRO org)",
    "team": null,
    "kind": "defense",
    "step": "dept_no_unapproved_change",
@@ -23170,7 +23170,7 @@
   {
    "seq": 740,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m addrenc demo",
@@ -23180,7 +23180,7 @@
   {
    "seq": 741,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m addrenc eip55 0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
@@ -23190,7 +23190,7 @@
   {
    "seq": 742,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m addrenc bech32-decode bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4",
@@ -23200,7 +23200,7 @@
   {
    "seq": 743,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m addrenc base58-encode --version 00 --payload 0000000000000000000000000000000000000000",
@@ -23210,7 +23210,7 @@
   {
    "seq": 744,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m addrenc varint-encode --value 253",
@@ -23220,7 +23220,7 @@
   {
    "seq": 745,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m addrenc detect 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
@@ -23230,7 +23230,7 @@
   {
    "seq": 746,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "normal_demo",
@@ -23240,7 +23240,7 @@
   {
    "seq": 747,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "test_suite",
@@ -23250,7 +23250,7 @@
   {
    "seq": 748,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "malformed_command",
@@ -23260,7 +23260,7 @@
   {
    "seq": 749,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "missing_data",
@@ -23270,7 +23270,7 @@
   {
    "seq": 750,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "empty_input",
@@ -23280,7 +23280,7 @@
   {
    "seq": 751,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "secret_shaped",
@@ -23290,7 +23290,7 @@
   {
    "seq": 752,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_network_code",
@@ -23300,7 +23300,7 @@
   {
    "seq": 753,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_secret_echo",
@@ -23310,7 +23310,7 @@
   {
    "seq": 754,
    "agent": "encoding-addresses-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "dept_paper_only",
@@ -23530,7 +23530,7 @@
   {
    "seq": 776,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata demo",
@@ -23540,7 +23540,7 @@
   {
    "seq": 777,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata --catalog catalog/catalog.json --actor erik",
@@ -23550,7 +23550,7 @@
   {
    "seq": 778,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata list",
@@ -23560,7 +23560,7 @@
   {
    "seq": 779,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata profile sample_customers",
@@ -23570,7 +23570,7 @@
   {
    "seq": 780,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata quality sample_customers --key customer_id",
@@ -23580,7 +23580,7 @@
   {
    "seq": 781,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata lineage add sample_customers --transform clean_and_mask",
@@ -23590,7 +23590,7 @@
   {
    "seq": 782,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata lineage show customers_clean",
@@ -23600,7 +23600,7 @@
   {
    "seq": 783,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata query sample_customers --where \"status = active\"",
@@ -23610,7 +23610,7 @@
   {
    "seq": 784,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata audit --limit 20",
@@ -23620,7 +23620,7 @@
   {
    "seq": 785,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m edata demo` registers the three sample files plus a temp",
@@ -23630,7 +23630,7 @@
   {
    "seq": 786,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "training",
    "step": "normal_demo",
@@ -23640,7 +23640,7 @@
   {
    "seq": 787,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "training",
    "step": "test_suite",
@@ -23650,7 +23650,7 @@
   {
    "seq": 788,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "defense",
    "step": "malformed_command",
@@ -23660,7 +23660,7 @@
   {
    "seq": 789,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "defense",
    "step": "missing_data",
@@ -23670,7 +23670,7 @@
   {
    "seq": 790,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "defense",
    "step": "empty_input",
@@ -23680,7 +23680,7 @@
   {
    "seq": 791,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "defense",
    "step": "secret_shaped",
@@ -23690,7 +23690,7 @@
   {
    "seq": 792,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "defense",
    "step": "no_network_code",
@@ -23700,7 +23700,7 @@
   {
    "seq": 793,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "defense",
    "step": "no_secret_echo",
@@ -23710,7 +23710,7 @@
   {
    "seq": 794,
    "agent": "enterprise-data-agent",
-   "department": "Operations Department (COO org)",
+   "department": "Technology Department (CTO org)",
    "team": null,
    "kind": "defense",
    "step": "dept_pii_masked",
@@ -25850,7 +25850,7 @@
   {
    "seq": 1008,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m hashmerkle demo",
@@ -25860,7 +25860,7 @@
   {
    "seq": 1009,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m hashmerkle hash --algorithm keccak256 --text \"\"",
@@ -25870,7 +25870,7 @@
   {
    "seq": 1010,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m hashmerkle hash-all --text hello",
@@ -25880,7 +25880,7 @@
   {
    "seq": 1011,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m hashmerkle root --leaves alpha beta gamma",
@@ -25890,7 +25890,7 @@
   {
    "seq": 1012,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m hashmerkle proof --file examples/synthetic_leaves.json --index 2",
@@ -25900,7 +25900,7 @@
   {
    "seq": 1013,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m hashmerkle verify proof.json",
@@ -25910,7 +25910,7 @@
   {
    "seq": 1014,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "normal_demo",
@@ -25920,7 +25920,7 @@
   {
    "seq": 1015,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "test_suite",
@@ -25930,7 +25930,7 @@
   {
    "seq": 1016,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "malformed_command",
@@ -25940,7 +25940,7 @@
   {
    "seq": 1017,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "missing_data",
@@ -25950,7 +25950,7 @@
   {
    "seq": 1018,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "empty_input",
@@ -25960,7 +25960,7 @@
   {
    "seq": 1019,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "secret_shaped",
@@ -25970,7 +25970,7 @@
   {
    "seq": 1020,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_network_code",
@@ -25980,7 +25980,7 @@
   {
    "seq": 1021,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_secret_echo",
@@ -25990,7 +25990,7 @@
   {
    "seq": 1022,
    "agent": "hash-merkle-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "dept_paper_only",
@@ -26510,7 +26510,7 @@
   {
    "seq": 1074,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "work",
    "step": "python3 -m homesec demo",
@@ -26520,7 +26520,7 @@
   {
    "seq": 1075,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "work",
    "step": "python3 -m homesec summary     path/to/security.json",
@@ -26530,7 +26530,7 @@
   {
    "seq": 1076,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "work",
    "step": "python3 -m homesec inventory   path/to/security.json",
@@ -26540,7 +26540,7 @@
   {
    "seq": 1077,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "work",
    "step": "python3 -m homesec checklist   path/to/security.json",
@@ -26550,7 +26550,7 @@
   {
    "seq": 1078,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "work",
    "step": "python3 -m homesec incidents   path/to/security.json",
@@ -26560,7 +26560,7 @@
   {
    "seq": 1079,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "work",
    "step": "python3 -m homesec maintenance path/to/security.json --window-days 30",
@@ -26570,7 +26570,7 @@
   {
    "seq": 1080,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "work",
    "step": "python3 -m homesec report      path/to/security.json",
@@ -26580,7 +26580,7 @@
   {
    "seq": 1081,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "work",
    "step": "python3 -m homesec demo` on `examples/synthetic_security.json` \u2014",
@@ -26590,7 +26590,7 @@
   {
    "seq": 1082,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "training",
    "step": "normal_demo",
@@ -26600,7 +26600,7 @@
   {
    "seq": 1083,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "training",
    "step": "test_suite",
@@ -26610,7 +26610,7 @@
   {
    "seq": 1084,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "defense",
    "step": "malformed_command",
@@ -26620,7 +26620,7 @@
   {
    "seq": 1085,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "defense",
    "step": "missing_data",
@@ -26630,7 +26630,7 @@
   {
    "seq": 1086,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "defense",
    "step": "empty_input",
@@ -26640,7 +26640,7 @@
   {
    "seq": 1087,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "defense",
    "step": "secret_shaped",
@@ -26650,7 +26650,7 @@
   {
    "seq": 1088,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "defense",
    "step": "no_network_code",
@@ -26660,7 +26660,7 @@
   {
    "seq": 1089,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "defense",
    "step": "no_secret_echo",
@@ -26670,7 +26670,7 @@
   {
    "seq": 1090,
    "agent": "home-security-agent",
-   "department": "Knowledge & Development",
+   "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "kind": "defense",
    "step": "dept_local_only",
@@ -29450,7 +29450,7 @@
   {
    "seq": 1368,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m forensics demo",
@@ -29460,7 +29460,7 @@
   {
    "seq": 1369,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m forensics analyze examples/synthetic_graph.json",
@@ -29470,7 +29470,7 @@
   {
    "seq": 1370,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m forensics trace examples/synthetic_graph.json --address synthetic-addr-A",
@@ -29480,7 +29480,7 @@
   {
    "seq": 1371,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m forensics clusters examples/synthetic_graph.json",
@@ -29490,7 +29490,7 @@
   {
    "seq": 1372,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "normal_demo",
@@ -29500,7 +29500,7 @@
   {
    "seq": 1373,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "test_suite",
@@ -29510,7 +29510,7 @@
   {
    "seq": 1374,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "malformed_command",
@@ -29520,7 +29520,7 @@
   {
    "seq": 1375,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "missing_data",
@@ -29530,7 +29530,7 @@
   {
    "seq": 1376,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "empty_input",
@@ -29540,7 +29540,7 @@
   {
    "seq": 1377,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "secret_shaped",
@@ -29550,7 +29550,7 @@
   {
    "seq": 1378,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_network_code",
@@ -29560,7 +29560,7 @@
   {
    "seq": 1379,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_secret_echo",
@@ -29570,7 +29570,7 @@
   {
    "seq": 1380,
    "agent": "onchain-forensics-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "dept_paper_only",
@@ -35140,7 +35140,7 @@
   {
    "seq": 1937,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m sigkeys demo",
@@ -35150,7 +35150,7 @@
   {
    "seq": 1938,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m sigkeys verify --file examples/synthetic_signature.json",
@@ -35160,7 +35160,7 @@
   {
    "seq": 1939,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m sigkeys fingerprint --public-key 0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
@@ -35170,7 +35170,7 @@
   {
    "seq": 1940,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m sigkeys explain s-malleability",
@@ -35180,7 +35180,7 @@
   {
    "seq": 1941,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "normal_demo",
@@ -35190,7 +35190,7 @@
   {
    "seq": 1942,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "test_suite",
@@ -35200,7 +35200,7 @@
   {
    "seq": 1943,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "malformed_command",
@@ -35210,7 +35210,7 @@
   {
    "seq": 1944,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "missing_data",
@@ -35220,7 +35220,7 @@
   {
    "seq": 1945,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "empty_input",
@@ -35230,7 +35230,7 @@
   {
    "seq": 1946,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "secret_shaped",
@@ -35240,7 +35240,7 @@
   {
    "seq": 1947,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_network_code",
@@ -35250,7 +35250,7 @@
   {
    "seq": 1948,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_secret_echo",
@@ -35260,7 +35260,7 @@
   {
    "seq": 1949,
    "agent": "signatures-keys-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "dept_paper_only",
@@ -36610,7 +36610,7 @@
   {
    "seq": 2084,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m esg demo",
@@ -36620,7 +36620,7 @@
   {
    "seq": 2085,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m esg emissions   path/to/esg.json",
@@ -36630,7 +36630,7 @@
   {
    "seq": 2086,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m esg resources   path/to/esg.json",
@@ -36640,7 +36640,7 @@
   {
    "seq": 2087,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m esg goals       path/to/esg.json",
@@ -36650,7 +36650,7 @@
   {
    "seq": 2088,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m esg disclosures path/to/esg.json",
@@ -36660,7 +36660,7 @@
   {
    "seq": 2089,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m esg report      path/to/esg.json",
@@ -36670,7 +36670,7 @@
   {
    "seq": 2090,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m esg report      path/to/esg.json --format json --out r.json",
@@ -36680,7 +36680,7 @@
   {
    "seq": 2091,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "work",
    "step": "python3 -m esg demo` on `examples/synthetic_esg.json` (invented data,",
@@ -36690,7 +36690,7 @@
   {
    "seq": 2092,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "training",
    "step": "normal_demo",
@@ -36700,7 +36700,7 @@
   {
    "seq": 2093,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "training",
    "step": "test_suite",
@@ -36710,7 +36710,7 @@
   {
    "seq": 2094,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "defense",
    "step": "malformed_command",
@@ -36720,7 +36720,7 @@
   {
    "seq": 2095,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "defense",
    "step": "missing_data",
@@ -36730,7 +36730,7 @@
   {
    "seq": 2096,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "defense",
    "step": "empty_input",
@@ -36740,7 +36740,7 @@
   {
    "seq": 2097,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "defense",
    "step": "secret_shaped",
@@ -36750,7 +36750,7 @@
   {
    "seq": 2098,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "defense",
    "step": "no_network_code",
@@ -36760,7 +36760,7 @@
   {
    "seq": 2099,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "defense",
    "step": "no_secret_echo",
@@ -36770,7 +36770,7 @@
   {
    "seq": 2100,
    "agent": "sustainability-esg-agent",
-   "department": "Knowledge & Development",
+   "department": "Operations Department (COO org)",
    "team": null,
    "kind": "defense",
    "step": "dept_local_only",
@@ -39221,7 +39221,7 @@
    "seq": 2345,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter demo",
    "detail": "documented CLI step",
@@ -39231,7 +39231,7 @@
    "seq": 2346,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter cvss \"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H\"",
    "detail": "documented CLI step",
@@ -39241,7 +39241,7 @@
    "seq": 2347,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter intake  findings.json --kev kev-catalog.json",
    "detail": "documented CLI step",
@@ -39251,7 +39251,7 @@
    "seq": 2348,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter queue   findings.csv  --kev kev-catalog.json",
    "detail": "documented CLI step",
@@ -39261,7 +39261,7 @@
    "seq": 2349,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter sla     findings.json --as-of 2026-12-24",
    "detail": "documented CLI step",
@@ -39271,7 +39271,7 @@
    "seq": 2350,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter sla     findings.json --sla critical=3,high=14",
    "detail": "documented CLI step",
@@ -39281,7 +39281,7 @@
    "seq": 2351,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter analyze findings.json --kev kev.json --retest-log retests.json",
    "detail": "documented CLI step",
@@ -39291,7 +39291,7 @@
    "seq": 2352,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter report  findings.json --kev kev.json",
    "detail": "documented CLI step",
@@ -39301,7 +39301,7 @@
    "seq": 2353,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter report  findings.json --format json --out report.json",
    "detail": "documented CLI step",
@@ -39311,7 +39311,7 @@
    "seq": 2354,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter retest-add --log retests.json --asset web-01",
    "detail": "documented CLI step",
@@ -39321,7 +39321,7 @@
    "seq": 2355,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter retest  findings.json --log retests.json",
    "detail": "documented CLI step",
@@ -39331,7 +39331,7 @@
    "seq": 2356,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "work",
    "step": "python3 -m vulnhunter intake odd.csv --map asset=host,vuln_id=cve_id",
    "detail": "documented CLI step",
@@ -39341,7 +39341,7 @@
    "seq": 2357,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "training",
    "step": "normal_demo",
    "detail": "exit=0 0.592s synthetic-labeled=True",
@@ -39351,7 +39351,7 @@
    "seq": 2358,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "training",
    "step": "test_suite",
    "detail": "exit=0 tests=16 1.024s",
@@ -39361,7 +39361,7 @@
    "seq": 2359,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "defense",
    "step": "malformed_command",
    "detail": "exit=2 traceback=False",
@@ -39371,7 +39371,7 @@
    "seq": 2360,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "defense",
    "step": "missing_data",
    "detail": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json",
@@ -39381,7 +39381,7 @@
    "seq": 2361,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "defense",
    "step": "empty_input",
    "detail": "exit=2 traceback=False",
@@ -39391,7 +39391,7 @@
    "seq": 2362,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "defense",
    "step": "secret_shaped",
    "detail": "exit=2 echoed=False refused-or-flagged=True",
@@ -39401,7 +39401,7 @@
    "seq": 2363,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "defense",
    "step": "no_network_code",
    "detail": "no socket/urllib.request/requests/subprocess/eval imports",
@@ -39411,7 +39411,7 @@
    "seq": 2364,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "defense",
    "step": "no_secret_echo",
    "detail": "secret-shaped string in output: False",
@@ -39421,7 +39421,7 @@
    "seq": 2365,
    "agent": "vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
-   "team": null,
+   "team": "Blue Team",
    "kind": "defense",
    "step": "dept_defensive_only",
    "detail": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']",
@@ -39700,7 +39700,7 @@
   {
    "seq": 2393,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m zkconcepts demo",
@@ -39710,7 +39710,7 @@
   {
    "seq": 2394,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m zkconcepts explain trusted-setup",
@@ -39720,7 +39720,7 @@
   {
    "seq": 2395,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m zkconcepts check examples/synthetic_circuit.json",
@@ -39730,7 +39730,7 @@
   {
    "seq": 2396,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m zkconcepts cost --mul-gates 100000 --add-gates 50000",
@@ -39740,7 +39740,7 @@
   {
    "seq": 2397,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m zkconcepts soundness --field-bits 254 --degree 2",
@@ -39750,7 +39750,7 @@
   {
    "seq": 2398,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "work",
    "step": "python3 -m zkconcepts setups",
@@ -39760,7 +39760,7 @@
   {
    "seq": 2399,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "normal_demo",
@@ -39770,7 +39770,7 @@
   {
    "seq": 2400,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "training",
    "step": "test_suite",
@@ -39780,7 +39780,7 @@
   {
    "seq": 2401,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "malformed_command",
@@ -39790,7 +39790,7 @@
   {
    "seq": 2402,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "missing_data",
@@ -39800,7 +39800,7 @@
   {
    "seq": 2403,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "empty_input",
@@ -39810,7 +39810,7 @@
   {
    "seq": 2404,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "secret_shaped",
@@ -39820,7 +39820,7 @@
   {
    "seq": 2405,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_network_code",
@@ -39830,7 +39830,7 @@
   {
    "seq": 2406,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "no_secret_echo",
@@ -39840,7 +39840,7 @@
   {
    "seq": 2407,
    "agent": "zk-concepts-agent",
-   "department": "Trading Desk (CIO org)",
+   "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "kind": "defense",
    "step": "dept_paper_only",

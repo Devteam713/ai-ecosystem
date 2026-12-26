@@ -2,7 +2,7 @@
 
 **Agent:** `designer-brand-agent`  
 **Role:** Brand Designer  
-**Department:** Technology Department (CTO org)  
+**Department:** Revenue Department (CRO org)  
 **Team:** — (department staff, no named team)  
 **Data source:** supplied — supplied brand assets  
 **Last live run:** none recorded (not live-connected yet)
@@ -65,7 +65,7 @@ LangChain tools: `brand_summary`, `check_consistency`, `export_tokens`, `score_r
 ## When to hand off
 
 - **To Erik (owner):** any approval-gated action, any connector/account tap, and any decision the README names as the owner's call.
-- **To teammates (Technology Department (CTO org)):** `agent-learning-core` (Director of Agent Learning); `ai-ml-engineer-agent` (AI/ML Engineer); `context-aware-agent` (Context Engineer); `data-engineer-agent` (Data Engineer); `engineering-devops-agent` (VP of Engineering / DevOps); `product-manager-agent` (Product Manager); `project-memory-agent` (Knowledge Systems Engineer); `qa-testing-agent` (QA Manager).
+- **To teammates (Revenue Department (CRO org)):** `agent-learning-core` (Director of Agent Learning); `ai-ml-engineer-agent` (AI/ML Engineer); `context-aware-agent` (Context Engineer); `data-engineer-agent` (Data Engineer); `engineering-devops-agent` (VP of Engineering / DevOps); `product-manager-agent` (Product Manager); `project-memory-agent` (Knowledge Systems Engineer); `qa-testing-agent` (QA Manager).
 - **To Supervisor / Chief of Staff:** fleet health, repeated failures, or work that spans departments.
 - **Stop and report** instead of guessing when input is missing, malformed, secret-shaped, or outside its authorized scope.
 

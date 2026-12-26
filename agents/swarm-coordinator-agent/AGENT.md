@@ -2,7 +2,7 @@
 
 **Agent:** `swarm-coordinator-agent`
 **Role:** Swarm Coordinator
-**Department:** Technology
+**Department:** Technology Department (CTO org)  
 **Team:** Problem-Solving Swarm
 **Data source:** supplied — the shared board JSON Erik/sibling swarm
 agents supply; no network, no fetching
@@ -28,7 +28,7 @@ Specific duties:
 Commands (verified against the code in this folder):
 
 ```bash
-cd agents/swarm-coordinator-agent
+cd ~/workspace/swarm-coordinator-agent
 python3 -m swarmcoordinator demo
 python3 -m swarmcoordinator init board.json --problem "fix the slow dashboard"
 python3 -m swarmcoordinator init board.json --problem "..." --subtasks "a;b;c"
@@ -78,9 +78,9 @@ absent).
 
 ## When to hand off
 
-- **To researcher:** ready research/evidence tasks.
-- **To critic:** critique/verify tasks and any high-severity escalation.
-- **To synthesizer:** when tasks are done, for consensus + final answer.
+- **To `swarm-researcher-agent`:** ready research/evidence tasks.
+- **To `swarm-critic-agent`:** critique/verify tasks and any high-severity escalation.
+- **To `swarm-synthesizer-agent`:** when tasks are done, for consensus + final answer.
 - **To Erik:** high-severity blockers, cycles, scope changes.
 - **To Supervisor / Chief of Staff:** fleet health, repeated
   failures, or work that spans departments.

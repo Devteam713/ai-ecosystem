@@ -101,7 +101,12 @@ def parse_org_chart(org_path):
         if line.startswith("## "):
             team = ""
         if team:
-            for name in re.findall(r"`?([\w]+(?:-[\w]+)*-agent)`?", line):
+            # Bullet lines only: history/verification notes after the
+            # Teams section mention agent names in prose and must not
+            # leak team assignments onto department-staff agents.
+            m = re.match(r"-\s+`?([\w]+(?:-[\w]+)*-agent)`?\s+—", line)
+            if m:
+                name = m.group(1)
                 if name in info and not info[name]["team"]:
                     info[name]["team"] = team
     return info
