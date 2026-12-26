@@ -10,7 +10,7 @@ Added 2026-12-25: Erik's personal backtesting team — strategy-designer-agent (
 
 Added 2026-12-25: opportunity-scanner-agent (11 tests, Trading Desk / Trading Research Team; Erik's personal backtesting team) — broad-universe scan (20 Kraken crypto pairs + 25 equities/ETFs, public daily data), 26 strategy variants/symbol incl. clever-fox dip-buy, walk-forward OOS ranking by shrunk expectancy with drawdown/volatility; proven = win>=75% + expectancy>0 + PF>=1.2 + >=50 OOS trades, else research only; paper-only, never orders/keys, multiple-testing + survivorship warnings; initial training recorded, fleet now 122 agents.
 
-## Fleet (122 agents)
+## Fleet (132 agents)
 
 - `agents/accounting-bookkeeping-agent/` — learning wired ✅
 - `agents/adversary-emulation-library-agent/` — learning wired ✅
@@ -146,3 +146,15 @@ Fleet categorized by professional staff/department: see [`ORG_CHART.md`](ORG_CHA
 
 Every one of the 106 fleet agents has its own `agents/<name>/AGENT.md` (updated 2026-12-25): its job and specific duties front and center, how it works/thinks, what it must never do, when to hand off, data-source status (live/gated/supplied), learning wiring, and sandbox scenario results — written per agent from its code, README, and SYSTEM_PROMPT.md.
 - `agents/zk-concepts-agent/` — learning wired ✅
+
+Added 2026-12-25: Ten-Agent Trading Desk Team — desk-chief-agent (15 tests) , desk-scout-agent (14 tests) , desk-rug-agent (15 tests) , desk-whale-agent (13 tests) , desk-sniper-agent (14 tests) , desk-risk-agent (13 tests) , desk-exit-agent (13 tests) , desk-sentiment-agent (12 tests) , desk-signal-agent (13 tests) , desk-journal-agent (13 tests) — 135 tests, paper-first, Risk veto absolute, Sentiment analysis-only never posts, fresh pump.fun/Solana + DEX, fail-closed rug gate; initial training recorded locally, fleet now 132 agents, 13 teams.
+- `agents/desk-chief-agent/` — learning wired ✅
+- `agents/desk-scout-agent/` — learning wired ✅
+- `agents/desk-rug-agent/` — learning wired ✅
+- `agents/desk-whale-agent/` — learning wired ✅
+- `agents/desk-sniper-agent/` — learning wired ✅
+- `agents/desk-risk-agent/` — learning wired ✅
+- `agents/desk-exit-agent/` — learning wired ✅
+- `agents/desk-sentiment-agent/` — learning wired ✅
+- `agents/desk-signal-agent/` — learning wired ✅
+- `agents/desk-journal-agent/` — learning wired ✅

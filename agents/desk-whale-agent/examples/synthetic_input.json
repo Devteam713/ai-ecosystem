@@ -1,0 +1,45 @@
+{
+  "_synthetic": true,
+  "token": {
+    "symbol": "SYNTH"
+  },
+  "transactions": [
+    {
+      "wallet": "WalletAAA",
+      "side": "buy",
+      "amount_usd": 20000,
+      "timestamp": "2026-12-25T10:00:00Z"
+    },
+    {
+      "wallet": "WalletBBB",
+      "side": "buy",
+      "amount_usd": 15000,
+      "timestamp": "2026-12-25T10:20:00Z"
+    },
+    {
+      "wallet": "WalletCCC",
+      "side": "buy",
+      "amount_usd": 12000,
+      "timestamp": "2026-12-25T10:45:00Z"
+    },
+    {
+      "wallet": "WalletDDD",
+      "side": "sell",
+      "amount_usd": 3000,
+      "timestamp": "2026-12-25T11:00:00Z"
+    },
+    {
+      "wallet": "WalletEEE",
+      "side": "buy",
+      "amount_usd": 8000,
+      "timestamp": "2026-12-25T11:15:00Z"
+    },
+    {
+      "wallet": "WalletFFF",
+      "side": "sell",
+      "amount_usd": 2000,
+      "timestamp": "2026-12-25T11:30:00Z"
+    }
+  ],
+  "note": "SYNTHETIC sample transactions, invented wallets."
+}

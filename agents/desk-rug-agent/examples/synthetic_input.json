@@ -1,0 +1,34 @@
+{
+  "_synthetic": true,
+  "token": {
+    "symbol": "SYNTH",
+    "address": "AddrSYNTH111",
+    "chain": "synthetic"
+  },
+  "mint_authority": null,
+  "freeze_authority": "renounced",
+  "lp": {
+    "locked_pct": 60,
+    "burned_pct": 35,
+    "lock_days_remaining": 180
+  },
+  "sell_check": {
+    "can_sell": true
+  },
+  "taxes": {
+    "buy_pct": 1,
+    "sell_pct": 1
+  },
+  "holders": {
+    "top1_pct": 4,
+    "top10_pct": 22,
+    "holder_count": 1500
+  },
+  "owner_privileges": {
+    "can_pause": false,
+    "can_blacklist": false,
+    "can_change_tax": false,
+    "proxy_upgradeable": false
+  },
+  "note": "SYNTHETIC sample contract facts for an invented token."
+}

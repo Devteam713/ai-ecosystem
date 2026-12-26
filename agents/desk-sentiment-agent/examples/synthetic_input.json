@@ -1,0 +1,16 @@
+{
+  "_synthetic": true,
+  "symbol": "SYNTH",
+  "mentions": 1200,
+  "mentions_baseline": 400,
+  "unique_authors": 700,
+  "total_posts": 1200,
+  "bot_share_pct": 8,
+  "repeated_text_share_pct": 5,
+  "new_account_share_pct": 12,
+  "top_author_share_pct": 18,
+  "positive": 500,
+  "negative": 200,
+  "neutral": 300,
+  "note": "SYNTHETIC sample metrics, invented numbers."
+}

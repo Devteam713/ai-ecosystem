@@ -1,0 +1,12 @@
+{
+  "_synthetic": true,
+  "note": "SYNTHETIC demo chain is built in memory by the demo command; this file only documents the entry shape.",
+  "entry_shape": {
+    "seq": 1,
+    "type": "verdict",
+    "symbol": "SYNTH",
+    "agent": "desk-risk-agent",
+    "verdict": "VETO",
+    "pnl_usd": null
+  }
+}

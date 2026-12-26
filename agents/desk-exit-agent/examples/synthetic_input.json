@@ -1,0 +1,11 @@
+{
+  "_synthetic": true,
+  "symbol": "SYNTH",
+  "side": "long",
+  "entry_price": 1.0,
+  "current_price": 1.45,
+  "peak_price": 1.6,
+  "qty": 100,
+  "held_hours": 10,
+  "note": "SYNTHETIC sample position, invented numbers."
+}

@@ -1,0 +1,90 @@
+{
+  "_synthetic": true,
+  "pairs": [
+    {
+      "chainId": "synthetic",
+      "dexId": "synthetic-dex",
+      "pairAddress": "PairSYNTH111",
+      "baseToken": {
+        "symbol": "SYNTH",
+        "address": "AddrSYNTH111"
+      },
+      "priceUsd": 0.001,
+      "liquidity": {
+        "usd": 120000
+      },
+      "volume": {
+        "h24": 80000
+      },
+      "marketCap": 600000,
+      "pairCreatedAt": 1798189200000,
+      "txns": {
+        "h24": {
+          "buys": 300,
+          "sells": 200
+        }
+      },
+      "priceChange": {
+        "h24": 25.0,
+        "h1": 3.0
+      }
+    },
+    {
+      "chainId": "synthetic",
+      "dexId": "synthetic-dex",
+      "pairAddress": "PairTHIN222",
+      "baseToken": {
+        "symbol": "THIN",
+        "address": "AddrTHIN222"
+      },
+      "priceUsd": 0.0005,
+      "liquidity": {
+        "usd": 8000
+      },
+      "volume": {
+        "h24": 40000
+      },
+      "marketCap": 900000,
+      "pairCreatedAt": 1798196400000,
+      "txns": {
+        "h24": {
+          "buys": 500,
+          "sells": 100
+        }
+      },
+      "priceChange": {
+        "h24": 180.0,
+        "h1": 40.0
+      }
+    },
+    {
+      "chainId": "synthetic",
+      "dexId": "synthetic-dex",
+      "pairAddress": "PairOLD333",
+      "baseToken": {
+        "symbol": "OLDIE",
+        "address": "AddrOLD333"
+      },
+      "priceUsd": 0.02,
+      "liquidity": {
+        "usd": 400000
+      },
+      "volume": {
+        "h24": 60000
+      },
+      "marketCap": 2500000,
+      "pairCreatedAt": 1797811200000,
+      "txns": {
+        "h24": {
+          "buys": 180,
+          "sells": 220
+        }
+      },
+      "priceChange": {
+        "h24": -4.0,
+        "h1": 0.5
+      }
+    }
+  ],
+  "note": "SYNTHETIC sample pairs, invented tokens. Demo pins --now 2026-12-25T12:00:00Z: SYNTH is 3h old (fresh candidate), THIN fails the liquidity floor, OLDIE is 4 days old."
+}

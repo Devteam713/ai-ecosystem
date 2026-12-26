@@ -1,6 +1,6 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 122 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106; +dex-trading-agent 2026-12-25, fleet 107; +Problem-Solving Swarm 4 + Crypto Algorithms 6 on 2026-12-25, fleet 117, 12 teams)
+**Fleet:** 132 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106; +dex-trading-agent 2026-12-25, fleet 107; +Problem-Solving Swarm 4 + Crypto Algorithms 6 on 2026-12-25, fleet 117, 12 teams)
 **Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent; +12 team agents 2026-12-24 (135 tests, initial training recorded); +8 Red/Blue Team agents 2026-12-24 (120 tests, initial training recorded); +8 Tech Outage/Investigation agents 2026-12-24 (113 tests, initial training recorded). Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
@@ -46,7 +46,7 @@ Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-f
 | payroll-agent | Payroll Manager | Masked pay register, gross-to-net with user-supplied rates only, approval-gated finalize — no payments sent |
 | accounting-bookkeeping-agent | Bookkeeper / Staff Accountant | Chart of accounts, balanced double-entry journal, trial balance, bank reconciliation, period close |
 
-## Trading Desk (CIO org) — 24 staff
+## Trading Desk (CIO org) — 34 staff
 Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk lead: backtesting-agent for validation). Paper/education only — no live orders, keys, or profit promises.
 
 | Agent | Professional role | Responsibility |
@@ -69,6 +69,16 @@ Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk
 | risk-stats-validator-agent | Risk & Stats Validator | Win rate CI, expectancy, PF, Sharpe, DD, Monte Carlo, overfit + honest 75% gate (Trading Research Team) |
 | weekly-strategy-report-agent | Weekly Strategy Reporter | Erik's personal weekly report: strategies tested, win+expectancy, best candidate or none (Trading Research Team) |
 | opportunity-scanner-agent | Opportunity Scanner | Broad-universe walk-forward scan (Kraken crypto + equities/ETFs), 26 variants/symbol, proven gate win>=75%+expectancy+PF+>=50 OOS trades else research only; paper-only (Trading Research Team) |
+| desk-chief-agent | Desk Chief | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-scout-agent | Desk Scout | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-rug-agent | Rug Checker | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-whale-agent | Whale Tracker | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-sniper-agent | Entry Sniper | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-risk-agent | Risk Veto | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-exit-agent | Exit Manager | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-sentiment-agent | Sentiment Analyst (analysis only) | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-signal-agent | Signal Scorer | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
+| desk-journal-agent | Journal Keeper | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
 | hash-merkle-agent | Hash & Merkle Engineer | SHA-256/double/SHA3/pure-Python Keccak-256, merkle root/proof/verify (Crypto Algorithms Team) |
 | signatures-keys-agent | Signatures & Keys (verify-only) | secp256k1 ECDSA verify-only, malleability flag, fingerprint; never keys/seeds/signing (Crypto Algorithms Team) |
 | consensus-finality-agent | Consensus & Finality Analyst | PoW difficulty/retarget, PoS selection simulation labeled, 2/3 finality quorum, fork choice (Crypto Algorithms Team) |
@@ -200,13 +210,13 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 |---|---|---|
 | Executive Office | Chief of Staff | 4 |
 | Finance | CFO | 10 |
-| Trading Desk | CIO | 24 |
+| Trading Desk | CIO | 34 |
 | Revenue | CRO | 19 |
 | Operations | COO | 6 |
 | Technology | CTO | 25 |
 | Legal, Risk & Security | General Counsel / CISO | 22 |
 | Knowledge & Development | Chief Knowledge Officer | 12 |
-| **Total** | | **122** |
+| **Total** | | **132** |
 
 ## Teams (cross-department groupings, added 2026-12-24)
 
@@ -317,3 +327,16 @@ Blockchain/crypto algorithm agents, supplied data only. Verify-only signatures (
 - 2026-12-25: +Problem-Solving Swarm 4 + Crypto Algorithms 6 (129 tests) — fleet 107 → 117; Technology 21 → 25, Trading Desk 13 → 19, teams 10 → 12.
 - 2026-12-25: +Erik's personal backtesting team (strategy-designer, backtest-engine incl. clever-fox-big-dips, risk-stats-validator, weekly-strategy-report; 38 tests) — fleet 117 → 121; Trading Desk 19 → 23, Trading Research Team 6 → 10. Paper-only; weekly report to Erik Mondays; 75% bar = win rate + expectancy + PF + sample + OOS.
 - 2026-12-25: +opportunity-scanner-agent (11 tests) — fleet 121 → 122; Trading Desk 23 → 24, Trading Research Team 10 → 11. Paper-only; daily scan reports only proven-bar candidates, weekly loop includes full scan.
+
+### Ten-Agent Trading Desk Team — Trading Desk (10)
+- desk-chief-agent — Desk Chief, paper-only
+- desk-scout-agent — Desk Scout, paper-only
+- desk-rug-agent — Rug Checker, paper-only
+- desk-whale-agent — Whale Tracker, paper-only
+- desk-sniper-agent — Entry Sniper, paper-only
+- desk-risk-agent — Risk Veto, paper-only
+- desk-exit-agent — Exit Manager, paper-only
+- desk-sentiment-agent — Sentiment Analyst (analysis only), paper-only
+- desk-signal-agent — Signal Scorer, paper-only
+- desk-journal-agent — Journal Keeper, paper-only
+- 2026-12-25: +Ten-Agent Trading Desk (135 tests) — fleet 122 → 132; Trading Desk 24 → 34. Risk veto absolute; Sentiment never posts; live gate 50 closed paper trades + Erik approval.

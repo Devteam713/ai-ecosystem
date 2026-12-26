@@ -1,0 +1,17 @@
+{
+  "_synthetic": true,
+  "token": {
+    "symbol": "SYNTH"
+  },
+  "pool": {
+    "reserve_quote_usd": 100000,
+    "reserve_token": 100000000
+  },
+  "trade_usd": 80,
+  "bankroll_usd": 10000,
+  "token_exposure_usd": 0,
+  "desk_exposure_usd": 200,
+  "reference_price_usd": 0.00098,
+  "recent_high_usd": 0.0012,
+  "note": "SYNTHETIC sample quote request, invented pool/token. Spot $0.001, trade inside all caps and entry zone."
+}

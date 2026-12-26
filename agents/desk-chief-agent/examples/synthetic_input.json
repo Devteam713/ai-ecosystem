@@ -1,0 +1,61 @@
+{
+  "_synthetic": true,
+  "candidate": {
+    "symbol": "SYNTH",
+    "address": "SyntheticAddress111"
+  },
+  "paper_bankroll_usd": 10000,
+  "proposed_size_usd": 50,
+  "verdicts": [
+    {
+      "agent": "desk-scout",
+      "verdict": "approve",
+      "score": 82
+    },
+    {
+      "agent": "desk-rug",
+      "verdict": "approve",
+      "score": 88
+    },
+    {
+      "agent": "desk-whale",
+      "verdict": "approve",
+      "score": 74
+    },
+    {
+      "agent": "desk-sniper",
+      "verdict": "approve",
+      "score": 79
+    },
+    {
+      "agent": "desk-risk",
+      "verdict": "approve",
+      "score": 80,
+      "confidence": 0.9,
+      "reasons": [
+        "within desk caps"
+      ]
+    },
+    {
+      "agent": "desk-signal",
+      "verdict": "approve",
+      "score": 77
+    },
+    {
+      "agent": "desk-exit",
+      "verdict": "approve",
+      "score": 84
+    },
+    {
+      "agent": "desk-sentiment",
+      "verdict": "abstain",
+      "score": null
+    },
+    {
+      "agent": "desk-journal",
+      "verdict": "approve",
+      "score": 90
+    }
+  ],
+  "note": "SYNTHETIC sample verdict board. Not a real candidate."
+}
