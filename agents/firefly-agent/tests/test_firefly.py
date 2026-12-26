@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from firefly.analysis import analyze, net_worth, recurring, spending
+from firefly.analysis import analyze, due_soon, net_worth, recurring, spending
 from firefly.cli import main
 from firefly.plaid_data import Coverage, Snapshot, fetch_snapshot
 from firefly.report import render_brief
@@ -80,9 +80,13 @@ class TestAnalysis(unittest.TestCase):
         self.assertAlmostEqual(r["monthly_income"], 2000 * 26 / 12)
 
     def test_runway_and_due_and_flags(self):
-        a = analyze(fixture_snap())
+        # Pin "today" to the fixture snapshot date: due_soon is relative to
+        # the real clock by default, so an unpinned fixture (due 2026-12-25)
+        # silently expires once that date passes.
+        a = analyze(fixture_snap(), today=date(2026, 12, 22))
         self.assertAlmostEqual(a["runway"]["runway_months"], 2.0)
         self.assertEqual(len(a["due"]), 1)
+        self.assertEqual(due_soon(fixture_snap(), today=date(2026, 12, 26)), [])
         snap = fixture_snap()
         snap.coverage.note("gap")
         self.assertTrue(any("Partial coverage" in f for f in analyze(snap)["flags"]))

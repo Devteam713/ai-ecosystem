@@ -186,9 +186,10 @@ def flags(snap: Snapshot, nw: dict, spend: dict) -> list[str]:
     return out
 
 
-def analyze(snap: Snapshot) -> dict:
+def analyze(snap: Snapshot, today: date | None = None) -> dict:
     nw, spend, rec = net_worth(snap), spending(snap), recurring(snap)
     return {"net_worth": nw, "spending": spend, "recurring": rec,
-            "runway": runway(snap, nw, rec, spend), "due": due_soon(snap),
+            "runway": runway(snap, nw, rec, spend),
+            "due": due_soon(snap, today=today),
             "flags": flags(snap, nw, spend),
             "holdings_count": len(snap.holdings)}
