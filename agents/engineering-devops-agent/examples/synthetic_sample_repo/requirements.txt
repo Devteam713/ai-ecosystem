@@ -1,5 +1,5 @@
 # SYNTHETIC sample manifest - deliberately mixed pinning for the audit demo
-requests==2.32.3
+requests==2.33.0
 flask
 numpy>=1.26
 django==4.*
