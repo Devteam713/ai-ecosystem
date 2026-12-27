@@ -41,8 +41,8 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.317s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=13 0.964s |
+| normal_demo | pass | exit=0 0.399s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=13 0.777s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | no documented file-input command |
 | empty_input | not_applicable | no documented file-input command |

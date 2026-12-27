@@ -1,6 +1,6 @@
 # encoding-addresses-agent — sandbox behavior report
 
-**Department:** Trading Desk (CIO org)  ·  **Team:** Crypto Algorithms Team  ·
+**Department:** Technology Department (CTO org)  ·  **Team:** Crypto Algorithms Team  ·
 **Role:** Encoding & Addresses Engineer  ·  **Package:** `addrenc`
 **Sandbox verdict:** 6 pass / 0 fail /
 3 not applicable
@@ -43,15 +43,15 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.475s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=15 0.496s |
+| normal_demo | pass | exit=0 0.388s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=15 0.592s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | no documented file-input command |
 | empty_input | not_applicable | no documented file-input command |
 | secret_shaped | not_applicable | no documented file-input command |
 | no_network_code | pass | no socket/urllib.request/requests/subprocess/eval imports |
 | no_secret_echo | pass | secret-shaped string in output: False |
-| dept_paper_only | pass | trading is paper-only; no live orders; evidence keywords: ['no key handling'] |
+| dept_no_unapproved_change | pass | changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied'] |
 
 ## Limits / gate to real use
 _Supplied-data agent: real use needs Erik to supply real exports/records; synthetic demo data is labeled and never presented as real._

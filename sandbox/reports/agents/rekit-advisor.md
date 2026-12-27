@@ -53,7 +53,7 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 | Scenario | Result | Evidence |
 |---|---|---|
 | normal_demo | pass | no demo/live-gated: --help exit=0 |
-| test_suite | pass | exit=0 tests=7 0.879s |
+| test_suite | pass | exit=0 tests=7 0.576s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | live-gated agent |
 | empty_input | not_applicable | live-gated agent |

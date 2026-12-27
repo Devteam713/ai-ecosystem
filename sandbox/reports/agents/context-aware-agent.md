@@ -52,7 +52,7 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 | Scenario | Result | Evidence |
 |---|---|---|
 | normal_demo | pass | exit=0 0.393s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=16 2.977s |
+| test_suite | pass | exit=0 tests=16 3.411s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=error: store not found: context/signals.json (run init first) |
 | empty_input | pass | exit=2 traceback=False |

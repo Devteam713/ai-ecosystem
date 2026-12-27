@@ -1,6 +1,6 @@
 # sustainability-esg-agent — sandbox behavior report
 
-**Department:** Knowledge & Development  ·  **Team:** —  ·
+**Department:** Operations Department (COO org)  ·  **Team:** —  ·
 **Role:** Sustainability / ESG Coordinator  ·  **Package:** `esg`
 **Sandbox verdict:** 9 pass / 0 fail /
 0 not applicable
@@ -47,15 +47,15 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.203s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=12 0.503s |
+| normal_demo | pass | exit=0 0.294s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=12 0.413s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json' |
 | empty_input | pass | exit=0 traceback=False |
 | secret_shaped | pass | exit=2 echoed=False refused-or-flagged=True |
 | no_network_code | pass | no socket/urllib.request/requests/subprocess/eval imports |
 | no_secret_echo | pass | secret-shaped string in output: False |
-| dept_local_only | pass | local supplied data, no auto-booking/sending; evidence keywords: ['supplied', 'never'] |
+| dept_pii_masked | pass | PII masked / approval-gated; evidence keywords: ['supplied', 'gate'] |
 
 ## Limits / gate to real use
 - bundled example is labeled synthetic, and its factors are illustrative

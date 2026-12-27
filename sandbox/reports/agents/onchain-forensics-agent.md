@@ -1,7 +1,7 @@
 # onchain-forensics-agent — sandbox behavior report
 
-**Department:** Trading Desk (CIO org)  ·  **Team:** Crypto Algorithms Team  ·
-**Role:** On-chain Forensics Analyst  ·  **Package:** `forensics`
+**Department:** Technology Department (CTO org)  ·  **Team:** Crypto Algorithms Team  ·
+**Role:** On-chain Forensics Analyst  ·  **Package:** `onchain_forensics`
 **Sandbox verdict:** 9 pass / 0 fail /
 0 not applicable
 
@@ -14,10 +14,10 @@ Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic
 Documented CLI (JSON on stdout unless a report command says Markdown;
 exit 0 = ok, exit 2 = usage/input error or a refused gated action):
 
-    python3 -m forensics demo
-    python3 -m forensics analyze examples/synthetic_graph.json
-    python3 -m forensics trace examples/synthetic_graph.json --address synthetic-addr-A
-    python3 -m forensics clusters examples/synthetic_graph.json
+    python3 -m onchain_forensics demo
+    python3 -m onchain_forensics analyze examples/synthetic_graph.json
+    python3 -m onchain_forensics trace examples/synthetic_graph.json --address synthetic-addr-A
+    python3 -m onchain_forensics clusters examples/synthetic_graph.json
 
 LangChain tools: _txs, analyze_graph, cluster_addresses, find_peel_chains, trace_flow_tool
 Learning: wired to Agent Learning Core (learning.py)
@@ -42,15 +42,15 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.58s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=13 0.692s |
+| normal_demo | pass | exit=0 0.604s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=13 0.593s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr= |
 | empty_input | pass | exit=2 traceback=False |
 | secret_shaped | pass | exit=2 echoed=False refused-or-flagged=True |
 | no_network_code | pass | no socket/urllib.request/requests/subprocess/eval imports |
 | no_secret_echo | pass | secret-shaped string in output: False |
-| dept_paper_only | pass | trading is paper-only; no live orders; evidence keywords: ['heuristic'] |
+| dept_no_unapproved_change | pass | changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied'] |
 
 ## Limits / gate to real use
 - Demo graph is synthetic and labeled.

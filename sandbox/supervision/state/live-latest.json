@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live-connectors/1",
- "generated_at": "2026-12-26T15:09:55Z",
+ "generated_at": "2026-12-27T06:02:18Z",
  "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
  "counts": {
   "live": 27,
@@ -29,7 +29,7 @@
    "connector": "sandbox",
    "note": "learning state from fleet-state",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -80,17 +80,17 @@
    "connector": "kraken-public",
    "note": "live BTC OHLC history as backtest input",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49270.9,
-      "ETH": 1575.27,
-      "SOL": 60.05
+      "BTC": 49222.1,
+      "ETH": 1577.6,
+      "SOL": 59.91
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49270.9,
+     "btc_last_close": 49222.1,
      "paper_only": true,
      "agent_ran": true
     },
@@ -138,7 +138,7 @@
    "connector": "sandbox",
    "note": "fleet + supervision state as strategy input",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -161,7 +161,7 @@
    "connector": "mail+calendar",
    "note": "unread count + next-7d event count; titles withheld",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "mail + calendar (counts only)",
@@ -207,7 +207,7 @@
    "connector": "sandbox",
    "note": "fleet context signals from supervision state",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -223,17 +223,17 @@
    "connector": "kraken-public",
    "note": "live BTC/ETH/SOL prices + OHLC stats; paper only",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49270.9,
-      "ETH": 1575.27,
-      "SOL": 60.05
+      "BTC": 49222.1,
+      "ETH": 1577.6,
+      "SOL": 59.91
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49270.9,
+     "btc_last_close": 49222.1,
      "paper_only": true,
      "agent_ran": true
     },
@@ -365,7 +365,7 @@
    "connector": "github",
    "note": "repo docs inventory/freshness",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -396,7 +396,7 @@
    "connector": "github",
    "note": "ai-ecosystem repo scan + open PR/issue counts",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -420,7 +420,7 @@
    "connector": "calendar",
    "note": "schedule load counts; booking drafts only",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -436,7 +436,7 @@
    "connector": "calendar",
    "note": "next-7d events normalized; titles withheld from public feed",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -452,7 +452,7 @@
    "connector": "calendar",
    "note": "event counts only; no family details in feed",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -468,7 +468,7 @@
    "connector": "bank-data",
    "note": "read-only CFO brief; public summary redacted to coverage/status",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -584,7 +584,7 @@
    "connector": "hosting",
    "note": "deployment health snapshot; drafts only",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -636,7 +636,7 @@
    "connector": "sandbox",
    "note": "curriculum state from learning core",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -659,17 +659,17 @@
    "connector": "kraken-public",
    "note": "live BTC daily OHLC regime/levels",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49270.9,
-      "ETH": 1575.27,
-      "SOL": 60.05
+      "BTC": 49222.1,
+      "ETH": 1577.6,
+      "SOL": 59.91
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49270.9,
+     "btc_last_close": 49222.1,
      "paper_only": true,
      "agent_ran": true
     },
@@ -794,7 +794,7 @@
    "connector": "github",
    "note": "datapack drift vs repo docs",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -811,7 +811,7 @@
    "connector": "github",
    "note": "repo test/CI surface from GitHub + sandbox results",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -849,7 +849,7 @@
    "connector": "sandbox",
    "note": "agent registry from fleet index",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -865,7 +865,7 @@
    "connector": "bank-data",
    "note": "advisor brief over bank data + manual store; redacted summary",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -883,7 +883,7 @@
    "connector": "github",
    "note": "latest commits/releases of ai-ecosystem",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -921,17 +921,17 @@
    "connector": "kraken-public",
    "note": "live prices into paper risk checks; no orders",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49270.9,
-      "ETH": 1575.27,
-      "SOL": 60.05
+      "BTC": 49222.1,
+      "ETH": 1577.6,
+      "SOL": 59.91
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49270.9,
+     "btc_last_close": 49222.1,
      "paper_only": true,
      "agent_ran": true
     },
@@ -1007,7 +1007,7 @@
    "connector": "hosting",
    "note": "deployment status counts; no infra changes",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -1024,7 +1024,7 @@
    "connector": "hosting",
    "note": "deployment state into status draft; never posts",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -1055,7 +1055,7 @@
    "connector": "sandbox",
    "note": "fleet registry/health from supervision state",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -1127,7 +1127,7 @@
    "connector": "cisa-kev",
    "note": "KEV entries as intel register input",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV catalog (public)",
@@ -1174,17 +1174,17 @@
    "connector": "kraken-public",
    "note": "live BTC OHLC realized volatility",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49270.9,
-      "ETH": 1575.27,
-      "SOL": 60.05
+      "BTC": 49222.1,
+      "ETH": 1577.6,
+      "SOL": 59.91
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49270.9,
+     "btc_last_close": 49222.1,
      "paper_only": true,
      "agent_ran": true
     },
@@ -1197,7 +1197,7 @@
    "connector": "cisa-kev",
    "note": "real KEV catalog into intake/queue",
    "last_run": {
-    "at": "2026-12-26T15:09:55Z",
+    "at": "2026-12-27T06:02:18Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV catalog (public)",

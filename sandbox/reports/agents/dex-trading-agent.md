@@ -54,8 +54,8 @@ Static scan: FINDINGS: dextrader/dexscreener.py: ^\s*import\s+urllib\.request\b
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.414s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=21 0.788s |
+| normal_demo | pass | exit=0 0.358s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=21 0.917s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr= |
 | empty_input | pass | exit=0 traceback=False |

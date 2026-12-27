@@ -49,8 +49,8 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.415s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=12 0.304s |
+| normal_demo | pass | exit=0 0.407s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=12 0.497s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=usage: swarmcritic critique [-h] --task TASK [--score SCORE] --note NOTE
                             [--by BY] [--evidence-score EVIDENCE_SCORE]

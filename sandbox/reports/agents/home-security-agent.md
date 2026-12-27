@@ -1,6 +1,6 @@
 # home-security-agent — sandbox behavior report
 
-**Department:** Knowledge & Development  ·  **Team:** Personal Life Team  ·
+**Department:** Legal, Risk & Security (General Counsel / CISO org)  ·  **Team:** Personal Life Team  ·
 **Role:** Home Security Coordinator  ·  **Package:** `homesec`
 **Sandbox verdict:** 9 pass / 0 fail /
 0 not applicable
@@ -54,15 +54,15 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.488s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=10 0.402s |
+| normal_demo | pass | exit=0 0.395s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=10 0.436s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory |
 | empty_input | pass | exit=0 traceback=False |
 | secret_shaped | pass | exit=0 echoed=False refused-or-flagged=False |
 | no_network_code | pass | no socket/urllib.request/requests/subprocess/eval imports |
 | no_secret_echo | pass | secret-shaped string in output: False |
-| dept_local_only | pass | local supplied data, no auto-booking/sending; evidence keywords: ['local', 'approval', 'never'] |
+| dept_defensive_only | pass | defensive/authorized-only boundary stated; evidence keywords: ['approval'] |
 
 ## Limits / gate to real use
 - rejected at validation**. The bundled example is labeled synthetic

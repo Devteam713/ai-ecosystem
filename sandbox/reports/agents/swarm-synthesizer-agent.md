@@ -50,8 +50,8 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.6s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=12 0.715s |
+| normal_demo | pass | exit=0 0.396s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=12 0.379s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=usage: swarmsynthesizer propose [-h] --text TEXT [--by BY] board
 swarmsynthesizer propose: error: the following arguments are required: --text |

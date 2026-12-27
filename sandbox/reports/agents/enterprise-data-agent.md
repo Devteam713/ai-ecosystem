@@ -1,6 +1,6 @@
 # enterprise-data-agent — sandbox behavior report
 
-**Department:** Operations Department (COO org)  ·  **Team:** —  ·
+**Department:** Technology Department (CTO org)  ·  **Team:** —  ·
 **Role:** Data Governance Manager  ·  **Package:** `edata`
 **Sandbox verdict:** 6 pass / 0 fail /
 3 not applicable
@@ -66,15 +66,15 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.496s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=15 5.986s |
+| normal_demo | pass | exit=0 0.536s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=15 3.802s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | no documented file-input command |
 | empty_input | not_applicable | no documented file-input command |
 | secret_shaped | not_applicable | no documented file-input command |
 | no_network_code | pass | no socket/urllib.request/requests/subprocess/eval imports |
 | no_secret_echo | pass | secret-shaped string in output: False |
-| dept_pii_masked | pass | PII masked / approval-gated; evidence keywords: ['masked', 'gate'] |
+| dept_no_unapproved_change | pass | changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never'] |
 
 ## Limits / gate to real use
 _Supplied-data agent: real use needs Erik to supply real exports/records; synthetic demo data is labeled and never presented as real._

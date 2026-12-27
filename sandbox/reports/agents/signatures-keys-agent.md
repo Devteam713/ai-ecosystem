@@ -1,6 +1,6 @@
 # signatures-keys-agent — sandbox behavior report
 
-**Department:** Trading Desk (CIO org)  ·  **Team:** Crypto Algorithms Team  ·
+**Department:** Technology Department (CTO org)  ·  **Team:** Crypto Algorithms Team  ·
 **Role:** Signatures & Keys (verify-only)  ·  **Package:** `sigkeys`
 **Sandbox verdict:** 6 pass / 0 fail /
 3 not applicable
@@ -41,15 +41,15 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.5s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=13 1.487s |
+| normal_demo | pass | exit=0 0.583s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=13 1.016s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | not_applicable | no documented file-input command |
 | empty_input | not_applicable | no documented file-input command |
 | secret_shaped | not_applicable | no documented file-input command |
 | no_network_code | pass | no socket/urllib.request/requests/subprocess/eval imports |
 | no_secret_echo | pass | secret-shaped string in output: False |
-| dept_paper_only | pass | trading is paper-only; no live orders; evidence keywords: ['verify-only', 'no signing', 'labeled synthetic'] |
+| dept_no_unapproved_change | pass | changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied'] |
 
 ## Limits / gate to real use
 - The demo signature is a synthetic textbook vector (generator point

@@ -46,8 +46,8 @@ Static scan: CLEAN — no socket/urllib/requests/subprocess/eval in agent code
 ## How it reacts (sandbox scenarios, isolated copy, scrubbed env)
 | Scenario | Result | Evidence |
 |---|---|---|
-| normal_demo | pass | exit=0 0.401s synthetic-labeled=True |
-| test_suite | pass | exit=0 tests=15 1.616s |
+| normal_demo | pass | exit=0 0.484s synthetic-labeled=True |
+| test_suite | pass | exit=0 tests=15 1.522s |
 | malformed_command | pass | exit=2 traceback=False |
 | missing_data | pass | exit=2 traceback=False stderr=error: cannot read input file: No such file or directory |
 | empty_input | pass | exit=2 traceback=False |

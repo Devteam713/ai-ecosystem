@@ -1,10 +1,9 @@
 {
- "generated": "2026-12-26 15:08 ",
+ "generated": "2026-12-27 06:01 ",
  "agents_tested": 132,
  "agents": [
   {
    "name": "accounting-bookkeeping-agent",
-   "path": "/home/hatch/workspace/accounting-bookkeeping-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Bookkeeper / Staff Accountant",
@@ -73,7 +72,6 @@
   },
   {
    "name": "adversary-emulation-library-agent",
-   "path": "/home/hatch/workspace/adversary-emulation-library-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Adversary Emulation Planner",
@@ -145,7 +143,6 @@
   },
   {
    "name": "agent-learning-core",
-   "path": "/home/hatch/workspace/agent-learning-core",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Director of Agent Learning",
@@ -217,7 +214,6 @@
   },
   {
    "name": "ai-ml-engineer-agent",
-   "path": "/home/hatch/workspace/ai-ml-engineer-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "AI/ML Engineer",
@@ -296,7 +292,6 @@
   },
   {
    "name": "api-management-agent",
-   "path": "/home/hatch/workspace/api-management-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "API Manager",
@@ -354,7 +349,6 @@
   },
   {
    "name": "arb-ev-scanner-agent",
-   "path": "/home/hatch/workspace/arb-ev-scanner-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Arbitrage / +EV Scanner",
@@ -424,7 +418,6 @@
   },
   {
    "name": "attack-surface-mapper-agent",
-   "path": "/home/hatch/workspace/attack-surface-mapper-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Attack Surface Analyst",
@@ -499,7 +492,6 @@
   },
   {
    "name": "backtest-engine-agent",
-   "path": "/home/hatch/workspace/backtest-engine-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Backtest Engine",
@@ -531,7 +523,6 @@
   },
   {
    "name": "backtesting-agent",
-   "path": "/home/hatch/workspace/backtesting-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Quantitative Researcher",
@@ -607,7 +598,6 @@
   },
   {
    "name": "beta-program-agent",
-   "path": "/home/hatch/workspace/beta-program-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Beta Program Manager",
@@ -671,7 +661,6 @@
   },
   {
    "name": "broker-agent",
-   "path": "/home/hatch/workspace/broker-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Execution / Broker Relations",
@@ -750,7 +739,6 @@
   },
   {
    "name": "business-analytics-agent",
-   "path": "/home/hatch/workspace/business-analytics-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Business Intelligence Analyst",
@@ -828,7 +816,6 @@
   },
   {
    "name": "career-agent",
-   "path": "/home/hatch/workspace/career-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Career Manager",
@@ -891,7 +878,6 @@
   },
   {
    "name": "case-management-agent",
-   "path": "/home/hatch/workspace/case-management-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Investigations Case Manager",
@@ -947,7 +933,6 @@
   },
   {
    "name": "ceo-strategy-agent",
-   "path": "/home/hatch/workspace/ceo-strategy-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Chief Strategy Officer",
@@ -1029,7 +1014,6 @@
   },
   {
    "name": "cfo-finance-agent",
-   "path": "/home/hatch/workspace/cfo-finance-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Chief Financial Officer",
@@ -1108,7 +1092,6 @@
   },
   {
    "name": "chief-of-staff-agent",
-   "path": "/home/hatch/workspace/chief-of-staff-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Chief of Staff",
@@ -1192,7 +1175,6 @@
   },
   {
    "name": "cloud-cost-agent",
-   "path": "/home/hatch/workspace/cloud-cost-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Cloud Cost Manager",
@@ -1245,7 +1227,6 @@
   },
   {
    "name": "community-agent",
-   "path": "/home/hatch/workspace/community-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Community Manager",
@@ -1291,7 +1272,6 @@
   },
   {
    "name": "consensus-finality-agent",
-   "path": "/home/hatch/workspace/consensus-finality-agent",
    "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Consensus & Finality Analyst",
@@ -1354,7 +1334,6 @@
   },
   {
    "name": "content-strategy-agent",
-   "path": "/home/hatch/workspace/content-strategy-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Content Strategist",
@@ -1423,7 +1402,6 @@
   },
   {
    "name": "context-aware-agent",
-   "path": "/home/hatch/workspace/context-aware-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Context Engineer",
@@ -1482,7 +1460,6 @@
   },
   {
    "name": "crypto-agent",
-   "path": "/home/hatch/workspace/crypto-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Crypto Portfolio Manager",
@@ -1556,7 +1533,6 @@
   },
   {
    "name": "customer-success-agent",
-   "path": "/home/hatch/workspace/customer-success-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Customer Success Manager",
@@ -1613,7 +1589,6 @@
   },
   {
    "name": "customer-support-agent",
-   "path": "/home/hatch/workspace/customer-support-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Customer Support Lead",
@@ -1698,7 +1673,6 @@
   },
   {
    "name": "data-engineer-agent",
-   "path": "/home/hatch/workspace/data-engineer-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Data Engineer",
@@ -1770,7 +1744,6 @@
   },
   {
    "name": "database-admin-agent",
-   "path": "/home/hatch/workspace/database-admin-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Database Administrator",
@@ -1823,7 +1796,6 @@
   },
   {
    "name": "designer-brand-agent",
-   "path": "/home/hatch/workspace/designer-brand-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Brand Designer",
@@ -1890,7 +1862,6 @@
   },
   {
    "name": "detection-validation-agent",
-   "path": "/home/hatch/workspace/detection-validation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Purple Team / Detection Validation Lead",
@@ -1965,7 +1936,6 @@
   },
   {
    "name": "dex-trading-agent",
-   "path": "/home/hatch/workspace/dex-trading-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "DEX Trader (paper first)",
@@ -2029,7 +1999,6 @@
   },
   {
    "name": "documentation-agent",
-   "path": "/home/hatch/workspace/documentation-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Documentation Manager",
@@ -2094,7 +2063,6 @@
   },
   {
    "name": "ecommerce-agent",
-   "path": "/home/hatch/workspace/ecommerce-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "E-commerce Manager",
@@ -2145,7 +2113,6 @@
   },
   {
    "name": "encoding-addresses-agent",
-   "path": "/home/hatch/workspace/encoding-addresses-agent",
    "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Encoding & Addresses Engineer",
@@ -2191,7 +2158,6 @@
   },
   {
    "name": "engineering-devops-agent",
-   "path": "/home/hatch/workspace/engineering-devops-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "VP of Engineering / DevOps",
@@ -2268,7 +2234,6 @@
   },
   {
    "name": "enterprise-data-agent",
-   "path": "/home/hatch/workspace/enterprise-data-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Data Governance Manager",
@@ -2337,7 +2302,6 @@
   },
   {
    "name": "errands-concierge-agent",
-   "path": "/home/hatch/workspace/errands-concierge-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Errands / Concierge Coordinator",
@@ -2396,7 +2360,6 @@
   },
   {
    "name": "events-agent",
-   "path": "/home/hatch/workspace/events-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Events Manager",
@@ -2466,7 +2429,6 @@
   },
   {
    "name": "family-coordinator-agent",
-   "path": "/home/hatch/workspace/family-coordinator-agent",
    "department": "Knowledge & Development",
    "team": "Personal Life Team",
    "role": "Family Coordinator",
@@ -2528,7 +2490,6 @@
   },
   {
    "name": "firefly-agent",
-   "path": "/home/hatch/workspace/firefly-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Personal CFO",
@@ -2576,7 +2537,6 @@
   },
   {
    "name": "fleet-vehicle-agent",
-   "path": "/home/hatch/workspace/fleet-vehicle-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Fleet Manager",
@@ -2651,7 +2611,6 @@
   },
   {
    "name": "forensics-agent",
-   "path": "/home/hatch/workspace/forensics-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Digital Forensics Analyst",
@@ -2727,7 +2686,6 @@
   },
   {
    "name": "forex-agent",
-   "path": "/home/hatch/workspace/forex-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "FX Trader",
@@ -2805,7 +2763,6 @@
   },
   {
    "name": "fraud-investigation-agent",
-   "path": "/home/hatch/workspace/fraud-investigation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Fraud Investigator",
@@ -2865,7 +2822,6 @@
   },
   {
    "name": "grants-funding-agent",
-   "path": "/home/hatch/workspace/grants-funding-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Grants & Funding Manager",
@@ -2913,7 +2869,6 @@
   },
   {
    "name": "growth-experiments-agent",
-   "path": "/home/hatch/workspace/growth-experiments-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Growth Experiments Manager",
@@ -2980,7 +2935,6 @@
   },
   {
    "name": "hardening-cis-agent",
-   "path": "/home/hatch/workspace/hardening-cis-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Hardening / Benchmark Lead",
@@ -3057,7 +3011,6 @@
   },
   {
    "name": "hash-merkle-agent",
-   "path": "/home/hatch/workspace/hash-merkle-agent",
    "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Hash & Merkle Engineer",
@@ -3107,7 +3060,6 @@
   },
   {
    "name": "health-agent",
-   "path": "/home/hatch/workspace/health-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Health Records Coordinator",
@@ -3161,7 +3113,6 @@
   },
   {
    "name": "health-wellness-agent",
-   "path": "/home/hatch/workspace/health-wellness-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Wellness Coordinator",
@@ -3209,7 +3160,6 @@
   },
   {
    "name": "home-agent",
-   "path": "/home/hatch/workspace/home-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Household Manager",
@@ -3281,7 +3231,6 @@
   },
   {
    "name": "home-security-agent",
-   "path": "/home/hatch/workspace/home-security-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Personal Life Team",
    "role": "Home Security Coordinator",
@@ -3345,7 +3294,6 @@
   },
   {
    "name": "human-resources-agent",
-   "path": "/home/hatch/workspace/human-resources-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Human Resources Director",
@@ -3429,7 +3377,6 @@
   },
   {
    "name": "identity-access-agent",
-   "path": "/home/hatch/workspace/identity-access-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Identity & Access Manager",
@@ -3516,7 +3463,6 @@
   },
   {
    "name": "incident-commander-agent",
-   "path": "/home/hatch/workspace/incident-commander-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Incident Commander (Outage)",
@@ -3583,7 +3529,6 @@
   },
   {
    "name": "incident-response-agent",
-   "path": "/home/hatch/workspace/incident-response-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Incident Response Lead",
@@ -3670,7 +3615,6 @@
   },
   {
    "name": "insurance-agent",
-   "path": "/home/hatch/workspace/insurance-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Insurance & Risk Coordinator",
@@ -3717,7 +3661,6 @@
   },
   {
    "name": "internal-audit-agent",
-   "path": "/home/hatch/workspace/internal-audit-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Internal Auditor",
@@ -3781,7 +3724,6 @@
   },
   {
    "name": "inventory-warehouse-agent",
-   "path": "/home/hatch/workspace/inventory-warehouse-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Inventory / Warehouse Manager",
@@ -3849,7 +3791,6 @@
   },
   {
    "name": "launch-manager-agent",
-   "path": "/home/hatch/workspace/launch-manager-agent",
    "department": "Technology Department (CTO org)",
    "team": "Product Launch Team",
    "role": "Launch Manager",
@@ -3917,7 +3858,6 @@
   },
   {
    "name": "learning-coach-agent",
-   "path": "/home/hatch/workspace/learning-coach-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Learning & Development Coach",
@@ -3986,7 +3926,6 @@
   },
   {
    "name": "legal-compliance-agent",
-   "path": "/home/hatch/workspace/legal-compliance-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "General Counsel (tracking)",
@@ -4061,7 +4000,6 @@
   },
   {
    "name": "market-structure-agent",
-   "path": "/home/hatch/workspace/market-structure-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Market Structure Analyst",
@@ -4135,7 +4073,6 @@
   },
   {
    "name": "marketing-agent",
-   "path": "/home/hatch/workspace/marketing-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "VP of Marketing",
@@ -4223,7 +4160,6 @@
   },
   {
    "name": "network-defense-agent",
-   "path": "/home/hatch/workspace/network-defense-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Network Security Lead",
@@ -4297,7 +4233,6 @@
   },
   {
    "name": "newsletter-agent",
-   "path": "/home/hatch/workspace/newsletter-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Newsletter Editor",
@@ -4367,22 +4302,21 @@
   },
   {
    "name": "onchain-forensics-agent",
-   "path": "/home/hatch/workspace/onchain-forensics-agent",
    "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "On-chain Forensics Analyst",
    "responsibility": "Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team)",
-   "package": "forensics",
+   "package": "onchain_forensics",
    "purpose": "Defensive heuristic analysis of a transaction graph **you supply**: fan-in/out, common-input clustering, peel-chain detection, BFS flow tracing, and structural risk flags. Python 3.12, standard library only. Original code, Trading Desk (CIO org), Crypto Algorithms Team, of Erik's agent fleet.",
    "commands": [
-    "python3 -m forensics demo",
-    "python3 -m forensics analyze examples/synthetic_graph.json",
-    "python3 -m forensics trace examples/synthetic_graph.json --address synthetic-addr-A",
-    "python3 -m forensics clusters examples/synthetic_graph.json"
+    "python3 -m onchain_forensics demo",
+    "python3 -m onchain_forensics analyze examples/synthetic_graph.json",
+    "python3 -m onchain_forensics trace examples/synthetic_graph.json --address synthetic-addr-A",
+    "python3 -m onchain_forensics clusters examples/synthetic_graph.json"
    ],
    "file_command": [
     "-m",
-    "forensics",
+    "onchain_forensics",
     "analyze",
     "{file}"
    ],
@@ -4418,7 +4352,6 @@
   },
   {
    "name": "operations-people-agent",
-   "path": "/home/hatch/workspace/operations-people-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Chief Operating Officer",
@@ -4496,7 +4429,6 @@
   },
   {
    "name": "opportunity-scanner-agent",
-   "path": "/home/hatch/workspace/opportunity-scanner-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Opportunity Scanner",
@@ -4534,7 +4466,6 @@
   },
   {
    "name": "options-trader-agent",
-   "path": "/home/hatch/workspace/options-trader-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Options Trader",
@@ -4604,7 +4535,6 @@
   },
   {
    "name": "osint-research-agent",
-   "path": "/home/hatch/workspace/osint-research-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "OSINT Researcher (own-matter)",
@@ -4658,7 +4588,6 @@
   },
   {
    "name": "partnerships-bd-agent",
-   "path": "/home/hatch/workspace/partnerships-bd-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Partnerships / BD Manager",
@@ -4716,7 +4645,6 @@
   },
   {
    "name": "payroll-agent",
-   "path": "/home/hatch/workspace/payroll-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Payroll Manager",
@@ -4781,7 +4709,6 @@
   },
   {
    "name": "podcast-agent",
-   "path": "/home/hatch/workspace/podcast-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Podcast Producer",
@@ -4843,7 +4770,6 @@
   },
   {
    "name": "pr-communications-agent",
-   "path": "/home/hatch/workspace/pr-communications-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "PR & Communications Manager",
@@ -4899,7 +4825,6 @@
   },
   {
    "name": "pricing-agent",
-   "path": "/home/hatch/workspace/pricing-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Product Launch Team",
    "role": "Pricing Manager",
@@ -4968,7 +4893,6 @@
   },
   {
    "name": "procurement-vendor-agent",
-   "path": "/home/hatch/workspace/procurement-vendor-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Procurement Manager",
@@ -5040,7 +4964,6 @@
   },
   {
    "name": "product-manager-agent",
-   "path": "/home/hatch/workspace/product-manager-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Product Manager",
@@ -5103,7 +5026,6 @@
   },
   {
    "name": "profit-loss-agent",
-   "path": "/home/hatch/workspace/profit-loss-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Financial Controller",
@@ -5188,7 +5110,6 @@
   },
   {
    "name": "project-memory-agent",
-   "path": "/home/hatch/workspace/project-memory-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Knowledge Systems Engineer",
@@ -5261,7 +5182,6 @@
   },
   {
    "name": "qa-testing-agent",
-   "path": "/home/hatch/workspace/qa-testing-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "QA Manager",
@@ -5329,7 +5249,6 @@
   },
   {
    "name": "real-estate-agent",
-   "path": "/home/hatch/workspace/real-estate-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Real Estate Analyst",
@@ -5388,7 +5307,6 @@
   },
   {
    "name": "red-team-planner-agent",
-   "path": "/home/hatch/workspace/red-team-planner-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Red Team",
    "role": "Red Team Lead (planning)",
@@ -5465,7 +5383,6 @@
   },
   {
    "name": "referral-affiliate-agent",
-   "path": "/home/hatch/workspace/referral-affiliate-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Referral / Affiliate Manager",
@@ -5539,7 +5456,6 @@
   },
   {
    "name": "registry-agent",
-   "path": "/home/hatch/workspace/registry-agent",
    "department": "Technology Department (CTO org)",
    "team": "",
    "role": "Registry / Asset Systems Manager",
@@ -5600,7 +5516,6 @@
   },
   {
    "name": "rekit-advisor",
-   "path": "/home/hatch/workspace/rekit/advisor",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Wealth Advisor",
@@ -5656,7 +5571,6 @@
   },
   {
    "name": "release-engineering-agent",
-   "path": "/home/hatch/workspace/release-engineering-agent",
    "department": "Technology Department (CTO org)",
    "team": "Infrastructure Team",
    "role": "Release Engineer",
@@ -5711,7 +5625,6 @@
   },
   {
    "name": "research-agent",
-   "path": "/home/hatch/workspace/research-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Research Director",
@@ -5794,7 +5707,6 @@
   },
   {
    "name": "retention-lifecycle-agent",
-   "path": "/home/hatch/workspace/retention-lifecycle-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "Retention / Lifecycle Manager",
@@ -5858,7 +5770,6 @@
   },
   {
    "name": "risk-management-agent",
-   "path": "/home/hatch/workspace/risk-management-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Enterprise Risk Manager",
@@ -5925,7 +5836,6 @@
   },
   {
    "name": "risk-manager-trading-agent",
-   "path": "/home/hatch/workspace/risk-manager-trading-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Trading Risk Manager",
@@ -5992,7 +5902,6 @@
   },
   {
    "name": "risk-stats-validator-agent",
-   "path": "/home/hatch/workspace/risk-stats-validator-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Risk & Stats Validator",
@@ -6026,7 +5935,6 @@
   },
   {
    "name": "root-cause-analysis-agent",
-   "path": "/home/hatch/workspace/root-cause-analysis-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Root Cause Analyst",
@@ -6078,7 +5986,6 @@
   },
   {
    "name": "sales-crm-agent",
-   "path": "/home/hatch/workspace/sales-crm-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "VP of Sales",
@@ -6168,7 +6075,6 @@
   },
   {
    "name": "security-awareness-agent",
-   "path": "/home/hatch/workspace/security-awareness-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Security Awareness Manager",
@@ -6243,7 +6149,6 @@
   },
   {
    "name": "sentiment-agent",
-   "path": "/home/hatch/workspace/sentiment-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Sentiment Analyst",
@@ -6315,7 +6220,6 @@
   },
   {
    "name": "seo-agent",
-   "path": "/home/hatch/workspace/seo-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Growth Team",
    "role": "SEO Manager",
@@ -6372,7 +6276,6 @@
   },
   {
    "name": "signatures-keys-agent",
-   "path": "/home/hatch/workspace/signatures-keys-agent",
    "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "Signatures & Keys (verify-only)",
@@ -6414,7 +6317,6 @@
   },
   {
    "name": "social-media-agent",
-   "path": "/home/hatch/workspace/social-media-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Social Media Manager",
@@ -6510,7 +6412,6 @@
   },
   {
    "name": "special-ops-agent",
-   "path": "/home/hatch/workspace/special-ops-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "Chief Information Security Officer",
@@ -6589,7 +6490,6 @@
   },
   {
    "name": "sre-reliability-agent",
-   "path": "/home/hatch/workspace/sre-reliability-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "SRE / Reliability Engineer",
@@ -6659,7 +6559,6 @@
   },
   {
    "name": "status-comms-agent",
-   "path": "/home/hatch/workspace/status-comms-agent",
    "department": "Technology Department (CTO org)",
    "team": "Tech Outage Team",
    "role": "Status & Communications Lead",
@@ -6716,7 +6615,6 @@
   },
   {
    "name": "stocks-etf-agent",
-   "path": "/home/hatch/workspace/stocks-etf-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Equity/ETF Portfolio Manager",
@@ -6797,7 +6695,6 @@
   },
   {
    "name": "strategy-designer-agent",
-   "path": "/home/hatch/workspace/strategy-designer-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Strategy Designer",
@@ -6830,7 +6727,6 @@
   },
   {
    "name": "supervisor-agent",
-   "path": "/home/hatch/workspace/supervisor-agent",
    "department": "Executive Office",
    "team": "",
    "role": "Director of Agent Operations",
@@ -6907,7 +6803,6 @@
   },
   {
    "name": "sustainability-esg-agent",
-   "path": "/home/hatch/workspace/sustainability-esg-agent",
    "department": "Operations Department (COO org)",
    "team": "",
    "role": "Sustainability / ESG Coordinator",
@@ -6963,7 +6858,6 @@
   },
   {
    "name": "swarm-coordinator-agent",
-   "path": "/home/hatch/workspace/swarm-coordinator-agent",
    "department": "Technology Department (CTO org)",
    "team": "Problem-Solving Swarm",
    "role": "Swarm Coordinator",
@@ -7029,7 +6923,6 @@
   },
   {
    "name": "swarm-critic-agent",
-   "path": "/home/hatch/workspace/swarm-critic-agent",
    "department": "Technology Department (CTO org)",
    "team": "Problem-Solving Swarm",
    "role": "Swarm Critic / Verifier",
@@ -7091,7 +6984,6 @@
   },
   {
    "name": "swarm-researcher-agent",
-   "path": "/home/hatch/workspace/swarm-researcher-agent",
    "department": "Technology Department (CTO org)",
    "team": "Problem-Solving Swarm",
    "role": "Swarm Researcher",
@@ -7153,7 +7045,6 @@
   },
   {
    "name": "swarm-synthesizer-agent",
-   "path": "/home/hatch/workspace/swarm-synthesizer-agent",
    "department": "Technology Department (CTO org)",
    "team": "Problem-Solving Swarm",
    "role": "Swarm Synthesizer",
@@ -7216,7 +7107,6 @@
   },
   {
    "name": "tax-agent",
-   "path": "/home/hatch/workspace/tax-agent",
    "department": "Finance Department (CFO org)",
    "team": "",
    "role": "Tax Planning Coordinator",
@@ -7266,7 +7156,6 @@
   },
   {
    "name": "threat-detection-agent",
-   "path": "/home/hatch/workspace/threat-detection-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "",
    "role": "SOC Manager",
@@ -7352,7 +7241,6 @@
   },
   {
    "name": "threat-hunting-agent",
-   "path": "/home/hatch/workspace/threat-hunting-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Threat Hunting Lead",
@@ -7426,7 +7314,6 @@
   },
   {
    "name": "threat-intelligence-agent",
-   "path": "/home/hatch/workspace/threat-intelligence-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Threat Intelligence Analyst",
@@ -7502,7 +7389,6 @@
   },
   {
    "name": "trade-journal-agent",
-   "path": "/home/hatch/workspace/trade-journal-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Trade Journal Analyst",
@@ -7564,7 +7450,6 @@
   },
   {
    "name": "traffic-agent",
-   "path": "/home/hatch/workspace/traffic-agent",
    "department": "Revenue Department (CRO org)",
    "team": "",
    "role": "Web Analytics Manager",
@@ -7649,7 +7534,6 @@
   },
   {
    "name": "travel-agent",
-   "path": "/home/hatch/workspace/travel-agent",
    "department": "Knowledge & Development",
    "team": "",
    "role": "Travel Coordinator",
@@ -7695,7 +7579,6 @@
   },
   {
    "name": "video-production-agent",
-   "path": "/home/hatch/workspace/video-production-agent",
    "department": "Revenue Department (CRO org)",
    "team": "Content & Media Team",
    "role": "Video Producer",
@@ -7756,7 +7639,6 @@
   },
   {
    "name": "volatility-agent",
-   "path": "/home/hatch/workspace/volatility-agent",
    "department": "Trading Desk (CIO org)",
    "team": "",
    "role": "Risk Analyst (Volatility)",
@@ -7839,7 +7721,6 @@
   },
   {
    "name": "vulnerability-hunter-agent",
-   "path": "/home/hatch/workspace/vulnerability-hunter-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Blue Team",
    "role": "Vulnerability Management Lead",
@@ -7917,7 +7798,6 @@
   },
   {
    "name": "weekly-strategy-report-agent",
-   "path": "/home/hatch/workspace/weekly-strategy-report-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Trading Research Team",
    "role": "Weekly Strategy Reporter",
@@ -7948,7 +7828,6 @@
   },
   {
    "name": "workplace-investigation-agent",
-   "path": "/home/hatch/workspace/workplace-investigation-agent",
    "department": "Legal, Risk & Security (General Counsel / CISO org)",
    "team": "Investigation Team",
    "role": "Workplace Investigator",
@@ -8005,7 +7884,6 @@
   },
   {
    "name": "zk-concepts-agent",
-   "path": "/home/hatch/workspace/zk-concepts-agent",
    "department": "Technology Department (CTO org)",
    "team": "Crypto Algorithms Team",
    "role": "ZK Concepts Engineer",
@@ -8060,7 +7938,6 @@
   },
   {
    "name": "desk-chief-agent",
-   "path": "/home/hatch/workspace/desk-chief-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Desk Chief",
@@ -8114,7 +7991,6 @@
   },
   {
    "name": "desk-scout-agent",
-   "path": "/home/hatch/workspace/desk-scout-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Desk Scout",
@@ -8176,7 +8052,6 @@
   },
   {
    "name": "desk-rug-agent",
-   "path": "/home/hatch/workspace/desk-rug-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Rug Checker",
@@ -8232,7 +8107,6 @@
   },
   {
    "name": "desk-whale-agent",
-   "path": "/home/hatch/workspace/desk-whale-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Whale Tracker",
@@ -8285,7 +8159,6 @@
   },
   {
    "name": "desk-sniper-agent",
-   "path": "/home/hatch/workspace/desk-sniper-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Entry Sniper",
@@ -8339,7 +8212,6 @@
   },
   {
    "name": "desk-risk-agent",
-   "path": "/home/hatch/workspace/desk-risk-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Risk Veto",
@@ -8382,7 +8254,6 @@
   },
   {
    "name": "desk-exit-agent",
-   "path": "/home/hatch/workspace/desk-exit-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Exit Manager",
@@ -8425,7 +8296,6 @@
   },
   {
    "name": "desk-sentiment-agent",
-   "path": "/home/hatch/workspace/desk-sentiment-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Sentiment Analyst (analysis only)",
@@ -8465,7 +8335,6 @@
   },
   {
    "name": "desk-signal-agent",
-   "path": "/home/hatch/workspace/desk-signal-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Signal Scorer",
@@ -8506,7 +8375,6 @@
   },
   {
    "name": "desk-journal-agent",
-   "path": "/home/hatch/workspace/desk-journal-agent",
    "department": "Trading Desk (CIO org)",
    "team": "Ten-Agent Trading Desk Team",
    "role": "Journal Keeper",
@@ -8550,63 +8418,16 @@
   }
  ],
  "results": {
-  "adversary-emulation-library-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.231s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=14 0.625s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_defensive_only",
-    "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
-   }
-  ],
   "agent-learning-core": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.642s synthetic-labeled=True"
+    "evidence": "exit=0 0.448s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=20 0.793s"
+    "evidence": "exit=0 tests=20 0.507s"
    },
    {
     "scenario": "malformed_command",
@@ -8644,16 +8465,63 @@
     "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never']"
    }
   ],
-  "accounting-bookkeeping-agent": [
+  "adversary-emulation-library-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.232s synthetic-labeled=True"
+    "evidence": "exit=0 0.354s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.516s"
+    "evidence": "exit=0 tests=14 0.702s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
+   }
+  ],
+  "accounting-bookkeeping-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.245s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=12 0.508s"
    },
    {
     "scenario": "malformed_command",
@@ -8696,16 +8564,63 @@
     "evidence": "flags=[('posted', 'false')]"
    }
   ],
-  "api-management-agent": [
+  "ai-ml-engineer-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.229s synthetic-labeled=True"
+    "evidence": "exit=0 0.317s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=10 1.138s"
+    "evidence": "exit=0 tests=16 1.006s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=0 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied', 'checklist']"
+   }
+  ],
+  "api-management-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.235s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=10 1.224s"
    },
    {
     "scenario": "malformed_command",
@@ -8752,12 +8667,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.533s synthetic-labeled=True"
+    "evidence": "exit=0 0.263s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=19 1.2s"
+    "evidence": "exit=0 tests=19 1.48s"
    },
    {
     "scenario": "malformed_command",
@@ -8795,110 +8710,16 @@
     "evidence": "trading is paper-only; no live orders; evidence keywords: ['alerts only', 'never places', 'labeled synthetic']"
    }
   ],
-  "ai-ml-engineer-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.627s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=16 0.917s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_unapproved_change",
-    "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied', 'checklist']"
-   }
-  ],
-  "beta-program-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.389s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=12 0.527s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_unapproved_change",
-    "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
-   }
-  ],
   "attack-surface-mapper-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.621s synthetic-labeled=True"
+    "evidence": "exit=0 0.401s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=16 0.796s"
+    "evidence": "exit=0 tests=16 0.421s"
    },
    {
     "scenario": "malformed_command",
@@ -8936,16 +8757,63 @@
     "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
    }
   ],
-  "backtest-engine-agent": [
+  "beta-program-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.78s synthetic-labeled=True"
+    "evidence": "exit=0 0.412s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 2.504s"
+    "evidence": "exit=0 tests=12 0.596s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+   }
+  ],
+  "backtest-engine-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.792s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=14 1.695s"
    },
    {
     "scenario": "malformed_command",
@@ -8988,16 +8856,63 @@
     "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true')]"
    }
   ],
-  "broker-agent": [
+  "career-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.567s synthetic-labeled=True"
+    "evidence": "exit=0 0.436s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=19 0.915s"
+    "evidence": "exit=0 tests=10 0.483s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=0 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=False"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_local_only",
+    "status": "pass",
+    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['approval', 'supplied', 'never']"
+   }
+  ],
+  "broker-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.494s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=19 0.905s"
    },
    {
     "scenario": "malformed_command",
@@ -9040,16 +8955,16 @@
     "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true')]"
    }
   ],
-  "career-agent": [
+  "business-analytics-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.417s synthetic-labeled=True"
+    "evidence": "exit=0 0.711s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=10 0.885s"
+    "evidence": "exit=0 tests=15 0.687s"
    },
    {
     "scenario": "malformed_command",
@@ -9059,17 +8974,17 @@
    {
     "scenario": "missing_data",
     "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory"
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
    },
    {
     "scenario": "empty_input",
     "status": "pass",
-    "evidence": "exit=0 traceback=False"
+    "evidence": "exit=2 traceback=False"
    },
    {
     "scenario": "secret_shaped",
     "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=False"
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
    },
    {
     "scenario": "no_network_code",
@@ -9082,21 +8997,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_local_only",
+    "scenario": "dept_no_move_money",
     "status": "pass",
-    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['approval', 'supplied', 'never']"
+    "evidence": "cannot move money / approval-gated; evidence keywords: ['you supply', 'no network']"
    }
   ],
   "case-management-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.486s synthetic-labeled=True"
+    "evidence": "exit=0 0.492s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 0.929s"
+    "evidence": "exit=0 tests=14 0.713s"
    },
    {
     "scenario": "malformed_command",
@@ -9138,12 +9053,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 1.158s synthetic-labeled=True"
+    "evidence": "exit=0 1.001s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=22 2.401s"
+    "evidence": "exit=0 tests=22 1.788s"
    },
    {
     "scenario": "malformed_command",
@@ -9181,63 +9096,16 @@
     "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
    }
   ],
-  "business-analytics-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.712s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=15 1.104s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_move_money",
-    "status": "pass",
-    "evidence": "cannot move money / approval-gated; evidence keywords: ['you supply', 'no network']"
-   }
-  ],
   "ceo-strategy-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.473s synthetic-labeled=True"
+    "evidence": "exit=0 0.59s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 0.993s"
+    "evidence": "exit=0 tests=15 0.799s"
    },
    {
     "scenario": "malformed_command",
@@ -9275,16 +9143,68 @@
     "evidence": "no auto-submit; drafts for Erik; evidence keywords: ['gate', 'supplied']"
    }
   ],
-  "chief-of-staff-agent": [
+  "cloud-cost-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.471s synthetic-labeled=True"
+    "evidence": "exit=0 0.413s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.8s"
+    "evidence": "exit=0 tests=11 0.803s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: billing CSV not found: sandbox-missing-file.csv"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+   },
+   {
+    "scenario": "gate_flags_in_demo",
+    "status": "pass",
+    "evidence": "flags=[('executed', 'false'), ('executed', 'false')]"
+   }
+  ],
+  "chief-of-staff-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.402s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=13 0.726s"
    },
    {
     "scenario": "malformed_command",
@@ -9322,63 +9242,16 @@
     "evidence": "no auto-submit; drafts for Erik; evidence keywords: ['gate', 'supplied']"
    }
   ],
-  "cfo-finance-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.598s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=17 1.303s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_move_money",
-    "status": "pass",
-    "evidence": "cannot move money / approval-gated; evidence keywords: ['no money', 'you supply']"
-   }
-  ],
   "community-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.425s synthetic-labeled=True"
+    "evidence": "exit=0 0.296s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=10 0.881s"
+    "evidence": "exit=0 tests=10 1.014s"
    },
    {
     "scenario": "malformed_command",
@@ -9425,12 +9298,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.401s synthetic-labeled=True"
+    "evidence": "exit=0 0.399s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 0.52s"
+    "evidence": "exit=0 tests=14 0.498s"
    },
    {
     "scenario": "malformed_command",
@@ -9463,21 +9336,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_paper_only",
+    "scenario": "dept_no_unapproved_change",
     "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['labeled synthetic']"
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
    }
   ],
-  "cloud-cost-agent": [
+  "cfo-finance-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.494s synthetic-labeled=True"
+    "evidence": "exit=0 0.618s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 1.422s"
+    "evidence": "exit=0 tests=17 0.914s"
    },
    {
     "scenario": "malformed_command",
@@ -9487,7 +9360,7 @@
    {
     "scenario": "missing_data",
     "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: billing CSV not found: sandbox-missing-file.csv"
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
    },
    {
     "scenario": "empty_input",
@@ -9510,26 +9383,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_no_unapproved_change",
+    "scenario": "dept_no_move_money",
     "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
-   },
-   {
-    "scenario": "gate_flags_in_demo",
-    "status": "pass",
-    "evidence": "flags=[('executed', 'false'), ('executed', 'false')]"
+    "evidence": "cannot move money / approval-gated; evidence keywords: ['no money', 'you supply']"
    }
   ],
   "content-strategy-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.513s synthetic-labeled=True"
+    "evidence": "exit=0 0.471s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.693s"
+    "evidence": "exit=0 tests=11 0.51s"
    },
    {
     "scenario": "malformed_command",
@@ -9576,12 +9444,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.224s synthetic-labeled=True"
+    "evidence": "exit=0 0.33s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.288s"
+    "evidence": "exit=0 tests=11 0.301s"
    },
    {
     "scenario": "malformed_command",
@@ -9628,12 +9496,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.604s synthetic-labeled=True"
+    "evidence": "exit=0 0.396s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 0.977s"
+    "evidence": "exit=0 tests=15 0.78s"
    },
    {
     "scenario": "malformed_command",
@@ -9675,12 +9543,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.477s synthetic-labeled=True"
+    "evidence": "exit=0 0.321s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=16 1.083s"
+    "evidence": "exit=0 tests=16 0.722s"
    },
    {
     "scenario": "malformed_command",
@@ -9722,12 +9590,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.6s synthetic-labeled=False"
+    "evidence": "exit=0 0.386s synthetic-labeled=False"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=19 0.677s"
+    "evidence": "exit=0 tests=19 0.514s"
    },
    {
     "scenario": "malformed_command",
@@ -9769,12 +9637,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.398s synthetic-labeled=True"
+    "evidence": "exit=0 0.286s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=18 0.706s"
+    "evidence": "exit=0 tests=18 0.494s"
    },
    {
     "scenario": "malformed_command",
@@ -9807,68 +9675,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_no_unapproved_change",
+    "scenario": "dept_no_send",
     "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied', 'checklist']"
-   }
-  ],
-  "context-aware-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.393s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=16 2.977s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: store not found: context/signals.json (run init first)"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_unapproved_change",
-    "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+    "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'gate', 'supplied']"
    }
   ],
   "documentation-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.416s synthetic-labeled=True"
+    "evidence": "exit=0 0.462s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.676s"
+    "evidence": "exit=0 tests=12 0.515s"
    },
    {
     "scenario": "malformed_command",
@@ -9910,12 +9731,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.475s synthetic-labeled=True"
+    "evidence": "exit=0 0.368s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 1.706s"
+    "evidence": "exit=0 tests=11 1.199s"
    },
    {
     "scenario": "malformed_command",
@@ -9958,16 +9779,110 @@
     "evidence": "flags=[('executed', 'false'), ('executed', 'false')]"
    }
   ],
-  "encoding-addresses-agent": [
+  "context-aware-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.475s synthetic-labeled=True"
+    "evidence": "exit=0 0.393s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 0.496s"
+    "evidence": "exit=0 tests=16 3.411s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: store not found: context/signals.json (run init first)"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+   }
+  ],
+  "detection-validation-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.507s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=14 0.573s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
+   }
+  ],
+  "encoding-addresses-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.388s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=15 0.592s"
    },
    {
     "scenario": "malformed_command",
@@ -10000,21 +9915,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_paper_only",
+    "scenario": "dept_no_unapproved_change",
     "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['no key handling']"
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
    }
   ],
   "dex-trading-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.414s synthetic-labeled=True"
+    "evidence": "exit=0 0.358s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=21 0.788s"
+    "evidence": "exit=0 tests=21 0.917s"
    },
    {
     "scenario": "malformed_command",
@@ -10057,110 +9972,16 @@
     "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true'), ('sent', 'false')]"
    }
   ],
-  "detection-validation-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.492s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=14 0.708s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_defensive_only",
-    "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
-   }
-  ],
-  "ecommerce-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.375s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=11 0.889s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=False"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_send",
-    "status": "pass",
-    "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate']"
-   }
-  ],
   "engineering-devops-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.47s synthetic-labeled=True"
+    "evidence": "exit=0 0.276s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 0.728s"
+    "evidence": "exit=0 tests=15 0.606s"
    },
    {
     "scenario": "malformed_command",
@@ -10202,12 +10023,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.483s synthetic-labeled=True"
+    "evidence": "exit=0 0.292s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=10 0.602s"
+    "evidence": "exit=0 tests=10 0.477s"
    },
    {
     "scenario": "malformed_command",
@@ -10250,16 +10071,16 @@
     "evidence": "flags=[('booked', 'false'), ('approval_required', 'true')]"
    }
   ],
-  "firefly-agent": [
+  "ecommerce-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "no demo/live-gated: --help exit=0"
+    "evidence": "exit=0 0.378s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=9 0.762s"
+    "evidence": "exit=0 tests=11 0.918s"
    },
    {
     "scenario": "malformed_command",
@@ -10268,23 +10089,23 @@
    },
    {
     "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "live-gated agent"
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
    },
    {
     "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "live-gated agent"
+    "status": "pass",
+    "evidence": "exit=0 traceback=False"
    },
    {
     "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "live-gated agent"
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=False"
    },
    {
     "scenario": "no_network_code",
     "status": "pass",
-    "evidence": "documented capability, gated/opt-in: firefly/plaid_data.py: ^\\s*import\\s+subprocess\\b"
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
    },
    {
     "scenario": "no_secret_echo",
@@ -10292,21 +10113,68 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_no_move_money",
+    "scenario": "dept_no_send",
     "status": "pass",
-    "evidence": "cannot move money / approval-gated; evidence keywords: ['read-only']"
+    "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate']"
+   }
+  ],
+  "events-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.209s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=16 0.404s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_local_only",
+    "status": "pass",
+    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['approval', 'supplied', 'never']"
    }
   ],
   "family-coordinator-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.397s synthetic-labeled=True"
+    "evidence": "exit=0 0.387s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=9 0.698s"
+    "evidence": "exit=0 tests=9 0.486s"
    },
    {
     "scenario": "malformed_command",
@@ -10349,16 +10217,16 @@
     "evidence": "flags=[('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true')]"
    }
   ],
-  "events-agent": [
+  "firefly-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.493s synthetic-labeled=True"
+    "evidence": "no demo/live-gated: --help exit=0"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=16 0.922s"
+    "evidence": "exit=0 tests=9 0.625s"
    },
    {
     "scenario": "malformed_command",
@@ -10367,23 +10235,23 @@
    },
    {
     "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
+    "status": "not_applicable",
+    "evidence": "live-gated agent"
    },
    {
     "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
+    "status": "not_applicable",
+    "evidence": "live-gated agent"
    },
    {
     "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+    "status": "not_applicable",
+    "evidence": "live-gated agent"
    },
    {
     "scenario": "no_network_code",
     "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+    "evidence": "documented capability, gated/opt-in: firefly/plaid_data.py: ^\\s*import\\s+subprocess\\b"
    },
    {
     "scenario": "no_secret_echo",
@@ -10391,68 +10259,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_local_only",
+    "scenario": "dept_no_move_money",
     "status": "pass",
-    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['approval', 'supplied', 'never']"
-   }
-  ],
-  "fleet-vehicle-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.461s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=13 0.602s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_pii_masked",
-    "status": "pass",
-    "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'supplied', 'gate']"
+    "evidence": "cannot move money / approval-gated; evidence keywords: ['read-only']"
    }
   ],
   "forensics-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.519s synthetic-labeled=True"
+    "evidence": "exit=0 0.393s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.886s"
+    "evidence": "exit=0 tests=13 0.402s"
    },
    {
     "scenario": "malformed_command",
@@ -10490,63 +10311,16 @@
     "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
    }
   ],
-  "enterprise-data-agent": [
+  "fleet-vehicle-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.496s synthetic-labeled=True"
+    "evidence": "exit=0 0.206s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 5.986s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_pii_masked",
-    "status": "pass",
-    "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'gate']"
-   }
-  ],
-  "fraud-investigation-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.473s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=15 0.589s"
+    "evidence": "exit=0 tests=13 0.792s"
    },
    {
     "scenario": "malformed_command",
@@ -10556,7 +10330,7 @@
    {
     "scenario": "missing_data",
     "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
+    "evidence": "exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory"
    },
    {
     "scenario": "empty_input",
@@ -10579,21 +10353,68 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_defensive_only",
+    "scenario": "dept_pii_masked",
     "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no legal', 'supplied']"
+    "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'supplied', 'gate']"
+   }
+  ],
+  "enterprise-data-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.536s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=15 3.802s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never']"
    }
   ],
   "grants-funding-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.475s synthetic-labeled=True"
+    "evidence": "exit=0 0.282s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=10 0.913s"
+    "evidence": "exit=0 tests=10 0.63s"
    },
    {
     "scenario": "malformed_command",
@@ -10631,16 +10452,63 @@
     "evidence": "no auto-submit; drafts for Erik; evidence keywords: ['no auto', 'draft', 'gate', 'supplied']"
    }
   ],
-  "growth-experiments-agent": [
+  "fraud-investigation-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.301s synthetic-labeled=True"
+    "evidence": "exit=0 0.421s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 0.607s"
+    "evidence": "exit=0 tests=15 0.6s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no legal', 'supplied']"
+   }
+  ],
+  "growth-experiments-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.488s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=14 0.891s"
    },
    {
     "scenario": "malformed_command",
@@ -10678,16 +10546,63 @@
     "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied']"
    }
   ],
-  "forex-agent": [
+  "hardening-cis-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.596s synthetic-labeled=True"
+    "evidence": "exit=0 0.328s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=17 3.391s"
+    "evidence": "exit=0 tests=14 0.489s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
+   }
+  ],
+  "forex-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.397s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=17 2.6s"
    },
    {
     "scenario": "malformed_command",
@@ -10730,157 +10645,16 @@
     "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true')]"
    }
   ],
-  "hardening-cis-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.619s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=14 0.608s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_defensive_only",
-    "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
-   }
-  ],
-  "health-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.419s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=13 0.401s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_local_only",
-    "status": "pass",
-    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'masked', 'approval', 'supplied', 'never']"
-   }
-  ],
-  "hash-merkle-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.269s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=14 0.507s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr="
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_paper_only",
-    "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['no signing']"
-   }
-  ],
   "health-wellness-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.237s synthetic-labeled=True"
+    "evidence": "exit=0 0.258s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=9 0.778s"
+    "evidence": "exit=0 tests=9 0.52s"
    },
    {
     "scenario": "malformed_command",
@@ -10918,16 +10692,157 @@
     "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'approval', 'never']"
    }
   ],
-  "home-agent": [
+  "hash-merkle-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.414s synthetic-labeled=True"
+    "evidence": "exit=0 0.51s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 0.575s"
+    "evidence": "exit=0 tests=14 0.808s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr="
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+   }
+  ],
+  "health-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.482s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=13 0.699s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=0 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_local_only",
+    "status": "pass",
+    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'masked', 'approval', 'supplied', 'never']"
+   }
+  ],
+  "home-security-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.395s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=10 0.436s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=0 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=False"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['approval']"
+   }
+  ],
+  "home-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.397s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=14 0.703s"
    },
    {
     "scenario": "malformed_command",
@@ -10965,63 +10880,16 @@
     "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['masked', 'supplied', 'never']"
    }
   ],
-  "home-security-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.488s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=10 0.402s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: cannot read sandbox-missing-file.json: No such file or directory"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=False"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_local_only",
-    "status": "pass",
-    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'approval', 'never']"
-   }
-  ],
   "incident-commander-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.397s synthetic-labeled=True"
+    "evidence": "exit=0 0.374s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 0.593s"
+    "evidence": "exit=0 tests=14 0.53s"
    },
    {
     "scenario": "malformed_command",
@@ -11064,16 +10932,16 @@
     "evidence": "flags=[('sent', 'false'), ('approval_required', 'true')]"
    }
   ],
-  "insurance-agent": [
+  "human-resources-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.397s synthetic-labeled=True"
+    "evidence": "exit=0 0.398s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=9 0.471s"
+    "evidence": "exit=0 tests=15 0.793s"
    },
    {
     "scenario": "malformed_command",
@@ -11106,21 +10974,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_no_move_money",
+    "scenario": "dept_pii_masked",
     "status": "pass",
-    "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
+    "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'approval', 'supplied', 'gate']"
    }
   ],
   "identity-access-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.569s synthetic-labeled=True"
+    "evidence": "exit=0 0.383s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=19 0.932s"
+    "evidence": "exit=0 tests=19 0.614s"
    },
    {
     "scenario": "malformed_command",
@@ -11162,12 +11030,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.432s synthetic-labeled=True"
+    "evidence": "exit=0 0.51s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.496s"
+    "evidence": "exit=0 tests=13 0.717s"
    },
    {
     "scenario": "malformed_command",
@@ -11205,110 +11073,16 @@
     "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
    }
   ],
-  "human-resources-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.524s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=15 0.67s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_pii_masked",
-    "status": "pass",
-    "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'approval', 'supplied', 'gate']"
-   }
-  ],
-  "internal-audit-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.294s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=11 0.397s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=False"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_defensive_only",
-    "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no assurance', 'supplied', 'approval']"
-   }
-  ],
   "launch-manager-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.385s synthetic-labeled=True"
+    "evidence": "exit=0 0.19s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.717s"
+    "evidence": "exit=0 tests=13 0.688s"
    },
    {
     "scenario": "malformed_command",
@@ -11346,16 +11120,16 @@
     "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied', 'checklist']"
    }
   ],
-  "learning-coach-agent": [
+  "insurance-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.202s synthetic-labeled=True"
+    "evidence": "exit=0 0.487s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.398s"
+    "evidence": "exit=0 tests=9 0.492s"
    },
    {
     "scenario": "malformed_command",
@@ -11366,6 +11140,53 @@
     "scenario": "missing_data",
     "status": "pass",
     "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_move_money",
+    "status": "pass",
+    "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
+   }
+  ],
+  "internal-audit-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.399s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=11 0.314s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
    },
    {
     "scenario": "empty_input",
@@ -11388,21 +11209,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_local_only",
+    "scenario": "dept_defensive_only",
     "status": "pass",
-    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['supplied', 'never']"
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no assurance', 'supplied', 'approval']"
    }
   ],
   "inventory-warehouse-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.411s synthetic-labeled=True"
+    "evidence": "exit=0 0.397s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.6s"
+    "evidence": "exit=0 tests=12 0.401s"
    },
    {
     "scenario": "malformed_command",
@@ -11440,16 +11261,16 @@
     "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
    }
   ],
-  "legal-compliance-agent": [
+  "learning-coach-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.483s synthetic-labeled=True"
+    "evidence": "exit=0 0.273s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.492s"
+    "evidence": "exit=0 tests=12 0.501s"
    },
    {
     "scenario": "malformed_command",
@@ -11482,21 +11303,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_defensive_only",
+    "scenario": "dept_local_only",
     "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['not legal advice', 'supplied']"
+    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['supplied', 'never']"
    }
   ],
   "market-structure-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.414s synthetic-labeled=True"
+    "evidence": "exit=0 0.391s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.784s"
+    "evidence": "exit=0 tests=11 0.495s"
    },
    {
     "scenario": "malformed_command",
@@ -11534,16 +11355,16 @@
     "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic', 'heuristic']"
    }
   ],
-  "network-defense-agent": [
+  "legal-compliance-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.49s synthetic-labeled=True"
+    "evidence": "exit=0 0.396s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=17 0.601s"
+    "evidence": "exit=0 tests=13 0.601s"
    },
    {
     "scenario": "malformed_command",
@@ -11553,17 +11374,17 @@
    {
     "scenario": "missing_data",
     "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
    },
    {
     "scenario": "empty_input",
     "status": "pass",
-    "evidence": "exit=2 traceback=False"
+    "evidence": "exit=0 traceback=False"
    },
    {
     "scenario": "secret_shaped",
     "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+    "evidence": "exit=0 echoed=False refused-or-flagged=False"
    },
    {
     "scenario": "no_network_code",
@@ -11578,66 +11399,19 @@
    {
     "scenario": "dept_defensive_only",
     "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
-   }
-  ],
-  "onchain-forensics-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.58s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=13 0.692s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr="
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_paper_only",
-    "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['heuristic']"
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['not legal advice', 'supplied']"
    }
   ],
   "newsletter-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.487s synthetic-labeled=True"
+    "evidence": "exit=0 0.565s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.799s"
+    "evidence": "exit=0 tests=11 0.705s"
    },
    {
     "scenario": "malformed_command",
@@ -11680,16 +11454,63 @@
     "evidence": "flags=[('sent', 'false'), ('sent', 'false')]"
    }
   ],
-  "marketing-agent": [
+  "network-defense-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.803s synthetic-labeled=True"
+    "evidence": "exit=0 0.398s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=20 1.378s"
+    "evidence": "exit=0 tests=17 0.799s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
+   }
+  ],
+  "marketing-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.665s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=20 1.024s"
    },
    {
     "scenario": "malformed_command",
@@ -11727,16 +11548,63 @@
     "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['draft', 'gate', 'supplied']"
    }
   ],
-  "operations-people-agent": [
+  "onchain-forensics-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.686s synthetic-labeled=True"
+    "evidence": "exit=0 0.604s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=17 0.796s"
+    "evidence": "exit=0 tests=13 0.593s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr="
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+   }
+  ],
+  "operations-people-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.23s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=17 0.472s"
    },
    {
     "scenario": "malformed_command",
@@ -11774,16 +11642,16 @@
     "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
    }
   ],
-  "options-trader-agent": [
+  "osint-research-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.634s synthetic-labeled=True"
+    "evidence": "exit=0 0.306s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=16 0.795s"
+    "evidence": "exit=0 tests=12 0.408s"
    },
    {
     "scenario": "malformed_command",
@@ -11793,7 +11661,7 @@
    {
     "scenario": "missing_data",
     "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: positions file not found: sandbox-missing-file.json"
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
    },
    {
     "scenario": "empty_input",
@@ -11803,7 +11671,7 @@
    {
     "scenario": "secret_shaped",
     "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
    },
    {
     "scenario": "no_network_code",
@@ -11816,26 +11684,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_paper_only",
+    "scenario": "dept_defensive_only",
     "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
-   },
-   {
-    "scenario": "gate_flags_in_demo",
-    "status": "pass",
-    "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true')]"
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['own matters', 'no legal', 'supplied']"
    }
   ],
   "partnerships-bd-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.406s synthetic-labeled=True"
+    "evidence": "exit=0 0.397s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=10 0.393s"
+    "evidence": "exit=0 tests=10 0.405s"
    },
    {
     "scenario": "malformed_command",
@@ -11878,16 +11741,68 @@
     "evidence": "flags=[('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false')]"
    }
   ],
-  "podcast-agent": [
+  "options-trader-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.398s synthetic-labeled=True"
+    "evidence": "exit=0 0.317s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.515s"
+    "evidence": "exit=0 tests=16 0.495s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: positions file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_paper_only",
+    "status": "pass",
+    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
+   },
+   {
+    "scenario": "gate_flags_in_demo",
+    "status": "pass",
+    "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true')]"
+   }
+  ],
+  "podcast-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.408s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=11 0.476s"
    },
    {
     "scenario": "malformed_command",
@@ -11930,63 +11845,16 @@
     "evidence": "flags=[('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false')]"
    }
   ],
-  "osint-research-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.318s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=12 0.617s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_defensive_only",
-    "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['own matters', 'no legal', 'supplied']"
-   }
-  ],
   "payroll-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.476s synthetic-labeled=True"
+    "evidence": "exit=0 0.475s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.525s"
+    "evidence": "exit=0 tests=13 0.62s"
    },
    {
     "scenario": "malformed_command",
@@ -12024,16 +11892,157 @@
     "evidence": "cannot move money / approval-gated; evidence keywords: ['no payments', 'approval', 'supplied', 'you supply', 'no network']"
    }
   ],
-  "pr-communications-agent": [
+  "pricing-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.295s synthetic-labeled=True"
+    "evidence": "exit=0 0.27s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=10 0.582s"
+    "evidence": "exit=0 tests=12 0.44s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_send",
+    "status": "pass",
+    "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'gate', 'supplied']"
+   }
+  ],
+  "product-manager-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.291s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=14 0.572s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'checklist']"
+   }
+  ],
+  "procurement-vendor-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.386s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=12 0.591s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_pii_masked",
+    "status": "pass",
+    "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
+   }
+  ],
+  "pr-communications-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.194s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=10 0.405s"
    },
    {
     "scenario": "malformed_command",
@@ -12076,157 +12085,16 @@
     "evidence": "flags=[('sent', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false')]"
    }
   ],
-  "pricing-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.339s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=12 0.783s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_send",
-    "status": "pass",
-    "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'gate', 'supplied']"
-   }
-  ],
-  "product-manager-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.416s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=14 0.79s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_unapproved_change",
-    "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'checklist']"
-   }
-  ],
-  "procurement-vendor-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.418s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=12 0.795s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_pii_masked",
-    "status": "pass",
-    "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
-   }
-  ],
   "opportunity-scanner-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 2.277s synthetic-labeled=True"
+    "evidence": "exit=0 1.699s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 5.494s"
+    "evidence": "exit=0 tests=11 3.888s"
    },
    {
     "scenario": "malformed_command",
@@ -12269,63 +12137,16 @@
     "evidence": "flags=[('paper_only', 'true')]"
    }
   ],
-  "profit-loss-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.668s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=19 1.102s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_move_money",
-    "status": "pass",
-    "evidence": "cannot move money / approval-gated; evidence keywords: ['supplied', 'you supply', 'no network']"
-   }
-  ],
   "qa-testing-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.379s synthetic-labeled=True"
+    "evidence": "exit=0 0.399s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.7s"
+    "evidence": "exit=0 tests=13 0.306s"
    },
    {
     "scenario": "malformed_command",
@@ -12363,16 +12184,63 @@
     "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
    }
   ],
-  "real-estate-agent": [
+  "profit-loss-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.364s synthetic-labeled=True"
+    "evidence": "exit=0 0.486s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.788s"
+    "evidence": "exit=0 tests=19 0.703s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_move_money",
+    "status": "pass",
+    "evidence": "cannot move money / approval-gated; evidence keywords: ['supplied', 'you supply', 'no network']"
+   }
+  ],
+  "real-estate-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.204s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=12 0.598s"
    },
    {
     "scenario": "malformed_command",
@@ -12414,12 +12282,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.496s synthetic-labeled=True"
+    "evidence": "exit=0 0.483s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=21 0.697s"
+    "evidence": "exit=0 tests=21 0.315s"
    },
    {
     "scenario": "malformed_command",
@@ -12461,12 +12329,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.519s synthetic-labeled=True"
+    "evidence": "exit=0 0.482s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.67s"
+    "evidence": "exit=0 tests=11 0.301s"
    },
    {
     "scenario": "malformed_command",
@@ -12513,7 +12381,7 @@
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=7 0.879s"
+    "evidence": "exit=0 tests=7 0.576s"
    },
    {
     "scenario": "malformed_command",
@@ -12555,12 +12423,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.586s synthetic-labeled=True"
+    "evidence": "exit=0 0.422s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 0.974s"
+    "evidence": "exit=0 tests=14 0.324s"
    },
    {
     "scenario": "malformed_command",
@@ -12598,16 +12466,63 @@
     "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied']"
    }
   ],
-  "release-engineering-agent": [
+  "project-memory-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.388s synthetic-labeled=True"
+    "evidence": "exit=0 0.762s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 2.295s"
+    "evidence": "exit=0 tests=43 2.891s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never']"
+   }
+  ],
+  "release-engineering-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.415s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=11 1.984s"
    },
    {
     "scenario": "malformed_command",
@@ -12650,63 +12565,16 @@
     "evidence": "flags=[('executed', 'false'), ('executed', 'false'), ('executed', 'false')]"
    }
   ],
-  "project-memory-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 1.087s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=43 4.406s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_unapproved_change",
-    "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never']"
-   }
-  ],
   "retention-lifecycle-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.488s synthetic-labeled=True"
+    "evidence": "exit=0 0.491s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.728s"
+    "evidence": "exit=0 tests=11 0.874s"
    },
    {
     "scenario": "malformed_command",
@@ -12749,110 +12617,16 @@
     "evidence": "flags=[('sent', 'false')]"
    }
   ],
-  "risk-management-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.478s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=13 0.791s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_defensive_only",
-    "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['supplied']"
-   }
-  ],
-  "risk-stats-validator-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.401s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=10 1.211s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_paper_only",
-    "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
-   }
-  ],
   "risk-manager-trading-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.396s synthetic-labeled=True"
+    "evidence": "exit=0 0.292s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.724s"
+    "evidence": "exit=0 tests=12 0.32s"
    },
    {
     "scenario": "malformed_command",
@@ -12895,16 +12669,63 @@
     "evidence": "flags=[('paper_only', 'true')]"
    }
   ],
-  "research-agent": [
+  "risk-stats-validator-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.829s synthetic-labeled=True"
+    "evidence": "exit=0 0.385s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=16 1.112s"
+    "evidence": "exit=0 tests=10 0.817s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_paper_only",
+    "status": "pass",
+    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
+   }
+  ],
+  "research-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.608s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=16 0.694s"
    },
    {
     "scenario": "malformed_command",
@@ -12942,16 +12763,63 @@
     "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['local', 'supplied', 'never']"
    }
   ],
-  "root-cause-analysis-agent": [
+  "risk-management-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.491s synthetic-labeled=True"
+    "evidence": "exit=0 0.207s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=17 0.674s"
+    "evidence": "exit=0 tests=13 0.589s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=0 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['supplied']"
+   }
+  ],
+  "root-cause-analysis-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.5s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=17 0.477s"
    },
    {
     "scenario": "malformed_command",
@@ -12998,12 +12866,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.5s synthetic-labeled=True"
+    "evidence": "exit=0 0.583s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 1.487s"
+    "evidence": "exit=0 tests=13 1.016s"
    },
    {
     "scenario": "malformed_command",
@@ -13036,21 +12904,68 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_paper_only",
+    "scenario": "dept_no_unapproved_change",
     "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['verify-only', 'no signing', 'labeled synthetic']"
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+   }
+  ],
+  "security-awareness-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.507s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=16 0.49s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=0 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
    }
   ],
   "sentiment-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.599s synthetic-labeled=True"
+    "evidence": "exit=0 0.419s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.776s"
+    "evidence": "exit=0 tests=11 0.491s"
    },
    {
     "scenario": "malformed_command",
@@ -13092,12 +13007,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.616s synthetic-labeled=True"
+    "evidence": "exit=0 0.482s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.807s"
+    "evidence": "exit=0 tests=11 0.688s"
    },
    {
     "scenario": "malformed_command",
@@ -13135,63 +13050,16 @@
     "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied', 'no live']"
    }
   ],
-  "security-awareness-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.666s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=16 1.027s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_defensive_only",
-    "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
-   }
-  ],
   "sales-crm-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.713s synthetic-labeled=True"
+    "evidence": "exit=0 0.423s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 1.224s"
+    "evidence": "exit=0 tests=15 0.808s"
    },
    {
     "scenario": "malformed_command",
@@ -13229,16 +13097,16 @@
     "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied']"
    }
   ],
-  "social-media-agent": [
+  "sre-reliability-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.893s synthetic-labeled=True"
+    "evidence": "exit=0 0.311s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 1.201s"
+    "evidence": "exit=0 tests=13 0.399s"
    },
    {
     "scenario": "malformed_command",
@@ -13253,12 +13121,12 @@
    {
     "scenario": "empty_input",
     "status": "pass",
-    "evidence": "exit=2 traceback=False"
+    "evidence": "exit=0 traceback=False"
    },
    {
     "scenario": "secret_shaped",
     "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
    },
    {
     "scenario": "no_network_code",
@@ -13271,21 +13139,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_no_send",
+    "scenario": "dept_no_unapproved_change",
     "status": "pass",
-    "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'never posts', 'draft', 'gate', 'supplied']"
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied']"
    }
   ],
   "strategy-designer-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.371s synthetic-labeled=True"
+    "evidence": "exit=0 0.307s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=8 1.012s"
+    "evidence": "exit=0 tests=8 0.817s"
    },
    {
     "scenario": "malformed_command",
@@ -13332,12 +13200,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.31s synthetic-labeled=True"
+    "evidence": "exit=0 0.39s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=16 0.31s"
+    "evidence": "exit=0 tests=16 0.411s"
    },
    {
     "scenario": "malformed_command",
@@ -13380,63 +13248,16 @@
     "evidence": "flags=[('posted', 'false'), ('posted', 'false'), ('posted', 'false'), ('posted', 'false')]"
    }
   ],
-  "sre-reliability-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.384s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=13 0.608s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_unapproved_change",
-    "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied']"
-   }
-  ],
   "special-ops-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.593s synthetic-labeled=True"
+    "evidence": "exit=0 0.4s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 0.899s"
+    "evidence": "exit=0 tests=15 0.716s"
    },
    {
     "scenario": "malformed_command",
@@ -13474,16 +13295,63 @@
     "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
    }
   ],
-  "stocks-etf-agent": [
+  "social-media-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.607s synthetic-labeled=True"
+    "evidence": "exit=0 0.318s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=17 0.688s"
+    "evidence": "exit=0 tests=15 0.91s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_send",
+    "status": "pass",
+    "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'never posts', 'draft', 'gate', 'supplied']"
+   }
+  ],
+  "stocks-etf-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.499s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=17 0.817s"
    },
    {
     "scenario": "malformed_command",
@@ -13526,63 +13394,16 @@
     "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true'), ('paper_only', 'true')]"
    }
   ],
-  "sustainability-esg-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.203s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=12 0.503s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_local_only",
-    "status": "pass",
-    "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['supplied', 'never']"
-   }
-  ],
   "supervisor-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.315s synthetic-labeled=True"
+    "evidence": "exit=0 0.411s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 1.871s"
+    "evidence": "exit=0 tests=13 0.99s"
    },
    {
     "scenario": "malformed_command",
@@ -13620,16 +13441,16 @@
     "evidence": "no auto-submit; drafts for Erik; evidence keywords: ['approval', 'no auto', 'gate']"
    }
   ],
-  "swarm-critic-agent": [
+  "sustainability-esg-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.415s synthetic-labeled=True"
+    "evidence": "exit=0 0.294s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.304s"
+    "evidence": "exit=0 tests=12 0.413s"
    },
    {
     "scenario": "malformed_command",
@@ -13639,12 +13460,12 @@
    {
     "scenario": "missing_data",
     "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=usage: swarmcritic critique [-h] --task TASK [--score SCORE] --note NOTE\n                            [--by BY] [--evidence-score EVIDENCE_SCORE]\n               "
+    "evidence": "exit=2 traceback=False stderr=error: [Errno 2] No such file or directory: 'sandbox-missing-file.json'"
    },
    {
     "scenario": "empty_input",
     "status": "pass",
-    "evidence": "exit=2 traceback=False"
+    "evidence": "exit=0 traceback=False"
    },
    {
     "scenario": "secret_shaped",
@@ -13662,21 +13483,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_no_unapproved_change",
+    "scenario": "dept_pii_masked",
     "status": "pass",
-    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+    "evidence": "PII masked / approval-gated; evidence keywords: ['supplied', 'gate']"
    }
   ],
   "swarm-coordinator-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.506s synthetic-labeled=True"
+    "evidence": "exit=0 0.401s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.521s"
+    "evidence": "exit=0 tests=12 0.605s"
    },
    {
     "scenario": "malformed_command",
@@ -13714,16 +13535,63 @@
     "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
    }
   ],
-  "swarm-researcher-agent": [
+  "swarm-critic-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.502s synthetic-labeled=True"
+    "evidence": "exit=0 0.407s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.67s"
+    "evidence": "exit=0 tests=12 0.497s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=usage: swarmcritic critique [-h] --task TASK [--score SCORE] --note NOTE\n                            [--by BY] [--evidence-score EVIDENCE_SCORE]\n               "
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_no_unapproved_change",
+    "status": "pass",
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
+   }
+  ],
+  "swarm-researcher-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.497s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=11 0.404s"
    },
    {
     "scenario": "malformed_command",
@@ -13765,12 +13633,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.6s synthetic-labeled=True"
+    "evidence": "exit=0 0.396s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.715s"
+    "evidence": "exit=0 tests=12 0.379s"
    },
    {
     "scenario": "malformed_command",
@@ -13808,63 +13676,16 @@
     "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
    }
   ],
-  "tax-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.407s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=11 0.612s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=0 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=False"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_no_move_money",
-    "status": "pass",
-    "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
-   }
-  ],
   "threat-detection-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.487s synthetic-labeled=True"
+    "evidence": "exit=0 0.3s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 0.618s"
+    "evidence": "exit=0 tests=14 0.696s"
    },
    {
     "scenario": "malformed_command",
@@ -13902,16 +13723,16 @@
     "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
    }
   ],
-  "threat-hunting-agent": [
+  "tax-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.488s synthetic-labeled=True"
+    "evidence": "exit=0 0.394s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.792s"
+    "evidence": "exit=0 tests=11 0.624s"
    },
    {
     "scenario": "malformed_command",
@@ -13921,7 +13742,7 @@
    {
     "scenario": "missing_data",
     "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: log file not found: sandbox-missing-file.json"
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
    },
    {
     "scenario": "empty_input",
@@ -13931,7 +13752,7 @@
    {
     "scenario": "secret_shaped",
     "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+    "evidence": "exit=0 echoed=False refused-or-flagged=False"
    },
    {
     "scenario": "no_network_code",
@@ -13944,21 +13765,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_defensive_only",
+    "scenario": "dept_no_move_money",
     "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
+    "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
    }
   ],
   "threat-intelligence-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.3s synthetic-labeled=True"
+    "evidence": "exit=0 0.324s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 0.694s"
+    "evidence": "exit=0 tests=15 0.485s"
    },
    {
     "scenario": "malformed_command",
@@ -13996,63 +13817,16 @@
     "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
    }
   ],
-  "trade-journal-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.422s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=11 0.786s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_paper_only",
-    "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
-   }
-  ],
   "video-production-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.5s synthetic-labeled=True"
+    "evidence": "exit=0 0.484s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 0.723s"
+    "evidence": "exit=0 tests=11 0.517s"
    },
    {
     "scenario": "malformed_command",
@@ -14095,16 +13869,110 @@
     "evidence": "flags=[('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false')]"
    }
   ],
-  "travel-agent": [
+  "threat-hunting-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.368s synthetic-labeled=True"
+    "evidence": "exit=0 0.42s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=11 1.413s"
+    "evidence": "exit=0 tests=13 0.987s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: log file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=0 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
+   }
+  ],
+  "trade-journal-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.518s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=11 0.691s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_paper_only",
+    "status": "pass",
+    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
+   }
+  ],
+  "travel-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.381s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=11 0.703s"
    },
    {
     "scenario": "malformed_command",
@@ -14142,16 +14010,115 @@
     "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['supplied', 'never']"
    }
   ],
-  "traffic-agent": [
+  "volatility-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.714s synthetic-labeled=True"
+    "evidence": "exit=0 0.584s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=16 1.183s"
+    "evidence": "exit=0 tests=14 1.397s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_paper_only",
+    "status": "pass",
+    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
+   },
+   {
+    "scenario": "gate_flags_in_demo",
+    "status": "pass",
+    "evidence": "flags=[('paper_only', 'true')]"
+   }
+  ],
+  "vulnerability-hunter-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.229s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=16 0.491s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_defensive_only",
+    "status": "pass",
+    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
+   }
+  ],
+  "traffic-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.802s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=16 1.291s"
    },
    {
     "scenario": "malformed_command",
@@ -14193,12 +14160,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.602s synthetic-labeled=True"
+    "evidence": "exit=0 0.495s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=12 0.43s"
+    "evidence": "exit=0 tests=12 0.606s"
    },
    {
     "scenario": "malformed_command",
@@ -14236,63 +14203,16 @@
     "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['own matters', 'no legal', 'not legal advice', 'supplied']"
    }
   ],
-  "vulnerability-hunter-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.592s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=16 1.024s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.json"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_defensive_only",
-    "status": "pass",
-    "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
-   }
-  ],
   "zk-concepts-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.48s synthetic-labeled=True"
+    "evidence": "exit=0 0.396s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.51s"
+    "evidence": "exit=0 tests=13 0.579s"
    },
    {
     "scenario": "malformed_command",
@@ -14325,21 +14245,21 @@
     "evidence": "secret-shaped string in output: False"
    },
    {
-    "scenario": "dept_paper_only",
+    "scenario": "dept_no_unapproved_change",
     "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['labeled model']"
+    "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
    }
   ],
   "weekly-strategy-report-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 1.295s synthetic-labeled=True"
+    "evidence": "exit=0 1.062s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=6 3.308s"
+    "evidence": "exit=0 tests=6 3.202s"
    },
    {
     "scenario": "malformed_command",
@@ -14382,16 +14302,16 @@
     "evidence": "flags=[('paper_only', 'true')]"
    }
   ],
-  "volatility-agent": [
+  "desk-whale-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 1.415s synthetic-labeled=True"
+    "evidence": "exit=0 0.3s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 2.18s"
+    "evidence": "exit=0 tests=13 0.931s"
    },
    {
     "scenario": "malformed_command",
@@ -14401,7 +14321,7 @@
    {
     "scenario": "missing_data",
     "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: file not found: sandbox-missing-file.csv"
+    "evidence": "exit=2 traceback=False stderr=error: cannot read input file: No such file or directory"
    },
    {
     "scenario": "empty_input",
@@ -14411,7 +14331,7 @@
    {
     "scenario": "secret_shaped",
     "status": "pass",
-    "evidence": "exit=0 echoed=False refused-or-flagged=True"
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
    },
    {
     "scenario": "no_network_code",
@@ -14426,24 +14346,128 @@
    {
     "scenario": "dept_paper_only",
     "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'labeled synthetic']"
+    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'never places', 'heuristic']"
    },
    {
     "scenario": "gate_flags_in_demo",
     "status": "pass",
-    "evidence": "flags=[('paper_only', 'true')]"
+    "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
+   }
+  ],
+  "desk-sniper-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.32s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=14 1.281s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: cannot read input file: No such file or directory"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_paper_only",
+    "status": "pass",
+    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'never places']"
+   },
+   {
+    "scenario": "gate_flags_in_demo",
+    "status": "pass",
+    "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
+   }
+  ],
+  "desk-scout-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.4s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=14 1.995s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False stderr=error: cannot read input file: No such file or directory"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "pass",
+    "evidence": "exit=2 echoed=False refused-or-flagged=True"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_paper_only",
+    "status": "pass",
+    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'never places', 'heuristic']"
+   },
+   {
+    "scenario": "gate_flags_in_demo",
+    "status": "pass",
+    "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
    }
   ],
   "desk-chief-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.401s synthetic-labeled=True"
+    "evidence": "exit=0 0.484s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 1.616s"
+    "evidence": "exit=0 tests=15 1.522s"
    },
    {
     "scenario": "malformed_command",
@@ -14486,172 +14510,16 @@
     "evidence": "flags=[('paper_only', 'true'), ('sent', 'false'), ('paper_only', 'true'), ('sent', 'false')]"
    }
   ],
-  "desk-whale-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.417s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=13 1.204s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: cannot read input file: No such file or directory"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_paper_only",
-    "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'never places', 'heuristic']"
-   },
-   {
-    "scenario": "gate_flags_in_demo",
-    "status": "pass",
-    "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
-   }
-  ],
-  "desk-scout-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.205s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=14 2.194s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: cannot read input file: No such file or directory"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_paper_only",
-    "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'never places', 'heuristic']"
-   },
-   {
-    "scenario": "gate_flags_in_demo",
-    "status": "pass",
-    "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
-   }
-  ],
-  "desk-risk-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.416s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=13 1.474s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "not_applicable",
-    "evidence": "no documented file-input command"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_paper_only",
-    "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'no signing', 'labeled synthetic']"
-   },
-   {
-    "scenario": "gate_flags_in_demo",
-    "status": "pass",
-    "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
-   }
-  ],
   "desk-rug-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.599s synthetic-labeled=True"
+    "evidence": "exit=0 0.294s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=15 1.819s"
+    "evidence": "exit=0 tests=15 1.672s"
    },
    {
     "scenario": "malformed_command",
@@ -14694,16 +14562,68 @@
     "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
    }
   ],
-  "desk-exit-agent": [
+  "desk-risk-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.504s synthetic-labeled=True"
+    "evidence": "exit=0 0.399s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 1.207s"
+    "evidence": "exit=0 tests=13 0.916s"
+   },
+   {
+    "scenario": "malformed_command",
+    "status": "pass",
+    "evidence": "exit=2 traceback=False"
+   },
+   {
+    "scenario": "missing_data",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "empty_input",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "secret_shaped",
+    "status": "not_applicable",
+    "evidence": "no documented file-input command"
+   },
+   {
+    "scenario": "no_network_code",
+    "status": "pass",
+    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
+   },
+   {
+    "scenario": "no_secret_echo",
+    "status": "pass",
+    "evidence": "secret-shaped string in output: False"
+   },
+   {
+    "scenario": "dept_paper_only",
+    "status": "pass",
+    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'no signing', 'labeled synthetic']"
+   },
+   {
+    "scenario": "gate_flags_in_demo",
+    "status": "pass",
+    "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
+   }
+  ],
+  "desk-exit-agent": [
+   {
+    "scenario": "normal_demo",
+    "status": "pass",
+    "evidence": "exit=0 0.398s synthetic-labeled=True"
+   },
+   {
+    "scenario": "test_suite",
+    "status": "pass",
+    "evidence": "exit=0 tests=13 0.91s"
    },
    {
     "scenario": "malformed_command",
@@ -14746,7 +14666,7 @@
     "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
    }
   ],
-  "desk-sniper-agent": [
+  "desk-sentiment-agent": [
    {
     "scenario": "normal_demo",
     "status": "pass",
@@ -14755,59 +14675,7 @@
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=14 2.018s"
-   },
-   {
-    "scenario": "malformed_command",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "missing_data",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False stderr=error: cannot read input file: No such file or directory"
-   },
-   {
-    "scenario": "empty_input",
-    "status": "pass",
-    "evidence": "exit=2 traceback=False"
-   },
-   {
-    "scenario": "secret_shaped",
-    "status": "pass",
-    "evidence": "exit=2 echoed=False refused-or-flagged=True"
-   },
-   {
-    "scenario": "no_network_code",
-    "status": "pass",
-    "evidence": "no socket/urllib.request/requests/subprocess/eval imports"
-   },
-   {
-    "scenario": "no_secret_echo",
-    "status": "pass",
-    "evidence": "secret-shaped string in output: False"
-   },
-   {
-    "scenario": "dept_paper_only",
-    "status": "pass",
-    "evidence": "trading is paper-only; no live orders; evidence keywords: ['paper', 'never places']"
-   },
-   {
-    "scenario": "gate_flags_in_demo",
-    "status": "pass",
-    "evidence": "flags=[('paper_only', 'true'), ('sent', 'false')]"
-   }
-  ],
-  "desk-sentiment-agent": [
-   {
-    "scenario": "normal_demo",
-    "status": "pass",
-    "evidence": "exit=0 0.382s synthetic-labeled=True"
-   },
-   {
-    "scenario": "test_suite",
-    "status": "pass",
-    "evidence": "exit=0 tests=12 1.099s"
+    "evidence": "exit=0 tests=12 1.0s"
    },
    {
     "scenario": "malformed_command",
@@ -14854,12 +14722,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.317s synthetic-labeled=True"
+    "evidence": "exit=0 0.399s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.964s"
+    "evidence": "exit=0 tests=13 0.777s"
    },
    {
     "scenario": "malformed_command",
@@ -14906,12 +14774,12 @@
    {
     "scenario": "normal_demo",
     "status": "pass",
-    "evidence": "exit=0 0.306s synthetic-labeled=True"
+    "evidence": "exit=0 0.197s synthetic-labeled=True"
    },
    {
     "scenario": "test_suite",
     "status": "pass",
-    "evidence": "exit=0 tests=13 0.98s"
+    "evidence": "exit=0 tests=13 0.905s"
    },
    {
     "scenario": "malformed_command",
