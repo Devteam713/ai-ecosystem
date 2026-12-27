@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-27T06:04:08Z",
+ "generated_at": "2026-12-27T06:12:58Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-27 06:01 ",
@@ -809,7 +809,7 @@
    "live_connector": "sandbox",
    "live_note": "learning state from fleet-state",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -1499,17 +1499,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC history as backtest input",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49222.1,
-      "ETH": 1577.6,
-      "SOL": 59.91
+      "BTC": 49182.8,
+      "ETH": 1575.8,
+      "SOL": 59.88
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49222.1,
+     "btc_last_close": 49182.8,
      "paper_only": true,
      "agent_ran": true
     },
@@ -2223,7 +2223,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet + supervision state as strategy input",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -2487,7 +2487,7 @@
    "live_connector": "mail+calendar",
    "live_note": "unread count + next-7d event count; titles withheld",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "mail + calendar (counts only)",
@@ -3033,7 +3033,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet context signals from supervision state",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -3162,17 +3162,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC/ETH/SOL prices + OHLC stats; paper only",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49222.1,
-      "ETH": 1577.6,
-      "SOL": 59.91
+      "BTC": 49182.8,
+      "ETH": 1575.8,
+      "SOL": 59.88
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49222.1,
+     "btc_last_close": 49182.8,
      "paper_only": true,
      "agent_ran": true
     },
@@ -5127,7 +5127,7 @@
    "live_connector": "github",
    "live_note": "repo docs inventory/freshness",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -5454,7 +5454,7 @@
    "live_connector": "github",
    "live_note": "ai-ecosystem repo scan + open PR/issue counts",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -5694,7 +5694,7 @@
    "live_connector": "calendar",
    "live_note": "schedule load counts; booking drafts only",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -5819,7 +5819,7 @@
    "live_connector": "calendar",
    "live_note": "next-7d events normalized; titles withheld from public feed",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -5941,7 +5941,7 @@
    "live_connector": "calendar",
    "live_note": "event counts only; no family details in feed",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -6047,7 +6047,7 @@
    "live_connector": "bank-data",
    "live_note": "read-only CFO brief; public summary redacted to coverage/status",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -7765,7 +7765,7 @@
    "live_connector": "hosting",
    "live_note": "deployment health snapshot; drafts only",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -8459,7 +8459,7 @@
    "live_connector": "sandbox",
    "live_note": "curriculum state from learning core",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -8709,17 +8709,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC daily OHLC regime/levels",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49222.1,
-      "ETH": 1577.6,
-      "SOL": 59.91
+      "BTC": 49182.8,
+      "ETH": 1575.8,
+      "SOL": 59.88
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49222.1,
+     "btc_last_close": 49182.8,
      "paper_only": true,
      "agent_ran": true
     },
@@ -10688,7 +10688,7 @@
    "live_connector": "github",
    "live_note": "datapack drift vs repo docs",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -10812,7 +10812,7 @@
    "live_connector": "github",
    "live_note": "repo test/CI surface from GitHub + sandbox results",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -11277,7 +11277,7 @@
    "live_connector": "sandbox",
    "live_note": "agent registry from fleet index",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -11393,7 +11393,7 @@
    "live_connector": "bank-data",
    "live_note": "advisor brief over bank data + manual store; redacted summary",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -11515,7 +11515,7 @@
    "live_connector": "github",
    "live_note": "latest commits/releases of ai-ecosystem",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -11997,17 +11997,17 @@
    "live_connector": "kraken-public",
    "live_note": "live prices into paper risk checks; no orders",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49222.1,
-      "ETH": 1577.6,
-      "SOL": 59.91
+      "BTC": 49182.8,
+      "ETH": 1575.8,
+      "SOL": 59.88
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49222.1,
+     "btc_last_close": 49182.8,
      "paper_only": true,
      "agent_ran": true
     },
@@ -13155,7 +13155,7 @@
    "live_connector": "hosting",
    "live_note": "deployment status counts; no infra changes",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -13273,7 +13273,7 @@
    "live_connector": "hosting",
    "live_note": "deployment state into status draft; never posts",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -13630,7 +13630,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet registry/health from supervision state",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -14648,7 +14648,7 @@
    "live_connector": "cisa-kev",
    "live_note": "KEV entries as intel register input",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV catalog (public)",
@@ -15242,17 +15242,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC realized volatility",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49222.1,
-      "ETH": 1577.6,
-      "SOL": 59.91
+      "BTC": 49182.8,
+      "ETH": 1575.8,
+      "SOL": 59.88
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49222.1,
+     "btc_last_close": 49182.8,
      "paper_only": true,
      "agent_ran": true
     },
@@ -15382,7 +15382,7 @@
    "live_connector": "cisa-kev",
    "live_note": "real KEV catalog into intake/queue",
    "last_live_run": {
-    "at": "2026-12-27T06:02:18Z",
+    "at": "2026-12-27T06:11:53Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV catalog (public)",
@@ -15687,7 +15687,7 @@
   }
  ],
  "live_connectors": {
-  "generated_at": "2026-12-27T06:02:18Z",
+  "generated_at": "2026-12-27T06:11:53Z",
   "counts": {
    "live": 27,
    "gated": 29,
@@ -40144,407 +40144,407 @@
   "date": "2026-12-27",
   "journal": [
    {
-    "ts": 1798345290,
+    "ts": 1798351804,
     "type": "evaluation",
     "symbol": "1SOL",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "c2a2087ce521dd31"
+    "hash": "cb96433911d38ec4"
    },
    {
-    "ts": 1798345292,
+    "ts": 1798351814,
     "type": "evaluation",
     "symbol": "ZOGE",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "7c5a3d1591cb1aba"
+    "hash": "74d448bc1c02dec6"
    },
    {
-    "ts": 1798345294,
+    "ts": 1798351814,
     "type": "evaluation",
     "symbol": "$1PILLY",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "d29c8e7c27f40b0f"
+    "hash": "38bda8aac990cd64"
    },
    {
-    "ts": 1798345294,
+    "ts": 1798351814,
     "type": "evaluation",
     "symbol": "$250",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "e521f0f5e4ce136e"
+    "hash": "33183f2631c832ab"
    },
    {
-    "ts": 1798345294,
+    "ts": 1798351814,
     "type": "evaluation",
     "symbol": "Memecoin",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "f69a504211439c1c"
+    "hash": "c6d652deee16bc81"
    },
    {
-    "ts": 1798345294,
+    "ts": 1798351814,
     "type": "evaluation",
     "symbol": "IDYL",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "1a342de906f3a21d"
+    "hash": "1b2747022bce389f"
    },
    {
-    "ts": 1798345294,
-    "type": "evaluation",
-    "symbol": "BABYKEK",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "08e36c679cb96b48"
-   },
-   {
-    "ts": 1798345294,
-    "type": "evaluation",
-    "symbol": "BABYZOGE",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "7ef21c569b7cfca2"
-   },
-   {
-    "ts": 1798345294,
-    "type": "evaluation",
-    "symbol": "BUNO",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "1aaa2fa0d886ad9e"
-   },
-   {
-    "ts": 1798345294,
+    "ts": 1798351814,
     "type": "evaluation",
     "symbol": "GOAT",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "898fb684cbc219aa"
+    "hash": "b1529851e3f56780"
    },
    {
-    "ts": 1798345296,
+    "ts": 1798351814,
+    "type": "evaluation",
+    "symbol": "BABYKEK",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "fc4c1586d279fb6b"
+   },
+   {
+    "ts": 1798351814,
+    "type": "evaluation",
+    "symbol": "BUNO",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "a4ab4c3ff4d05689"
+   },
+   {
+    "ts": 1798351825,
     "type": "evaluation",
     "symbol": "three",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "b83389c93f0e741e"
+    "hash": "b655db5c3f82244d"
    },
    {
-    "ts": 1798345296,
+    "ts": 1798351825,
     "type": "evaluation",
     "symbol": "EVISA",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "d579a8749f05d4fe"
+    "hash": "dd47a4f264b993e7"
    },
    {
-    "ts": 1798345296,
-    "type": "evaluation",
-    "symbol": "Ultron",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "5cb0268d79e470a1"
-   },
-   {
-    "ts": 1798345296,
+    "ts": 1798351825,
     "type": "evaluation",
     "symbol": "JOBS",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "8f16d3f4e2bc93a0"
+    "hash": "da08c22b1c8bf77e"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351835,
     "type": "evaluation",
     "symbol": "CBUCKS",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "a9f257af6d361e02"
+    "hash": "0e28aeadea744171"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351835,
     "type": "evaluation",
     "symbol": "AXQ",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "2fa3b87950013f8c"
+    "hash": "f65e31d1e64e56fe"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351835,
     "type": "evaluation",
     "symbol": "MKI",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "2ef53db1bf38974f"
+    "hash": "94fe9f83f021c70d"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351835,
     "type": "evaluation",
-    "symbol": "GME",
+    "symbol": "MEMET",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "335ea09ad47ca19f"
+    "hash": "3dbf9483dd68137d"
    },
    {
-    "ts": 1798345299,
-    "type": "evaluation",
-    "symbol": "PEPE++",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "ef3792a2e368ae24"
-   },
-   {
-    "ts": 1798345299,
+    "ts": 1798351835,
     "type": "evaluation",
     "symbol": "Rogalik",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "66c51b889e89ee26"
+    "hash": "d6496862628bc4ae"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "KING",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "72da91eacc7bd286"
+   },
+   {
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "E=MC\u00b2",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "db11e9a2415fa80a"
+   },
+   {
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "SCOUTRA",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "13e6ff42717be550"
+   },
+   {
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "BABYGROK",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "eb5678b0e5c1468c"
+   },
+   {
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "QGLOW",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "72d096554b765975"
+   },
+   {
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "mewzilla",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "3bbbbef6fe7d8954"
+   },
+   {
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "BUNKER",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "97aaf6a56f6c18fc"
+   },
+   {
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "GME",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "99b82c732d3d0087"
+   },
+   {
+    "ts": 1798351835,
+    "type": "evaluation",
+    "symbol": "PEPE++",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "9d2e5d9a035cfd1e"
+   },
+   {
+    "ts": 1798351845,
+    "type": "evaluation",
+    "symbol": "Rogalik",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "71d329a4c38a5e08"
+   },
+   {
+    "ts": 1798351845,
     "type": "evaluation",
     "symbol": "PLUG",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "7dcf6ce41e0b61d0"
+    "hash": "92bab00dd11ce547"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351845,
     "type": "evaluation",
     "symbol": "HCAT",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "69f46b9343f67e8a"
+    "hash": "3966f6a578de623b"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351845,
     "type": "evaluation",
     "symbol": "drosophila",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "34ec850d737c3cc1"
+    "hash": "6f1be43311d43738"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351845,
     "type": "evaluation",
     "symbol": "ROLLY",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "31d239967b9ffd7b"
+    "hash": "b87c31fa34dc4863"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351851,
     "type": "evaluation",
     "symbol": "Hedwig",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "fbf9b758b0616239"
+    "hash": "546d53c454a7ff84"
    },
    {
-    "ts": 1798345299,
+    "ts": 1798351853,
     "type": "evaluation",
     "symbol": "$250",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "01e8e667bd0c6836"
+    "hash": "0b7e1f4138885f5a"
    },
    {
-    "ts": 1798345301,
+    "ts": 1798351856,
     "type": "evaluation",
     "symbol": "LEAN",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "a5ec7fa4b491535a"
+    "hash": "bf80b76dd4247b75"
    },
    {
-    "ts": 1798345301,
+    "ts": 1798351856,
     "type": "evaluation",
     "symbol": "ALTS",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "d9edcfc59a36047d"
+    "hash": "dd62c98ffbe61967"
    },
    {
-    "ts": 1798345301,
+    "ts": 1798351856,
     "type": "evaluation",
     "symbol": "$1",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "f935978a004b607e"
+    "hash": "91138d5448f5e656"
    },
    {
-    "ts": 1798345301,
+    "ts": 1798351856,
     "type": "evaluation",
     "symbol": "ANYONE",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "dd82a3ccc2d6e0fe"
+    "hash": "b23d01c7ab4777ca"
    },
    {
-    "ts": 1798345301,
+    "ts": 1798351856,
     "type": "evaluation",
     "symbol": "Bullyear",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "1eef6f8306924a9f"
+    "hash": "b34877d148a23b5e"
    },
    {
-    "ts": 1798345301,
+    "ts": 1798351856,
     "type": "evaluation",
     "symbol": "OFFLINE",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "3dcc339e4ec996e3"
+    "hash": "7b4ba864a711b85f"
    },
    {
-    "ts": 1798345301,
+    "ts": 1798351856,
     "type": "evaluation",
     "symbol": "sapijiju",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "f92c70299a91d8ca"
-   },
-   {
-    "ts": 1798345301,
-    "type": "evaluation",
-    "symbol": "QPUMP",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "f2b9e674c6200de8"
-   },
-   {
-    "ts": 1798345301,
-    "type": "evaluation",
-    "symbol": "TIME",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "85099f2711a998d4"
-   },
-   {
-    "ts": 1798345301,
-    "type": "evaluation",
-    "symbol": "SLUT",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "a149c0bc1f54976c"
-   },
-   {
-    "ts": 1798345301,
-    "type": "evaluation",
-    "symbol": "NEBARI",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "f43426ced06ad575"
-   },
-   {
-    "ts": 1798345301,
-    "type": "evaluation",
-    "symbol": "CatCursor",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "31935484321d9f39"
-   },
-   {
-    "ts": 1798345301,
-    "type": "evaluation",
-    "symbol": "2027",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "8b3f278c7f74582e"
-   },
-   {
-    "ts": 1798345301,
-    "type": "evaluation",
-    "symbol": "DIH",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "e0693ad1817229e8"
+    "hash": "fd49b2116e466e3d"
    }
   ],
-  "journal_entries": 241,
+  "journal_entries": 281,
   "note": "Paper portfolio, simulated fills, no real money. Entry scan every 2h, exit watch every 30m."
  }
 }
