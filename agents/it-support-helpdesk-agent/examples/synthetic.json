@@ -1,0 +1,54 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample tickets - invented, no requester identities.",
+  "tickets": [
+    {
+      "id": "HD-001",
+      "category": "network",
+      "priority": "critical",
+      "status": "open",
+      "age_hours": 30,
+      "sla_hours": 8
+    },
+    {
+      "id": "HD-002",
+      "category": "software_install",
+      "priority": "medium",
+      "status": "open",
+      "age_hours": 20,
+      "sla_hours": 24
+    },
+    {
+      "id": "HD-003",
+      "category": "printer",
+      "priority": "low",
+      "status": "resolved",
+      "resolution_hours": 4,
+      "sla_hours": 24
+    },
+    {
+      "id": "HD-004",
+      "category": "printer",
+      "priority": "low",
+      "status": "resolved",
+      "resolution_hours": 6,
+      "sla_hours": 24
+    },
+    {
+      "id": "HD-005",
+      "category": "printer",
+      "priority": "medium",
+      "status": "resolved",
+      "resolution_hours": 30,
+      "sla_hours": 24
+    },
+    {
+      "id": "HD-006",
+      "category": "account_access",
+      "priority": "high",
+      "status": "open",
+      "age_hours": 2,
+      "sla_hours": 4
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample crypto inventory metadata - invented, no key material.",
+  "crypto_assets": [
+    {
+      "id": "CRY-001",
+      "system": "API TLS",
+      "algorithm": "ecdsa",
+      "key_size_bits": 256,
+      "purpose": "tls",
+      "owner": "synthetic-owner-a",
+      "key_reference": "synthetic-ref-1",
+      "rotation_due": "2027-06-01",
+      "criticality": "critical"
+    },
+    {
+      "id": "CRY-002",
+      "system": "Legacy checksum",
+      "algorithm": "md5",
+      "purpose": "integrity",
+      "owner": "synthetic-owner-b",
+      "key_reference": "synthetic-ref-2",
+      "rotation_due": "2027-01-01",
+      "criticality": "medium"
+    },
+    {
+      "id": "CRY-003",
+      "system": "Backup encryption",
+      "algorithm": "aes-256-gcm",
+      "key_size_bits": 256,
+      "purpose": "encryption at rest",
+      "owner": "synthetic-owner-a",
+      "key_reference": "synthetic-ref-3",
+      "rotation_due": "2026-11-01",
+      "criticality": "high"
+    },
+    {
+      "id": "CRY-004",
+      "system": "Webhook signing",
+      "algorithm": "hmac-sha256",
+      "purpose": "signing",
+      "owner": "synthetic-owner-c",
+      "key_reference": "synthetic-ref-4",
+      "rotation_due": "2027-01-10",
+      "criticality": "high"
+    },
+    {
+      "id": "CRY-005",
+      "system": "Old VPN",
+      "algorithm": "rsa",
+      "key_size_bits": 1024,
+      "purpose": "key exchange",
+      "owner": "synthetic-owner-b",
+      "key_reference": "synthetic-ref-5",
+      "rotation_due": "2027-03-01",
+      "criticality": "high"
+    },
+    {
+      "id": "CRY-006",
+      "system": "Unknown store",
+      "algorithm": "aes-128-ecb"
+    }
+  ]
+}

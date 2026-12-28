@@ -1,0 +1,81 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample reports - invented, not Erik's data.",
+  "reward_policy": {
+    "critical": [
+      1000,
+      3000
+    ],
+    "high": [
+      500,
+      1000
+    ],
+    "medium": [
+      100,
+      500
+    ],
+    "low": [
+      25,
+      100
+    ],
+    "info": [
+      0,
+      0
+    ]
+  },
+  "reports": [
+    {
+      "id": "BB-001",
+      "title": "Auth bypass on login",
+      "asset": "app.example",
+      "asset_in_scope": true,
+      "cvss": 9.1,
+      "status": "new",
+      "submitted": "2026-12-20"
+    },
+    {
+      "id": "BB-002",
+      "title": "Auth bypass on login",
+      "asset": "app.example",
+      "asset_in_scope": true,
+      "cvss": 9.1,
+      "status": "new",
+      "submitted": "2026-12-21"
+    },
+    {
+      "id": "BB-003",
+      "title": "Issue on third party site",
+      "asset": "other.example",
+      "asset_in_scope": false,
+      "severity": "high",
+      "status": "new",
+      "submitted": "2026-12-22"
+    },
+    {
+      "id": "BB-004",
+      "title": "Unrated report",
+      "asset": "app.example",
+      "asset_in_scope": true,
+      "status": "new",
+      "submitted": "2026-12-23"
+    },
+    {
+      "id": "BB-005",
+      "title": "Stored XSS in profile",
+      "asset": "app.example",
+      "asset_in_scope": true,
+      "severity": "medium",
+      "status": "triaged",
+      "submitted": "2026-11-01"
+    },
+    {
+      "id": "BB-006",
+      "title": "Missing header",
+      "asset": "app.example",
+      "asset_in_scope": true,
+      "severity": "info",
+      "status": "closed",
+      "submitted": "2026-12-01"
+    }
+  ]
+}

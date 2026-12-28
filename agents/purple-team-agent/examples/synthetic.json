@@ -1,0 +1,67 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample exercises - invented, not Erik's data.",
+  "exercises": [
+    {
+      "id": "PT-001",
+      "title": "Identity exercise",
+      "status": "completed",
+      "authorization_ref": "synthetic-auth-1",
+      "exercise_date": "2026-12-01",
+      "planned_techniques": 20,
+      "detected": 17,
+      "prevented": 8,
+      "mean_time_to_detect_min": 25,
+      "lessons_total": 4,
+      "lessons_closed": 4
+    },
+    {
+      "id": "PT-002",
+      "title": "Cloud exercise",
+      "status": "completed",
+      "authorization_ref": "synthetic-auth-2",
+      "exercise_date": "2026-12-05",
+      "planned_techniques": 20,
+      "detected": 9,
+      "prevented": 2,
+      "mean_time_to_detect_min": 180,
+      "lessons_total": 6,
+      "lessons_closed": 1
+    },
+    {
+      "id": "PT-003",
+      "title": "Unreferenced exercise",
+      "status": "completed",
+      "planned_techniques": 10,
+      "detected": 10,
+      "prevented": 5,
+      "lessons_total": 0,
+      "lessons_closed": 0
+    },
+    {
+      "id": "PT-004",
+      "title": "Endpoint exercise",
+      "status": "completed",
+      "authorization_ref": "synthetic-auth-4",
+      "planned_techniques": 12,
+      "detected": 12,
+      "prevented": 6,
+      "mean_time_to_detect_min": 10,
+      "lessons_total": 3,
+      "lessons_closed": 0
+    },
+    {
+      "id": "PT-005",
+      "title": "Counts missing exercise",
+      "status": "completed",
+      "authorization_ref": "synthetic-auth-5"
+    },
+    {
+      "id": "PT-006",
+      "title": "Planned exercise",
+      "status": "planned",
+      "authorization_ref": "synthetic-auth-6",
+      "planned_techniques": 15
+    }
+  ]
+}

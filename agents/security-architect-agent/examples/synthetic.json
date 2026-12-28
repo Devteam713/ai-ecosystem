@@ -1,0 +1,96 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample design records - invented, not Erik's data.",
+  "components": [
+    {
+      "id": "ARC-001",
+      "name": "API gateway",
+      "asset_criticality": "critical",
+      "data_classification": "confidential",
+      "trust_boundaries": [
+        "internet-edge"
+      ],
+      "stride_covered": [
+        "spoofing",
+        "tampering",
+        "repudiation",
+        "information_disclosure",
+        "denial_of_service",
+        "elevation_of_privilege"
+      ],
+      "threats_identified": 14,
+      "threats_mitigated": 13,
+      "review_due": "2027-03-01"
+    },
+    {
+      "id": "ARC-002",
+      "name": "Billing worker",
+      "asset_criticality": "high",
+      "data_classification": "restricted",
+      "trust_boundaries": [
+        "internal"
+      ],
+      "stride_covered": [
+        "spoofing",
+        "tampering"
+      ],
+      "threats_identified": 9,
+      "threats_mitigated": 3,
+      "review_due": "2026-12-01"
+    },
+    {
+      "id": "ARC-003",
+      "name": "Public site",
+      "asset_criticality": "medium",
+      "data_classification": "public",
+      "trust_boundaries": [
+        "internet-edge"
+      ],
+      "stride_covered": [
+        "tampering",
+        "denial_of_service",
+        "information_disclosure"
+      ],
+      "threats_identified": 5,
+      "threats_mitigated": 5,
+      "review_due": "2027-01-10"
+    },
+    {
+      "id": "ARC-004",
+      "name": "Admin console",
+      "asset_criticality": "critical",
+      "stride_covered": [
+        "spoofing"
+      ],
+      "threats_identified": 7
+    },
+    {
+      "id": "ARC-005",
+      "name": "Legacy importer",
+      "asset_criticality": "low",
+      "data_classification": "internal",
+      "trust_boundaries": [
+        "internal"
+      ],
+      "stride_covered": [
+        "spoofing",
+        "tampering",
+        "repudiation",
+        "information_disclosure",
+        "denial_of_service",
+        "elevation_of_privilege",
+        "made_up_category"
+      ],
+      "threats_identified": 2,
+      "threats_mitigated": 2,
+      "review_due": "2027-06-01"
+    },
+    {
+      "id": "ARC-006",
+      "name": "Retired service",
+      "status": "retired",
+      "asset_criticality": "high",
+      "review_due": "2026-01-01"
+    }
+  ]
+}

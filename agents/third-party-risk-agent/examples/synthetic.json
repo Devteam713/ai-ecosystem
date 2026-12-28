@@ -1,0 +1,72 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample vendors - invented, not Erik's data.",
+  "vendors": [
+    {
+      "id": "VEN-001",
+      "name": "Synthetic Cloud Host",
+      "criticality": "critical",
+      "data_access": "restricted",
+      "answers_completed": 48,
+      "answers_total": 50,
+      "questionnaire_score": 92,
+      "certifications": [
+        {
+          "name": "SOC 2 (supplied claim)",
+          "expires": "2027-06-01"
+        }
+      ],
+      "next_assessment_due": "2027-03-01"
+    },
+    {
+      "id": "VEN-002",
+      "name": "Synthetic Analytics",
+      "criticality": "high",
+      "data_access": "confidential",
+      "answers_completed": 20,
+      "answers_total": 50,
+      "questionnaire_score": 45,
+      "next_assessment_due": "2027-02-01"
+    },
+    {
+      "id": "VEN-003",
+      "name": "Synthetic Support Tool",
+      "criticality": "medium",
+      "data_access": "internal",
+      "answers_completed": 40,
+      "answers_total": 40,
+      "questionnaire_score": 80,
+      "next_assessment_due": "2026-11-01"
+    },
+    {
+      "id": "VEN-004",
+      "name": "Synthetic Payments",
+      "criticality": "critical",
+      "data_access": "restricted",
+      "answers_completed": 45,
+      "answers_total": 50,
+      "questionnaire_score": 88,
+      "certifications": [
+        {
+          "name": "PCI DSS (supplied claim)",
+          "expires": "2026-10-01"
+        }
+      ],
+      "next_assessment_due": "2027-01-15"
+    },
+    {
+      "id": "VEN-005",
+      "name": "Synthetic Unknown Vendor"
+    },
+    {
+      "id": "VEN-006",
+      "name": "Synthetic Office Supplier",
+      "criticality": "low",
+      "data_access": "public",
+      "answers_completed": 10,
+      "answers_total": 10,
+      "questionnaire_score": 95,
+      "next_assessment_due": "2027-09-01"
+    }
+  ]
+}

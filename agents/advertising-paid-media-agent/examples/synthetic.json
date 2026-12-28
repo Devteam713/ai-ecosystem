@@ -1,0 +1,68 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample campaign metrics - invented, not Erik's data.",
+  "campaigns": [
+    {
+      "id": "AD-001",
+      "name": "Synthetic Search A",
+      "channel": "search",
+      "status": "active",
+      "spend": 1000,
+      "impressions": 20000,
+      "clicks": 800,
+      "conversions": 80,
+      "revenue": 4000
+    },
+    {
+      "id": "AD-002",
+      "name": "Synthetic Social B",
+      "channel": "social",
+      "status": "active",
+      "spend": 600,
+      "impressions": 50000,
+      "clicks": 300,
+      "conversions": 0,
+      "revenue": 0
+    },
+    {
+      "id": "AD-003",
+      "name": "Synthetic Display C",
+      "channel": "display",
+      "status": "active",
+      "spend": 400,
+      "impressions": 100000,
+      "clicks": 200,
+      "conversions": 4,
+      "revenue": 200
+    },
+    {
+      "id": "AD-004",
+      "name": "Synthetic Search D",
+      "channel": "search",
+      "status": "active",
+      "spend": 500,
+      "impressions": 10000,
+      "clicks": 400,
+      "conversions": 20
+    },
+    {
+      "id": "AD-005",
+      "name": "Synthetic Video E",
+      "channel": "video",
+      "status": "active",
+      "spend": 300,
+      "impressions": 30000
+    },
+    {
+      "id": "AD-006",
+      "name": "Synthetic Social F",
+      "channel": "social",
+      "status": "paused",
+      "spend": 200,
+      "impressions": 8000,
+      "clicks": 160,
+      "conversions": 8,
+      "revenue": 640
+    }
+  ]
+}

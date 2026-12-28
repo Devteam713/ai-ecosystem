@@ -1,0 +1,66 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample document metadata - invented, no contents.",
+  "documents": [
+    {
+      "id": "KB-001",
+      "title": "Onboarding guide",
+      "owner": "synthetic-owner-a",
+      "tags": [
+        "people",
+        "onboarding"
+      ],
+      "last_reviewed": "2026-11-01",
+      "review_interval_days": 180,
+      "status": "published"
+    },
+    {
+      "id": "KB-002",
+      "title": "Old pricing notes",
+      "owner": "synthetic-owner-b",
+      "tags": [
+        "pricing"
+      ],
+      "last_reviewed": "2025-06-01",
+      "review_interval_days": 180,
+      "status": "published"
+    },
+    {
+      "id": "KB-003",
+      "title": "Untagged draft",
+      "last_reviewed": "2026-12-01",
+      "status": "draft"
+    },
+    {
+      "id": "KB-004",
+      "title": "Onboarding guide",
+      "owner": "synthetic-owner-c",
+      "tags": [
+        "people"
+      ],
+      "last_reviewed": "2026-10-01",
+      "review_interval_days": 180,
+      "status": "published"
+    },
+    {
+      "id": "KB-005",
+      "title": "Mystery page",
+      "owner": "synthetic-owner-a",
+      "tags": [
+        "misc"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "KB-006",
+      "title": "Support playbook",
+      "owner": "synthetic-owner-b",
+      "tags": [
+        "support"
+      ],
+      "last_reviewed": "2026-07-15",
+      "review_interval_days": 180,
+      "status": "published"
+    }
+  ]
+}

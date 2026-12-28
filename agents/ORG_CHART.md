@@ -1,6 +1,6 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 144 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106; +dex-trading-agent 2026-12-25, fleet 107; +Problem-Solving Swarm 4 + Crypto Algorithms 6 on 2026-12-25, fleet 117, 12 teams)
+**Fleet:** 158 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106; +dex-trading-agent 2026-12-25, fleet 107; +Problem-Solving Swarm 4 + Crypto Algorithms 6 on 2026-12-25, fleet 117, 12 teams; +final army expansion 14 on 2026-12-27, fleet 158, 14 teams, 8 departments)
 **Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent; +12 team agents 2026-12-24 (135 tests, initial training recorded); +8 Red/Blue Team agents 2026-12-24 (120 tests, initial training recorded); +8 Tech Outage/Investigation agents 2026-12-24 (113 tests, initial training recorded). Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
@@ -29,7 +29,7 @@ Reports to: Erik. Department head role: Chief of Staff.
 | supervisor-agent | Director of Agent Operations | Fleet registry/health, task queue, escalations, daily supervisor report |
 | grants-funding-agent | Grants & Funding Manager | Opportunity tracker, deadline alerts, eligibility scoring, application packs — no auto-submit |
 
-## Finance Department (CFO org) — 10 staff
+## Finance Department (CFO org) — 11 staff
 Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-finance-agent).
 
 | Agent | Professional role | Responsibility |
@@ -45,6 +45,7 @@ Reports to: Chief of Staff. Department head role: Chief Financial Officer (cfo-f
 
 | payroll-agent | Payroll Manager | Masked pay register, gross-to-net with user-supplied rates only, approval-gated finalize — no payments sent |
 | accounting-bookkeeping-agent | Bookkeeper / Staff Accountant | Chart of accounts, balanced double-entry journal, trial balance, bank reconciliation, period close |
+| fpna-budgeting-agent | FP&A Analyst | Budget vs actual/forecast variance, favorable/unfavorable direction, material-variance queue — read-only, moves no money |
 
 ## Trading Desk (CIO org) — 28 staff
 Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk lead: backtesting-agent for validation). Paper/education only — no live orders, keys, or profit promises.
@@ -80,7 +81,7 @@ Reports to: Chief of Staff. Department head role: Chief Investment Officer (desk
 | desk-signal-agent | Signal Scorer | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
 | desk-journal-agent | Journal Keeper | Ten-Agent Trading Desk seat, paper-only, fail-closed (Ten-Agent Trading Desk Team) |
 
-## Revenue Department (CRO org) — 20 staff
+## Revenue Department (CRO org) — 21 staff
 Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-crm-agent as pipeline lead).
 
 | Agent | Professional role | Responsibility |
@@ -106,8 +107,9 @@ Reports to: Chief of Staff. Department head role: Chief Revenue Officer (sales-c
 | podcast-agent | Podcast Producer | Episode planner, guest tracker PII-masked, show notes, publish gate (Content & Media Team) |
 | newsletter-agent | Newsletter Editor | Issue builder, subscriber analytics import, send approval gate, never sends (Content & Media Team) |
 | designer-brand-agent | Brand Designer | Brand guidelines/assets, design tokens export, review checklist, consistency checker |
+| advertising-paid-media-agent | Paid Media Manager | Supplied campaign CTR/CPC/CPA/ROAS, waste flags, approval-gated budget-shift drafts — never spends/posts (Growth Team) |
 
-## Operations Department (COO org) — 6 staff
+## Operations Department (COO org) — 8 staff
 Reports to: Chief of Staff. Department head role: Chief Operating Officer (operations-people-agent).
 
 | Agent | Professional role | Responsibility |
@@ -119,8 +121,10 @@ Reports to: Chief of Staff. Department head role: Chief Operating Officer (opera
 
 | inventory-warehouse-agent | Inventory / Warehouse Manager | SKU/bin stock, cycle counts, reorder alerts, ABC, shrinkage |
 | sustainability-esg-agent | Sustainability / ESG Coordinator | Emissions estimates from user-supplied factors, energy/water/waste, goals, disclosure checklist |
+| project-program-manager-agent | Project / Program Manager | Milestones, RAID counts, computed RAG health, attention queue — assigns/changes nothing |
+| logistics-fulfillment-agent | Logistics & Fulfillment Manager | Shipment on-time/late, carrier SLA rollups, cost per unit — region-level, books/contacts nothing |
 
-## Technology Department (CTO org) — 31 staff
+## Technology Department (CTO org) — 33 staff
 Reports to: Chief of Staff. Department head role: Chief Technology Officer (engineering-devops-agent).
 
 | Agent | Professional role | Responsibility |
@@ -156,8 +160,10 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | encoding-addresses-agent | Encoding & Addresses Engineer | Base58Check/bech32/EIP-55/varint validation, no key handling (Crypto Algorithms Team) |
 | zk-concepts-agent | ZK Concepts Engineer | Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team) |
 | onchain-forensics-agent | On-chain Forensics Analyst | Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team) |
+| it-support-helpdesk-agent | IT Support Helpdesk Lead | Internal ticket triage, SLA breach/at-risk, KB draft candidates — no credential handling (Infrastructure Team) |
+| ux-researcher-agent | UX Researcher | Supplied findings synthesis, theme rollups, affected rates with sample-size labels — contacts nobody (Product Launch Team) |
 
-## Legal, Risk & Security (General Counsel / CISO org) — 35 staff
+## Legal, Risk & Security (General Counsel / CISO org) — 42 staff
 Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 
 | Agent | Professional role | Responsibility |
@@ -198,8 +204,15 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 | malware-analyst-agent | Malware Analyst (static triage) | Defensive static triage of supplied hashes/metadata only — never executes/downloads samples (Cybersecurity Team) |
 | grc-compliance-agent | GRC / Compliance Analyst | Control mapping, evidence freshness, exception register — no assurance claims (Cybersecurity Team) |
 | ai-security-agent | AI Security Engineer | LLM/agent threat register: prompt injection, data egress, tool abuse, shadow AI (Cybersecurity Team) |
+| purple-team-agent | Purple Team Lead | Joint red/blue exercise scoring, detection/prevention rates, authorization-ref fail-closed, lessons closure (Cybersecurity Team) |
+| security-architect-agent | Security Architect | STRIDE threat-model completeness, residual threats, design-review currency (Cybersecurity Team) |
+| bug-bounty-triage-agent | Bug Bounty Triage Analyst | Own-program report dedupe/scope/severity, approval-gated reward recommendation from supplied policy (Cybersecurity Team) |
+| third-party-risk-agent | Third-Party Risk Analyst | Vendor security questionnaire/certification/assessment risk tiers — contacts no vendor (Cybersecurity Team) |
+| privacy-engineer-agent | Privacy Engineer | Personal-data inventory completeness, minimization/retention gaps, DSAR age tracking — metadata only, no legal advice (Cybersecurity Team) |
+| ot-iot-security-agent | OT/IoT Security Engineer | Passive supplied device inventory, segmentation/EOL/staleness checklist — no scanning/probing (Cybersecurity Team) |
+| cryptography-engineer-agent | Cryptography Engineer | Algorithm/key-size weakness flags, expiry/rotation queue — metadata only, never keys/seeds (Cybersecurity Team) |
 
-## Knowledge & Development — 10 staff
+## Knowledge & Development — 11 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
 
 | Agent | Professional role | Responsibility |
@@ -215,36 +228,39 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | family-coordinator-agent | Family Coordinator | Family events calendar (annual recurrence), gift tracker, contact-cadence reminders, family notes — local supplied data only (Personal Life Team) |
 | career-agent | Career Manager | Job application tracker, resume version register, interview prep log, skills/certification expiry alerts (Personal Life Team) |
 | errands-concierge-agent | Errands / Concierge Coordinator | Errand queue with priority/due dates, shopping list with supplied-price budget estimate, approval-gated booking drafts (no auto-book), recurring errands (Personal Life Team) |
+| knowledge-manager-agent | Knowledge Manager | Taxonomy/tag coverage, ownership, review staleness, duplicate flags — metadata only, edits/deletes nothing |
 
 ## Headcount summary
 
 | Department | Head role | Staff |
 |---|---|---|
 | Executive Office | Chief of Staff | 4 |
-| Finance | CFO | 10 |
+| Finance | CFO | 11 |
 | Trading Desk | CIO | 28 |
-| Revenue | CRO | 20 |
-| Operations | COO | 6 |
-| Technology | CTO | 31 |
-| Legal, Risk & Security | General Counsel / CISO | 35 |
-| Knowledge & Development | Chief Knowledge Officer | 10 |
-| **Total** | | **144** |
+| Revenue | CRO | 21 |
+| Operations | COO | 8 |
+| Technology | CTO | 33 |
+| Legal, Risk & Security | General Counsel / CISO | 42 |
+| Knowledge & Development | Chief Knowledge Officer | 11 |
+| **Total** | | **158** |
 
 ## Teams (cross-department groupings, added 2026-12-24)
 
 Teams group agents for a shared mission; each agent keeps exactly one home department above.
 
-### Growth Team — Revenue Department (4)
+### Growth Team — Revenue Department (5)
 - growth-experiments-agent — experiments, ICE scoring, significance/sample-size
 - seo-agent — keywords, page audits, rank movement, internal links (supplied data, no crawling)
 - retention-lifecycle-agent — cohorts, churn-risk, lifecycle segments, winback drafts
 - referral-affiliate-agent — referral/affiliate register, commissions, payout gate, fraud flags
+- advertising-paid-media-agent — supplied campaign CTR/CPC/CPA/ROAS, waste flags, approval-gated drafts (never spends/posts)
 
-### Product Launch Team — Technology + Revenue (4)
+### Product Launch Team — Technology + Revenue (5)
 - launch-manager-agent — Technology — checklist, go/no-go gate, timeline, blockers
 - beta-program-agent — Technology — tester cohorts, feedback triage, exit criteria
 - documentation-agent — Technology — docs inventory/freshness, changelog, coverage
 - pricing-agent — Revenue — pricing models, elasticity scenarios, discount gate
+- ux-researcher-agent — Technology — supplied findings synthesis, theme/affected-rate rollups, sample-size labels
 
 ### Personal Life Team — Knowledge & Development + Legal, Risk & Security (4)
 - family-coordinator-agent — family events, gifts, contact cadence, notes
@@ -271,11 +287,12 @@ Teams group agents for a shared mission; each agent keeps exactly one home depar
 - weekly-strategy-report-agent — Erik's personal weekly report: strategies tested, win+expectancy, best candidate or none
 - opportunity-scanner-agent — broad-universe opportunity scan, proven gate or research only, paper-only
 
-### Infrastructure Team — Technology Department (4)
+### Infrastructure Team — Technology Department (5)
 - cloud-cost-agent — billing analysis, waste flags, budget alerts
 - database-admin-agent — schema/backup/query-log registers, no DB connections
 - api-management-agent — endpoints, versioning, rate limits, key rotation by reference
 - release-engineering-agent — release trains, semver/changelog, rollback gate
+- it-support-helpdesk-agent — internal ticket SLA/backlog triage, KB draft candidates, no credential handling
 
 ### Red Team — Legal, Risk & Security (4)
 Defensive/authorized-only: adversary-emulation **planning** + detection validation against Erik's own assets / registered targets / published bug-bounty scope. No exploit code, payloads, credential attacks, malware, evasion tooling, third-party targeting, or network/scanning code.
@@ -356,7 +373,7 @@ Blockchain/crypto algorithm agents, supplied data only. Verify-only signatures (
 
 - 2026-12-26 category audit (Erik: agents matched to respective category): designer-brand-agent Technology→Revenue; enterprise-data-agent Operations→Technology; sustainability-esg-agent Knowledge→Operations; Crypto Algorithms Team (6) Trading Desk→Technology (offline crypto primitives, not trading); home-security-agent Knowledge→Legal, Risk & Security (Personal Life Team kept); vulnerability-hunter-agent assigned Blue Team (was orphaned, zero inbound handoffs). Counts: Executive 4 · Finance 10 · Trading 28 · Revenue 20 · Operations 6 · Technology 31 · Legal/Risk/Security 23 · Knowledge 10 = 132. Knowledge & Development also houses personal-life staff (health/home/travel/events) by design.
 
-### Cybersecurity Team — Legal, Risk & Security (12)
+### Cybersecurity Team — Legal, Risk & Security (19)
 Defensive/authorized-only specialists added 2026-12-27 (189 tests): Erik's named roles distinct from existing agents plus genuine gaps. No exploit payloads, scanning, sample execution, or third-party targeting; supplied data only, approval-gated drafts.
 - penetration-tester-agent — penetration tester
 - soc-analyst-agent — soc analyst
@@ -370,4 +387,12 @@ Defensive/authorized-only specialists added 2026-12-27 (189 tests): Erik's named
 - malware-analyst-agent — malware analyst (static triage)
 - grc-compliance-agent — grc / compliance analyst
 - ai-security-agent — ai security engineer
+- purple-team-agent — purple team lead (joint exercise scoring/lessons)
+- security-architect-agent — security architect (STRIDE/design review)
+- bug-bounty-triage-agent — bug bounty triage (own programs, approval-gated rewards)
+- third-party-risk-agent — third-party/vendor security risk tiers
+- privacy-engineer-agent — privacy engineer (inventory/minimization/DSAR workflow)
+- ot-iot-security-agent — OT/IoT security (passive inventory/segmentation checklist)
+- cryptography-engineer-agent — cryptography engineer (algorithm/key lifecycle inventory)
 - 2026-12-27: +Cybersecurity Team 12 — fleet 132 → 144; Legal/Risk/Security 23 → 35; teams 13 → 14.
+- 2026-12-27: +final army expansion 14 (224 tests) — fleet 144 → 158; Legal/Risk/Security 35 → 42, Finance 10 → 11, Operations 6 → 8, Technology 31 → 33, Revenue 20 → 21, Knowledge 10 → 11; teams remain 14 (Cybersecurity 12 → 19, Growth/Product Launch/Infrastructure +1 each); 8 departments. Defensive/paper/supplied-data boundaries in every README/system prompt; no scanning, exploits, key material, spends, sends, or credential handling.

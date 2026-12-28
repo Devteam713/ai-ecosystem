@@ -1,0 +1,69 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample projects - invented, not Erik's data.",
+  "projects": [
+    {
+      "id": "PRJ-001",
+      "name": "Synthetic Alpha",
+      "status": "active",
+      "owner": "synthetic-owner-a",
+      "milestones_total": 10,
+      "milestones_completed": 8,
+      "next_milestone_due": "2027-02-01",
+      "risks_open": 1,
+      "assumptions_open": 1,
+      "issues_open": 0,
+      "dependencies_blocked": 0
+    },
+    {
+      "id": "PRJ-002",
+      "name": "Synthetic Bravo",
+      "status": "active",
+      "owner": "synthetic-owner-b",
+      "milestones_total": 8,
+      "milestones_completed": 3,
+      "next_milestone_due": "2026-12-01",
+      "risks_open": 2,
+      "issues_open": 2,
+      "dependencies_blocked": 0
+    },
+    {
+      "id": "PRJ-003",
+      "name": "Synthetic Charlie",
+      "status": "active",
+      "owner": "synthetic-owner-a",
+      "milestones_total": 6,
+      "milestones_completed": 4,
+      "next_milestone_due": "2027-01-05",
+      "risks_open": 4,
+      "issues_open": 0,
+      "dependencies_blocked": 0
+    },
+    {
+      "id": "PRJ-004",
+      "name": "Synthetic Delta",
+      "status": "active",
+      "owner": "synthetic-owner-c",
+      "milestones_total": 12,
+      "milestones_completed": 5,
+      "next_milestone_due": "2027-03-01",
+      "risks_open": 1,
+      "issues_open": 1,
+      "dependencies_blocked": 2
+    },
+    {
+      "id": "PRJ-005",
+      "name": "Synthetic Echo",
+      "status": "active"
+    },
+    {
+      "id": "PRJ-006",
+      "name": "Synthetic Foxtrot",
+      "status": "completed",
+      "milestones_total": 5,
+      "milestones_completed": 5,
+      "issues_open": 0,
+      "dependencies_blocked": 0
+    }
+  ]
+}

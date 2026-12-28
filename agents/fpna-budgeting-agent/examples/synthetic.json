@@ -1,0 +1,62 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample budget lines - invented, not Erik's data.",
+  "budget_lines": [
+    {
+      "id": "FP-001",
+      "department": "sales",
+      "category": "subscriptions",
+      "line_type": "revenue",
+      "period": "2026-12",
+      "budget": 10000,
+      "actual": 11500,
+      "forecast": 12000
+    },
+    {
+      "id": "FP-002",
+      "department": "operations",
+      "category": "contractors",
+      "line_type": "expense",
+      "period": "2026-12",
+      "budget": 8000,
+      "actual": 10400,
+      "forecast": 11000
+    },
+    {
+      "id": "FP-003",
+      "department": "operations",
+      "category": "software",
+      "line_type": "expense",
+      "period": "2026-12",
+      "budget": 2000,
+      "actual": 1700
+    },
+    {
+      "id": "FP-004",
+      "department": "sales",
+      "category": "services",
+      "line_type": "revenue",
+      "period": "2026-12",
+      "budget": 5000,
+      "actual": 4600,
+      "forecast": 4500
+    },
+    {
+      "id": "FP-005",
+      "department": "technology",
+      "category": "hosting",
+      "line_type": "expense",
+      "period": "2026-12",
+      "budget": 3000
+    },
+    {
+      "id": "FP-006",
+      "department": "technology",
+      "category": "new initiative",
+      "line_type": "expense",
+      "period": "2026-12",
+      "budget": 0,
+      "actual": 500
+    }
+  ]
+}

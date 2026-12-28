@@ -1,0 +1,77 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample inventory metadata - invented, no personal data.",
+  "data_assets": [
+    {
+      "id": "PRV-001",
+      "name": "Account profiles",
+      "owner": "synthetic-owner-a",
+      "purpose": "account operation",
+      "lawful_basis": "contract (supplied label)",
+      "categories": [
+        "contact",
+        "account"
+      ],
+      "minimization_reviewed": true,
+      "retention_review_due": "2027-03-01",
+      "dsar_open_count": 1,
+      "dsar_oldest_days": 5
+    },
+    {
+      "id": "PRV-002",
+      "name": "Marketing list",
+      "owner": "synthetic-owner-b",
+      "categories": [
+        "contact"
+      ],
+      "minimization_reviewed": false,
+      "retention_review_due": "2027-01-01"
+    },
+    {
+      "id": "PRV-003",
+      "name": "Wellness logs",
+      "owner": "synthetic-owner-a",
+      "purpose": "user tracking",
+      "lawful_basis": "consent (supplied label)",
+      "categories": [
+        "health",
+        "precise_location"
+      ],
+      "minimization_reviewed": true,
+      "retention_review_due": "2027-02-01",
+      "dsar_open_count": 2,
+      "dsar_oldest_days": 45
+    },
+    {
+      "id": "PRV-004",
+      "name": "Support tickets",
+      "owner": "synthetic-owner-c",
+      "purpose": "support",
+      "lawful_basis": "legitimate interests (supplied label)",
+      "categories": [
+        "contact",
+        "support_content"
+      ],
+      "minimization_reviewed": true,
+      "retention_review_due": "2026-10-01"
+    },
+    {
+      "id": "PRV-005",
+      "name": "Unknown store"
+    },
+    {
+      "id": "PRV-006",
+      "name": "Order history",
+      "owner": "synthetic-owner-b",
+      "purpose": "fulfillment",
+      "lawful_basis": "contract (supplied label)",
+      "categories": [
+        "order",
+        "financial_account"
+      ],
+      "minimization_reviewed": true,
+      "retention_review_due": "2027-05-01",
+      "dsar_open_count": 0
+    }
+  ]
+}

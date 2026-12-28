@@ -1,0 +1,68 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample device inventory - invented, not Erik's data.",
+  "devices": [
+    {
+      "id": "OT-001",
+      "name": "Synthetic PLC",
+      "device_type": "plc",
+      "zone": "cell-1",
+      "segmented": true,
+      "support_status": "supported",
+      "firmware": "synthetic-fw-1",
+      "last_seen": "2026-12-26",
+      "criticality": "critical",
+      "remote_access": false
+    },
+    {
+      "id": "OT-002",
+      "name": "Synthetic camera",
+      "device_type": "camera",
+      "zone": "flat",
+      "segmented": false,
+      "support_status": "eol",
+      "last_seen": "2026-12-25",
+      "criticality": "high",
+      "remote_access": true
+    },
+    {
+      "id": "OT-003",
+      "name": "Synthetic sensor",
+      "device_type": "sensor",
+      "zone": "cell-2",
+      "segmented": true,
+      "support_status": "supported",
+      "last_seen": "2026-10-01",
+      "criticality": "medium",
+      "remote_access": false
+    },
+    {
+      "id": "OT-004",
+      "name": "Synthetic gateway",
+      "device_type": "gateway",
+      "zone": "dmz",
+      "segmented": true,
+      "support_status": "unknown",
+      "last_seen": "2026-12-20",
+      "criticality": "high",
+      "remote_access": true
+    },
+    {
+      "id": "OT-005",
+      "name": "Synthetic printer",
+      "device_type": "printer",
+      "criticality": "low"
+    },
+    {
+      "id": "OT-006",
+      "name": "Synthetic HMI",
+      "device_type": "hmi",
+      "zone": "cell-1",
+      "segmented": true,
+      "support_status": "supported",
+      "last_seen": "2026-12-27",
+      "criticality": "critical",
+      "remote_access": false
+    }
+  ]
+}

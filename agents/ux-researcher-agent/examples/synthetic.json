@@ -1,0 +1,57 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample findings - invented aggregate counts only.",
+  "findings": [
+    {
+      "id": "UX-001",
+      "theme": "checkout confusion",
+      "severity": "high",
+      "participants_affected": 18,
+      "participants_total": 24,
+      "method": "usability test",
+      "status": "open"
+    },
+    {
+      "id": "UX-002",
+      "theme": "checkout confusion",
+      "severity": "medium",
+      "participants_affected": 9,
+      "participants_total": 24,
+      "method": "usability test",
+      "status": "open"
+    },
+    {
+      "id": "UX-003",
+      "theme": "onboarding",
+      "severity": "critical",
+      "participants_affected": 4,
+      "participants_total": 5,
+      "method": "interview",
+      "status": "open"
+    },
+    {
+      "id": "UX-004",
+      "theme": "navigation",
+      "severity": "medium",
+      "status": "open"
+    },
+    {
+      "id": "UX-005",
+      "theme": "visual polish",
+      "severity": "low",
+      "participants_affected": 3,
+      "participants_total": 40,
+      "method": "survey",
+      "status": "open"
+    },
+    {
+      "id": "UX-006",
+      "theme": "onboarding",
+      "severity": "high",
+      "participants_affected": 12,
+      "participants_total": 30,
+      "method": "survey",
+      "status": "addressed"
+    }
+  ]
+}

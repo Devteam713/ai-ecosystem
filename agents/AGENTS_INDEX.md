@@ -10,7 +10,7 @@ Added 2026-12-25: Erik's personal backtesting team — strategy-designer-agent (
 
 Added 2026-12-25: opportunity-scanner-agent (11 tests, Trading Desk / Trading Research Team; Erik's personal backtesting team) — broad-universe scan (20 Kraken crypto pairs + 25 equities/ETFs, public daily data), 26 strategy variants/symbol incl. clever-fox dip-buy, walk-forward OOS ranking by shrunk expectancy with drawdown/volatility; proven = win>=75% + expectancy>0 + PF>=1.2 + >=50 OOS trades, else research only; paper-only, never orders/keys, multiple-testing + survivorship warnings; initial training recorded, fleet now 122 agents.
 
-## Fleet (144 agents)
+## Fleet (158 agents)
 
 - `agents/accounting-bookkeeping-agent/` — learning wired ✅
 - `agents/adversary-emulation-library-agent/` — learning wired ✅
@@ -146,11 +146,26 @@ Added 2026-12-25: opportunity-scanner-agent (11 tests, Trading Desk / Trading Re
 - `agents/malware-analyst-agent/` — learning wired ✅
 - `agents/grc-compliance-agent/` — learning wired ✅
 - `agents/ai-security-agent/` — learning wired ✅
+- `agents/purple-team-agent/` — learning wired ✅
+- `agents/security-architect-agent/` — learning wired ✅
+- `agents/bug-bounty-triage-agent/` — learning wired ✅
+- `agents/third-party-risk-agent/` — learning wired ✅
+- `agents/privacy-engineer-agent/` — learning wired ✅
+- `agents/ot-iot-security-agent/` — learning wired ✅
+- `agents/cryptography-engineer-agent/` — learning wired ✅
+- `agents/fpna-budgeting-agent/` — learning wired ✅
+- `agents/project-program-manager-agent/` — learning wired ✅
+- `agents/logistics-fulfillment-agent/` — learning wired ✅
+- `agents/it-support-helpdesk-agent/` — learning wired ✅
+- `agents/ux-researcher-agent/` — learning wired ✅
+- `agents/advertising-paid-media-agent/` — learning wired ✅
+- `agents/knowledge-manager-agent/` — learning wired ✅
 Added 2026-12-27: Cybersecurity Team — penetration-tester-agent, soc-analyst-agent, threat-intelligence-researcher-agent, incident-responder-agent, security-engineer-agent, application-security-agent, cloud-security-agent, devsecops-supply-chain-agent, detection-engineer-agent, malware-analyst-agent, grc-compliance-agent, ai-security-agent (189 tests) — Erik's named roles as distinct specialists (penetration tester vs red-team planner, SOC analyst vs threat-detection, TI researcher vs IOC register, incident responder vs IR case register, security engineer) plus genuine gaps (AppSec, cloud, DevSecOps/supply-chain, detection engineering, malware static triage, GRC, AI security); defensive/authorized-only, no payloads/scanning/execution; initial training recorded, fleet now 144 agents, 14 teams.
+Added 2026-12-27: final army expansion — purple-team-agent, security-architect-agent, bug-bounty-triage-agent, third-party-risk-agent, privacy-engineer-agent, ot-iot-security-agent, cryptography-engineer-agent (Cybersecurity Team, defensive/authorized-only, passive/supplied data, no scanning/exploits/key material); fpna-budgeting-agent (Finance), project-program-manager-agent + logistics-fulfillment-agent (Operations), it-support-helpdesk-agent + ux-researcher-agent (Technology), advertising-paid-media-agent (Revenue, never spends/posts), knowledge-manager-agent (Knowledge) — 224 tests, initial training recorded, fleet now 158 agents, 14 teams, 8 departments.
 
 ## Sandbox
 
-Controlled testing for the whole fleet: [`sandbox/`](../sandbox/README.md) — isolated runner, scenario battery (normal/missing/malformed/empty/secret-shaped/department defenses), per-agent behavior reports (how each works/thinks/defends/reacts) in `sandbox/reports/`. Latest run 2026-12-24: 105 agents, 970 scenarios, 925 pass / 0 fail / 45 not applicable; agents' own suites 1,434 tests passing in isolation.
+Controlled testing for the whole fleet: [`sandbox/`](../sandbox/README.md) — isolated runner, scenario battery (normal/missing/malformed/empty/secret-shaped/department defenses), per-agent behavior reports (how each works/thinks/defends/reacts) in `sandbox/reports/`. Latest run 2026-12-27: 158 agents, 1,476 scenarios, 1,383 pass / 0 fail / 93 not applicable; supervision full cycle 158/158 trained success, 0 lessons; public feed `sandbox/fleet-live.json` regenerated at 158 agents / 14 teams / 8 departments (anti-shrink guard passed).
 
 ## Org chart
 
