@@ -10,7 +10,7 @@ Added 2026-12-25: Erik's personal backtesting team — strategy-designer-agent (
 
 Added 2026-12-25: opportunity-scanner-agent (11 tests, Trading Desk / Trading Research Team; Erik's personal backtesting team) — broad-universe scan (20 Kraken crypto pairs + 25 equities/ETFs, public daily data), 26 strategy variants/symbol incl. clever-fox dip-buy, walk-forward OOS ranking by shrunk expectancy with drawdown/volatility; proven = win>=75% + expectancy>0 + PF>=1.2 + >=50 OOS trades, else research only; paper-only, never orders/keys, multiple-testing + survivorship warnings; initial training recorded, fleet now 122 agents.
 
-## Fleet (132 agents)
+## Fleet (144 agents)
 
 - `agents/accounting-bookkeeping-agent/` — learning wired ✅
 - `agents/adversary-emulation-library-agent/` — learning wired ✅
@@ -133,6 +133,20 @@ Added 2026-12-25: opportunity-scanner-agent (11 tests, Trading Desk / Trading Re
 - `agents/vulnerability-hunter-agent/` — learning wired ✅
 - `agents/weekly-strategy-report-agent/` — learning wired ✅
 - `agents/workplace-investigation-agent/` — learning wired ✅
+
+- `agents/penetration-tester-agent/` — learning wired ✅
+- `agents/soc-analyst-agent/` — learning wired ✅
+- `agents/threat-intelligence-researcher-agent/` — learning wired ✅
+- `agents/incident-responder-agent/` — learning wired ✅
+- `agents/security-engineer-agent/` — learning wired ✅
+- `agents/application-security-agent/` — learning wired ✅
+- `agents/cloud-security-agent/` — learning wired ✅
+- `agents/devsecops-supply-chain-agent/` — learning wired ✅
+- `agents/detection-engineer-agent/` — learning wired ✅
+- `agents/malware-analyst-agent/` — learning wired ✅
+- `agents/grc-compliance-agent/` — learning wired ✅
+- `agents/ai-security-agent/` — learning wired ✅
+Added 2026-12-27: Cybersecurity Team — penetration-tester-agent, soc-analyst-agent, threat-intelligence-researcher-agent, incident-responder-agent, security-engineer-agent, application-security-agent, cloud-security-agent, devsecops-supply-chain-agent, detection-engineer-agent, malware-analyst-agent, grc-compliance-agent, ai-security-agent (189 tests) — Erik's named roles as distinct specialists (penetration tester vs red-team planner, SOC analyst vs threat-detection, TI researcher vs IOC register, incident responder vs IR case register, security engineer) plus genuine gaps (AppSec, cloud, DevSecOps/supply-chain, detection engineering, malware static triage, GRC, AI security); defensive/authorized-only, no payloads/scanning/execution; initial training recorded, fleet now 144 agents, 14 teams.
 
 ## Sandbox
 

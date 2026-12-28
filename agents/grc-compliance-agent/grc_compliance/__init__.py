@@ -1,0 +1,2 @@
+"""GRC Compliance Agent: Governance/risk/compliance record-keeping over supplied controls: paraphrased NIST/ISO framework mapping, evidence freshness, owner/review staleness, expected-control gaps, and an exception register with expiry/approver checks. It prepares readiness evidence; it never assures compliance. Stdlib only; defensive/authorized-only; supplied files only; missing=unavailable; approval-gated."""
+__version__="1.0.0"

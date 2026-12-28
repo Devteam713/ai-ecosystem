@@ -1,0 +1,70 @@
+{
+  "as_of": "2026-12-27T18:00:00Z",
+  "incident": {
+    "id": "INC-SYN-1",
+    "severity": "high",
+    "title": "Synthetic compromised workstation"
+  },
+  "steps": [
+    {
+      "id": "1",
+      "phase": "containment",
+      "name": "isolate host from network",
+      "status": "done",
+      "approved": true,
+      "owner": "responder-1",
+      "due": "2026-12-27T12:00:00Z"
+    },
+    {
+      "id": "2",
+      "phase": "containment",
+      "name": "disable_account for affected user",
+      "status": "done",
+      "approved": true,
+      "owner": "responder-1"
+    },
+    {
+      "id": "3",
+      "phase": "eradication",
+      "name": "reimage workstation",
+      "status": "in_progress",
+      "approved": true,
+      "owner": "responder-2",
+      "depends_on": [
+        "1",
+        "2"
+      ],
+      "due": "2026-12-27T16:00:00Z"
+    },
+    {
+      "id": "4",
+      "phase": "eradication",
+      "name": "rotate exposed credentials via owner",
+      "status": "blocked",
+      "owner": "Erik",
+      "blocker": "waiting on owner",
+      "depends_on": [
+        "2"
+      ]
+    },
+    {
+      "id": "5",
+      "phase": "recovery",
+      "name": "restore user data from backup",
+      "status": "pending",
+      "owner": "responder-2",
+      "depends_on": [
+        "3"
+      ]
+    },
+    {
+      "id": "6",
+      "phase": "recovery",
+      "name": "monitor host for recurrence",
+      "status": "pending",
+      "depends_on": [
+        "5"
+      ]
+    }
+  ]
+}

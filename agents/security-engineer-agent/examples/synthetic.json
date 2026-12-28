@@ -1,0 +1,82 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample control register - invented controls, not Erik's data.",
+  "controls": [
+    {
+      "id": "CTL-001",
+      "title": "MFA on admin access",
+      "family": "preventive",
+      "domain": "identity",
+      "owner": "synthetic-owner-a",
+      "status": "validated",
+      "effectiveness": 90,
+      "coverage_pct": 95,
+      "asset_criticality": "critical",
+      "last_validated": "2026-11-01",
+      "validation_due": "2027-05-01",
+      "evidence": "synthetic-evidence-ref-1"
+    },
+    {
+      "id": "CTL-002",
+      "title": "Centralized audit logging",
+      "family": "detective",
+      "domain": "logging",
+      "owner": "synthetic-owner-b",
+      "status": "implemented",
+      "effectiveness": "medium",
+      "coverage_pct": 70,
+      "asset_criticality": "high",
+      "last_validated": "2026-06-01",
+      "validation_due": "2026-12-01",
+      "evidence": "synthetic-evidence-ref-2"
+    },
+    {
+      "id": "CTL-003",
+      "title": "Backup restore drill",
+      "family": "corrective",
+      "domain": "resilience",
+      "status": "failed",
+      "effectiveness": 30,
+      "coverage_pct": 50,
+      "asset_criticality": "critical",
+      "last_validated": "2026-12-10",
+      "validation_due": "2027-01-10",
+      "evidence": "synthetic-evidence-ref-3"
+    },
+    {
+      "id": "CTL-004",
+      "title": "Vendor access review",
+      "family": "preventive",
+      "domain": "third-party",
+      "owner": "synthetic-owner-c",
+      "status": "designed",
+      "asset_criticality": "medium"
+    },
+    {
+      "id": "CTL-005",
+      "title": "Legacy banner control",
+      "family": "deterrent",
+      "domain": "policy",
+      "owner": "synthetic-owner-a",
+      "status": "retired",
+      "effectiveness": 10,
+      "coverage_pct": 100,
+      "validation_due": "2026-01-01",
+      "evidence": "synthetic-evidence-ref-5"
+    },
+    {
+      "id": "CTL-006",
+      "title": "Endpoint detection coverage",
+      "family": "detective",
+      "domain": "endpoint",
+      "owner": "synthetic-owner-b",
+      "status": "validated",
+      "effectiveness": 0.8,
+      "coverage_pct": 85,
+      "asset_criticality": "high",
+      "last_validated": "2026-12-01",
+      "validation_due": "2027-01-15",
+      "evidence": "synthetic-evidence-ref-6"
+    }
+  ]
+}

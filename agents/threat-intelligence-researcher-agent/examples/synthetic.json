@@ -1,0 +1,61 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "name": "Synthetic vendor report",
+      "reliability": "B",
+      "credibility": 2,
+      "independent": true,
+      "claims": [
+        {
+          "actor": "Synthetic Actor Alpha",
+          "ttp": "phishing kit reuse",
+          "observed": "2026-11-01"
+        },
+        {
+          "actor": "Synthetic Actor Alpha",
+          "ttp": "living-off-the-land binaries",
+          "observed": "2026-11-15"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "Synthetic gov advisory",
+      "reliability": "A",
+      "credibility": 1,
+      "independent": true,
+      "claims": [
+        {
+          "actor": "Synthetic Actor Alpha",
+          "ttp": "phishing kit reuse",
+          "observed": "2026-10-20"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "Synthetic forum post",
+      "reliability": "E",
+      "credibility": 5,
+      "independent": true,
+      "claims": [
+        {
+          "actor": "Synthetic Actor Beta",
+          "ttp": "ransomware affiliate recruitment",
+          "observed": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "Synthetic ungraded note",
+      "claims": [
+        {
+          "actor": "Synthetic Actor Alpha",
+          "ttp": "phishing kit reuse"
+        }
+      ]
+    }
+  ]
+}

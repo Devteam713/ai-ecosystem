@@ -1,0 +1,81 @@
+{
+  "synthetic": true,
+  "as_of": "2026-12-27",
+  "expected_techniques": [
+    "T1059.001",
+    "T1078",
+    "T1003.001",
+    "T1566.001"
+  ],
+  "expected_data_sources": [
+    "powershell",
+    "authentication",
+    "edr",
+    "email"
+  ],
+  "rules": [
+    {
+      "id": "DET-001",
+      "name": "Synthetic PowerShell encoded command",
+      "status": "production",
+      "severity": "high",
+      "techniques": [
+        "T1059.001"
+      ],
+      "data_sources": [
+        "powershell"
+      ],
+      "owner": "detection-team",
+      "last_tested": "2026-12-01",
+      "test_result": "pass",
+      "test_evidence": "synthetic test record T-1",
+      "false_positive_rate": 0.05,
+      "alert_volume_30d": 40
+    },
+    {
+      "id": "DET-002",
+      "name": "Synthetic impossible travel",
+      "status": "production",
+      "severity": "medium",
+      "techniques": [
+        "T1078"
+      ],
+      "data_sources": [
+        "authentication"
+      ],
+      "owner": "detection-team",
+      "last_tested": "2026-05-01",
+      "test_result": "pass",
+      "test_evidence": "synthetic test record T-2",
+      "false_positive_rate": 0.42,
+      "alert_volume_30d": 900
+    },
+    {
+      "id": "DET-003",
+      "name": "Synthetic credential dumping draft",
+      "status": "production",
+      "severity": "critical",
+      "techniques": [
+        "T1003.001"
+      ],
+      "data_sources": [
+        "edr"
+      ],
+      "last_tested": "2026-12-20",
+      "test_result": "fail"
+    },
+    {
+      "id": "DET-004",
+      "name": "Synthetic phishing draft",
+      "status": "draft",
+      "severity": "high",
+      "techniques": [
+        "T1566.001"
+      ],
+      "data_sources": [
+        "email"
+      ],
+      "owner": "detection-team"
+    }
+  ]
+}

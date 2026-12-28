@@ -1,6 +1,6 @@
 # Agent Org Chart — Professional Staff by Department
 
-**Fleet:** 132 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106; +dex-trading-agent 2026-12-25, fleet 107; +Problem-Solving Swarm 4 + Crypto Algorithms 6 on 2026-12-25, fleet 117, 12 teams)
+**Fleet:** 144 agents categorized, all in `Devteam713/ai-ecosystem` `agents/` (2026-12-24; forex/broker/special-ops landed at `c19e5ce`, then real-estate/tax/insurance/health-wellness/travel/ecommerce/community/grants-funding added, then health/registry added, then data-engineer/ai-ml-engineer/designer-brand/events/fleet-vehicle/home added, then cybersecurity defense team, final gap sweep to 65, then Growth/Product Launch/Personal Life teams +12 to 77, then Content & Media/Trading Research/Infrastructure teams +12 to 89, then Red Team + Blue Team +8, plus Tech Outage + Investigation teams +8 — reconciled 2026-12-24 after parallel pushes `abf6002`/`c581483`/`e93e584` overwrote index/org; all 105 agent folders verified present, fleet 105; +arb-ev-scanner-agent 2026-12-25, fleet 106; +dex-trading-agent 2026-12-25, fleet 107; +Problem-Solving Swarm 4 + Crypto Algorithms 6 on 2026-12-25, fleet 117, 12 teams)
 **Learning status:** every agent wired to Agent Learning Core (`learning.py` + `LEARNING.md`); initial training cycles 2026-12-24: 31 agents/481 tests, then forex/broker/special-ops, then 8 more agents/83 tests, then health/registry 27 tests — all pass (incl. 6 niche agents/93 tests), experiences logged, curriculum per agent; +12 team agents 2026-12-24 (135 tests, initial training recorded); +8 Red/Blue Team agents 2026-12-24 (120 tests, initial training recorded); +8 Tech Outage/Investigation agents 2026-12-24 (113 tests, initial training recorded). Feedback-driven bounded adaptation — not ML training.
 **Reporting line (all agents):** Agent → Department Head (role) → Chief of Staff Agent → CEO Strategy Agent → Erik (owner). Supervisor Agent provides cross-department oversight and health reporting to the Executive Office.
 
@@ -157,7 +157,7 @@ Reports to: Chief of Staff. Department head role: Chief Technology Officer (engi
 | zk-concepts-agent | ZK Concepts Engineer | Circuit witness check, cost estimator labeled model, soundness; no fake proofs (Crypto Algorithms Team) |
 | onchain-forensics-agent | On-chain Forensics Analyst | Supplied-graph heuristics fan-in/out/peel/clustering/trace, defensive, heuristic not proof (Crypto Algorithms Team) |
 
-## Legal, Risk & Security (General Counsel / CISO org) — 23 staff
+## Legal, Risk & Security (General Counsel / CISO org) — 35 staff
 Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 
 | Agent | Professional role | Responsibility |
@@ -186,6 +186,18 @@ Reports to: Chief of Staff. Department head role: General Counsel / CISO.
 | workplace-investigation-agent | Workplace Investigator | HR-adjacent case tracker, masked interview register, findings draft — no legal conclusions (Investigation Team) |
 | osint-research-agent | OSINT Researcher (own-matter) | Source provenance/reliability, claim verification log, timeline — public sources only, no harvesting/fetching (Investigation Team) |
 | home-security-agent | Home Security Coordinator | Physical security register (locks/cameras/lights/alarm/sensors), hardening checklist runs, incident log, maintenance reminders (Personal Life Team) |
+| penetration-tester-agent | Penetration Tester | Authorized-scope test execution checklist, RoE fail-closed gate, findings validation/retest — no payloads/scanning (Cybersecurity Team) |
+| soc-analyst-agent | SOC Analyst | Shift alert triage queue, SLA tracking, escalation, handover drafts (Cybersecurity Team) |
+| threat-intelligence-researcher-agent | Threat Intelligence Researcher | Admiralty source grading, actor/TTP claim corroboration, research brief drafts from supplied sources (Cybersecurity Team) |
+| incident-responder-agent | Incident Responder | Containment/eradication/recovery playbook execution, phase gates, disruptive-step approval (Cybersecurity Team) |
+| security-engineer-agent | Security Engineer | Control design/build/validation register, effectiveness and validation lifecycle (Cybersecurity Team) |
+| application-security-agent | Application Security Engineer | Supplied code-review findings, OWASP mapping, remediation SLA fix queue — no source/scanner (Cybersecurity Team) |
+| cloud-security-agent | Cloud Security Engineer | Supplied cloud config posture scoring, dangerous-combo flags — no cloud connections (Cybersecurity Team) |
+| devsecops-supply-chain-agent | DevSecOps / Supply Chain Security Engineer | SBOM completeness, provenance, CI gate policy, signed-artifact checklist (Cybersecurity Team) |
+| detection-engineer-agent | Detection Engineer | Detection rule lifecycle, coverage gaps, test-evidence gates (Cybersecurity Team) |
+| malware-analyst-agent | Malware Analyst (static triage) | Defensive static triage of supplied hashes/metadata only — never executes/downloads samples (Cybersecurity Team) |
+| grc-compliance-agent | GRC / Compliance Analyst | Control mapping, evidence freshness, exception register — no assurance claims (Cybersecurity Team) |
+| ai-security-agent | AI Security Engineer | LLM/agent threat register: prompt injection, data egress, tool abuse, shadow AI (Cybersecurity Team) |
 
 ## Knowledge & Development — 10 staff
 Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (research-agent).
@@ -214,9 +226,9 @@ Reports to: Chief of Staff. Department head role: Chief Knowledge Officer (resea
 | Revenue | CRO | 20 |
 | Operations | COO | 6 |
 | Technology | CTO | 31 |
-| Legal, Risk & Security | General Counsel / CISO | 23 |
+| Legal, Risk & Security | General Counsel / CISO | 35 |
 | Knowledge & Development | Chief Knowledge Officer | 10 |
-| **Total** | | **132** |
+| **Total** | | **144** |
 
 ## Teams (cross-department groupings, added 2026-12-24)
 
@@ -343,3 +355,19 @@ Blockchain/crypto algorithm agents, supplied data only. Verify-only signatures (
 - 2026-12-25: +Ten-Agent Trading Desk (135 tests) — fleet 122 → 132; Trading Desk 24 → 34. Risk veto absolute; Sentiment never posts; live gate 50 closed paper trades + Erik approval.
 
 - 2026-12-26 category audit (Erik: agents matched to respective category): designer-brand-agent Technology→Revenue; enterprise-data-agent Operations→Technology; sustainability-esg-agent Knowledge→Operations; Crypto Algorithms Team (6) Trading Desk→Technology (offline crypto primitives, not trading); home-security-agent Knowledge→Legal, Risk & Security (Personal Life Team kept); vulnerability-hunter-agent assigned Blue Team (was orphaned, zero inbound handoffs). Counts: Executive 4 · Finance 10 · Trading 28 · Revenue 20 · Operations 6 · Technology 31 · Legal/Risk/Security 23 · Knowledge 10 = 132. Knowledge & Development also houses personal-life staff (health/home/travel/events) by design.
+
+### Cybersecurity Team — Legal, Risk & Security (12)
+Defensive/authorized-only specialists added 2026-12-27 (189 tests): Erik's named roles distinct from existing agents plus genuine gaps. No exploit payloads, scanning, sample execution, or third-party targeting; supplied data only, approval-gated drafts.
+- penetration-tester-agent — penetration tester
+- soc-analyst-agent — soc analyst
+- threat-intelligence-researcher-agent — threat intelligence researcher
+- incident-responder-agent — incident responder
+- security-engineer-agent — security engineer
+- application-security-agent — application security engineer
+- cloud-security-agent — cloud security engineer
+- devsecops-supply-chain-agent — devsecops / supply chain security engineer
+- detection-engineer-agent — detection engineer
+- malware-analyst-agent — malware analyst (static triage)
+- grc-compliance-agent — grc / compliance analyst
+- ai-security-agent — ai security engineer
+- 2026-12-27: +Cybersecurity Team 12 — fleet 132 → 144; Legal/Risk/Security 23 → 35; teams 13 → 14.

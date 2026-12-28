@@ -1,0 +1,76 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample supply-chain data - invented components/pipeline, not Erik's data.",
+  "components": [
+    {
+      "name": "synthetic-lib-a",
+      "version": "1.2.3",
+      "latest_version": "1.2.3",
+      "purl": "pkg:synthetic/lib-a@1.2.3",
+      "license": "MIT",
+      "supplier": "synthetic-publisher",
+      "hash_present": true,
+      "direct": true,
+      "provenance_attested": true,
+      "vulnerabilities": []
+    },
+    {
+      "name": "synthetic-lib-b",
+      "version": "0.9.0",
+      "latest_version": "1.0.0",
+      "license": "GPL-3.0",
+      "direct": true,
+      "vulnerabilities": [
+        {
+          "id": "SYNTH-VULN-1",
+          "severity": "high",
+          "fixed_version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "name": "synthetic-lib-c",
+      "version": "2.0.0",
+      "purl": "pkg:synthetic/lib-c@2.0.0",
+      "license": "Apache-2.0",
+      "supplier": "synthetic-publisher",
+      "hash_present": true,
+      "direct": false,
+      "provenance_attested": false,
+      "vulnerabilities": [
+        {
+          "id": "SYNTH-VULN-2",
+          "severity": "low"
+        }
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "name": "unit-tests",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "name": "dependency-scan",
+      "required": true,
+      "status": "fail"
+    },
+    {
+      "name": "license-check",
+      "required": false,
+      "status": "not_run"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "synthetic-app",
+      "version": "1.0.0",
+      "signed": true,
+      "signature_verified": true,
+      "sbom_attached": true,
+      "provenance_attested": false,
+      "digest_present": true
+    }
+  ]
+}

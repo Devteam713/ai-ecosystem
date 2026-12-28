@@ -1,0 +1,2 @@
+"""AI Security Agent: LLM/agent threat register over a supplied AI inventory, Sentenial-X aligned and fail-closed: prompt-injection exposure, data-egress paths, tool-abuse surface, and shadow-AI inventory, each scored with stated basis. Distinct from ai-ml-engineer (building models). Stdlib only; defensive/authorized-only; supplied files only; missing=unavailable; approval-gated."""
+__version__="1.0.0"

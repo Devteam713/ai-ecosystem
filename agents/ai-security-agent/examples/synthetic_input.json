@@ -1,0 +1,72 @@
+{
+  "synthetic": true,
+  "as_of": "2026-12-27",
+  "systems": [
+    {
+      "system_id": "AI-001",
+      "name": "Synthetic support agent",
+      "type": "agent",
+      "owner": "support",
+      "approved": true,
+      "input_source": "customer",
+      "untrusted_input": true,
+      "data_classes": [
+        "customer_data",
+        "pii"
+      ],
+      "tools": [
+        "send_email",
+        "modify_db",
+        "search"
+      ],
+      "egress": [
+        "email",
+        "external_api"
+      ],
+      "auth": true,
+      "logging": false,
+      "human_approval": false,
+      "last_reviewed": "2026-03-01"
+    },
+    {
+      "system_id": "AI-002",
+      "name": "Synthetic shadow chatbot",
+      "type": "chatbot",
+      "approved": false,
+      "shadow": true,
+      "data_classes": [
+        "source_code"
+      ],
+      "tools": [],
+      "egress": [
+        "internet"
+      ],
+      "auth": false,
+      "logging": false
+    },
+    {
+      "system_id": "AI-003",
+      "name": "Synthetic internal summarizer",
+      "type": "llm",
+      "owner": "ops",
+      "approved": true,
+      "input_source": "internal",
+      "data_classes": [
+        "internal_docs"
+      ],
+      "tools": [
+        "search"
+      ],
+      "egress": [],
+      "auth": true,
+      "logging": true,
+      "human_approval": true,
+      "prompt_injection_controls": [
+        "input_filter",
+        "tool_allowlist"
+      ],
+      "last_reviewed": "2026-12-01",
+      "retention": "30d"
+    }
+  ]
+}

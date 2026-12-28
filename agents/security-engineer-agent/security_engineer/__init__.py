@@ -1,0 +1,2 @@
+"""Security Engineer Agent: Control design/build/validation register: design-completeness scoring, validation lifecycle (validated-current / due-soon / overdue / failed / no-date), domain and family gap rollups, and a risk-prioritized remediation queue over a supplied control register. Stdlib only; defensive, authorized-target only; supplied data only; missing data is unavailable, never invented."""
+__version__ = "1.0.0"

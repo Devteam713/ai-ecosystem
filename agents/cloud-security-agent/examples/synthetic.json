@@ -1,0 +1,75 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample cloud findings - invented account posture, not Erik's data.",
+  "findings": [
+    {
+      "id": "CLD-001",
+      "title": "Public object storage without encryption",
+      "provider": "synthetic-cloud",
+      "service": "object-storage",
+      "resource_type": "bucket",
+      "category": "storage",
+      "severity": "critical",
+      "status": "open",
+      "public_exposure": true,
+      "encrypted": false,
+      "discovered": "2026-12-20",
+      "owner": "synthetic-owner-a"
+    },
+    {
+      "id": "CLD-002",
+      "title": "Privileged role without MFA",
+      "provider": "synthetic-cloud",
+      "service": "iam",
+      "resource_type": "role",
+      "category": "iam",
+      "severity": "high",
+      "status": "open",
+      "privileged": true,
+      "mfa_enabled": false,
+      "discovered": "2026-12-10"
+    },
+    {
+      "id": "CLD-003",
+      "title": "Wildcard policy attached to service role",
+      "provider": "synthetic-cloud",
+      "service": "iam",
+      "resource_type": "policy",
+      "severity": "high",
+      "status": "open",
+      "wildcard_policy": true,
+      "discovered": "2026-12-12"
+    },
+    {
+      "id": "CLD-004",
+      "title": "Security group open to the internet",
+      "provider": "synthetic-cloud",
+      "service": "network",
+      "resource_type": "security-group",
+      "category": "network",
+      "severity": "medium",
+      "status": "open",
+      "public_exposure": true,
+      "discovered": "2026-11-15"
+    },
+    {
+      "id": "CLD-005",
+      "title": "Audit logging enabled",
+      "provider": "synthetic-cloud",
+      "service": "logging",
+      "resource_type": "trail",
+      "category": "logging",
+      "severity": "info",
+      "status": "pass",
+      "discovered": "2026-12-01"
+    },
+    {
+      "id": "CLD-006",
+      "title": "Unclassified configuration note",
+      "provider": "synthetic-cloud",
+      "severity": "low",
+      "status": "open",
+      "discovered": "2026-12-22"
+    }
+  ]
+}

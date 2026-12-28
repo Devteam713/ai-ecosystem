@@ -1,0 +1,2 @@
+"""Detection Engineer Agent: Detection rule lifecycle, coverage-gap analysis, and test-evidence review for supplied rules — distinct from SOC triage/alert handling (threat-detection) and from hunting. It answers: is this rule owned, tested with evidence, current, noisy, and what expected technique/data-source coverage is actually in production? Stdlib only; defensive/authorized-only; supplied files only; missing=unavailable; approval-gated."""
+__version__="1.0.0"

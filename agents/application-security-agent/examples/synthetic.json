@@ -1,0 +1,68 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC sample AppSec findings - invented, not Erik's data.",
+  "findings": [
+    {
+      "id": "APP-001",
+      "title": "Missing authorization check on account endpoint",
+      "severity": "critical",
+      "owasp": "A01:2021",
+      "cwe": "CWE-862",
+      "component": "synthetic-api/accounts",
+      "status": "open",
+      "discovered": "2026-12-01",
+      "owner": "synthetic-owner-a",
+      "exposure": "internet",
+      "data_sensitivity": "high",
+      "remediation": "Add server-side authorization check (synthetic note)"
+    },
+    {
+      "id": "APP-002",
+      "title": "SQL injection pattern in search handler",
+      "severity": "high",
+      "cwe": "CWE-89",
+      "component": "synthetic-api/search",
+      "status": "open",
+      "discovered": "2026-12-20",
+      "owner": "synthetic-owner-b",
+      "exposure": "internet",
+      "data_sensitivity": "medium"
+    },
+    {
+      "id": "APP-003",
+      "title": "Weak TLS configuration on internal service",
+      "severity": 5.5,
+      "owasp": "Cryptographic Failures",
+      "component": "synthetic-worker",
+      "status": "open",
+      "discovered": "2026-10-01",
+      "exposure": "internal"
+    },
+    {
+      "id": "APP-004",
+      "title": "Verbose error pages",
+      "severity": "low",
+      "owasp": "A05",
+      "component": "synthetic-web",
+      "status": "fixed",
+      "discovered": "2026-09-01"
+    },
+    {
+      "id": "APP-005",
+      "title": "Unreviewed finding with no severity",
+      "component": "synthetic-web",
+      "status": "open",
+      "discovered": "2026-12-15"
+    },
+    {
+      "id": "APP-006",
+      "title": "Session timeout too long",
+      "severity": "medium",
+      "owasp": "A07:2021",
+      "component": "synthetic-web/auth",
+      "status": "accepted_risk",
+      "discovered": "2026-08-01",
+      "owner": "synthetic-owner-a"
+    }
+  ]
+}

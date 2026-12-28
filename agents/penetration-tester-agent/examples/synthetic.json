@@ -1,0 +1,69 @@
+{
+  "as_of": "2026-12-27",
+  "roe": {
+    "authorized": true,
+    "scope": [
+      "app.example.com",
+      "10.0.0.0/24"
+    ],
+    "approver": "Erik (synthetic)",
+    "window_start": "2026-12-20",
+    "window_end": "2027-01-10"
+  },
+  "checklist": [
+    {
+      "id": "C1",
+      "phase": "recon-review",
+      "target": "app.example.com",
+      "status": "done",
+      "evidence_ref": "notes/c1.md"
+    },
+    {
+      "id": "C2",
+      "phase": "auth-review",
+      "target": "app.example.com",
+      "status": "done"
+    },
+    {
+      "id": "C3",
+      "phase": "session-review",
+      "target": "app.example.com",
+      "status": "blocked"
+    },
+    {
+      "id": "C4",
+      "phase": "config-review",
+      "target": "app.example.com",
+      "status": "pending"
+    },
+    {
+      "id": "C5",
+      "phase": "wireless",
+      "target": "app.example.com",
+      "status": "not_applicable"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "title": "Synthetic weak session timeout",
+      "severity": "high",
+      "target": "app.example.com",
+      "status": "validated"
+    },
+    {
+      "id": "F2",
+      "title": "Synthetic missing header",
+      "severity": "low",
+      "target": "app.example.com",
+      "status": "fix_claimed"
+    },
+    {
+      "id": "F3",
+      "title": "Synthetic unconfirmed report",
+      "severity": "medium",
+      "target": "app.example.com",
+      "status": "open"
+    }
+  ]
+}
