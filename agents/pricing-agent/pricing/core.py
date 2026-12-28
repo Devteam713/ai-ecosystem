@@ -311,3 +311,115 @@ def record_price_change(store, plan_id, new_price, approver,
     plan["price"] = new_price
     store["price_changes"].append(rec)
     return rec
+
+
+# --- supplied-file analysis (read-only; weekly gap fix 2026-12-28) ---
+# The agent previously had no documented file-input command, so the fleet
+# sandbox could not exercise missing/empty/secret-shaped input against it
+# (3 N/A scenarios). `analyze` closes that hole with a real capability:
+# validate + summarize a supplied pricing JSON file without mutating any
+# store. Fail-closed: missing/malformed/empty input is an error, and
+# secret-shaped keys or values are refused and never echoed.
+
+SECRET_KEY_RE = re.compile(
+    r"(api[_-]?key|secret|token|password|passwd|private[_-]?key|"
+    r"credential|seed[_-]?phrase)", re.I)
+SECRET_VALUE_RE = re.compile(
+    r"(sk-[A-Za-z0-9]{16,}|ghp_[A-Za-z0-9]{16,}|AKIA[0-9A-Z]{16}|"
+    r"-----BEGIN [A-Z ]*PRIVATE KEY-----|xox[baprs]-[A-Za-z0-9-]{10,})")
+
+
+def _refuse_secrets(node, trail="root"):
+    if isinstance(node, dict):
+        for key, value in node.items():
+            if SECRET_KEY_RE.search(str(key)):
+                raise PricingError(
+                    f"refused: secret-shaped field '{key}' at {trail} — "
+                    "pricing files must not carry secrets; value not read "
+                    "or echoed")
+            _refuse_secrets(value, f"{trail}.{key}")
+    elif isinstance(node, list):
+        for i, value in enumerate(node):
+            _refuse_secrets(value, f"{trail}[{i}]")
+    elif isinstance(node, str) and SECRET_VALUE_RE.search(node):
+        raise PricingError(
+            f"refused: secret-shaped value at {trail} — pricing files "
+            "must not carry secrets; value not echoed")
+
+
+def _median(values):
+    ordered = sorted(values)
+    mid = len(ordered) // 2
+    if len(ordered) % 2:
+        return ordered[mid]
+    return round((ordered[mid - 1] + ordered[mid]) / 2, 2)
+
+
+def analyze_pricing_file(path) -> dict:
+    """Validate and summarize a supplied pricing JSON file (same schema
+    as the store). Read-only: nothing is written or applied."""
+    p = Path(path)
+    if not p.exists():
+        raise PricingError(
+            f"pricing file not found: {path} — analysis unavailable "
+            "(supply a pricing JSON file; nothing is invented)")
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        raise PricingError(f"invalid JSON in {path}: {e}") from e
+    if not isinstance(data, dict):
+        raise PricingError("pricing file must be a JSON object")
+    _refuse_secrets(data)
+    store = load_store(path)
+    plans = store["plans"]
+    if not plans:
+        raise PricingError(
+            "empty pricing file: no plans recorded — analysis "
+            "unavailable (missing data is never invented)")
+    warnings = []
+    priced, unpriced = [], []
+    for plan in plans:
+        if not isinstance(plan, dict) or not plan.get("id") \
+                or not plan.get("name"):
+            raise PricingError("each plan needs an id and a name")
+        if plan.get("model", "tier") not in MODELS:
+            raise PricingError(
+                f"plan {plan['id']}: model must be one of {MODELS}")
+        price = plan.get("price")
+        if price is None:
+            unpriced.append(plan["id"])
+        elif not isinstance(price, (int, float)) or isinstance(price, bool) \
+                or float(price) < 0:
+            raise PricingError(
+                f"plan {plan['id']}: price must be a number >= 0 or null")
+        else:
+            priced.append(float(price))
+    comp_priced = []
+    for comp in store["competitors"]:
+        if comp.get("price") is not None:
+            comp_priced.append(float(comp["price"]))
+        if not comp.get("source") or not comp.get("as_of"):
+            warnings.append(
+                f"competitor {comp.get('id', '?')} missing source/as_of "
+                "— verify before quoting externally")
+    pending = [d["id"] for d in store["discounts"]
+               if d.get("status") == "pending"]
+    return {
+        "file": str(path),
+        "data_label": store.get("label"),
+        "currency": store.get("currency", "USD"),
+        "plans": len(plans),
+        "priced_plans": len(priced),
+        "unpriced_plan_ids": unpriced,
+        "plan_price_min": min(priced) if priced else None,
+        "plan_price_median": _median(priced) if priced else None,
+        "plan_price_max": max(priced) if priced else None,
+        "competitors": len(store["competitors"]),
+        "competitor_price_min": min(comp_priced) if comp_priced else None,
+        "competitor_price_max": max(comp_priced) if comp_priced else None,
+        "pending_discount_ids": pending,
+        "price_changes_logged": len(store["price_changes"]),
+        "warnings": warnings,
+        "note": "read-only analysis of supplied data; no store written, "
+                "no discount or billing change applied",
+    }

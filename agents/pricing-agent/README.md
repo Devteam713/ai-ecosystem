@@ -18,6 +18,7 @@ labeled synthetic everywhere it appears; missing values are
 ```bash
 cd ~/workspace/pricing-agent
 python3 -m pricing demo                                      # labeled synthetic sample
+python3 -m pricing analyze examples/synthetic_pricing.json   # validate + summarize a supplied pricing file (read-only)
 python3 -m pricing add plan --name Pro --price 79
 python3 -m pricing add plan --name "Usage add-on" --model usage --price 10 \
     --included-units 1000 --overage-per-unit 0.02
@@ -35,7 +36,7 @@ python3 -m pricing add price-change --plan-id PLAN-1 --new-price 35 \
     --approver "Erik" --effective-date 2027-01-01
 python3 -m pricing list [--own-plan PLAN-2]
 python3 -m pricing report [--own-plan PLAN-2] [--format json] [--out report.md]
-python3 -m unittest discover -s tests -v                     # 12 tests
+python3 -m unittest discover -s tests -v                     # 16 tests
 # All store commands accept --store path/to/store.json
 ```
 
@@ -49,9 +50,9 @@ with a clean `error: ...` on stderr.
 pricing-store.json ─▶ core.py   store load/save + validation, quotes,
                                 elasticity, competitors, discounts, log
                       report.py report assembly + Markdown rendering
-cli.py                argparse: demo/add/list/quote/scenario/
+cli.py                argparse: demo/analyze/add/list/quote/scenario/
                       approve-discount/report
-langchain_tools.py    4 tools over the same modules (plain functions if
+langchain_tools.py    5 tools over the same modules (plain functions if
                       langchain_core is absent) + SYSTEM_PROMPT
 ```
 
@@ -111,7 +112,7 @@ synthetic data synthetic every time its numbers are quoted.
 
 ## Testing
 
-12 tests, `python3 -m unittest discover -s tests`, stdlib `unittest`:
+16 tests, `python3 -m unittest discover -s tests`, stdlib `unittest`:
 tier/usage/bundle quote math, missing-input unavailability, elasticity
 math/label/assumption requirement, competitor vs-own math, discount
 approval gate, price-change approver + log, validation, CLI demo

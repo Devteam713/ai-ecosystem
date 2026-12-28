@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import json
 
-from .core import (competitor_register, elasticity_scenario,
-                   load_store, quote)
+from .core import (analyze_pricing_file, competitor_register,
+                   elasticity_scenario, load_store, quote)
 from .report import build_report
 
 SYSTEM_PROMPT = """You are the pricing agent. You work from a JSON pricing store the
@@ -51,6 +51,12 @@ def competitor_prices(store_path: str, own_plan_id: str = "") -> str:
                                           own_plan_id=own_plan_id or None),
                       default=str)
 
+def analyze_pricing(path: str) -> str:
+    """Validate + summarize a supplied pricing JSON file (read-only,
+    fail-closed on missing/empty/secret-shaped input)."""
+    return json.dumps(analyze_pricing_file(path), default=str)
+
+
 try:
     from langchain_core.tools import tool
 
@@ -58,7 +64,9 @@ try:
     plan_quote = tool(plan_quote)
     elasticity_estimate = tool(elasticity_estimate)
     competitor_prices = tool(competitor_prices)
+    analyze_pricing = tool(analyze_pricing)
 except ImportError:
     pass
 
-TOOLS = [pricing_report, plan_quote, elasticity_estimate, competitor_prices]
+TOOLS = [pricing_report, plan_quote, elasticity_estimate,
+         competitor_prices, analyze_pricing]

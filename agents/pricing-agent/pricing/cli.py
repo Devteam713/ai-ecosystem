@@ -1,4 +1,4 @@
-"""CLI: python3 -m pricing <demo|add|list|quote|scenario|approve-discount|report>
+"""CLI: python3 -m pricing <demo|analyze|add|list|quote|scenario|approve-discount|report>
 
 JSON on stdout except `report` (Markdown by default). Exit 0 ok, 2
 usage/input error. Store is a JSON file you own (--store, default
@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 from .core import (PricingError, add_competitor, add_discount, add_plan,
+                   analyze_pricing_file,
                    approve_discount, competitor_register, discount_view,
                    elasticity_scenario, empty_store, load_store, quote,
                    record_price_change, save_store)
@@ -39,6 +40,12 @@ def main(argv=None) -> int:
                     "price change log.")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("demo", help="run on labeled synthetic sample data")
+    sp = sub.add_parser(
+        "analyze",
+        help="validate + summarize a supplied pricing JSON file "
+             "(read-only; fail-closed on missing/empty/secret-"
+             "shaped input)")
+    sp.add_argument("path", help="pricing JSON file to analyze")
     for name in ("list", "report"):
         sp = sub.add_parser(name)
         sp.add_argument("--store", default=DEFAULT_STORE)
@@ -103,6 +110,10 @@ def main(argv=None) -> int:
                 scenario=elasticity_scenario(**DEMO_SCENARIO))
             print(json.dumps({"demo": True, **report}, indent=2,
                              default=str))
+            return 0
+        if args.cmd == "analyze":
+            print(json.dumps(analyze_pricing_file(args.path),
+                             indent=2, default=str))
             return 0
         if args.cmd == "scenario":
             print(json.dumps(elasticity_scenario(

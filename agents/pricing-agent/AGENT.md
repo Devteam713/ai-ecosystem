@@ -25,6 +25,7 @@ Commands (verified against the code in this folder):
 
 ```bash
 python3 -m pricing demo
+python3 -m pricing analyze examples/synthetic_pricing.json
 python3 -m pricing add plan --name Pro --price 79
 python3 -m pricing quote PLAN-3 --units 1500
 python3 -m pricing scenario --current-price 79 --proposed-price 89
@@ -33,13 +34,13 @@ python3 -m pricing list [--own-plan PLAN-2]
 python3 -m pricing report [--own-plan PLAN-2] [--format json] [--out report.md]
 ```
 
-LangChain tools: `competitor_prices`, `elasticity_estimate`, `plan_quote`, `pricing_report`.
+LangChain tools: `analyze_pricing`, `competitor_prices`, `elasticity_estimate`, `plan_quote`, `pricing_report`.
 
 - Pricing models (tiers, usage, bundles), elasticity scenarios labeled as **model estimates with explicit assumptions**, a competitor price register from supplied data, a discount approval gate, and a price change log over a JSON store **you own**.
 - JSON on stdout except report (Markdown by default).
 - Exit codes: **0** ok (unavailable values are reported in-band), **2** usage/input error with a clean error: ... on stderr. - **Plans**: model tier (flat monthly price), usage (base price + included units + overage per unit beyond them), or bundle (component plan prices summed, less a stated bundle discount %).
 - Requires at least one explicit --assumption; output is labeled MODEL ESTIMATE — not a forecast and echoes the assumptions plus a caveat (churn, mix, competition, seasonality not modeled).
-- Billing systems are changed elsewhere, by a human. pricing/langchain_tools.py: pricing_report(store_path, own_plan_id), plan_quote(store_path, plan_id, units), elasticity_estimate(current_price, proposed_price, current_units, elasticity, assumption), competitor_prices(store_path, own_plan_id) — JSON strings, wrapped with @tool when langchain_core is importable, plain functions otherwise.
+- Billing systems are changed elsewhere, by a human. pricing/langchain_tools.py: pricing_report(store_path, own_plan_id), plan_quote(store_path, plan_id, units), elasticity_estimate(current_price, proposed_price, current_units, elasticity, assumption), competitor_prices(store_path, own_plan_id), analyze_pricing(path) — JSON strings, wrapped with @tool when langchain_core is importable, plain functions otherwise.
 
 ## How it thinks (decision rules)
 

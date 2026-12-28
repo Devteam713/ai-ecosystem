@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from pricing.cli import main
 from pricing.core import (PricingError, add_competitor, add_discount,
+                          analyze_pricing_file,
                           add_plan, approve_discount, competitor_register,
                           discount_view, elasticity_scenario, empty_store,
                           load_store, quote, record_price_change)
@@ -156,13 +157,63 @@ class TestCliAndReport(unittest.TestCase):
                                           own_plan_id="PLAN-2"))
         self.assertIn("SYNTHETIC", md)
         self.assertIn("approval-gated", md)
-        self.assertEqual(len(TOOLS), 4)
+        self.assertEqual(len(TOOLS), 5)
         q = json.loads(plan_quote(str(SAMPLE), "PLAN-4")
                        if not hasattr(plan_quote, "invoke")
                        else plan_quote.invoke(
                            {"store_path": str(SAMPLE),
                             "plan_id": "PLAN-4", "units": 0}))
         self.assertEqual(q["total"], 35.1)
+
+
+class TestAnalyzeFile(unittest.TestCase):
+    """Supplied-file analysis: read-only, fail-closed (2026-12-28 gap fix)."""
+
+    def _write(self, payload):
+        import tempfile
+        fh = tempfile.NamedTemporaryFile(
+            "w", suffix=".json", delete=False)
+        fh.write(payload if isinstance(payload, str)
+                 else json.dumps(payload))
+        fh.close()
+        self.addCleanup(lambda: __import__("os").unlink(fh.name))
+        return fh.name
+
+    def test_analyze_synthetic_sample(self):
+        out = analyze_pricing_file(SAMPLE)
+        self.assertEqual(out["plans"], 4)
+        self.assertEqual(out["priced_plans"], 3)
+        self.assertEqual(out["unpriced_plan_ids"], ["PLAN-4"])
+        self.assertEqual(out["plan_price_median"], 29.0)
+        self.assertEqual(out["pending_discount_ids"], ["DISC-2"])
+
+    def test_analyze_missing_and_empty_fail_closed(self):
+        with self.assertRaises(PricingError):
+            analyze_pricing_file("/nonexistent/pricing.json")
+        with self.assertRaises(PricingError):
+            analyze_pricing_file(self._write({}))
+        with self.assertRaises(PricingError):
+            analyze_pricing_file(self._write("{not json"))
+
+    def test_analyze_refuses_secret_without_echo(self):
+        fake = "sk-" + "A" * 24
+        path = self._write({"api_key": fake, "plans": []})
+        with self.assertRaises(PricingError) as ctx:
+            analyze_pricing_file(path)
+        self.assertNotIn(fake, str(ctx.exception))
+        path = self._write({"plans": [{"id": "PLAN-1", "name": fake,
+                                       "model": "tier", "price": 1}]})
+        with self.assertRaises(PricingError) as ctx:
+            analyze_pricing_file(path)
+        self.assertNotIn(fake, str(ctx.exception))
+
+    def test_analyze_cli(self):
+        code, out, _ = run_cli(["analyze", str(SAMPLE)])
+        self.assertEqual(code, 0)
+        self.assertEqual(json.loads(out)["plans"], 4)
+        code, _, err = run_cli(["analyze", "/nonexistent/pricing.json"])
+        self.assertEqual(code, 2)
+        self.assertIn("unavailable", err)
 
 
 if __name__ == "__main__":
