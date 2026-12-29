@@ -576,7 +576,18 @@
    "data_source": "gated",
    "live_connector": "bank-data",
    "live_note": "Tap: Owner signs off chart-of-accounts mapping for bank export",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/accounting-bookkeeping-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "adversary-emulation-library-agent",
@@ -699,7 +710,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "scenario catalog; planning only",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/adversary-emulation-library-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "advertising-paid-media-agent",
@@ -798,7 +820,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/advertising-paid-media-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "agent-learning-core",
@@ -930,6 +963,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/agent-learning-core/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -1055,7 +1099,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/ai-ml-engineer-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "ai-security-agent",
@@ -1152,7 +1207,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is an inventory of the owner's own AI systems (tools/egress/approval); no public feed describes his systems. Public AI-vuln advisories would not fill system fields without fabrication.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/ai-security-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "api-management-agent",
@@ -1261,7 +1327,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/api-management-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "application-security-agent",
@@ -1373,6 +1450,17 @@
      "note": "Public advisory queue, not the owner's own findings; status=open means unremediated in this queue. EPSS is an extra field the agent may ignore."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/application-security-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -1500,6 +1588,17 @@
      "note": "Prediction-market prices wired into odds/no-vig math. Sportsbook arb/EV scan stays supplied: no free multi-book odds feed (The Odds API etc. need keys); true-prob remains the owner's input."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/arb-ev-scanner-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -1621,7 +1720,18 @@
    "data_source": "gated",
    "live_connector": "github",
    "live_note": "Tap: Owner authorizes target list (repos/domains)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/attack-surface-mapper-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "backtest-engine-agent",
@@ -1720,6 +1830,17 @@
      "note": ""
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/backtest-engine-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -1858,6 +1979,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/backtesting-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -1973,7 +2105,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/beta-program-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "broker-agent",
@@ -2103,7 +2246,18 @@
    "data_source": "gated",
    "live_connector": "broker",
    "live_note": "Tap: Owner provides broker API keys if live ever wanted; paper-only by design",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/broker-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "bug-bounty-triage-agent",
@@ -2203,7 +2357,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Agent is scoped to programs the owner runs, with his reward policy and in-scope assets; public disclosed reports are other programs and carry no reward policy.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/bug-bounty-triage-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "business-analytics-agent",
@@ -2327,7 +2492,18 @@
    "data_source": "gated",
    "live_connector": "payment",
    "live_note": "Tap: Owner reauthenticates the expired payment sign-in (named tap; not worked around)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/business-analytics-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "career-agent",
@@ -2436,7 +2612,18 @@
    "data_source": "gated",
    "live_connector": "mail",
    "live_note": "Tap: Owner picks job-mail labels/scope",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/career-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "case-management-agent",
@@ -2538,7 +2725,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/case-management-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "ceo-strategy-agent",
@@ -2675,6 +2873,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/ceo-strategy-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -2800,7 +3009,18 @@
    "data_source": "gated",
    "live_connector": "bank-data",
    "live_note": "Tap: Owner signs off account categorization / bank-data-to-financials mapping",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/cfo-finance-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "chief-of-staff-agent",
@@ -2941,6 +3161,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/chief-of-staff-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -3045,7 +3276,18 @@
    "data_source": "gated",
    "live_connector": "hosting",
    "live_note": "Tap: Owner supplies hosting billing export or picks billing API",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/cloud-cost-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "cloud-security-agent",
@@ -3145,7 +3387,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is cloud-account posture findings (public buckets, IAM/MFA); that requires the owner's cloud account export. Public vuln feeds are not posture findings.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/cloud-security-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "community-agent",
@@ -3242,7 +3495,18 @@
    "data_source": "gated",
    "live_connector": "social",
    "live_note": "Tap: Owner connects channel-stats source; posts stay approval-gated",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/community-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "consensus-finality-agent",
@@ -3362,6 +3626,17 @@
      "note": "PoW side wired to real chain params; PoS/quorum inputs remain supplied (no validator-set feed in scope)."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/consensus-finality-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -3482,7 +3757,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/content-strategy-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "context-aware-agent",
@@ -3596,6 +3882,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/context-aware-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -3732,6 +4029,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/crypto-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -3832,7 +4140,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is a crypto-asset inventory (algorithm/key size/rotation per system, key references); no public feed describes his key inventory, and key material must never be fed.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/cryptography-engineer-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "customer-success-agent",
@@ -3940,7 +4259,18 @@
    "data_source": "gated",
    "live_connector": "payment",
    "live_note": "Tap: Owner reauthenticates the expired payment sign-in (named tap; not worked around)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/customer-success-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "customer-support-agent",
@@ -4071,7 +4401,18 @@
    "data_source": "gated",
    "live_connector": "mail",
    "live_note": "Tap: Owner picks mailbox triage labels/scope",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/customer-support-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "data-engineer-agent",
@@ -4189,7 +4530,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/data-engineer-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "database-admin-agent",
@@ -4293,7 +4645,18 @@
    "data_source": "gated",
    "live_connector": "database",
    "live_note": "Tap: Owner rotates database credential, then cluster state can be read",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/database-admin-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "designer-brand-agent",
@@ -4406,7 +4769,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/designer-brand-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "desk-chief-agent",
@@ -4522,6 +4896,17 @@
      "note": "Aggregation of this session's real seat outputs; abstains where a seat did not judge this candidate."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-chief-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -4632,6 +5017,17 @@
      "note": "Paper verdicts only; nothing closed."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-exit-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -4743,6 +5139,17 @@
      "note": "Re-chained copy in scratch; original state untouched. Verify proves the copy's chain; original head recorded for cross-check."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-journal-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -4853,6 +5260,17 @@
      "note": "correlation_to_portfolio unavailable \u2014 left missing (agent reports unavailable, fail-closed)."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-risk-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -4971,6 +5389,17 @@
      "note": "sell_check omitted (not proven by RugCheck) so agent may refuse fail-closed \u2014 that refusal is the honest verdict."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-rug-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -5095,6 +5524,17 @@
      "note": "Fresh-profile discovery feed; agent floors decide."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-scout-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -5191,7 +5631,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Core fields mentions_baseline + bot_share_pct have no free public feed (HN Algolia timed out; Firebase HN has no search/baseline/bot data). Supplying invented bot share would be fake.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-sentiment-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "desk-signal-agent",
@@ -5299,6 +5750,17 @@
      "note": "volume_ratio = h1 volume vs h24 hourly average; liquidity_trend/spread unavailable in feed, left missing."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-signal-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -5415,6 +5877,17 @@
      "note": "Reserves derived liquidity/2 per side (estimate, labeled); reference/recent-high unavailable, left missing."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-sniper-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -5519,7 +5992,18 @@
    "data_source": "gated",
    "live_connector": "\u2014",
    "live_note": "Tap: Owner keys a Solana RPC/indexer (public RPC rate-limited 429) or supplies transaction list",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/desk-whale-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "detection-engineer-agent",
@@ -5626,6 +6110,17 @@
      "note": "Evenly-spaced sample of one Sigma rules directory vs full ATT&CK technique list, so coverage gap is sample-vs-matrix, not the owner's SOC. Sigma status mapped stable->production/test->testing/experimental->draft; no test evidence supplied by feed."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/detection-engineer-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -5747,7 +6242,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "supplied observed results; authorization-gated",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/detection-validation-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "devsecops-supply-chain-agent",
@@ -5860,6 +6366,17 @@
      "note": "Watchlist is adapter-supplied; version/license/vuln data is live. No gates/artifacts supplied, so release verdict stays gated on those."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/devsecops-supply-chain-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -5984,6 +6501,17 @@
      "note": "Reserves derived as liquidity/2 per side (DexScreener does not publish raw reserves) \u2014 labeled estimate; sell_check not asserted, risk gate may refuse. No paper buy placed."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/dex-trading-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -6110,6 +6638,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/documentation-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -6207,7 +6746,18 @@
    "data_source": "gated",
    "live_connector": "payment+storefront",
    "live_note": "Tap: Owner reauthenticates the expired payment sign-in (named tap; not worked around)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/ecommerce-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "encoding-addresses-agent",
@@ -6315,6 +6865,17 @@
      "note": ""
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/encoding-addresses-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -6448,6 +7009,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/engineering-devops-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -6568,7 +7140,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/enterprise-data-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "errands-concierge-agent",
@@ -6687,6 +7270,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/errands-concierge-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -6812,6 +7406,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/events-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -6934,6 +7539,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/family-coordinator-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -7042,6 +7658,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/firefly-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -7163,7 +7790,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/fleet-vehicle-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "forensics-agent",
@@ -7285,7 +7923,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "supplied artifacts only",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/forensics-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "forex-agent",
@@ -7425,6 +8074,17 @@
      "note": "Daily reference rates, not tradable quotes; spread/swap remain broker-supplied. Crosses derived arithmetically from EUR base."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/forex-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -7525,7 +8185,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/fpna-budgeting-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "fraud-investigation-agent",
@@ -7631,7 +8302,18 @@
    "data_source": "gated",
    "live_connector": "bank-data",
    "live_note": "Tap: Owner signs off bank-transaction scan scope",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/fraud-investigation-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "grants-funding-agent",
@@ -7736,6 +8418,17 @@
      "note": "Keyword cybersecurity chosen for Sentenial-X relevance; configurable. Grants.gov keyword match is loose full-text, so titles are filtered (cyber/security/technology/small business/innovation); relevance/eligibility still the owner's review. Amounts absent from search hits stay null (agent reports to"
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/grants-funding-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -7845,6 +8538,17 @@
      "note": "Framework catalog only: implementation status/owner/evidence are not in the feed and stay supplied-data; agent correctly flags them unavailable."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/grc-compliance-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -7958,7 +8662,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/growth-experiments-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "hardening-cis-agent",
@@ -8081,7 +8796,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "supplied config-check results; applies nothing",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/hardening-cis-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "hash-merkle-agent",
@@ -8188,6 +8914,17 @@
      "note": "Agent's generic merkle tree over real txids; NOT Bitcoin's double-SHA256 root verification (block root shown for reference)."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/hash-merkle-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -8288,7 +9025,18 @@
    "data_source": "gated",
    "live_connector": "health-data",
    "live_note": "Tap: Owner connects a health-data source",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/health-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "health-wellness-agent",
@@ -8382,7 +9130,18 @@
    "data_source": "gated",
    "live_connector": "health-data",
    "live_note": "Tap: Owner connects a health-data source",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/health-wellness-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "home-agent",
@@ -8500,7 +9259,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/home-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "home-security-agent",
@@ -8610,7 +9380,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "physical register; no camera access by design",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/home-security-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "human-resources-agent",
@@ -8740,7 +9521,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/human-resources-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "identity-access-agent",
@@ -8873,7 +9665,18 @@
    "data_source": "gated",
    "live_connector": "idp",
    "live_note": "Tap: Owner supplies IdP access export or connects IdP",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/identity-access-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "incident-commander-agent",
@@ -9001,6 +9804,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/incident-commander-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -9099,7 +9913,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is a live incident's response steps/owners/blockers; no public feed contains his incident state.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/incident-responder-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "incident-response-agent",
@@ -9232,7 +10057,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "case data supplied; no ticketing connector",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/incident-response-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "insurance-agent",
@@ -9325,7 +10161,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/insurance-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "internal-audit-agent",
@@ -9435,7 +10282,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/internal-audit-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "inventory-warehouse-agent",
@@ -9549,7 +10407,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/inventory-warehouse-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "it-support-helpdesk-agent",
@@ -9649,7 +10518,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/it-support-helpdesk-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "knowledge-manager-agent",
@@ -9759,6 +10639,17 @@
      "note": "Real curation queue over the 158 agent docs. Owner/review-date genuinely absent, so agent flags them; staleness is no-review-date, not assumed current."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/knowledge-manager-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -9878,7 +10769,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/launch-manager-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "learning-coach-agent",
@@ -10002,6 +10904,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/learning-coach-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -10123,7 +11036,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/legal-compliance-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "logistics-fulfillment-agent",
@@ -10223,7 +11147,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/logistics-fulfillment-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "malware-analyst-agent",
@@ -10335,6 +11270,17 @@
      "note": "Malicious-package metadata only; no sample download/execution. abuse.ch URLhaus/ThreatFox/MalwareBazaar now require an Auth-Key (verified 401/410 this session), so hash-level triage stays supplied."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/malware-analyst-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -10471,6 +11417,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/market-structure-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -10605,7 +11562,18 @@
    "data_source": "gated",
    "live_connector": "payment",
    "live_note": "Tap: Owner reauthenticates the expired payment sign-in (named tap; not worked around)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/marketing-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "network-defense-agent",
@@ -10725,7 +11693,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "supplied firewall/DNS records; no network code by design",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/network-defense-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "newsletter-agent",
@@ -10846,7 +11825,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/newsletter-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "onchain-forensics-agent",
@@ -10954,6 +11944,17 @@
      "note": "Heuristics on one real block page; not proof of ownership."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/onchain-forensics-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -11078,7 +12079,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/operations-people-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "opportunity-scanner-agent",
@@ -11183,6 +12195,17 @@
      "note": ""
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/opportunity-scanner-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -11304,7 +12327,18 @@
    "data_source": "gated",
    "live_connector": "market-data",
    "live_note": "Tap: Owner picks/keys an options-chain feed (free Yahoo endpoint returned 401)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/options-trader-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "osint-research-agent",
@@ -11415,6 +12449,17 @@
      "note": "Respects no-fetch design: adapter supplies real public sources actually used; reliability left blank (the owner's rating) so score is unavailable, not estimated."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/osint-research-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -11517,7 +12562,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is a device inventory (zone/segmentation/support status); KEV/ICS advisories name products, not his devices, and mapping them to devices would fabricate inventory.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/ot-iot-security-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "partnerships-bd-agent",
@@ -11626,7 +12682,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/partnerships-bd-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "payroll-agent",
@@ -11737,7 +12804,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/payroll-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "penetration-tester-agent",
@@ -11836,7 +12914,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is an authorized RoE + test checklist/findings for named targets; public feeds cannot supply authorization, and no scanning is in scope.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/penetration-tester-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "podcast-agent",
@@ -11954,7 +13043,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/podcast-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "pr-communications-agent",
@@ -12061,7 +13161,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/pr-communications-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "pricing-agent",
@@ -12183,7 +13294,18 @@
    "data_source": "gated",
    "live_connector": "payment",
    "live_note": "Tap: Owner reauthenticates the expired payment sign-in (named tap; not worked around)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/pricing-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "privacy-engineer-agent",
@@ -12283,7 +13405,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is an internal data-asset inventory (lawful basis, retention, DSAR counts); no public feed describes his data assets.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/privacy-engineer-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "procurement-vendor-agent",
@@ -12401,7 +13534,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/procurement-vendor-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "product-manager-agent",
@@ -12515,7 +13659,18 @@
    "data_source": "gated",
    "live_connector": "github",
    "live_note": "Tap: Owner picks repo scope for issue backlog ingest",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/product-manager-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "profit-loss-agent",
@@ -12646,7 +13801,18 @@
    "data_source": "gated",
    "live_connector": "payment+bank-data",
    "live_note": "Tap: Owner reauthenticates the expired payment sign-in (named tap; not worked around)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/profit-loss-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "project-memory-agent",
@@ -12780,6 +13946,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/project-memory-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -12890,6 +14067,17 @@
      "note": "Thin but real: repo has 0 milestones, so completion is unavailable and RAG rests on open-issue count + missing fields. No tracker invented."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/project-program-manager-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -12990,7 +14178,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is completed exercise results (detected/prevented/MTTD); ATT&CK can list techniques but detected counts would be fabricated.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/purple-team-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "qa-testing-agent",
@@ -13114,6 +14313,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/qa-testing-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -13230,6 +14440,17 @@
      "note": "Live 30y fixed rate into mortgage arithmetic. Principal 240000/30y are the README example assumptions, labeled as such \u2014 not the owner's figures, not advice. No MLS/listings feed authorized; property scoring stays supplied."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/real-estate-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -13353,7 +14574,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "planning only; authorized-target register supplied",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/red-team-planner-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "referral-affiliate-agent",
@@ -13473,7 +14705,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/referral-affiliate-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "registry-agent",
@@ -13589,6 +14832,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/registry-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -13707,6 +14961,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/rekit-advisor/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -13828,6 +15093,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/release-engineering-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -13954,7 +15230,18 @@
    "data_source": "gated",
    "live_connector": "web",
    "live_note": "Tap: Owner enables opt-in fetch per topic",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/research-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "retention-lifecycle-agent",
@@ -14069,7 +15356,18 @@
    "data_source": "gated",
    "live_connector": "payment",
    "live_note": "Tap: Owner reauthenticates the expired payment sign-in (named tap; not worked around)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/retention-lifecycle-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "risk-management-agent",
@@ -14182,7 +15480,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/risk-management-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "risk-manager-trading-agent",
@@ -14316,6 +15625,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/risk-manager-trading-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -14412,6 +15732,17 @@
      "note": "Gate verdict is the agent's; daily-return series is not a strategy trade record and does not clear the proven bar by itself."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/risk-stats-validator-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -14515,7 +15846,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/root-cause-analysis-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "sales-crm-agent",
@@ -14651,7 +15993,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/sales-crm-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "security-architect-agent",
@@ -14751,7 +16104,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is internal design records (trust boundaries, STRIDE coverage, mitigations); no public feed describes his architecture.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/security-architect-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "security-awareness-agent",
@@ -14872,7 +16236,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "supplied program results; never sends lures",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/security-awareness-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "security-engineer-agent",
@@ -14971,7 +16346,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is an internal control register with validation dates/effectiveness/coverage; catalog feeds (used for GRC) carry none of that validation state.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/security-engineer-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "sentiment-agent",
@@ -15100,6 +16486,17 @@
      "note": "Real headline corpus; tech-heavy, not a market-sentiment index. Lexicon scoring is the agent's heuristic."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/sentiment-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -15203,7 +16600,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/seo-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "signatures-keys-agent",
@@ -15296,7 +16704,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Verify-only: needs a supplied pubkey+hash+signature triple. Extracting a real ECDSA triple + sighash from a chain tx is not a public feed; no key material may be handled.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/signatures-keys-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "soc-analyst-agent",
@@ -15403,6 +16822,17 @@
      "note": "Public phishing-list entries as triage queue; severity=high and confidence=0.9 are labeled adapter policy, domains defanged. Not alerts from the owner's own assets."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/soc-analyst-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -15545,7 +16975,18 @@
    "data_source": "gated",
    "live_connector": "social",
    "live_note": "Tap: Owner connects a social read feed (bot is post-only)",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/social-media-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "special-ops-agent",
@@ -15670,7 +17111,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "defensive planning over supplied data",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/special-ops-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "sre-reliability-agent",
@@ -15796,6 +17248,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/sre-reliability-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -15914,6 +17377,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/status-comms-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -16057,6 +17531,17 @@
      "note": "Price-series commands wired (backtest/risk). Holdings, dividends, expense ratios, tax lots remain owner-supplied \u2014 no free feed knows his holdings."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/stocks-etf-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -16146,7 +17631,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "CLI takes no market data (design/grid/plan over the owner's hypothesis + parameter grids). Feed-wiring it would be cosmetic; its grids feed backtest-engine/weekly-report which are wired.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/strategy-designer-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "supervisor-agent",
@@ -16281,6 +17777,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/supervisor-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -16383,7 +17890,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/sustainability-esg-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "swarm-coordinator-agent",
@@ -16506,6 +18024,17 @@
      "note": "Board is the swarm's documented input; tasks/evidence are real fleet state, not synthetic. No proposals supplied, so consensus stays unavailable."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/swarm-coordinator-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -16625,6 +18154,17 @@
      "note": "Board is the swarm's documented input; tasks/evidence are real fleet state, not synthetic. No proposals supplied, so consensus stays unavailable."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/swarm-critic-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -16744,6 +18284,17 @@
      "note": "Board is the swarm's documented input; tasks/evidence are real fleet state, not synthetic. No proposals supplied, so consensus stays unavailable."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/swarm-researcher-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -16864,6 +18415,17 @@
      "note": "Board is the swarm's documented input; tasks/evidence are real fleet state, not synthetic. No proposals supplied, so consensus stays unavailable."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/swarm-synthesizer-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -16960,7 +18522,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/tax-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "third-party-risk-agent",
@@ -17059,7 +18632,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Input is vendor questionnaire scores/certifications/assessment dates for his vendors; no free feed carries that for an unspecified vendor list.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/third-party-risk-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "threat-detection-agent",
@@ -17191,7 +18775,18 @@
    "data_source": "gated",
    "live_connector": "siem",
    "live_note": "Tap: Owner supplies SIEM/log export or connects SIEM",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/threat-detection-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "threat-hunting-agent",
@@ -17311,7 +18906,18 @@
    "data_source": "gated",
    "live_connector": "siem",
    "live_note": "Tap: Owner supplies log export or connects log source",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/threat-hunting-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "threat-intelligence-agent",
@@ -17444,6 +19050,17 @@
      "note": "RE-VERIFIED live this session and agent CLI actually run on KEV-derived register (prior run only refreshed the catalog)."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/threat-intelligence-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -17552,6 +19169,17 @@
      "note": "Single authoritative source (adapter grade A/1); corroboration gaps are expected and reported by the agent, not faked with a second copy."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/threat-intelligence-researcher-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -17671,6 +19299,17 @@
      "note": "Only real closed paper trades; rules adherence unknown, left blank."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/trade-journal-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -17802,7 +19441,18 @@
    "data_source": "gated",
    "live_connector": "analytics",
    "live_note": "Tap: Owner connects web-analytics source",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/traffic-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "travel-agent",
@@ -17905,6 +19555,17 @@
      "note": "Agent design is user-supplied-rate-only; adapter supplies the real ECB rate as that input, labeled by date. No booking/pricing. Weather rejected: no itinerary/packing schema slot (see evaluated_rejected)."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/travel-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -18005,7 +19666,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/ux-researcher-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "video-production-agent",
@@ -18122,7 +19794,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/video-production-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "volatility-agent",
@@ -18272,6 +19955,17 @@
      "agent_ran": true
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/volatility-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -18407,6 +20101,17 @@
      "note": "RE-VERIFIED live this session after prior KEV timeout; findings are the 50 most recently added KEV entries."
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/vulnerability-hunter-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -18505,6 +20210,17 @@
      "note": ""
     },
     "error": null
+   },
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/weekly-strategy-report-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
    }
   },
   {
@@ -18608,7 +20324,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/workplace-investigation-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   },
   {
    "name": "zk-concepts-agent",
@@ -18709,7 +20436,18 @@
    "data_source": "supplied",
    "live_connector": "supplied file / owner records",
    "live_note": "Concepts/circuit-cost model; no external data input exists in the CLI to wire. A feed would be decoration.",
-   "last_live_run": null
+   "last_live_run": null,
+   "flint_core": {
+    "version": "1.0.0",
+    "manifest": "agents/zk-concepts-agent/FLINT.md",
+    "memory": true,
+    "tool_registry": true,
+    "verify_live": true,
+    "gapfix_loop": true,
+    "honest_labels": true,
+    "safety_gates": true,
+    "model_gate": "no in-agent model; Erik Muse or host-env key"
+   }
   }
  ],
  "live_connectors": {
@@ -46695,5 +48433,15 @@
   ],
   "journal_entries": 1238,
   "note": "Paper portfolio, simulated fills, no real money. Entry scan every 2h, exit watch every 30m."
+ },
+ "flint_core": {
+  "version": "1.0.0",
+  "agents_wired": 158,
+  "live": 66,
+  "gated": 28,
+  "supplied": 64,
+  "core": "sandbox/flint_core/",
+  "tests": "5/5",
+  "honest": "core gives habits as code; model/keys/tools per agent remain named gates"
  }
 }
