@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-29T14:52:31Z",
+ "generated_at": "2026-12-29T15:42:58Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-28 16:40 ",
@@ -922,7 +922,7 @@
    "live_connector": "sandbox",
    "live_note": "learning state from fleet-state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -1363,7 +1363,7 @@
    "live_connector": "GitHub Advisory Database + FIRST EPSS",
    "live_note": "Wired; verified 2026-12-28T04:31:25Z",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "GitHub Advisory Database + FIRST EPSS",
@@ -1490,7 +1490,7 @@
    "live_connector": "Polymarket Gamma public API (no key) (partial: remainder supplied, see notes)",
    "live_note": "Wired; verified 2026-12-28T04:36:25.784282+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Polymarket Gamma public API (no key)",
@@ -1710,7 +1710,7 @@
    "live_connector": "Kraken public OHLC daily via agent --live-pair (no key)",
    "live_note": "Wired; verified 2026-12-28T04:32:17.811924+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Kraken public OHLC daily via agent --live-pair (no key)",
@@ -1843,17 +1843,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC history as backtest input (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48267.1,
-      "ETH": 1549.11,
-      "SOL": 59.73
+      "BTC": 48173.3,
+      "ETH": 1543.83,
+      "SOL": 59.47
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48267.1,
+     "btc_last_close": 48171.2,
      "paper_only": true,
      "agent_ran": true
     },
@@ -2667,7 +2667,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet + supervision state as strategy input (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -2931,7 +2931,7 @@
    "live_connector": "mail+calendar",
    "live_note": "unread count + next-7d event count; titles withheld (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "mail + calendar (counts only)",
@@ -3352,7 +3352,7 @@
    "live_connector": "mempool.space mining hashrate/difficulty + difficulty-adjustment",
    "live_note": "Wired; verified 2026-12-28T04:35:17.921756+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "mempool.space mining hashrate/difficulty + difficulty-adjustment",
@@ -3588,7 +3588,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet context signals from supervision state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -3717,17 +3717,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC/ETH/SOL prices + OHLC stats; paper only (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48267.1,
-      "ETH": 1549.11,
-      "SOL": 59.73
+      "BTC": 48173.3,
+      "ETH": 1543.83,
+      "SOL": 59.47
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48267.1,
+     "btc_last_close": 48171.2,
      "paper_only": true,
      "agent_ran": true
     },
@@ -4512,7 +4512,7 @@
    "live_connector": "Seat verdicts produced this session from live feeds + desk state",
    "live_note": "Wired; verified 2026-12-28T04:36:10.608422+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Seat verdicts produced this session from live feeds + desk state",
@@ -4622,7 +4622,7 @@
    "live_connector": "Desk state positions + DexScreener current prices",
    "live_note": "Wired; verified 2026-12-28T04:35:09.551126+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Local desk state positions + DexScreener current prices",
@@ -4733,7 +4733,7 @@
    "live_connector": "Desk state journal (real paper fills/closes) re-chained through agent append ",
    "live_note": "Wired; verified 2026-12-28T04:35:10.886925+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Local desk state journal (real paper fills/closes) re-chained through agent append in scratch",
@@ -4843,7 +4843,7 @@
    "live_connector": "Desk state (equity/positions/realized today); hypothetical $10 ZOGE add at desk 20% stop",
    "live_note": "Wired; verified 2026-12-28T04:35:09.667695+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Local desk state (equity/positions/realized today); hypothetical $10 ZOGE add at desk 20% stop",
@@ -4961,7 +4961,7 @@
    "live_connector": "RugCheck public report API for desk position ZOGE (no key)",
    "live_note": "Wired; verified 2026-12-28T04:34:56.529169+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "RugCheck public report API for desk position ZOGE (no key)",
@@ -5085,7 +5085,7 @@
    "live_connector": "DexScreener token-profiles/latest + tokens public API (no key)",
    "live_note": "Wired; verified 2026-12-28T04:34:56.417533+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "DexScreener token-profiles/latest + tokens public API (no key)",
@@ -5289,7 +5289,7 @@
    "live_connector": "DexScreener public pair (ZOGE)",
    "live_note": "Wired; verified 2026-12-28T04:36:10.486594+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "DexScreener public pair (ZOGE)",
@@ -5405,7 +5405,7 @@
    "live_connector": "DexScreener liquidity/price + local desk state exposures",
    "live_note": "Wired; verified 2026-12-28T04:34:58.401039+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "DexScreener liquidity/price + local desk state exposures",
@@ -5616,7 +5616,7 @@
    "live_connector": "SigmaHQ sigma rules + MITRE ATT&CK",
    "live_note": "Wired; verified 2026-12-28T04:32:37Z",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "SigmaHQ sigma rules + MITRE ATT&CK",
@@ -5850,7 +5850,7 @@
    "live_connector": "deps.dev + OSV.dev",
    "live_note": "Wired; verified 2026-12-28T04:31:44Z",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "deps.dev + OSV.dev",
@@ -5974,7 +5974,7 @@
    "live_connector": "DexScreener public pair + RugCheck public report (no key); agent's own --live dexscreener command also run",
    "live_note": "Wired; verified 2026-12-28T04:34:58.166697+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "DexScreener public pair + RugCheck public report (no key); agent's own --live dexscreener command also run",
@@ -6101,7 +6101,7 @@
    "live_connector": "github",
    "live_note": "repo docs inventory/freshness (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -6305,7 +6305,7 @@
    "live_connector": "Real addresses: desk ZOGE mint (base58) + bech32 output from mempool.space tip block",
    "live_note": "Wired; verified 2026-12-28T04:35:18.288136+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Real addresses: desk ZOGE mint (base58) + bech32 output from mempool.space tip block",
@@ -6439,7 +6439,7 @@
    "live_connector": "github",
    "live_note": "ai-ecosystem repo scan + open PR/issue counts (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -6679,7 +6679,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -6804,7 +6804,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d (titles withheld)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -6926,7 +6926,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -7032,7 +7032,7 @@
    "live_connector": "bank-data",
    "live_note": "bank-data connected, reauth not needed, accounts read exit 0 on 2026-12-28 recheck (balances withheld)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -7415,7 +7415,7 @@
    "live_connector": "ECB eurofxref-hist-90d.xml daily reference rates (no key); Frankfurter api.frankfurter.dev timed out on retry this session",
    "live_note": "Wired; verified 2026-12-28T04:35:47.286893+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Frankfurter api.frankfurter.dev (ECB daily reference rates, no key)",
@@ -7726,7 +7726,7 @@
    "live_connector": "Grants.gov public API (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Grants.gov public API (no key)",
@@ -7835,7 +7835,7 @@
    "live_connector": "NIST CSF 2.0 OSCAL catalog",
    "live_note": "Wired; verified 2026-12-28T04:32:02Z",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "NIST CSF 2.0 OSCAL catalog",
@@ -8178,7 +8178,7 @@
    "live_connector": "mempool.space tip block hash + txids as real hash/merkle inputs",
    "live_note": "Wired; verified 2026-12-28T04:35:15.752003+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "mempool.space tip block hash + txids as real hash/merkle inputs",
@@ -8992,7 +8992,7 @@
    "live_connector": "hosting",
    "live_note": "deployment health snapshot; drafts only (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -9749,7 +9749,7 @@
    "live_connector": "fleet registry (fleet-live.json) + README titles",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "local fleet registry (fleet-live.json) + README titles",
@@ -9994,7 +9994,7 @@
    "live_connector": "sandbox",
    "live_note": "curriculum state from learning core (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -10325,7 +10325,7 @@
    "live_connector": "GitHub Advisory Database (type=malware)",
    "live_note": "Wired; verified 2026-12-28T04:31:59Z",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "GitHub Advisory Database (type=malware)",
@@ -10456,17 +10456,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC daily OHLC regime/levels (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48267.1,
-      "ETH": 1549.11,
-      "SOL": 59.73
+      "BTC": 48173.3,
+      "ETH": 1543.83,
+      "SOL": 59.47
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48267.1,
+     "btc_last_close": 48171.2,
      "paper_only": true,
      "agent_ran": true
     },
@@ -10944,7 +10944,7 @@
    "live_connector": "mempool.space public API, tip block txs (no key)",
    "live_note": "Wired; verified 2026-12-28T04:35:15.510054+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "mempool.space public API, tip block txs (no key)",
@@ -11173,7 +11173,7 @@
    "live_connector": "Kraken public OHLC + Yahoo public daily via agent --live (no key)",
    "live_note": "Wired; verified 2026-12-28T04:33:54.320317+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Kraken public OHLC + Yahoo public daily via agent --live (no key)",
@@ -11405,7 +11405,7 @@
    "live_connector": "public-source register supplied by adapter (agent itself never fetches)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "public-source register supplied by adapter (agent itself never fetches)",
@@ -12771,7 +12771,7 @@
    "live_connector": "github",
    "live_note": "datapack drift vs repo docs (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -12880,7 +12880,7 @@
    "live_connector": "GitHub public API (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "GitHub public API (no key)",
@@ -13105,7 +13105,7 @@
    "live_connector": "github",
    "live_note": "repo test/CI surface from GitHub + sandbox results (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -13220,7 +13220,7 @@
    "live_connector": "FRED MORTGAGE30US public CSV (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "FRED MORTGAGE30US public CSV (no key)",
@@ -13581,7 +13581,7 @@
    "live_connector": "sandbox",
    "live_note": "agent registry from fleet index (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -13697,7 +13697,7 @@
    "live_connector": "bank-data",
    "live_note": "advisor brief exit 0 on 2026-12-28 recheck (balances withheld)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -13819,7 +13819,7 @@
    "live_connector": "github",
    "live_note": "latest commits/releases of ai-ecosystem (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -14301,17 +14301,17 @@
    "live_connector": "kraken-public",
    "live_note": "live prices into paper risk checks; no orders (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48267.1,
-      "ETH": 1549.11,
-      "SOL": 59.73
+      "BTC": 48173.3,
+      "ETH": 1543.83,
+      "SOL": 59.47
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48267.1,
+     "btc_last_close": 48171.2,
      "paper_only": true,
      "agent_ran": true
     },
@@ -14402,7 +14402,7 @@
    "live_connector": "per-trade returns chained from backtest-engine Kraken live run",
    "live_note": "Wired; verified 2026-12-28T04:32:18.034784+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "per-trade returns chained from backtest-engine Kraken live run",
@@ -15090,7 +15090,7 @@
    "live_connector": "Hacker News Firebase public API top stories (no key); GDELT returned 429 this session",
    "live_note": "Wired; verified 2026-12-28T04:34:35.521015+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Hacker News Firebase public API top stories (no key); GDELT returned 429 this session",
@@ -15393,7 +15393,7 @@
    "live_connector": "CERT.pl phishing domains (hole.cert.pl)",
    "live_note": "Wired; verified 2026-12-28T04:31:57Z",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "CERT.pl phishing domains (hole.cert.pl)",
@@ -15787,7 +15787,7 @@
    "live_connector": "hosting",
    "live_note": "deployment status counts; no infra changes (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -15905,7 +15905,7 @@
    "live_connector": "hosting",
    "live_note": "deployment state into status draft; never posts (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -16047,7 +16047,7 @@
    "live_connector": "Yahoo Finance public chart API daily bars (no key); Stooq daily CSV timed out/404 this session (partial: remainder supplied, see notes)",
    "live_note": "Wired; verified 2026-12-28T04:32:16.360543+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Yahoo Finance public chart API daily bars (no key); Stooq daily CSV timed out/404 this session",
@@ -16273,7 +16273,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet registry/health from supervision state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -16496,7 +16496,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -16615,7 +16615,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -16734,7 +16734,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -16854,7 +16854,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -17434,7 +17434,7 @@
    "live_connector": "cisa-kev",
    "live_note": "CISA KEV catalog re-verified 2026-12-28 (50 indicators, agent CLI exit 0)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV (re-verify)",
@@ -17542,7 +17542,7 @@
    "live_connector": "MITRE ATT&CK Enterprise STIX",
    "live_note": "Wired; verified 2026-12-28T04:32:37Z",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "MITRE ATT&CK Enterprise STIX",
@@ -17661,7 +17661,7 @@
    "live_connector": "Desk state journal paper_close events",
    "live_note": "Wired; verified 2026-12-28T04:35:11.020885+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Local desk state journal paper_close events",
@@ -17895,7 +17895,7 @@
    "live_connector": "Frankfurter / ECB reference rates (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Frankfurter / ECB reference rates (no key)",
@@ -18257,17 +18257,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC realized volatility (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48267.1,
-      "ETH": 1549.11,
-      "SOL": 59.73
+      "BTC": 48173.3,
+      "ETH": 1543.83,
+      "SOL": 59.47
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48267.1,
+     "btc_last_close": 48171.2,
      "paper_only": true,
      "agent_ran": true
     },
@@ -18397,7 +18397,7 @@
    "live_connector": "cisa-kev",
    "live_note": "CISA KEV catalog re-verified 2026-12-28 (1,867 entries, agent CLI exit 0)",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV (re-verify)",
@@ -18495,7 +18495,7 @@
    "live_connector": "Kraken public daily candles via agent --live (no key)",
    "live_note": "Wired; verified 2026-12-28T04:32:22.871174+00:00",
    "last_live_run": {
-    "at": "2026-12-29T14:45:01Z",
+    "at": "2026-12-29T15:37:24Z",
     "status": "live",
     "summary": {
      "source": "Kraken public daily candles via agent --live (no key)",
@@ -18713,7 +18713,7 @@
   }
  ],
  "live_connectors": {
-  "generated_at": "2026-12-29T14:45:01Z",
+  "generated_at": "2026-12-29T15:37:24Z",
   "counts": {
    "live": 66,
    "gated": 28,
@@ -18748,12 +18748,10 @@
    },
    {
     "connector": "market-data",
-    "state": "crypto public feed only",
-    "tap": "Owner picks a paid equities/options/FX feed if wanted",
+    "state": "options chain feed not connected",
+    "tap": "Owner picks/keys an options-chain feed if wanted",
     "agents_blocked": [
-     "stocks-etf-agent",
-     "options-trader-agent",
-     "forex-agent"
+     "options-trader-agent"
     ]
    },
    {
@@ -18798,6 +18796,49 @@
     "tap": "Owner supplies a billing export for cloud-cost, or picks a billing API",
     "agents_blocked": [
      "cloud-cost-agent"
+    ]
+   },
+   {
+    "connector": "authorized-scope",
+    "state": "target/repo scope unpicked",
+    "tap": "Owner authorizes target list (repos/domains) and picks repo scope for backlog ingest",
+    "agents_blocked": [
+     "attack-surface-mapper-agent",
+     "product-manager-agent"
+    ]
+   },
+   {
+    "connector": "broker",
+    "state": "no broker API keys; paper only by design",
+    "tap": "Owner provides broker API keys if live ever wanted",
+    "agents_blocked": [
+     "broker-agent"
+    ]
+   },
+   {
+    "connector": "social/analytics",
+    "state": "no channel-stats, social-read, or web-analytics source connected",
+    "tap": "Owner connects channel-stats/social-read/web-analytics source; posts stay approval-gated",
+    "agents_blocked": [
+     "community-agent",
+     "social-media-agent",
+     "traffic-agent"
+    ]
+   },
+   {
+    "connector": "solana-rpc",
+    "state": "public RPC rate-limited",
+    "tap": "Owner keys a Solana RPC/indexer or supplies transaction list",
+    "agents_blocked": [
+     "desk-whale-agent"
+    ]
+   },
+   {
+    "connector": "web-research",
+    "state": "opt-in fetch not enabled",
+    "tap": "Owner enables opt-in fetch per topic",
+    "agents_blocked": [
+     "research-agent"
     ]
    }
   ]
@@ -46211,7 +46252,12 @@
    "Signal",
    "Journal"
   ],
-  "equity_usd": 1000,
+  "equity_usd": 990.98,
+  "capital_usd": 1000,
+  "peak_equity_usd": 1000.0,
+  "last_dd_pct": -0.902,
+  "drawdown_halted": false,
+  "marked_at": null,
   "cash_usd": 960.9140888630515,
   "realized_today_usd": 0,
   "realized_total_usd": -9.08591113694849,

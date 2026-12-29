@@ -171,11 +171,25 @@ def load_trading_desk():
             "reasons": [str(r)[:240] for r in (ev.get("reasons") or [])],
             "hash": (e.get("hash") or "")[:16],
         })
+    # state equity_usd is paper capital (sizing base), NOT mark-to-market.
+    # Publish MTM: exact last mark when present, else peak*(1+dd) from the
+    # last exit-watch/entry drawdown update; capital kept separate.
+    mtm = d.get("last_equity_usd")
+    if not isinstance(mtm, (int, float)):
+        peak, dd = d.get("peak_equity_usd"), d.get("last_dd_pct")
+        mtm = (round(peak * (1 + dd / 100.0), 2)
+               if isinstance(peak, (int, float))
+               and isinstance(dd, (int, float)) else None)
     return {
         "status": "paper_only", "name": "Ten-Agent Trading Desk",
         "roles": ["Chief","Scout","Rug","Whale","Sniper","Risk (veto)",
                   "Exit","Sentiment","Signal","Journal"],
-        "equity_usd": d.get("equity_usd"), "cash_usd": d.get("cash_usd"),
+        "equity_usd": mtm, "capital_usd": d.get("equity_usd"),
+        "peak_equity_usd": d.get("peak_equity_usd"),
+        "last_dd_pct": d.get("last_dd_pct"),
+        "drawdown_halted": bool(d.get("drawdown_halted")),
+        "marked_at": d.get("marked_at"),
+        "cash_usd": d.get("cash_usd"),
         "realized_today_usd": d.get("realized_today_usd"),
         "realized_total_usd": d.get("realized_total_usd"),
         "positions": d.get("positions") or [],
