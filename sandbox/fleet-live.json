@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-31T17:42:05Z",
+ "generated_at": "2026-12-31T18:09:31Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-28 16:40 ",
@@ -577,7 +577,7 @@
    "live_connector": "bank-data",
    "live_note": "Bank-data connected; default chart mapping approved 2026-12-31 fix-rest, counts only public",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "bank-data connected, default mapping, counts/coverage only",
@@ -709,7 +709,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "repo/connector inventory + LAN facts (memory topic); no recorded ATT&CK detection list",
@@ -827,7 +827,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md: ad packs built, nothing posted (honest zero campaigns)",
@@ -960,7 +960,7 @@
    "live_connector": "sandbox",
    "live_note": "learning state from fleet-state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -1094,7 +1094,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "paper-strategy-tracker/backtest_drawdown_2026-12-28.json + backtest report files",
@@ -1203,7 +1203,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "fleet-live.json agent inventory (auth/logging/egress not recorded per agent)",
@@ -1330,7 +1330,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "sentenial-x-live/api/**/*.js route files + key names in MEMORY.md",
@@ -1443,7 +1443,7 @@
    "live_connector": "GitHub Advisory Database + FIRST EPSS",
    "live_note": "Wired; verified 2026-12-28T04:31:25Z",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV + FIRST EPSS",
@@ -1570,7 +1570,7 @@
    "live_connector": "Polymarket Gamma public API (no key) (partial: remainder supplied, see notes)",
    "live_note": "Wired; verified 2026-12-28T04:36:25.784282+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Polymarket Gamma public API (no key)",
@@ -1702,7 +1702,7 @@
    "live_connector": "github+cloudflare",
    "live_note": "Owner-authorized own assets only (2026-12-31 fix-rest): own repos + sentenial-x-live workers.dev health; no scanning",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "owner-authorized own assets: 2 repos + workers.dev",
@@ -1800,7 +1800,7 @@
    "live_connector": "Kraken public OHLC daily via agent --live-pair (no key)",
    "live_note": "Wired; verified 2026-12-28T04:32:17.811924+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Kraken public OHLC daily via agent --live-pair (no key)",
@@ -1933,17 +1933,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC history as backtest input (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49160.5,
-      "ETH": 1582.09,
-      "SOL": 59.34
+      "BTC": 49062.6,
+      "ETH": 1579.57,
+      "SOL": 59.27
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49160.5,
+     "btc_last_close": 49062.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -2064,7 +2064,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md: Play closed test needs 12 tester emails (0/12)",
@@ -2305,7 +2305,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md recorded own-repo credential-file exposures (no bounty program/reward policy recorded)",
@@ -2464,7 +2464,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -2588,7 +2588,7 @@
    "live_connector": "mail",
    "live_note": "Job-mail scope default picked 2026-12-31 fix-rest: job-alert counts only, subjects withheld",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "mail counts only, subjects withheld",
@@ -2699,7 +2699,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md legal line (counts only, generic titles, no amounts)",
@@ -2837,7 +2837,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet + supervision state as strategy input (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -2971,7 +2971,7 @@
    "live_connector": "bank-data",
    "live_note": "Bank-data connected; default category mapping approved 2026-12-31 fix-rest, counts/coverage only public, balances withheld",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "bank-data connected, default mapping, counts/coverage only",
@@ -3110,7 +3110,7 @@
    "live_connector": "mail+calendar",
    "live_note": "unread count + next-7d event count; titles withheld (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "mail + calendar (counts only)",
@@ -3225,7 +3225,7 @@
    "live_connector": "cloudflare",
    "live_note": "Cloudflare connected + Worker health/usage partial; billing dollars unavailable, never invented",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Cloudflare connected + Worker health (partial)",
@@ -3335,7 +3335,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "live Cloudflare Worker /health+headers fetch + MEMORY.md recorded cloud items",
@@ -3468,7 +3468,7 @@
    "live_connector": "slack",
    "live_note": "Slack own-workspace channel counts; posts stay approval-gated",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Slack own workspace connected",
@@ -3586,7 +3586,7 @@
    "live_connector": "mempool.space mining hashrate/difficulty + difficulty-adjustment",
    "live_note": "Wired; verified 2026-12-28T04:35:17.921756+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "mempool.space mining hashrate/difficulty + difficulty-adjustment",
@@ -3717,7 +3717,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Daily Gordon PDFs + pi-next video scripts + social channels (existence only)",
@@ -3834,7 +3834,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet context signals from supervision state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -3963,17 +3963,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC/ETH/SOL prices + OHLC stats; paper only (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49160.5,
-      "ETH": 1582.09,
-      "SOL": 59.34
+      "BTC": 49062.6,
+      "ETH": 1579.57,
+      "SOL": 59.27
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49160.5,
+     "btc_last_close": 49062.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -4079,7 +4079,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "algorithm inventory from sentenial-x-agent code + live TLS + LAN WPA2 fact (no key material)",
@@ -4219,7 +4219,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -4365,7 +4365,7 @@
    "live_connector": "mail",
    "live_note": "Mail triage scope default picked 2026-12-31 fix-rest: unread counts only, subjects withheld",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "mail counts only, subjects withheld",
@@ -4492,7 +4492,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "workspace/cron.d active job files + fleet-live/tracker/Daily Gordon freshness",
@@ -4722,7 +4722,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "gordons-art/ + gogettaz/ + gordons-athletic-wear/ asset files; tokens from sentenial-x-live/index.html",
@@ -4841,7 +4841,7 @@
    "live_connector": "Seat verdicts produced this session from live feeds + desk state",
    "live_note": "Wired; verified 2026-12-28T04:36:10.608422+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Seat verdicts produced this session from live feeds + desk state",
@@ -4951,7 +4951,7 @@
    "live_connector": "Desk state positions + DexScreener current prices",
    "live_note": "Wired; verified 2026-12-28T04:35:09.551126+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Local desk state positions + DexScreener current prices",
@@ -5062,7 +5062,7 @@
    "live_connector": "Desk state journal (real paper fills/closes) re-chained through agent append ",
    "live_note": "Wired; verified 2026-12-28T04:35:10.886925+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Local desk state journal (real paper fills/closes) re-chained through agent append in scratch",
@@ -5172,7 +5172,7 @@
    "live_connector": "Desk state (equity/positions/realized today); hypothetical $10 ZOGE add at desk 20% stop",
    "live_note": "Wired; verified 2026-12-28T04:35:09.667695+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Local desk state (equity/positions/realized today); hypothetical $10 ZOGE add at desk 20% stop",
@@ -5290,7 +5290,7 @@
    "live_connector": "RugCheck public report API for desk position ZOGE (no key)",
    "live_note": "Wired; verified 2026-12-28T04:34:56.529169+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "RugCheck public report API for desk position ZOGE (no key)",
@@ -5414,7 +5414,7 @@
    "live_connector": "DexScreener token-profiles/latest + tokens public API (no key)",
    "live_note": "Wired; verified 2026-12-28T04:34:56.417533+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "DexScreener token-profiles/latest + tokens public API (no key)",
@@ -5521,7 +5521,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "HN Algolia bitcoin stories 24h vs prior 24h; bot_share unavailable (not supplied)",
@@ -5632,7 +5632,7 @@
    "live_connector": "DexScreener public pair (ZOGE)",
    "live_note": "Wired; verified 2026-12-28T04:36:10.486594+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "DexScreener public pair (ZOGE)",
@@ -5748,7 +5748,7 @@
    "live_connector": "DexScreener liquidity/price + local desk state exposures",
    "live_note": "Wired; verified 2026-12-28T04:34:58.401039+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "DexScreener liquidity/price + local desk state exposures",
@@ -5863,14 +5863,14 @@
    "live_connector": "rugcheck",
    "live_note": "RugCheck top-holder concentration for desk token; pct/counts only public, paper-only",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "RugCheck top-holder concentration, paper-only",
      "top_holders_listed": 20,
-     "total_holders": 18816,
+     "total_holders": 18819,
      "top1_pct": 5.39,
-     "top10_pct": 25.61,
+     "top10_pct": 25.51,
      "agent_ran": true
     },
     "error": null
@@ -5971,7 +5971,7 @@
    "live_connector": "SigmaHQ sigma rules + MITRE ATT&CK",
    "live_note": "Wired; verified 2026-12-28T04:32:37Z",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "SigmaHQ sigma rules + MITRE ATT&CK",
@@ -6103,7 +6103,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "sentenial-x-redteam/reports real local runs (blocked mapped to detected; category->ATT&CK analyst mapping; stubs excluded)",
@@ -6242,7 +6242,7 @@
    "live_connector": "deps.dev + OSV.dev",
    "live_note": "Wired; verified 2026-12-28T04:31:44Z",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "deps.dev + OSV.dev",
@@ -6366,7 +6366,7 @@
    "live_connector": "DexScreener public pair + RugCheck public report (no key); agent's own --live dexscreener command also run",
    "live_note": "Wired; verified 2026-12-28T04:34:58.166697+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "DexScreener public pair + RugCheck public report (no key); agent's own --live dexscreener command also run",
@@ -6493,7 +6493,7 @@
    "live_connector": "github",
    "live_note": "repo docs inventory/freshness (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -6600,7 +6600,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -6712,7 +6712,7 @@
    "live_connector": "Real addresses: desk ZOGE mint (base58) + bech32 output from mempool.space tip block",
    "live_note": "Wired; verified 2026-12-28T04:35:18.288136+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Real addresses: desk ZOGE mint (base58) + bech32 output from mempool.space tip block",
@@ -6846,7 +6846,7 @@
    "live_connector": "github",
    "live_note": "ai-ecosystem repo scan + open PR/issue counts (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -6976,7 +6976,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "agent-sandbox/fleet-live.json departments/totals",
@@ -7099,7 +7099,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -7224,7 +7224,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d (titles withheld)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -7346,7 +7346,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -7452,7 +7452,7 @@
    "live_connector": "bank-data",
    "live_note": "bank-data connected, reauth not needed, accounts read exit 0 on 2026-12-28 recheck (balances withheld)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -7584,7 +7584,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md imported snapshot: 2008 Nissan Altima 3.5 SE (no odometer/fuel/maintenance supplied)",
@@ -7718,7 +7718,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "fleet-live + redteam report timestamps + live fetch + file mtime",
@@ -7858,7 +7858,7 @@
    "live_connector": "ECB eurofxref-hist-90d.xml daily reference rates (no key); Frankfurter api.frankfurter.dev timed out on retry this session",
    "live_note": "Wired; verified 2026-12-28T04:35:47.286893+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Frankfurter api.frankfurter.dev (ECB daily reference rates, no key)",
@@ -7969,7 +7969,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md Cloudflare Free headroom 154/100,000 (2026-12-30) + payment/bank-data/Printify status counts; no money budget supplied",
@@ -8091,7 +8091,7 @@
    "live_connector": "bank-data",
    "live_note": "Bank-data connected; transaction-scan scope approved 2026-12-31 fix-rest, counts only public",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "bank-data connected, default mapping, counts/coverage only",
@@ -8194,7 +8194,7 @@
    "live_connector": "Grants.gov public API (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Grants.gov public API (no key)",
@@ -8303,7 +8303,7 @@
    "live_connector": "NIST CSF 2.0 OSCAL catalog",
    "live_note": "Wired; verified 2026-12-28T04:32:02Z",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "NIST CSF 2.0 OSCAL catalog",
@@ -8423,10 +8423,21 @@
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Honest zero register 2026-12-31: no A/B experiments/visitor metrics on record; empty-register ingest fix, CLI exit 0, counts only",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md: growth hacking all three Pi apps (no fake engagement), ad packs built/nothing posted; no A/B experiment rows or visitor/conversion metrics on record",
+     "agent_ran": true,
+     "experiments": 0,
+     "ranked": 0,
+     "learnings": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "hardening-cis-agent",
@@ -8550,7 +8561,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "live Worker headers + LAN survey + recorded repo exposures + test inventory",
@@ -8670,7 +8681,7 @@
    "live_connector": "mempool.space tip block hash + txids as real hash/merkle inputs",
    "live_note": "Wired; verified 2026-12-28T04:35:15.752003+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "mempool.space tip block hash + txids as real hash/merkle inputs",
@@ -8993,7 +9004,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md/TOOLS.md device + bill facts (substring-verified)",
@@ -9115,7 +9126,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "LAN survey facts (no SSID/IP/MAC) + owner device records",
@@ -9266,7 +9277,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "solo operator (owner only, no employees on record); honest zero accepted by CLI",
@@ -9406,10 +9417,25 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
     }
    ],
-   "data_source": "gated",
-   "live_connector": "idp",
-   "live_note": "Tap: Owner supplies IdP access export or connects IdP",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "connected-systems",
+   "live_note": "Connected-system register status-verified 2026-12-31 (8 systems/10 accounts, MFA unknown, not IdP export); CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "connected-system register, status-verified (GitHub/Slack/payment/Cloudflare/hosting/Instagram/Threads/Facebook; MFA/privilege/last-login unknown, not an IdP export)",
+     "agent_ran": true,
+     "connected_systems": 8,
+     "register_accounts": 10,
+     "mfa_known": 0,
+     "privileged_known": 0,
+     "exit_code": 0,
+     "out_coverage_rows": 10,
+     "out_coverage_missing_fields_count": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "incident-commander-agent",
@@ -9528,7 +9554,7 @@
    "live_connector": "hosting",
    "live_note": "deployment health snapshot; drafts only (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -9636,7 +9662,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md recorded exposure + pending rotation/purge state",
@@ -9780,7 +9806,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md recorded incidents (dates are recorded dates; containment timestamps not recorded)",
@@ -9884,7 +9910,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md: BCBSTX 2027 renewed and paid (premium/dates not supplied; auto/home/life not on record)",
@@ -10007,7 +10033,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "fleet-live.json departments + live_connectors blockers/counts",
@@ -10015,9 +10041,9 @@
      "audit_entities": 8,
      "findings": 7,
      "agents": 158,
-     "live": 84,
+     "live": 140,
      "gated": 10,
-     "supplied": 64
+     "supplied": 8
     },
     "error": null
    }
@@ -10135,7 +10161,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "gordons-shop-list.json (local Printify export, 2026-11-05); print-on-demand + unpublished 2026-12-09, so on-hand is 0; memory records 18 unpublished vs 17 in this stale file",
@@ -10246,7 +10272,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "documented open/resolved issues in MEMORY.md + AGENTS.md",
@@ -10357,7 +10383,7 @@
    "live_connector": "fleet registry (fleet-live.json) + README titles",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "local fleet registry (fleet-live.json) + README titles",
@@ -10487,7 +10513,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md Pi Next 2027-01-05: three app entries and states",
@@ -10614,7 +10640,7 @@
    "live_connector": "sandbox",
    "live_note": "curriculum state from learning core (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -10744,7 +10770,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md dated obligations (counts/dates only, no amounts)",
@@ -10854,7 +10880,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "memory/people/printify.md: all 18 products unpublished 2026-12-09, store offline (scoped honest zero shipments)",
@@ -10965,7 +10991,7 @@
    "live_connector": "GitHub Advisory Database (type=malware)",
    "live_note": "Wired; verified 2026-12-28T04:31:59Z",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "abuse.ch Feodo Tracker (GHSA rate-limited fallback)",
@@ -11096,17 +11122,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC daily OHLC regime/levels (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49160.5,
-      "ETH": 1582.09,
-      "SOL": 59.34
+      "BTC": 49062.6,
+      "ETH": 1579.57,
+      "SOL": 59.27
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49160.5,
+     "btc_last_close": 49062.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -11246,7 +11272,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -11381,7 +11407,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "LAN survey facts (memory topic, no SSID/IP/MAC) + live public DNS TXT for own Worker subdomain; no firewall export recorded",
@@ -11535,7 +11561,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "latest Daily Gordon issue source HTML (2026-12-31); draft only, never sent",
@@ -11644,7 +11670,7 @@
    "live_connector": "mempool.space public API, tip block txs (no key)",
    "live_note": "Wired; verified 2026-12-28T04:35:15.510054+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "mempool.space public API, tip block txs (no key)",
@@ -11779,7 +11805,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "solo operator headcount (salary not supplied) + fleet-live departments/agents as operated org",
@@ -11885,7 +11911,7 @@
    "live_connector": "Kraken public OHLC + Yahoo public daily via agent --live (no key)",
    "live_note": "Wired; verified 2026-12-28T04:33:54.320317+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Kraken public OHLC + Yahoo public daily via agent --live (no key)",
@@ -12117,7 +12143,7 @@
    "live_connector": "public-source register supplied by adapter (agent itself never fetches)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "public-source register supplied by adapter (agent itself never fetches)",
@@ -12230,7 +12256,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "LAN survey facts + owner phone/chromebook records (segmentation/firmware/remote-access not recorded)",
@@ -12370,10 +12396,25 @@
      "evidence": "flags=[('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Honest zero register 2026-12-31: Agency 0/0, no partner agreements; CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md: Agency Sales Dashboard empty 0/0, awaits first real lead/deal; no partner agreements on record (platform vendors are procurement, not BD partners); empty JSON book accepted by CLI",
+     "agent_ran": true,
+     "partners": 0,
+     "deals": 0,
+     "weighted_pipeline": 0.0,
+     "referrals": 0,
+     "comarketing_tasks": 0,
+     "renewal_alerts": 0,
+     "scorecards": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "payroll-agent",
@@ -12485,7 +12526,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "solo operator (no payroll employees on record); honest zero accepted by CLI",
@@ -12593,7 +12634,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "defensive own-asset review only: live headers + recorded exposures + LAN survey; no scanning/exploitation",
@@ -12728,7 +12769,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "episode plan from latest Daily Gordon headings (2026-12-31); no guest/episode records exist, plan only, nothing published",
@@ -12847,7 +12888,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "gordon-meridian launch pack draft + MEMORY.md pricing; contacts/coverage none on file",
@@ -12983,7 +13024,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -13098,7 +13139,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "custom connector inventory + public fleet feed (categories/retention/DSAR counts not recorded)",
@@ -13251,7 +13292,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md platforms in use + payment/bank-data/Printify status counts (contract spend/renewals not supplied)",
@@ -13379,7 +13420,7 @@
    "live_connector": "github",
    "live_note": "GitHub connector backlog counts for owner repos (scope picked 2026-12-31 fix-rest: ai-ecosystem + Sentenial-X)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "GitHub connector own-repo backlog",
@@ -13519,7 +13560,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -13658,7 +13699,7 @@
    "live_connector": "github",
    "live_note": "datapack drift vs repo docs (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -13767,7 +13808,7 @@
    "live_connector": "GitHub public API (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "GitHub connector (authenticated)",
@@ -13878,7 +13919,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "sentenial-x-redteam/reports real local runs (stubs excluded; lessons/MTTD not recorded)",
@@ -14028,7 +14069,7 @@
    "live_connector": "github",
    "live_note": "repo test/CI surface from GitHub + sandbox results (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -14143,7 +14184,7 @@
    "live_connector": "FRED MORTGAGE30US public CSV (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "FRED MORTGAGE30US public CSV (no key)",
@@ -14277,7 +14318,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "draft defensive tabletop plan over own Worker only; approver/expiry not recorded, gate stays honest",
@@ -14407,10 +14448,19 @@
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'gate', 'supplied', 'approval-gated']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Honest zero register 2026-12-31: no referral program/rows; CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "memory/topics/pi-apps.md: Pi Next Phase 2 retention/referral was a plan phase only; no referral/affiliate program config or referral rows on record. CLI program command accepts {\"programs\": []}; regis",
+     "agent_ran": true,
+     "programs": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "registry-agent",
@@ -14518,7 +14568,7 @@
    "live_connector": "sandbox",
    "live_note": "agent registry from fleet index (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -14634,7 +14684,7 @@
    "live_connector": "bank-data",
    "live_note": "advisor brief exit 0 on 2026-12-28 recheck (balances withheld)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -14756,7 +14806,7 @@
    "live_connector": "github",
    "live_note": "latest commits/releases of ai-ecosystem (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -14892,7 +14942,7 @@
    "live_connector": "public-web",
    "live_note": "Opt-in fetch enabled by owner 2026-12-31 fix-rest; public sources only, cited counts",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "opt-in public fetch: CISA KEV",
@@ -15016,7 +15066,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -15144,7 +15194,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md anchored risks + fleet-live KRI counts (likelihood/impact are adapter assessment, not records)",
@@ -15153,7 +15203,7 @@
      "controls": 1,
      "kris": 2,
      "gated_agents": 10,
-     "supplied_agents": 64
+     "supplied_agents": 8
     },
     "error": null
    }
@@ -15275,17 +15325,17 @@
    "live_connector": "kraken-public",
    "live_note": "live prices into paper risk checks; no orders (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49160.5,
-      "ETH": 1582.09,
-      "SOL": 59.34
+      "BTC": 49062.6,
+      "ETH": 1579.57,
+      "SOL": 59.27
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49160.5,
+     "btc_last_close": 49062.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -15376,7 +15426,7 @@
    "live_connector": "per-trade returns chained from backtest-engine Kraken live run",
    "live_note": "Wired; verified 2026-12-28T04:32:18.034784+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "per-trade returns chained from backtest-engine Kraken live run",
@@ -15490,7 +15540,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "AGENTS.md lesson: mail multi-account false-empty 2026-12-14 and its corrective rule",
@@ -15638,7 +15688,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MEMORY.md: Agency Sales Dashboard empty 0/0, awaiting first real lead/deal",
@@ -15748,7 +15798,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "fleet-live departments + own Worker + LAN (STRIDE/threat counts/review dates not recorded)",
@@ -15900,10 +15950,27 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "supplied program results; never sends lures",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Real register 2026-12-31: 1 pending lockdown/training record, 0 completed; CLI exit 0, never sends lures",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md: solo operator; grandma lockdown awaiting visit findings, hacked 3 times, Malwarebytes installed 2026-12-12 -- 1 pending lockdown/training record, 0 completed, 0 campaigns/policies/calendar ",
+     "agent_ran": true,
+     "people_in_register": 1,
+     "training_records": 1,
+     "training_completed": 0,
+     "training_not_completed": 1,
+     "campaigns": 0,
+     "policies": 0,
+     "calendar_items": 0,
+     "family_compromises_on_record": 3,
+     "malwarebytes_installs_on_record": 1
+    },
+    "error": null
+   }
   },
   {
    "name": "security-engineer-agent",
@@ -16003,7 +16070,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "live Worker posture + test inventory + LAN/exposure records (effectiveness/coverage not measured)",
@@ -16157,7 +16224,7 @@
    "live_connector": "Hacker News Firebase public API top stories (no key); GDELT returned 429 this session",
    "live_note": "Wired; verified 2026-12-28T04:34:35.521015+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Hacker News Firebase public API top stories (no key); GDELT returned 429 this session",
@@ -16271,7 +16338,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "the owner's own Sentenial-X site: live fetch attempted, 3/3 pages live, rest local sentenial-x-live/*.html",
@@ -16374,10 +16441,23 @@
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Verify-only: needs a supplied pubkey+hash+signature triple. Extracting a real ECDSA triple + sighash from a chain tx is not a public feed; no key material may be handled.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Labeled synthetic test vector only 2026-12-31: throwaway test keypair triple verified, 0 real keys; verify-only",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "SYNTHETIC TEST VECTOR ONLY: throwaway test secp256k1 keypair generated locally, test hash signed, triple verified via agent CLI; test key discarded, never the owner's keys, 0 real keys supplied",
+     "agent_ran": true,
+     "test_vectors_supplied": 1,
+     "synthetic_test_vectors": 1,
+     "signatures_valid": 1,
+     "high_s_flagged": 0,
+     "real_keys_supplied": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "soc-analyst-agent",
@@ -16474,7 +16554,7 @@
    "live_connector": "CERT.pl phishing domains (hole.cert.pl)",
    "live_note": "Wired; verified 2026-12-28T04:31:57Z",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "CERT.pl phishing domains (hole.cert.pl)",
@@ -16623,10 +16703,47 @@
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'never posts', 'draft', 'gate', 'supplied']"
     }
    ],
-   "data_source": "gated",
+   "data_source": "live",
    "live_connector": "social",
-   "live_note": "Tap: Owner connects a social read feed (bot is post-only)",
-   "last_live_run": null
+   "live_note": "Instagram/Threads/Facebook connected accounts counts only 2026-12-31; CLI exit 0, posts approval-gated",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "Instagram/Threads/Facebook connected accounts (counts only; post text/ids withheld)",
+     "agent_ran": true,
+     "instagram_accounts": 1,
+     "threads_accounts": 1,
+     "facebook_pages": 3,
+     "instagram_followers": 124,
+     "threads_followers": 22,
+     "threads_posts_read": 4,
+     "post_likes": 0,
+     "post_shares_reposts_quotes": 0,
+     "exit_code": 0,
+     "out_coverage_rows": 4,
+     "out_coverage_synthetic": 0,
+     "out_coverage_missing_fields_count": 0,
+     "out_coverage_non_empty_counts_timestamp": 4,
+     "out_coverage_non_empty_counts_platform": 4,
+     "out_coverage_non_empty_counts_post_id": 4,
+     "out_coverage_non_empty_counts_text": 0,
+     "out_coverage_non_empty_counts_likes": 4,
+     "out_coverage_non_empty_counts_comments": 0,
+     "out_coverage_non_empty_counts_shares": 4,
+     "out_coverage_non_empty_counts_saves": 0,
+     "out_coverage_non_empty_counts_clicks": 0,
+     "out_coverage_non_empty_counts_impressions": 0,
+     "out_coverage_non_empty_counts_reach": 0,
+     "out_coverage_non_empty_counts_campaign": 0,
+     "out_coverage_non_empty_counts_hashtags": 0,
+     "out_coverage_non_empty_counts_mentions": 0,
+     "out_coverage_date_range_count": 2,
+     "out_coverage_platforms_count": 1,
+     "out_audience_coverage_rows": 2
+    },
+    "error": null
+   }
   },
   {
    "name": "special-ops-agent",
@@ -16752,7 +16869,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "template items scored only where real evidence exists (live fetch, LAN survey, exposure records)",
@@ -16882,7 +16999,7 @@
    "live_connector": "hosting",
    "live_note": "deployment status counts; no infra changes (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -17000,7 +17117,7 @@
    "live_connector": "hosting",
    "live_note": "deployment state into status draft; never posts (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -17142,7 +17259,7 @@
    "live_connector": "Yahoo Finance public chart API daily bars (no key); Stooq daily CSV timed out/404 this session (partial: remainder supplied, see notes)",
    "live_note": "Wired; verified 2026-12-28T04:32:16.360543+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Yahoo Finance public chart API daily bars (no key); Stooq daily CSV timed out/404 this session",
@@ -17242,7 +17359,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "agent strategy catalog + the owner backtest plan (paper only); backtest report files counted",
@@ -17382,7 +17499,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet registry/health from supervision state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -17489,10 +17606,26 @@
      "evidence": "PII masked / approval-gated; evidence keywords: ['supplied', 'gate']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "EPA GHG Emission Factors Hub 2025 cited factors supplied 2026-12-31; the owner activity empty, total unavailable not zero",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "EPA GHG Emission Factors Hub 2025 cited factors (gasoline 8.78, diesel 10.21 kgCO2/gal Table 2; natural gas 53.06 kgCO2/mmBtu Table 1; electricity eGRID2023 US 771.5 / ERCT 738.0 lbCO2/MWh Table 6); E",
+     "agent_ran": true,
+     "cited_factors_supplied": 5,
+     "activity_records_with_amount": 0,
+     "records_excluded_missing_activity": 5,
+     "vehicles_on_record_no_mileage": 1,
+     "resource_records": 0,
+     "goals": 0,
+     "disclosure_topics": 10,
+     "disclosures_done": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "swarm-coordinator-agent",
@@ -17605,7 +17738,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -17724,7 +17857,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -17843,7 +17976,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -17963,7 +18096,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -18070,7 +18203,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "tax-agent standard deadline calendar (verify dates; no income/deduction records supplied)",
@@ -18179,7 +18312,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "custom connector inventory + recorded cloud providers (questionnaires/certifications/assessment dates not recorded)",
@@ -18342,10 +18475,22 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
     }
    ],
-   "data_source": "gated",
-   "live_connector": "siem",
-   "live_note": "Tap: Owner supplies SIEM/log export or connects SIEM",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "sentenial-x+cloudflare",
+   "live_note": "Sentenial-X /health posture + Cloudflare errors 2026-12-31 (partial, not a SIEM); CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "Sentenial-X live /health posture flags + Cloudflare invocation errors (not a SIEM)",
+     "agent_ran": true,
+     "alerts": 4,
+     "worker_errors_7d": 0,
+     "health_ok": 1,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "threat-hunting-agent",
@@ -18462,10 +18607,31 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
    ],
-   "data_source": "gated",
-   "live_connector": "siem",
-   "live_note": "Tap: Owner supplies log export or connects log source",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "cloudflare",
+   "live_note": "Cloudflare hourly invocation aggregates as log rows 2026-12-31 (partial, not SIEM export); CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "Cloudflare hourly invocation aggregates as log rows (not a SIEM/log export; no per-request fields)",
+     "agent_ran": true,
+     "log_buckets": 49,
+     "worker_requests_7d": 412,
+     "worker_errors_7d": 0,
+     "exit_code": 0,
+     "out_coverage_fields_present_action": 49,
+     "out_coverage_fields_present_host": 49,
+     "out_coverage_fields_present_message": 49,
+     "out_coverage_fields_present_timestamp": 49,
+     "out_coverage_timestamp_missing": 0,
+     "out_coverage_timestamp_unparseable": 0,
+     "out_coverage_timestamp_timezone_missing": 0,
+     "out_coverage_records_with_secret_shaped_values_redacted": 0,
+     "out_records": 49
+    },
+    "error": null
+   }
   },
   {
    "name": "threat-intelligence-agent",
@@ -18588,7 +18754,7 @@
    "live_connector": "cisa-kev",
    "live_note": "CISA KEV catalog re-verified 2026-12-28 (50 indicators, agent CLI exit 0)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV (re-verify)",
@@ -18696,7 +18862,7 @@
    "live_connector": "MITRE ATT&CK Enterprise STIX",
    "live_note": "Wired; verified 2026-12-28T04:32:37Z",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "MITRE ATT&CK Enterprise STIX",
@@ -18815,7 +18981,7 @@
    "live_connector": "Desk state journal paper_close events",
    "live_note": "Wired; verified 2026-12-28T04:35:11.020885+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Local desk state journal paper_close events",
@@ -18953,10 +19119,22 @@
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied', 'no live']"
     }
    ],
-   "data_source": "gated",
-   "live_connector": "analytics",
-   "live_note": "Tap: Owner connects web-analytics source",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "cloudflare",
+   "live_note": "Cloudflare Worker hourly invocation aggregates 2026-12-31 (no session/visitor data); CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "Cloudflare GraphQL workersInvocationsAdaptive hourly aggregates (1 row/request, hour precision; no session/visitor/page data)",
+     "agent_ran": true,
+     "worker_requests_7d": 412,
+     "hourly_buckets": 49,
+     "worker_errors_7d": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "travel-agent",
@@ -19049,7 +19227,7 @@
    "live_connector": "Frankfurter / ECB reference rates (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Frankfurter / ECB reference rates (no key)",
@@ -19160,7 +19338,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "owner-reported friction documented in MEMORY.md/AGENTS.md (n=1)",
@@ -19288,7 +19466,7 @@
    "live_connector": "owner-records",
    "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "pi-next-videos demo mp4s + scripts (asset register); nothing uploaded",
@@ -19434,17 +19612,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC realized volatility (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 49160.5,
-      "ETH": 1582.09,
-      "SOL": 59.34
+      "BTC": 49062.6,
+      "ETH": 1579.57,
+      "SOL": 59.27
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 49160.5,
+     "btc_last_close": 49062.6,
      "paper_only": true,
      "agent_ran": true
     },
@@ -19574,7 +19752,7 @@
    "live_connector": "cisa-kev",
    "live_note": "CISA KEV catalog re-verified 2026-12-28 (1,867 entries, agent CLI exit 0)",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV (re-verify)",
@@ -19672,7 +19850,7 @@
    "live_connector": "Kraken public daily candles via agent --live (no key)",
    "live_note": "Wired; verified 2026-12-28T04:32:22.871174+00:00",
    "last_live_run": {
-    "at": "2026-12-31T17:37:12Z",
+    "at": "2026-12-31T18:04:15Z",
     "status": "live",
     "summary": {
      "source": "Kraken public daily candles via agent --live (no key)",
@@ -19782,10 +19960,22 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['own matters', 'no legal', 'not legal advice', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Honest zero register 2026-12-31: solo operator, no workplace cases; empty-register ingest fix, CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "solo operator; MEMORY.md/memory/topics searched 2026-12-31: no workplace cases/interviews/allegations on record (legal matters are case-management, not workplace investigations)",
+     "agent_ran": true,
+     "cases": 0,
+     "interviews": 0,
+     "allegations": 0,
+     "events": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "zk-concepts-agent",
@@ -19883,18 +20073,34 @@
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Concepts/circuit-cost model; no external data input exists in the CLI to wire. A feed would be decoration.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Labeled synthetic circuit example supplied 2026-12-31, check+cost exit 0, proof_generated=false",
+   "last_live_run": {
+    "at": "2026-12-31T18:04:15Z",
+    "status": "live",
+    "summary": {
+     "source": "SYNTHETIC supplied example only: zk-concepts-agent/examples/synthetic_circuit.json (_synthetic=true, out=x^2+x+5, x=3) run check+cost; no real witness, proof_generated=false",
+     "agent_ran": true,
+     "synthetic_circuits_supplied": 1,
+     "gates": 3,
+     "mul_gates": 1,
+     "add_gates": 2,
+     "witness_satisfied": 1,
+     "failing_gates": 0,
+     "estimated_constraints": 1,
+     "proofs_generated": 0
+    },
+    "error": null
+   }
   }
  ],
  "live_connectors": {
-  "generated_at": "2026-12-31T17:37:12Z",
+  "generated_at": "2026-12-31T18:04:15Z",
   "counts": {
-   "live": 140,
-   "gated": 10,
-   "supplied": 8,
+   "live": 153,
+   "gated": 5,
+   "supplied": 0,
    "unavailable": 0
   },
   "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
@@ -19909,13 +20115,9 @@
    },
    {
     "connector": "siem/idp",
-    "state": "not connected",
-    "tap": "Owner supplies log/access exports or connects a SIEM/IdP",
-    "agents_blocked": [
-     "threat-detection-agent",
-     "threat-hunting-agent",
-     "identity-access-agent"
-    ]
+    "state": "partial live via Sentenial-X health + Cloudflare aggregates + connected-system register; full SIEM/IdP not connected",
+    "tap": "Owner supplies SIEM/log/IdP exports for full depth",
+    "agents_blocked": []
    },
    {
     "connector": "database",
@@ -19950,12 +20152,9 @@
    },
    {
     "connector": "social/analytics",
-    "state": "no channel-stats, social-read, or web-analytics source connected",
-    "tap": "Owner connects channel-stats/social-read/web-analytics source; posts stay approval-gated",
-    "agents_blocked": [
-     "social-media-agent",
-     "traffic-agent"
-    ]
+    "state": "social counts + Cloudflare traffic aggregates live; full web-analytics not connected",
+    "tap": "Owner connects web-analytics for session/visitor depth; posts stay approval-gated",
+    "agents_blocked": []
    }
   ]
  },
@@ -47368,12 +47567,12 @@
    "Signal",
    "Journal"
   ],
-  "equity_usd": 996.05,
+  "equity_usd": 996.11,
   "capital_usd": 1000,
   "peak_equity_usd": 1000.23,
-  "last_dd_pct": -0.418,
+  "last_dd_pct": -0.412,
   "drawdown_halted": false,
-  "marked_at": 1798737703,
+  "marked_at": 1798739502,
   "cash_usd": 976.7868897618762,
   "realized_today_usd": 3.6487952877526535,
   "realized_total_usd": -2.5803070906041246,

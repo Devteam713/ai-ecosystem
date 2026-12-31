@@ -89,7 +89,10 @@ def load_rows(path):
             raise IngestError("CSV file has no header row")
         rows = [{(k.strip() if k else k): v for k, v in r.items() if k}
                 for r in reader if any(v not in (None, "") for v in r.values())]
-    if not rows:
+    # Empty register (header-only CSV / [] JSON) is an honest zero:
+    # rows=[] with row_count 0, never a phantom row. A file with no
+    # header/structure at all still errors above.
+    if rows is None:
         raise IngestError(f"no data rows in {path}")
     return {"source": str(path), "synthetic_sample": synthetic,
             "rows": rows, "row_count": len(rows)}
