@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-30T13:50:42Z",
+ "generated_at": "2026-12-31T06:27:18Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-28 16:40 ",
@@ -46210,448 +46210,446 @@
    "Signal",
    "Journal"
   ],
-  "equity_usd": 990.91,
+  "equity_usd": 999.75,
   "capital_usd": 1000,
-  "peak_equity_usd": 1000.0,
-  "last_dd_pct": -0.909,
+  "peak_equity_usd": 1000.23,
+  "last_dd_pct": -0.048,
   "drawdown_halted": false,
-  "marked_at": 1798636904,
-  "cash_usd": 960.9140888630515,
-  "realized_today_usd": 0,
-  "realized_total_usd": -9.08591113694849,
+  "marked_at": 1798698101,
+  "cash_usd": 977.0757343563791,
+  "realized_today_usd": 3.9376398822556293,
+  "realized_total_usd": -2.2914624961011487,
   "positions": [
-   {
-    "symbol": "CBUCKS",
-    "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-    "size_usd": 10.0,
-    "size_units": 3171.104892222072,
-    "fill_price_usd": 0.003153475,
-    "peak_price_usd": 0.003712,
-    "opened_at": 1798395762.175147
-   },
-   {
-    "symbol": "ZOGE",
-    "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-    "size_usd": 10.0,
-    "size_units": 6081.8372013817925,
-    "fill_price_usd": 0.0016442400000000002,
-    "peak_price_usd": 0.00186,
-    "opened_at": 1798460506.1286902
-   },
    {
     "symbol": "ZOGE",
     "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
     "size_usd": 10.0,
     "size_units": 5423.802356642123,
     "fill_price_usd": 0.001843725,
-    "peak_price_usd": 0.00186,
+    "peak_price_usd": 0.002309,
     "opened_at": 1798467700.3967035
+   },
+   {
+    "symbol": "CBUCKS",
+    "address": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+    "size_usd": 3.437628653766982,
+    "size_units": 822.3760824347597,
+    "fill_price_usd": 0.0041801175,
+    "peak_price_usd": 0.0041801175,
+    "opened_at": 1798662103.0626454
+   },
+   {
+    "symbol": "ZOGE",
+    "address": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+    "size_usd": 7.195174493752692,
+    "size_units": 3202.5167716354654,
+    "fill_price_usd": 0.002246725,
+    "peak_price_usd": 0.002246725,
+    "opened_at": 1798698099.5499184
    }
   ],
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "journal": [
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
+    "type": "paper_fill",
+    "symbol": "ZOGE",
+    "chief_ok": null,
+    "reasons": [],
+    "hash": "cf64f2b8abc68106"
+   },
+   {
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "Claudinator",
+    "symbol": "WIFYEAR",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "6ebb4ac27ea7888f"
+    "hash": "cb265009881cee7e"
    },
    {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "Wifyear",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "ed28ec1a4ba624c2"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "1",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "63f8e0e126c26b0c"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "2027",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "cb3e1f14a3e70c0b"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "QZEC",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "35c806fd304ddffa"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "Max",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "024699b7cf62a56a"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "7M",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "71677d8d367b3ae8"
-   },
-   {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
     "symbol": "FIDEL",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "d5d66425d24b69fb"
+    "hash": "23dcfd49ce831b53"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "WOFL",
+    "symbol": "pumployed",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "836f77773381a30c"
+    "hash": "d94df4a768f6a9d1"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "QUINNIE",
+    "symbol": "SOLICUP",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "501e46af9aad4217"
+    "hash": "fa6534ca44a4ac17"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "DEATH",
+    "symbol": "BABYZOGE",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "7a1c0374e5128e0f"
+    "hash": "75452ec3b2bc631f"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "2028",
+    "symbol": "mimbo",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "ae94e273529e200d"
+    "hash": "4563ec9cc177d29b"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "NEBULA",
+    "symbol": "MKI",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "8bcde39e804fba58"
+    "hash": "31f5dfc0c032a34c"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "BURN2027",
+    "symbol": "three",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "b94cf5f12c68a115"
+    "hash": "bae9f8a6e1f2fb65"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "DRIPNODE",
+    "symbol": "RATMM",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "5561dd39c26ea7cb"
+    "hash": "7b903e8732c53fad"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "PEPAD",
+    "symbol": "SIR",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "d2c2c4babee324c8"
+    "hash": "e8a7d756d9cc5f7d"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "WORTHLESS",
+    "symbol": "Holdyear",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "f9cb11e98a2f56c0"
+    "hash": "1168d124b6664511"
    },
    {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "CCGTA6",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "b63a4546fe02b9b5"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "INGOT",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "d710082fd10a442e"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "TGVC",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "228335c843212439"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "LOOKSMAX",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "8f459bbd17e04216"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "DINO",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "017411d2516663f3"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "CRAZY",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "6c42f99c7a10f0f4"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "peace",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "daeb0de6ae29cfd1"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "Meme Win",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "f8a48e3579edbd74"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "Pussy",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "c1345b0cfcbbb9e1"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "PENGUIN",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "626afc1b3cb24180"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "Lucky",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "cb826e957ec0bea2"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "HASTE",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "942f35c8425e98db"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "QPERPS",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "71a2fa933c2e7919"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "testosterone",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "2a48f67e10435277"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "VAGINA",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "b2d50f715ef7f841"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "RETIRE",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "b3c352dcde7252a8"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "CARROT",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "00a4b34576242a97"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "\tSHLEG",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "709782d2baeba794"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "bSOL",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "a902a670c85269a2"
-   },
-   {
-    "ts": 1798633304,
-    "type": "evaluation",
-    "symbol": "FEAR",
-    "chief_ok": false,
-    "reasons": [
-     "RISK VETO: max positions"
-    ],
-    "hash": "32fd0e5c67c2bf00"
-   },
-   {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
     "symbol": "NOVA",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "d230f91eb43ae7e4"
+    "hash": "34200903028a44f6"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "COZY",
+    "symbol": "67",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "ca1e0386a85eb218"
+    "hash": "6a0e5fc9f6b73222"
    },
    {
-    "ts": 1798633304,
+    "ts": 1798698099,
     "type": "evaluation",
-    "symbol": "VERITY",
+    "symbol": "FRIED",
     "chief_ok": false,
     "reasons": [
      "RISK VETO: max positions"
     ],
-    "hash": "e9a7f188ae5f3d2d"
+    "hash": "edce1a58590c6879"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "PLUTO",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "bd497815377453c9"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "ZMASK",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "7180654d83a9df1d"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "JETBIRB",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "ef047d1a3c2133c8"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "DOTS",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "ee2dc55d43e1e269"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "CHIM",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "7fb95018fd3a9dff"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "AXQ",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "2d420f59941c4ddc"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "AMM",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "0c1dd70fdc299ef5"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "MMA",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "55532c8056da3e2a"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "goat",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "b9f6b67a1a0d85dc"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "goated",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "4db5bd1d041ca6c1"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "FLYSHIT",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "5d085fb361b2189a"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "MC",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "3b4514b65ec5c0d5"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "CLAUDE",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "2de8b012657f4c8c"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "Yura",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "0dc604d3bf5c125b"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "XNN",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "3d50b877f4e8d66b"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "Chud",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "22a977b9b61763ba"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "ZKSTRAT",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "6ceffd15c1604cdf"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "COIN",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "7629fa9edcad6cea"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "NEO",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "62fe8b3761b93a25"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "DAIZU",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "83446e039f3157ec"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "GRASS",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "f1900ec582759bad"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "MNN",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "c1618de4e5d8426e"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "Al",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "5dbf6ce93d276ed2"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "MAXI",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "194999754d8da67e"
+   },
+   {
+    "ts": 1798698099,
+    "type": "evaluation",
+    "symbol": "WIGCAT",
+    "chief_ok": false,
+    "reasons": [
+     "RISK VETO: max positions"
+    ],
+    "hash": "3d88338135d57ce3"
    }
   ],
-  "journal_entries": 1674,
+  "journal_entries": 2038,
   "note": "Paper portfolio, simulated fills, no real money. Entry scan every 2h, exit watch every 30m."
  }
 }
