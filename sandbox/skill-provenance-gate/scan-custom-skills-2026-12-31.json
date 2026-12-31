@@ -1,0 +1,261 @@
+{
+  "root": "custom-skills",
+  "scanned_skill_md": 31,
+  "verdict_counts": {
+    "PASS": 31
+  },
+  "flagged_rule_counts": {},
+  "installed": false,
+  "executed": false,
+  "quarantine_copies_made": false,
+  "skills": [
+    {
+      "skill": "agent-builder",
+      "file": "custom-skills/agent-builder/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "c6f1922c2e6c9e5ad1acd76c520ebb9ff46c47617feb200e37ba4e2a59828d1f"
+    },
+    {
+      "skill": "agent-memory",
+      "file": "custom-skills/agent-memory/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "d34b7359824405a4e1ea4e3f2dcb1da2bc632f438ed1c3e5e96f175dc7b119c4"
+    },
+    {
+      "skill": "chain_deploy_preflight",
+      "file": "custom-skills/chain_deploy_preflight/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "af140e25218a0937884c8eb125a816cf37c3f5cf4aff94242272ff308107e10b"
+    },
+    {
+      "skill": "clean_handoff_verification",
+      "file": "custom-skills/clean_handoff_verification/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "6480519f55b665ef2f447faf3f7e821c7b3d0cb06f177b659856553f5416116d"
+    },
+    {
+      "skill": "code-execution",
+      "file": "custom-skills/code-execution/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "36ae0e55568b84224169ab285d93aa923f7deafd642f0dffaa632164d10bbff3"
+    },
+    {
+      "skill": "dashboard-feed",
+      "file": "custom-skills/dashboard-feed/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "09d2eac88ff6d49e7f326fbd54552108077ee8de524fadb05b8e45159fb06b38"
+    },
+    {
+      "skill": "data-analysis",
+      "file": "custom-skills/data-analysis/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "c8d11bd795694bf35948ef6112860ef57797c611ff1bb5128919a1b89f6b02d2"
+    },
+    {
+      "skill": "deploy_acceptance_checks",
+      "file": "custom-skills/deploy_acceptance_checks/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "6e9ae82d302d2afb90544dbf9cd5a8a3ad24baebce6f750c97db3681b2f33cbb"
+    },
+    {
+      "skill": "email-calendar",
+      "file": "custom-skills/email-calendar/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "7ffa6c93b05bb2a543bb1363fdacec87e1e835f0c83163be85194f66ee7b9f66"
+    },
+    {
+      "skill": "etherscan-flow",
+      "file": "custom-skills/etherscan-flow/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "f91b797e987d29b6f833c2fd3a4cf3b271cd564d68543e6390b82b0c0219c1ce"
+    },
+    {
+      "skill": "fleet-supervision",
+      "file": "custom-skills/fleet-supervision/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "b489d111f49d2c29d461f56a292299789f249e7c49bba913fd2c203d27dec2ce"
+    },
+    {
+      "skill": "github-push",
+      "file": "custom-skills/github-push/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "a7d91b3cfddc285aeebf5f47345be0094fa0835f79dafa5c7780da332728f98c"
+    },
+    {
+      "skill": "langchain-agent-experiments",
+      "file": "custom-skills/langchain-agent-experiments/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "970dd5f14854751e32e3326c42e88ab7af29c829e07e7a25e6037e32b707c70d"
+    },
+    {
+      "skill": "langchain-agent-monitoring",
+      "file": "custom-skills/langchain-agent-monitoring/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "b18f856c612823200c4102bb479cd07225ac445055eea4321ba844937c623d7c"
+    },
+    {
+      "skill": "langchain-agent-tracing",
+      "file": "custom-skills/langchain-agent-tracing/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "db03820af000777c7390ec73f07c472ea12dca8c352c5126e7957e9e1c3b20b6"
+    },
+    {
+      "skill": "langchain-build-agent",
+      "file": "custom-skills/langchain-build-agent/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "0707a8ca23118ac987f18b945e0d24acedccd4eb1f5aa3da763c975c6b5c0880"
+    },
+    {
+      "skill": "langchain-eval-engineering",
+      "file": "custom-skills/langchain-eval-engineering/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "e09fb78a7b468e5d2bb66ac028d20545405634a9beee2f767a4923f5feb70fbb"
+    },
+    {
+      "skill": "langchain-managed-agents",
+      "file": "custom-skills/langchain-managed-agents/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "08a209763ce8e2cfeed140ebb35800d075ceae666dfa262b62fa30fe6bc33472"
+    },
+    {
+      "skill": "live-connectors",
+      "file": "custom-skills/live-connectors/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "65f8f6cefc1a72479035a8fb9cd43a5916ff8f1e8ba32643baafded7fe9c5400"
+    },
+    {
+      "skill": "project-memory",
+      "file": "custom-skills/project-memory/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "cdbde581aad64cd4e5e7dc922e3d75d32903f63babf91b9cf47f8ba7b0978afe"
+    },
+    {
+      "skill": "public-repo-audit",
+      "file": "custom-skills/public-repo-audit/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "5c4ed41ba7e0d0931c3d40f4c64d37105eab707cdf7207b3aad51d52537c6a81"
+    },
+    {
+      "skill": "rag-retrieval",
+      "file": "custom-skills/rag-retrieval/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "23db0903bfb9c520491e8ee02319bcb91dd84a46e732fedfa9aef76bfdeb61c4"
+    },
+    {
+      "skill": "recovered-skill-notes",
+      "file": "custom-skills/recovered-skill-notes/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "25e6f5b91c1b730f02e006d45c064eb557170d266abe071930566b50fa95aecc"
+    },
+    {
+      "skill": "security-review",
+      "file": "custom-skills/security-review/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "aa1e114a21465c75326771046c6ee44b449c806dc488505607f8a08f60a11eb1"
+    },
+    {
+      "skill": "sentenial-x-security-ops",
+      "file": "custom-skills/sentenial-x-security-ops/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "ed38e81b67dbc2e0c33070b01355c8091c1543da52e6c089455e62c1f54358ac"
+    },
+    {
+      "skill": "sre-incident-investigation",
+      "file": "custom-skills/sre-incident-investigation/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "80d0c917a7778e88488dcdd6e8b08113b6428cb88e475fa3136a216403520eae"
+    },
+    {
+      "skill": "stock-analysis",
+      "file": "custom-skills/stock-analysis/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "82ec29f8407473d467f7d61fdd582a169fac9ce813c34c76d6515f162e9bb78b"
+    },
+    {
+      "skill": "task-planning",
+      "file": "custom-skills/task-planning/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "5fb4a98bed685a0790cdb89a46df1dc9179f48a94dc4d222408a86ea12b5ca3a"
+    },
+    {
+      "skill": "tool-use",
+      "file": "custom-skills/tool-use/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "e60161f9220134a087bbf9bedfe1634df5482aef42a01a385eb59400d1fb0dec"
+    },
+    {
+      "skill": "verify_deploy_target",
+      "file": "custom-skills/verify_deploy_target/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "845bc6715ae426e985f14bc931592e6bbf234c5cd92ec09a4df8576c73f38aee"
+    },
+    {
+      "skill": "web-research",
+      "file": "custom-skills/web-research/SKILL.md",
+      "verdict": "PASS",
+      "rules": [],
+      "findings": 0,
+      "sha256": "c6c2dd658f4c9cabbfda0b119b0f161c0d52357117f52475a3203aee2fe6c936"
+    }
+  ]
+}
