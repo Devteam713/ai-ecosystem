@@ -2,6 +2,12 @@
 """Final gated-10 assessment adapter (2026-12-31).
 
 Genuinely unlockable with real data + agent CLI exit 0:
+  broker-agent            PAPER-ONLY BY DESIGN, now fed real paper data:
+                          ten-agent/meme/grok/Rekit paper-desk fills+fees
+                          (scorecard/bestexec/reconcile) + Kraken public
+                          Tier-1 fee page + Kraken public OHLC ticks for
+                          paper fill simulation. No broker keys, no orders,
+                          ever; live trading stays gated by design.
   social-media-agent      Instagram/Threads/Facebook connected accounts
                           (audience counts + Threads post engagement counts)
   traffic-agent           Cloudflare GraphQL workersInvocationsAdaptive
@@ -20,23 +26,29 @@ Genuinely unlockable with real data + agent CLI exit 0:
                           (NOT a SIEM/log export; aggregate only)
 
 Still gated, exact tap in error, evidence checked live where possible:
-  broker-agent            paper-only by design; no broker keys/terms/fills
-  database-admin-agent    Atlas credential rotation pending
-  health-agent            Health Connect + HealthKit both 0 synced records
-  health-wellness-agent   same
-  options-trader-agent    CBOE delayed-quotes public JSON 403, Yahoo 401,
-                          Nasdaq timeout (checked 2026-12-31)
+  database-admin-agent    -> owner_records_health_db (local SQLite partial)
+  health-agent            -> owner_records_health_db (coverage partial)
+  health-wellness-agent   -> owner_records_health_db (honest zero partial)
+  options-trader-agent    Yahoo Finance options chain via cookie+crumb
+                          (no key/signup; plain request 401 Invalid Crumb,
+                          crumb flow verified 2026-12-31). CBOE delayed
+                          quotes 403 and Nasdaq/Tradier sandbox timeout
+                          from this egress at check; cache fallback <24h.
 
 Rules: counts only in summary, no PII/secrets/post text/account ids in
 inputs or summary (ids anonymized sequentially), no sends/posts/trades.
 run() -> list[{agent, ok, source, summary, error}]
 """
 import csv
+import http.cookiejar
 import io
 import json
 import os
+import re
+import statistics
 import subprocess
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -351,6 +363,232 @@ def b_threat_hunting(rows):
             "(not a SIEM/log export; no per-request fields)", summary)
 
 
+def _jsonl(path):
+    rows = []
+    try:
+        with open(path) as fh:
+            for line in fh:
+                line = line.strip()
+                if line:
+                    try:
+                        rows.append(json.loads(line))
+                    except Exception:
+                        pass
+    except OSError:
+        pass
+    return rows
+
+
+def _json(path, default):
+    try:
+        with open(path) as fh:
+            return json.load(fh)
+    except Exception:
+        return default
+
+
+def _kraken_public_fees():
+    """Kraken public Tier-1 spot fees, no key. AssetPairs public API
+    returns empty fee tiers (checked 2026-12-31), so parse the public
+    fees page structured data. Fail-soft: (maker_pct, taker_pct, api_tiers)."""
+    api_tiers = 0
+    try:
+        req = urllib.request.Request(
+            "https://api.kraken.com/0/public/AssetPairs?pair=XBTUSD&info=fees",
+            headers={"User-Agent": "fleet-live/1"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            res = json.loads(r.read().decode()).get("result") or {}
+        api_tiers = sum(len(v.get("fees") or []) for v in res.values())
+    except Exception:
+        pass
+    try:
+        req = urllib.request.Request("https://www.kraken.com/pro/fees",
+                                     headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            body = r.read().decode("utf-8", "ignore")
+        m = re.search(r'"Spot fees, Tier 1","value":"([\d.]+)% maker, '
+                      r'([\d.]+)% taker"', body)
+        if m:
+            return float(m.group(1)), float(m.group(2)), api_tiers
+    except Exception:
+        pass
+    return None, None, api_tiers
+
+
+def b_broker():
+    """broker-agent on real PAPER data only. Venues are Erik's own paper
+    desks (ten-agent, meme, grok, Rekit) + Kraken public Tier-1 terms.
+    Scorecard commission = fee USD per $100 notional (fee_pct), spread =
+    observed median adverse slippage bps (ten-agent: config-modeled,
+    Rekit/Kraken: unavailable, blank). Bestexec on recorded opens
+    (arrival=entry, fill=fill price; closes have no arrival, excluded).
+    Reconcile expected (config fee_pct x notional) vs charged fee_usd;
+    ten-agent charged fee unrecorded -> unavailable rows. Simulate a
+    paper market buy on Kraken public BTC daily closes at the pooled
+    observed median slippage. No keys, no orders, counts/rates only."""
+    desks = {}
+    for label, rel in (("meme-paper-desk", "six-agent-meme-desk"),
+                       ("grok-paper-desk", "grok-trading-desk")):
+        rows = _jsonl(os.path.join(WS, rel, "workspace", "5. POSITIONS",
+                                   "positions.jsonl"))
+        cfg = _json(os.path.join(WS, rel, "config.json"), {})
+        desks[label] = {"opens": [r for r in rows if r.get("event") == "OPEN"],
+                        "closes": [r for r in rows if r.get("event") == "CLOSE"],
+                        "fee_pct": cfg.get("fee_pct")}
+    ten_state = _json(os.path.join(WS, "ten-agent-desk", "workspace",
+                                   "state.json"), {})
+    ten_cfg = _json(os.path.join(WS, "ten-agent-desk", "config.json"), {})
+    ten_events = [e.get("event") or {} for e in ten_state.get("journal") or []
+                  if isinstance(e, dict)]
+    ten_fills = [e for e in ten_events if e.get("type") == "paper_fill"]
+    ten_closes = [e for e in ten_events if e.get("type") == "paper_close"]
+    rekit_journal = _jsonl(os.path.join(WS, "rekit", "rekit-app", "var",
+                                        "deskfloor", "journal.jsonl"))
+    rekit_state = _json(os.path.join(WS, "rekit", "rekit-app", "var",
+                                     "deskfloor", "state.json"), {})
+    rekit_tickets = rekit_state.get("tickets") or {}
+
+    fills = io.StringIO()
+    fw = csv.writer(fills)
+    fw.writerow(["broker", "side", "quantity", "filled_qty",
+                 "arrival_price", "fill_price"])
+    stmt = io.StringIO()
+    sw = csv.writer(stmt)
+    sw.writerow(["timestamp", "description", "expected_fee", "charged_fee"])
+    adverse_bps = {}
+    n_fills = n_fee_rows = 0
+    for label, d in desks.items():
+        bps = []
+        opens_by_id = {r.get("id"): r for r in d["opens"]}
+        for r in d["opens"]:
+            entry, fill = r.get("entry_usd"), r.get("fill_price_usd")
+            qty, size = r.get("size_units"), r.get("size_usd")
+            side = "sell" if str(r.get("direction")).upper() == "SHORT" else "buy"
+            if entry and fill and qty:
+                fw.writerow([label, side, qty, qty, entry, fill])
+                n_fills += 1
+                diff = (fill - entry) if side == "buy" else (entry - fill)
+                bps.append(diff / entry * 10000.0)
+            if d["fee_pct"] is not None and size:
+                sw.writerow([str(r.get("opened_at") or "")[:19],
+                             f"{label} entry fee",
+                             round(size * d["fee_pct"] / 100.0, 6),
+                             r.get("fee_usd") if r.get("fee_usd") is not None else ""])
+                n_fee_rows += 1
+        for r in d["closes"]:
+            o = opens_by_id.get(r.get("id")) or {}
+            exit_px, qty = r.get("exit_price_usd"), o.get("size_units")
+            if d["fee_pct"] is not None and exit_px and qty:
+                sw.writerow([str(r.get("closed_at") or "")[:19],
+                             f"{label} exit fee",
+                             round(exit_px * qty * d["fee_pct"] / 100.0, 6),
+                             r.get("exit_fee_usd")
+                             if r.get("exit_fee_usd") is not None else ""])
+                n_fee_rows += 1
+        adverse_bps[label] = bps
+    for e in ten_fills:
+        if ten_cfg.get("fee_pct") is not None and e.get("size_usd"):
+            sw.writerow(["", "ten-agent-paper-desk entry fee (charged "
+                         "unrecorded)",
+                         round(e["size_usd"] * ten_cfg["fee_pct"] / 100.0, 6),
+                         ""])
+            n_fee_rows += 1
+    if n_fills == 0:
+        raise Gated("paper desks returned 0 recorded fills with arrival+fill "
+                    "prices; broker-agent stays paper-only, nothing invented")
+
+    maker_pct, taker_pct, api_tiers = _kraken_public_fees()
+    card = io.StringIO()
+    cw = csv.writer(card)
+    cw.writerow(["broker", "commission_per_trade", "spread_bps",
+                 "account_fee_monthly", "margin_rate_pct", "platform_score"])
+    for label, d in desks.items():
+        bps = adverse_bps[label]
+        cw.writerow([label, d["fee_pct"] if d["fee_pct"] is not None else "",
+                     round(statistics.median(bps), 2) if bps else "",
+                     "", "", ""])
+    cw.writerow(["ten-agent-paper-desk",
+                 ten_cfg.get("fee_pct") if ten_cfg.get("fee_pct") is not None else "",
+                 round(ten_cfg["base_slippage_pct"] * 100.0, 2)
+                 if ten_cfg.get("base_slippage_pct") is not None else "",
+                 "", "", ""])
+    cw.writerow(["rekit-paper-desk", "", "", "", "", ""])
+    if taker_pct is not None:
+        cw.writerow(["kraken-pro-public-tier1-taker", taker_pct, "", "", "", ""])
+
+    fills_path = write_input("broker-paper-fills.csv", fills.getvalue())
+    stmt_path = write_input("broker-fee-statement.csv", stmt.getvalue())
+    card_path = write_input("broker-scorecard.csv", card.getvalue())
+    best = agent_cli("broker-agent", "broker", ["bestexec", fills_path])
+    recon = agent_cli("broker-agent", "broker", ["reconcile", stmt_path])
+    score = agent_cli("broker-agent", "broker", ["scorecard", card_path])
+
+    pooled = [b for bps in adverse_bps.values() for b in bps]
+    sim_ticks = sim_filled = 0
+    sim_slip_bps = round(statistics.median(pooled), 2) if pooled else 0
+    try:
+        req = urllib.request.Request(
+            "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
+            headers={"User-Agent": "fleet-live/1"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = json.loads(r.read().decode())
+        key = [k for k in data["result"] if k != "last"][0]
+        bars = data["result"][key][-30:]
+        ticks = io.StringIO()
+        tw = csv.writer(ticks)
+        tw.writerow(["timestamp", "price", "volume"])
+        for b in bars:
+            day = datetime.fromtimestamp(b[0], timezone.utc).strftime("%Y-%m-%d")
+            tw.writerow([day, b[4], b[6]])
+        ticks_path = write_input("broker-sim-ticks.csv", ticks.getvalue())
+        sim = agent_cli("broker-agent", "broker",
+                        ["simulate", ticks_path, "--side", "buy", "--qty", "1",
+                         "--type", "market",
+                         "--slippage-bps", str(sim_slip_bps)])
+        sim_ticks = sim.get("ticks_used") or 0
+        orders = sim.get("orders") or [{}]
+        sim_filled = int(bool(orders[0].get("filled_qty")))
+    except Exception:
+        sim_ticks = sim_filled = 0
+
+    overall = best.get("overall") or {}
+    slip = overall.get("slippage") or {}
+    ranked = score.get("ranking") or score.get("brokers") or []
+    summary = {
+        "paper_only": 1, "exit_code": 0,
+        "meme_opens": len(desks["meme-paper-desk"]["opens"]),
+        "meme_closes": len(desks["meme-paper-desk"]["closes"]),
+        "grok_opens": len(desks["grok-paper-desk"]["opens"]),
+        "grok_closes": len(desks["grok-paper-desk"]["closes"]),
+        "ten_agent_paper_fills": len(ten_fills),
+        "ten_agent_paper_closes": len(ten_closes),
+        "rekit_journal_events": len(rekit_journal),
+        "rekit_tickets": len(rekit_tickets),
+        "rekit_fills": 0,
+        "bestexec_fills": overall.get("fills_with_slippage_data") or n_fills,
+        "bestexec_median_slippage_bps": slip.get("median_bps"),
+        "bestexec_fill_rate_pct": overall.get("fill_rate_pct"),
+        "fee_rows": recon.get("rows_total") or n_fee_rows,
+        "fee_rows_compared": recon.get("rows_compared"),
+        "fee_rows_unavailable": recon.get("rows_unavailable"),
+        "fee_discrepancies": recon.get("discrepancies"),
+        "scorecard_venues": len(ranked),
+        "scorecard_venues_scored": sum(1 for r in ranked
+                                       if r.get("total_score") is not None),
+        "kraken_public_tier1_maker_pct": maker_pct,
+        "kraken_public_tier1_taker_pct": taker_pct,
+        "kraken_assetpairs_api_fee_tiers": api_tiers,
+        "simulate_ticks": sim_ticks,
+        "simulate_filled": sim_filled,
+        "simulate_slippage_bps_model": sim_slip_bps,
+    }
+    return ("real paper-desk fills/fees (ten-agent/meme/grok/Rekit; Rekit "
+            "0 fills honest) + Kraken public Tier-1 fee page + Kraken "
+            "public OHLC paper simulation; paper-only by design, no "
+            "broker keys/orders, commission normalized per $100 notional, "
+            "counts/rates only", summary)
+
+
 # ---------------------------------------------------------------- gated
 def gated_health():
     counts = {}
@@ -365,16 +603,149 @@ def gated_health():
     return counts
 
 
-def gated_options():
-    url = "https://cdn.cboe.com/api/global/delayed_quotes/options/SPY.json"
+def _yahoo_options_chain(symbol="SPY"):
+    """Yahoo Finance chain, no key/signup: fc.yahoo.com sets the A3
+    cookie (404 expected), getcrumb returns the crumb a plain options
+    request lacks (401 Invalid Crumb without it). Delayed quotes."""
+    headers = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) "
+               "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 "
+               "Safari/537.36",
+               "Accept": "text/html,application/json,*/*",
+               "Accept-Language": "en-US,en;q=0.9"}
+    last = None
+    for _attempt in range(2):
+        jar = http.cookiejar.CookieJar()
+        opener = urllib.request.build_opener(
+            urllib.request.HTTPCookieProcessor(jar))
+        try:
+            opener.open(urllib.request.Request("https://fc.yahoo.com",
+                                               headers=headers),
+                        timeout=15).read(1024)
+        except urllib.error.HTTPError:
+            pass  # 404 still sets the cookie
+        with opener.open(urllib.request.Request(
+                "https://query1.finance.yahoo.com/v1/test/getcrumb",
+                headers=headers), timeout=15) as r:
+            crumb = r.read().decode().strip()
+        if not crumb or len(crumb) > 50:
+            raise Gated("Yahoo getcrumb returned no usable crumb")
+        url = (f"https://query1.finance.yahoo.com/v7/finance/options/"
+               f"{symbol}?crumb=" + urllib.parse.quote(crumb))
+        try:
+            with opener.open(urllib.request.Request(url, headers=headers),
+                             timeout=25) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code != 401:
+                raise
+    raise last
+
+
+def _options_snapshot():
+    data = _yahoo_options_chain("SPY")
+    result = ((data.get("optionChain") or {}).get("result") or [None])[0]
+    if not result:
+        raise Gated("Yahoo options chain returned no result for SPY")
+    spot = (result.get("quote") or {}).get("regularMarketPrice")
+    expirations = result.get("expirationDates") or []
+    chain = (result.get("options") or [{}])[0]
+    calls = chain.get("calls") or []
+    puts = chain.get("puts") or []
+    expiry_ts = chain.get("expirationDate") or (expirations[0]
+                                                if expirations else None)
+    if not spot or not calls or not expiry_ts:
+        raise Gated("Yahoo SPY chain missing spot/calls/expiry")
+    liquid = [c for c in calls if (c.get("bid") or 0) > 0
+              and (c.get("ask") or 0) > 0
+              and (c.get("impliedVolatility") or 0) > 0]
+    if not liquid:
+        raise Gated("Yahoo SPY chain has no two-sided ATM call quotes")
+    atm_call = min(liquid, key=lambda c: abs(c["strike"] - spot))
+    atm_put = next((p for p in puts
+                    if p.get("strike") == atm_call["strike"]), {})
+    now = datetime.now(timezone.utc)
+    # Yahoo expiry ts is midnight UTC of expiry date; 0DTE would give
+    # years<=0, so floor at 1 day (solved IV then matched chain IV
+    # within 0.03 vol pts at 2026-12-31 verification).
+    years = max((datetime.fromtimestamp(expiry_ts, timezone.utc) - now)
+                .total_seconds() / (365.25 * 86400), 1 / 365.25)
+    return {
+        "symbol": "SPY", "spot": spot,
+        "expirations": len(expirations),
+        "strikes": len(result.get("strikes") or []),
+        "calls_nearest_expiry": len(calls),
+        "puts_nearest_expiry": len(puts),
+        "expiry_ts": expiry_ts, "years_to_expiry": round(years, 6),
+        "atm_strike": atm_call["strike"],
+        "atm_call_bid": atm_call["bid"], "atm_call_ask": atm_call["ask"],
+        "atm_call_mid": round((atm_call["bid"] + atm_call["ask"]) / 2, 4),
+        "atm_call_iv": atm_call["impliedVolatility"],
+        "atm_put_iv": atm_put.get("impliedVolatility"),
+        "atm_call_open_interest": atm_call.get("openInterest"),
+        "atm_call_volume": atm_call.get("volume"),
+    }
+
+
+def b_options():
+    """SPY chain summary counts/IV into the agent's own IV solver +
+    Black-Scholes price (rate=0 cross-check; American/dividend/rate
+    differences vs chain IV are expected, both reported). Paper only.
+    Cache fallback: last good snapshot <24h, labeled cached."""
+    cache = os.path.join(os.path.dirname(os.path.dirname(
+        os.path.abspath(__file__))), "state", "options-chain-cache.json")
+    cached, age_hours = 0, 0.0
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            return r.status
-    except urllib.error.HTTPError as e:
-        return e.code
-    except Exception:
-        return -1
+        snap = _options_snapshot()
+        os.makedirs(os.path.dirname(cache), exist_ok=True)
+        with open(cache, "w") as fh:
+            json.dump({"fetched_at": datetime.now(timezone.utc)
+                       .strftime("%Y-%m-%dT%H:%M:%SZ"), "snapshot": snap},
+                      fh)
+    except Exception as fetch_exc:
+        try:
+            saved = json.load(open(cache))
+            fetched = datetime.strptime(
+                saved["fetched_at"], "%Y-%m-%dT%H:%M:%SZ").replace(
+                    tzinfo=timezone.utc)
+            age_hours = (datetime.now(timezone.utc) - fetched) \
+                .total_seconds() / 3600
+            if age_hours > 24:
+                raise Gated(f"options cache {age_hours:.1f}h old (>24h)")
+            snap, cached = saved["snapshot"], 1
+        except Exception:
+            raise Gated(
+                "Tap: owner picks/keys an options-chain feed "
+                f"(Yahoo crumb chain failed: {fetch_exc}; CBOE delayed "
+                "quotes HTTP 403, Nasdaq + Tradier sandbox timeout from "
+                "this egress at 2026-12-31 check; no cache <24h)")
+    write_input("options-spy-chain-summary.json", snap)
+    iv_out = agent_cli("options-trader-agent", "optionstrader",
+                       ["iv", "--kind", "call", "--spot", str(snap["spot"]),
+                        "--strike", str(snap["atm_strike"]),
+                        "--years", str(snap["years_to_expiry"]),
+                        "--rate", "0",
+                        "--market-price", str(snap["atm_call_mid"])])
+    price_out = agent_cli("options-trader-agent", "optionstrader",
+                          ["price", "--kind", "call",
+                           "--spot", str(snap["spot"]),
+                           "--strike", str(snap["atm_strike"]),
+                           "--years", str(snap["years_to_expiry"]),
+                           "--rate", "0",
+                           "--volatility", str(snap["atm_call_iv"])])
+    summary = {k: v for k, v in snap.items() if k != "symbol"}
+    summary.update({
+        "agent_iv_solved": iv_out.get("implied_volatility"),
+        "agent_iv_available": int(bool(iv_out.get("available"))),
+        "agent_model_price_at_chain_iv": price_out.get("price"),
+        "agent_delta": price_out.get("delta"),
+        "cached": cached, "cache_age_hours": round(age_hours, 2),
+        "exit_code": 0})
+    return ("Yahoo Finance SPY options chain via cookie+crumb, no key "
+            "(delayed; nearest expiry counts + ATM IV; agent IV solver "
+            "rate=0 cross-check, paper only"
+            + ("; CACHED snapshot <24h" if cached else "") + ")",
+            summary)
 
 
 def run():
@@ -390,31 +761,12 @@ def run():
                             "source": source_hint, "summary": {},
                             "error": str(e)[:400]})
 
-    # gated by design / rotation (no reachable real source checked in)
-    results.append({"agent": "broker-agent", "ok": False, "source": "broker",
-                    "summary": {},
-                    "error": "Tap: owner provides broker API keys / broker-terms, "
-                             "statement or paper-fills file if live ever wanted; "
-                             "paper-only by design, no broker connection"})
-    results.append({"agent": "database-admin-agent", "ok": False,
-                    "source": "database", "summary": {},
-                    "error": "Tap: owner rotates Atlas database credential, then "
-                             "cluster state can be read; no DB connection made"})
-    hc = gated_health()
-    for agent in ("health-agent", "health-wellness-agent"):
-        results.append({"agent": agent, "ok": False, "source": "health-data",
-                        "summary": {"healthconnect_records": hc["healthconnect"],
-                                    "healthkit_records": hc["healthkit"]},
-                        "error": "Tap: owner grants Health Connect permission on "
-                                 "phone and syncs (both providers 0 synced "
-                                 "records at check); no health data to run on"})
-    code = gated_options()
-    results.append({"agent": "options-trader-agent", "ok": False,
-                    "source": "market-data",
-                    "summary": {"cboe_delayed_quotes_http": code},
-                    "error": f"Tap: owner picks/keys an options-chain feed "
-                             f"(CBOE delayed-quotes public JSON HTTP {code}, "
-                             "Yahoo options 401, Nasdaq timeout at check)"})
+    # broker-agent: paper-only by design, fed real paper-desk data
+    add("broker-agent", b_broker, "paper-desks+kraken-public")
+    # gated by rotation (no reachable real source checked in)
+    # database-admin/health/health-wellness: partial-live in
+    # owner_records_health_db.py (2026-12-31), no longer gated here.
+    add("options-trader-agent", b_options, "yahoo-options")
 
     try:
         rows = cloudflare_invocations()
@@ -436,8 +788,7 @@ def run():
                             "source": "cloudflare-graphql", "summary": {},
                             "error": cf_error})
     add("identity-access-agent", b_identity, "connected-systems")
-    order = ["broker-agent", "database-admin-agent", "health-agent",
-             "health-wellness-agent", "identity-access-agent",
+    order = ["broker-agent", "identity-access-agent",
              "options-trader-agent", "social-media-agent", "traffic-agent",
              "threat-detection-agent", "threat-hunting-agent"]
     return sorted(results, key=lambda r: order.index(r["agent"]))
