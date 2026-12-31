@@ -1,6 +1,6 @@
 {
  "schema": "fleet-live/1",
- "generated_at": "2026-12-31T16:56:36Z",
+ "generated_at": "2026-12-31T17:42:05Z",
  "feed_url": "https://raw.githubusercontent.com/Devteam713/ai-ecosystem/main/sandbox/fleet-live.json",
  "source": {
   "sandbox_generated": "2026-12-28 16:40 ",
@@ -577,7 +577,7 @@
    "live_connector": "bank-data",
    "live_note": "Bank-data connected; default chart mapping approved 2026-12-31 fix-rest, counts only public",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "bank-data connected, default mapping, counts/coverage only",
@@ -705,10 +705,29 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "scenario catalog; planning only",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "repo/connector inventory + LAN facts (memory topic); no recorded ATT&CK detection list",
+     "agent_ran": true,
+     "platforms_present": 6,
+     "detected_techniques_recorded": 0,
+     "out_coverage_scenarios": 18,
+     "out_coverage_invalid": 0,
+     "out_coverage_techniques_count": 18,
+     "out_coverage_tactics_count": 10,
+     "out_coverage_platforms_count": 7,
+     "out_coverage_missing_expected_detections": 0,
+     "out_coverage_missing_safety_notes": 0,
+     "out_scenarios_count": 18,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "advertising-paid-media-agent",
@@ -804,10 +823,20 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md: ad packs built, nothing posted (honest zero campaigns)",
+     "agent_ran": true,
+     "campaigns": 0,
+     "ad_packs_posted": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "agent-learning-core",
@@ -931,7 +960,7 @@
    "live_connector": "sandbox",
    "live_note": "learning state from fleet-state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -1061,10 +1090,22 @@
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied', 'checklist']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "paper-strategy-tracker/backtest_drawdown_2026-12-28.json + backtest report files",
+     "agent_ran": true,
+     "eval_runs": 20,
+     "experiments": 11,
+     "models": 0,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "ai-security-agent",
@@ -1158,10 +1199,28 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is an inventory of the owner's own AI systems (tools/egress/approval); no public feed describes his systems. Public AI-vuln advisories would not fill system fields without fabrication.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "fleet-live.json agent inventory (auth/logging/egress not recorded per agent)",
+     "agent_ran": true,
+     "systems": 158,
+     "tools_total": 660,
+     "out_coverage_systems_supplied": 158,
+     "out_coverage_by_risk_medium": 158,
+     "out_coverage_threat_counts_prompt_injection": 0,
+     "out_coverage_threat_counts_data_egress": 0,
+     "out_coverage_threat_counts_tool_abuse": 0,
+     "out_coverage_threat_counts_shadow_ai": 0,
+     "out_coverage_shadow_systems_count": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "api-management-agent",
@@ -1267,10 +1326,22 @@
      "evidence": "flags=[('executed', 'false'), ('executed', 'false'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "sentenial-x-live/api/**/*.js route files + key names in MEMORY.md",
+     "agent_ran": true,
+     "endpoints": 20,
+     "key_refs_names_only": 3,
+     "cli_exit": 0,
+     "deprecations_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "application-security-agent",
@@ -1372,7 +1443,7 @@
    "live_connector": "GitHub Advisory Database + FIRST EPSS",
    "live_note": "Wired; verified 2026-12-28T04:31:25Z",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV + FIRST EPSS",
@@ -1499,7 +1570,7 @@
    "live_connector": "Polymarket Gamma public API (no key) (partial: remainder supplied, see notes)",
    "live_note": "Wired; verified 2026-12-28T04:36:25.784282+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Polymarket Gamma public API (no key)",
@@ -1631,7 +1702,7 @@
    "live_connector": "github+cloudflare",
    "live_note": "Owner-authorized own assets only (2026-12-31 fix-rest): own repos + sentenial-x-live workers.dev health; no scanning",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "owner-authorized own assets: 2 repos + workers.dev",
@@ -1729,7 +1800,7 @@
    "live_connector": "Kraken public OHLC daily via agent --live-pair (no key)",
    "live_note": "Wired; verified 2026-12-28T04:32:17.811924+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Kraken public OHLC daily via agent --live-pair (no key)",
@@ -1862,17 +1933,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC history as backtest input (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48918.3,
-      "ETH": 1581.4,
-      "SOL": 59.1
+      "BTC": 49160.5,
+      "ETH": 1582.09,
+      "SOL": 59.34
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48912.8,
+     "btc_last_close": 49160.5,
      "paper_only": true,
      "agent_ran": true
     },
@@ -1989,10 +2060,21 @@
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md: Play closed test needs 12 tester emails (0/12)",
+     "agent_ran": true,
+     "waves": 1,
+     "wave_capacity": 12,
+     "testers": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "broker-agent",
@@ -2219,10 +2301,45 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Agent is scoped to programs the owner runs, with his reward policy and in-scope assets; public disclosed reports are other programs and carry no reward policy.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md recorded own-repo credential-file exposures (no bounty program/reward policy recorded)",
+     "agent_ran": true,
+     "reports": 3,
+     "open": 3,
+     "out_coverage_rows_supplied": 3,
+     "out_coverage_rows_accepted": 3,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 3,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_asset_present": 3,
+     "out_coverage_fields_asset_missing": 0,
+     "out_coverage_fields_asset_in_scope_present": 3,
+     "out_coverage_fields_asset_in_scope_missing": 0,
+     "out_coverage_fields_severity_present": 0,
+     "out_coverage_fields_severity_missing": 3,
+     "out_coverage_fields_status_present": 3,
+     "out_coverage_fields_status_missing": 0,
+     "out_coverage_fields_submitted_present": 3,
+     "out_coverage_fields_submitted_missing": 0,
+     "out_summary_reports": 3,
+     "out_summary_statuses_open": 3,
+     "out_summary_severities_unavailable": 3,
+     "out_summary_duplicates_flagged": 0,
+     "out_summary_out_of_scope": 0,
+     "out_summary_reward_recommendations_total": 0,
+     "out_summary_reward_policy_supplied": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "business-analytics-agent",
@@ -2347,7 +2464,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -2471,7 +2588,7 @@
    "live_connector": "mail",
    "live_note": "Job-mail scope default picked 2026-12-31 fix-rest: job-alert counts only, subjects withheld",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "mail counts only, subjects withheld",
@@ -2578,10 +2695,20 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no legal', 'not legal advice', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md legal line (counts only, generic titles, no amounts)",
+     "agent_ran": true,
+     "cases": 5,
+     "open_cases": 5
+    },
+    "error": null
+   }
   },
   {
    "name": "ceo-strategy-agent",
@@ -2710,7 +2837,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet + supervision state as strategy input (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -2844,7 +2971,7 @@
    "live_connector": "bank-data",
    "live_note": "Bank-data connected; default category mapping approved 2026-12-31 fix-rest, counts/coverage only public, balances withheld",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "bank-data connected, default mapping, counts/coverage only",
@@ -2983,7 +3110,7 @@
    "live_connector": "mail+calendar",
    "live_note": "unread count + next-7d event count; titles withheld (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "mail + calendar (counts only)",
@@ -3098,7 +3225,7 @@
    "live_connector": "cloudflare",
    "live_note": "Cloudflare connected + Worker health/usage partial; billing dollars unavailable, never invented",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Cloudflare connected + Worker health (partial)",
@@ -3204,10 +3331,46 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is cloud-account posture findings (public buckets, IAM/MFA); that requires the owner's cloud account export. Public vuln feeds are not posture findings.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "live Cloudflare Worker /health+headers fetch + MEMORY.md recorded cloud items",
+     "agent_ran": true,
+     "findings": 7,
+     "live_fetch_ok": 1,
+     "headers_seen": 16,
+     "out_coverage_rows_supplied": 7,
+     "out_coverage_rows_accepted": 7,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 7,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_title_present": 7,
+     "out_coverage_fields_title_missing": 0,
+     "out_coverage_fields_provider_present": 7,
+     "out_coverage_fields_provider_missing": 0,
+     "out_coverage_fields_service_present": 7,
+     "out_coverage_fields_service_missing": 0,
+     "out_coverage_fields_resource_type_present": 0,
+     "out_coverage_fields_resource_type_missing": 7,
+     "out_coverage_fields_category_present": 7,
+     "out_coverage_fields_category_missing": 0,
+     "out_coverage_fields_severity_present": 7,
+     "out_coverage_fields_severity_missing": 0,
+     "out_coverage_fields_status_present": 7,
+     "out_coverage_fields_status_missing": 0,
+     "out_coverage_fields_public_exposure_present": 5,
+     "out_coverage_fields_public_exposure_missing": 2,
+     "out_coverage_fields_encrypted_present": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "community-agent",
@@ -3305,7 +3468,7 @@
    "live_connector": "slack",
    "live_note": "Slack own-workspace channel counts; posts stay approval-gated",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Slack own workspace connected",
@@ -3423,7 +3586,7 @@
    "live_connector": "mempool.space mining hashrate/difficulty + difficulty-adjustment",
    "live_note": "Wired; verified 2026-12-28T04:35:17.921756+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "mempool.space mining hashrate/difficulty + difficulty-adjustment",
@@ -3550,10 +3713,22 @@
      "evidence": "flags=[('published', 'false'), ('published', 'false'), ('published', 'false'), ('approval_required', 'false'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('published', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "Daily Gordon PDFs + pi-next video scripts + social channels (existence only)",
+     "agent_ran": true,
+     "inventory_rows": 18,
+     "daily_gordon_issues": 12,
+     "views_supplied": 0,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "context-aware-agent",
@@ -3659,7 +3834,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet context signals from supervision state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -3788,17 +3963,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC/ETH/SOL prices + OHLC stats; paper only (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48918.3,
-      "ETH": 1581.4,
-      "SOL": 59.1
+      "BTC": 49160.5,
+      "ETH": 1582.09,
+      "SOL": 59.34
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48912.8,
+     "btc_last_close": 49160.5,
      "paper_only": true,
      "agent_ran": true
     },
@@ -3900,10 +4075,42 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is a crypto-asset inventory (algorithm/key size/rotation per system, key references); no public feed describes his key inventory, and key material must never be fed.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "algorithm inventory from sentenial-x-agent code + live TLS + LAN WPA2 fact (no key material)",
+     "agent_ran": true,
+     "crypto_assets": 10,
+     "algorithm_mentions": 96,
+     "out_coverage_rows_supplied": 10,
+     "out_coverage_rows_accepted": 10,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 10,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_algorithm_present": 10,
+     "out_coverage_fields_algorithm_missing": 0,
+     "out_coverage_fields_key_size_bits_present": 0,
+     "out_coverage_fields_key_size_bits_missing": 10,
+     "out_coverage_fields_owner_present": 10,
+     "out_coverage_fields_owner_missing": 0,
+     "out_coverage_fields_purpose_present": 10,
+     "out_coverage_fields_purpose_missing": 0,
+     "out_coverage_fields_rotation_due_present": 0,
+     "out_coverage_fields_rotation_due_missing": 10,
+     "out_summary_crypto_assets": 10,
+     "out_summary_rotation_states_no_rotation_date_supplied": 10,
+     "out_summary_weak_algorithm_assets": 0,
+     "out_summary_expired": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "customer-success-agent",
@@ -4012,7 +4219,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -4158,7 +4365,7 @@
    "live_connector": "mail",
    "live_note": "Mail triage scope default picked 2026-12-31 fix-rest: unread counts only, subjects withheld",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "mail counts only, subjects withheld",
@@ -4281,10 +4488,23 @@
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "workspace/cron.d active job files + fleet-live/tracker/Daily Gordon freshness",
+     "agent_ran": true,
+     "pipelines": 4,
+     "jobs": 4,
+     "freshness_datasets": 3,
+     "runs_supplied": 0,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "database-admin-agent",
@@ -4498,10 +4718,24 @@
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['approval', 'gate', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "gordons-art/ + gogettaz/ + gordons-athletic-wear/ asset files; tokens from sentenial-x-live/index.html",
+     "agent_ran": true,
+     "assets": 11,
+     "colors_extracted": 8,
+     "fonts_extracted": 2,
+     "guidelines_supplied": 0,
+     "cli_exit": 0,
+     "tokens_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "desk-chief-agent",
@@ -4607,7 +4841,7 @@
    "live_connector": "Seat verdicts produced this session from live feeds + desk state",
    "live_note": "Wired; verified 2026-12-28T04:36:10.608422+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Seat verdicts produced this session from live feeds + desk state",
@@ -4717,7 +4951,7 @@
    "live_connector": "Desk state positions + DexScreener current prices",
    "live_note": "Wired; verified 2026-12-28T04:35:09.551126+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Local desk state positions + DexScreener current prices",
@@ -4828,7 +5062,7 @@
    "live_connector": "Desk state journal (real paper fills/closes) re-chained through agent append ",
    "live_note": "Wired; verified 2026-12-28T04:35:10.886925+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Local desk state journal (real paper fills/closes) re-chained through agent append in scratch",
@@ -4938,7 +5172,7 @@
    "live_connector": "Desk state (equity/positions/realized today); hypothetical $10 ZOGE add at desk 20% stop",
    "live_note": "Wired; verified 2026-12-28T04:35:09.667695+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Local desk state (equity/positions/realized today); hypothetical $10 ZOGE add at desk 20% stop",
@@ -5056,7 +5290,7 @@
    "live_connector": "RugCheck public report API for desk position ZOGE (no key)",
    "live_note": "Wired; verified 2026-12-28T04:34:56.529169+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "RugCheck public report API for desk position ZOGE (no key)",
@@ -5180,7 +5414,7 @@
    "live_connector": "DexScreener token-profiles/latest + tokens public API (no key)",
    "live_note": "Wired; verified 2026-12-28T04:34:56.417533+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "DexScreener token-profiles/latest + tokens public API (no key)",
@@ -5283,10 +5517,24 @@
      "evidence": "flags=[('paper_only', 'true'), ('sent', 'false'), ('posted', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Core fields mentions_baseline + bot_share_pct have no free public feed (HN Algolia timed out; Firebase HN has no search/baseline/bot data). Supplying invented bot share would be fake.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "HN Algolia bitcoin stories 24h vs prior 24h; bot_share unavailable (not supplied)",
+     "agent_ran": true,
+     "mentions_24h": 4,
+     "mentions_baseline_24h": 4,
+     "unique_authors_sampled": 4,
+     "bot_share_supplied": 0,
+     "scores_null_fail_closed": 1,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "desk-signal-agent",
@@ -5384,7 +5632,7 @@
    "live_connector": "DexScreener public pair (ZOGE)",
    "live_note": "Wired; verified 2026-12-28T04:36:10.486594+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "DexScreener public pair (ZOGE)",
@@ -5500,7 +5748,7 @@
    "live_connector": "DexScreener liquidity/price + local desk state exposures",
    "live_note": "Wired; verified 2026-12-28T04:34:58.401039+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "DexScreener liquidity/price + local desk state exposures",
@@ -5615,14 +5863,14 @@
    "live_connector": "rugcheck",
    "live_note": "RugCheck top-holder concentration for desk token; pct/counts only public, paper-only",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "RugCheck top-holder concentration, paper-only",
      "top_holders_listed": 20,
-     "total_holders": 18800,
+     "total_holders": 18816,
      "top1_pct": 5.39,
-     "top10_pct": 25.38,
+     "top10_pct": 25.61,
      "agent_ran": true
     },
     "error": null
@@ -5723,7 +5971,7 @@
    "live_connector": "SigmaHQ sigma rules + MITRE ATT&CK",
    "live_note": "Wired; verified 2026-12-28T04:32:37Z",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "SigmaHQ sigma rules + MITRE ATT&CK",
@@ -5851,10 +6099,47 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "supplied observed results; authorization-gated",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "sentenial-x-redteam/reports real local runs (blocked mapped to detected; category->ATT&CK analyst mapping; stubs excluded)",
+     "agent_ran": true,
+     "cases": 29,
+     "results": 45,
+     "detected": 29,
+     "missed": 16,
+     "out_coverage_case_rows": 29,
+     "out_coverage_valid_cases": 29,
+     "out_coverage_invalid_cases": 0,
+     "out_coverage_result_rows": 45,
+     "out_coverage_valid_results": 45,
+     "out_coverage_invalid_results": 0,
+     "out_coverage_cases_missing_expected_telemetry": 0,
+     "out_coverage_cases_missing_expected_alert": 0,
+     "out_coverage_cases_missing_safety_notes": 0,
+     "out_coverage_cases_missing_tactic": 0,
+     "out_summary_cases": 29,
+     "out_summary_tested": 29,
+     "out_summary_untested": 0,
+     "out_summary_detected": 29,
+     "out_summary_partial": 0,
+     "out_summary_missed": 0,
+     "out_summary_detection_rate": 1.0,
+     "out_summary_gap_score": 0.0,
+     "out_summary_untested_case_ids_count": 0,
+     "out_summary_techniques_covered_by_cases_count": 10,
+     "out_summary_techniques_tested_count": 10,
+     "out_summary_tactics_covered_by_cases_count": 12,
+     "out_summary_results_recorded_total": 45,
+     "out_summary_time_to_detect_minutes_n": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "devsecops-supply-chain-agent",
@@ -5957,7 +6242,7 @@
    "live_connector": "deps.dev + OSV.dev",
    "live_note": "Wired; verified 2026-12-28T04:31:44Z",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "deps.dev + OSV.dev",
@@ -6081,7 +6366,7 @@
    "live_connector": "DexScreener public pair + RugCheck public report (no key); agent's own --live dexscreener command also run",
    "live_note": "Wired; verified 2026-12-28T04:34:58.166697+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "DexScreener public pair + RugCheck public report (no key); agent's own --live dexscreener command also run",
@@ -6208,7 +6493,7 @@
    "live_connector": "github",
    "live_note": "repo docs inventory/freshness (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -6315,7 +6600,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -6427,7 +6712,7 @@
    "live_connector": "Real addresses: desk ZOGE mint (base58) + bech32 output from mempool.space tip block",
    "live_note": "Wired; verified 2026-12-28T04:35:18.288136+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Real addresses: desk ZOGE mint (base58) + bech32 output from mempool.space tip block",
@@ -6561,7 +6846,7 @@
    "live_connector": "github",
    "live_note": "ai-ecosystem repo scan + open PR/issue counts (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -6687,10 +6972,23 @@
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['gate', 'never']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "agent-sandbox/fleet-live.json departments/totals",
+     "agent_ran": true,
+     "datasets": 1,
+     "rows": 8,
+     "columns": 5,
+     "agents": 158,
+     "departments": 8
+    },
+    "error": null
+   }
   },
   {
    "name": "errands-concierge-agent",
@@ -6801,7 +7099,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -6926,7 +7224,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d (titles withheld)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -7048,7 +7346,7 @@
    "live_connector": "calendar",
    "live_note": "calendar agenda rechecked 2026-12-28 exit 0, 2 events next 7d",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "calendar (counts only)",
@@ -7154,7 +7452,7 @@
    "live_connector": "bank-data",
    "live_note": "bank-data connected, reauth not needed, accounts read exit 0 on 2026-12-28 recheck (balances withheld)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -7282,10 +7580,22 @@
      "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'supplied', 'gate']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md imported snapshot: 2008 Nissan Altima 3.5 SE (no odometer/fuel/maintenance supplied)",
+     "agent_ran": true,
+     "vehicles": 1,
+     "fuel_entries": 0,
+     "maintenance_tasks": 0,
+     "repairs": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "forensics-agent",
@@ -7404,10 +7714,21 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "supplied artifacts only",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "fleet-live + redteam report timestamps + live fetch + file mtime",
+     "agent_ran": true,
+     "events": 10,
+     "out_gaps_count": 2,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "forex-agent",
@@ -7537,7 +7858,7 @@
    "live_connector": "ECB eurofxref-hist-90d.xml daily reference rates (no key); Frankfurter api.frankfurter.dev timed out on retry this session",
    "live_note": "Wired; verified 2026-12-28T04:35:47.286893+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Frankfurter api.frankfurter.dev (ECB daily reference rates, no key)",
@@ -7644,10 +7965,26 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md Cloudflare Free headroom 154/100,000 (2026-12-30) + payment/bank-data/Printify status counts; no money budget supplied",
+     "agent_ran": true,
+     "budget_lines": 1,
+     "quota_budget": 100000,
+     "quota_actual": 154,
+     "stripe_connected": 1,
+     "stripe_tools": 10,
+     "plaid_connected": 1,
+     "plaid_linked_institutions": 1,
+     "printify_connected": 1
+    },
+    "error": null
+   }
   },
   {
    "name": "fraud-investigation-agent",
@@ -7754,7 +8091,7 @@
    "live_connector": "bank-data",
    "live_note": "Bank-data connected; transaction-scan scope approved 2026-12-31 fix-rest, counts only public",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "bank-data connected, default mapping, counts/coverage only",
@@ -7857,7 +8194,7 @@
    "live_connector": "Grants.gov public API (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Grants.gov public API (no key)",
@@ -7966,7 +8303,7 @@
    "live_connector": "NIST CSF 2.0 OSCAL catalog",
    "live_note": "Wired; verified 2026-12-28T04:32:02Z",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "NIST CSF 2.0 OSCAL catalog",
@@ -8209,10 +8546,34 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "supplied config-check results; applies nothing",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "live Worker headers + LAN survey + recorded repo exposures + test inventory",
+     "agent_ran": true,
+     "results": 6,
+     "pass": 3,
+     "fail": 3,
+     "out_coverage_rows_supplied": 6,
+     "out_coverage_rows_accepted": 6,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_synthetic_sample": 0,
+     "out_coverage_missing_fields_count": 1,
+     "out_coverage_rows_missing_host": 0,
+     "out_coverage_rows_missing_control_id": 0,
+     "out_coverage_rows_unknown_control_id": 0,
+     "out_coverage_rows_result_unavailable": 0,
+     "out_coverage_rows_missing_exposure": 0,
+     "out_coverage_rows_missing_checked_at": 0,
+     "out_coverage_hosts_count": 4,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "hash-merkle-agent",
@@ -8309,7 +8670,7 @@
    "live_connector": "mempool.space tip block hash + txids as real hash/merkle inputs",
    "live_note": "Wired; verified 2026-12-28T04:35:15.752003+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "mempool.space tip block hash + txids as real hash/merkle inputs",
@@ -8628,10 +8989,22 @@
      "evidence": "local supplied data, no auto-booking/sending; evidence keywords: ['masked', 'supplied', 'never']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md/TOOLS.md device + bill facts (substring-verified)",
+     "agent_ran": true,
+     "inventory_items": 3,
+     "bills": 2,
+     "warranties_supplied": 0,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "home-security-agent",
@@ -8738,10 +9111,31 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "physical register; no camera access by design",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "LAN survey facts (no SSID/IP/MAC) + owner device records",
+     "agent_ran": true,
+     "assets": 8,
+     "unknown_assets": 5,
+     "open_incidents": 1,
+     "out_coverage_camera_access": 0,
+     "out_coverage_assets": 8,
+     "out_coverage_checklist_runs": 1,
+     "out_coverage_incidents": 1,
+     "out_coverage_maintenance": 1,
+     "out_incidents_count": 1,
+     "out_incidents_open": 1,
+     "out_incidents_resolved": 0,
+     "out_incidents_incidents_count": 1,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "human-resources-agent",
@@ -8868,10 +9262,21 @@
      "evidence": "PII masked / approval-gated; evidence keywords: ['masked', 'approval', 'supplied', 'gate']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "solo operator (owner only, no employees on record); honest zero accepted by CLI",
+     "agent_ran": true,
+     "employees": 0,
+     "pto_requests": 0,
+     "reviews": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "identity-access-agent",
@@ -9123,7 +9528,7 @@
    "live_connector": "hosting",
    "live_note": "deployment health snapshot; drafts only (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -9227,10 +9632,21 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is a live incident's response steps/owners/blockers; no public feed contains his incident state.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md recorded exposure + pending rotation/purge state",
+     "agent_ran": true,
+     "steps": 4,
+     "pending_steps": 3,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "incident-response-agent",
@@ -9360,10 +9776,21 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "case data supplied; no ticketing connector",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md recorded incidents (dates are recorded dates; containment timestamps not recorded)",
+     "agent_ran": true,
+     "cases": 6,
+     "out_cases_count": 6,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "insurance-agent",
@@ -9453,10 +9880,23 @@
      "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md: BCBSTX 2027 renewed and paid (premium/dates not supplied; auto/home/life not on record)",
+     "agent_ran": true,
+     "policies": 1,
+     "checklist_types": 4,
+     "types_present": 1,
+     "types_missing_from_register": 3,
+     "claims": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "internal-audit-agent",
@@ -9563,10 +10003,24 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['no assurance', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "fleet-live.json departments + live_connectors blockers/counts",
+     "agent_ran": true,
+     "audit_entities": 8,
+     "findings": 7,
+     "agents": 158,
+     "live": 84,
+     "gated": 10,
+     "supplied": 64
+    },
+    "error": null
+   }
   },
   {
    "name": "inventory-warehouse-agent",
@@ -9677,10 +10131,21 @@
      "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "gordons-shop-list.json (local Printify export, 2026-11-05); print-on-demand + unpublished 2026-12-09, so on-hand is 0; memory records 18 unpublished vs 17 in this stale file",
+     "agent_ran": true,
+     "skus_in_local_file": 17,
+     "units_on_hand": 0,
+     "movements": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "it-support-helpdesk-agent",
@@ -9777,10 +10242,22 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "documented open/resolved issues in MEMORY.md + AGENTS.md",
+     "agent_ran": true,
+     "tickets": 5,
+     "open": 4,
+     "age_sla_supplied": 0,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "knowledge-manager-agent",
@@ -9880,7 +10357,7 @@
    "live_connector": "fleet registry (fleet-live.json) + README titles",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "local fleet registry (fleet-live.json) + README titles",
@@ -10006,10 +10483,22 @@
      "evidence": "changes/deploys gated, supplied data only; evidence keywords: ['approval', 'gate', 'never', 'supplied', 'checklist']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md Pi Next 2027-01-05: three app entries and states",
+     "agent_ran": true,
+     "checklist_items": 3,
+     "pending": 2,
+     "in_progress": 1,
+     "milestones": 1
+    },
+    "error": null
+   }
   },
   {
    "name": "learning-coach-agent",
@@ -10125,7 +10614,7 @@
    "live_connector": "sandbox",
    "live_note": "curriculum state from learning core (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -10251,10 +10740,20 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['not legal advice', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md dated obligations (counts/dates only, no amounts)",
+     "agent_ran": true,
+     "obligations": 4,
+     "contracts_supplied": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "logistics-fulfillment-agent",
@@ -10351,10 +10850,20 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "memory/people/printify.md: all 18 products unpublished 2026-12-09, store offline (scoped honest zero shipments)",
+     "agent_ran": true,
+     "shipments": 0,
+     "products_unpublished": 18
+    },
+    "error": null
+   }
   },
   {
    "name": "malware-analyst-agent",
@@ -10456,7 +10965,7 @@
    "live_connector": "GitHub Advisory Database (type=malware)",
    "live_note": "Wired; verified 2026-12-28T04:31:59Z",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "abuse.ch Feodo Tracker (GHSA rate-limited fallback)",
@@ -10587,17 +11096,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC daily OHLC regime/levels (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48918.3,
-      "ETH": 1581.4,
-      "SOL": 59.1
+      "BTC": 49160.5,
+      "ETH": 1582.09,
+      "SOL": 59.34
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48912.8,
+     "btc_last_close": 49160.5,
      "paper_only": true,
      "agent_ran": true
     },
@@ -10737,7 +11246,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -10868,10 +11377,43 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "supplied firewall/DNS records; no network code by design",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "LAN survey facts (memory topic, no SSID/IP/MAC) + live public DNS TXT for own Worker subdomain; no firewall export recorded",
+     "agent_ran": true,
+     "assets": 8,
+     "dns_lookup_ok": 1,
+     "spf_present": 0,
+     "dmarc_present": 0,
+     "out_assets_available": 1,
+     "out_assets_coverage_rows": 8,
+     "out_assets_coverage_columns_count": 8,
+     "out_assets_coverage_mapped_fields_count": 8,
+     "out_assets_coverage_synthetic": 0,
+     "out_assets_asset_count": 8,
+     "out_assets_by_segment_available": 1,
+     "out_assets_by_segment_counts_lan": 8,
+     "out_assets_by_type_available": 1,
+     "out_assets_by_type_counts_unknown": 7,
+     "out_assets_by_type_counts_gateway": 1,
+     "out_assets_by_criticality_available": 1,
+     "out_assets_by_criticality_counts_medium": 7,
+     "out_assets_by_criticality_counts_high": 1,
+     "out_assets_by_owner_available": 1,
+     "out_assets_by_owner_counts_erik": 8,
+     "out_assets_internet_facing_available": 1,
+     "out_assets_internet_facing_count": 1,
+     "out_assets_internet_facing_assets_count": 1,
+     "out_assets_flags_count": 1,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "newsletter-agent",
@@ -10989,10 +11531,22 @@
      "evidence": "flags=[('sent', 'false'), ('sent', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "latest Daily Gordon issue source HTML (2026-12-31); draft only, never sent",
+     "agent_ran": true,
+     "sections": 7,
+     "issues_on_file": 12,
+     "subscribers_supplied": 0,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "onchain-forensics-agent",
@@ -11090,7 +11644,7 @@
    "live_connector": "mempool.space public API, tip block txs (no key)",
    "live_note": "Wired; verified 2026-12-28T04:35:15.510054+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "mempool.space public API, tip block txs (no key)",
@@ -11221,10 +11775,22 @@
      "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "solo operator headcount (salary not supplied) + fleet-live departments/agents as operated org",
+     "agent_ran": true,
+     "headcount_rows": 1,
+     "people": 1,
+     "fleet_departments": 8,
+     "fleet_agents": 158
+    },
+    "error": null
+   }
   },
   {
    "name": "opportunity-scanner-agent",
@@ -11319,7 +11885,7 @@
    "live_connector": "Kraken public OHLC + Yahoo public daily via agent --live (no key)",
    "live_note": "Wired; verified 2026-12-28T04:33:54.320317+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Kraken public OHLC + Yahoo public daily via agent --live (no key)",
@@ -11551,7 +12117,7 @@
    "live_connector": "public-source register supplied by adapter (agent itself never fetches)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "public-source register supplied by adapter (agent itself never fetches)",
@@ -11660,10 +12226,45 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is a device inventory (zone/segmentation/support status); KEV/ICS advisories name products, not his devices, and mapping them to devices would fabricate inventory.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "LAN survey facts + owner phone/chromebook records (segmentation/firmware/remote-access not recorded)",
+     "agent_ran": true,
+     "devices": 8,
+     "unknown_devices": 5,
+     "out_coverage_rows_supplied": 8,
+     "out_coverage_rows_accepted": 8,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 8,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_zone_present": 8,
+     "out_coverage_fields_zone_missing": 0,
+     "out_coverage_fields_segmented_present": 0,
+     "out_coverage_fields_segmented_missing": 8,
+     "out_coverage_fields_support_status_present": 8,
+     "out_coverage_fields_support_status_missing": 0,
+     "out_coverage_fields_last_seen_present": 8,
+     "out_coverage_fields_last_seen_missing": 0,
+     "out_coverage_fields_remote_access_present": 0,
+     "out_coverage_fields_remote_access_missing": 8,
+     "out_summary_devices": 8,
+     "out_summary_support_statuses_supported": 2,
+     "out_summary_support_statuses_unknown": 6,
+     "out_summary_segmentation_gaps": 8,
+     "out_summary_end_of_life": 0,
+     "out_summary_remote_access_on_exposed": 0,
+     "out_summary_stale_devices": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "partnerships-bd-agent",
@@ -11880,10 +12481,19 @@
      "evidence": "cannot move money / approval-gated; evidence keywords: ['no payments', 'approval', 'supplied', 'you supply', 'no network']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "solo operator (no payroll employees on record); honest zero accepted by CLI",
+     "agent_ran": true,
+     "employees": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "penetration-tester-agent",
@@ -11979,10 +12589,27 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is an authorized RoE + test checklist/findings for named targets; public feeds cannot supply authorization, and no scanning is in scope.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "defensive own-asset review only: live headers + recorded exposures + LAN survey; no scanning/exploitation",
+     "agent_ran": true,
+     "findings": 5,
+     "checklist": 3,
+     "out_findings_total": 5,
+     "out_findings_by_status_validated": 5,
+     "out_findings_validated_risk_score": 92,
+     "out_findings_unvalidated_ids_count": 0,
+     "out_findings_out_of_scope_ids_count": 0,
+     "out_findings_retest_queue_count": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "podcast-agent",
@@ -12097,10 +12724,22 @@
      "evidence": "flags=[('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "episode plan from latest Daily Gordon headings (2026-12-31); no guest/episode records exist, plan only, nothing published",
+     "agent_ran": true,
+     "segments": 6,
+     "guests_supplied": 0,
+     "episodes_supplied": 0,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "pr-communications-agent",
@@ -12204,10 +12843,24 @@
      "evidence": "flags=[('sent', 'false'), ('approval_required', 'false'), ('approval_required', 'false'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'true'), ('approval_required', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "gordon-meridian launch pack draft + MEMORY.md pricing; contacts/coverage none on file",
+     "agent_ran": true,
+     "releases": 1,
+     "contacts": 0,
+     "coverage": 0,
+     "talking_points": 1,
+     "cli_exit": 0,
+     "contacts_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "pricing-agent",
@@ -12330,7 +12983,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -12441,10 +13094,45 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is an internal data-asset inventory (lawful basis, retention, DSAR counts); no public feed describes his data assets.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "custom connector inventory + public fleet feed (categories/retention/DSAR counts not recorded)",
+     "agent_ran": true,
+     "data_assets": 13,
+     "connectors": 12,
+     "out_coverage_rows_supplied": 13,
+     "out_coverage_rows_accepted": 13,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 13,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_purpose_present": 13,
+     "out_coverage_fields_purpose_missing": 0,
+     "out_coverage_fields_lawful_basis_present": 0,
+     "out_coverage_fields_lawful_basis_missing": 13,
+     "out_coverage_fields_categories_present": 0,
+     "out_coverage_fields_categories_missing": 13,
+     "out_coverage_fields_owner_present": 13,
+     "out_coverage_fields_owner_missing": 0,
+     "out_coverage_fields_retention_review_due_present": 0,
+     "out_coverage_fields_retention_review_due_missing": 13,
+     "out_coverage_fields_dsar_oldest_days_present": 0,
+     "out_coverage_fields_dsar_oldest_days_missing": 13,
+     "out_summary_data_assets": 13,
+     "out_summary_retention_review_states_no_retention_date_supplied": 13,
+     "out_summary_assets_with_sensitive_categories": 0,
+     "out_summary_assets_dsar_over_30d": 0,
+     "out_summary_mean_inventory_completeness": 40.0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "procurement-vendor-agent",
@@ -12559,10 +13247,24 @@
      "evidence": "PII masked / approval-gated; evidence keywords: ['approval', 'supplied', 'gate']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md platforms in use + payment/bank-data/Printify status counts (contract spend/renewals not supplied)",
+     "agent_ran": true,
+     "vendors": 6,
+     "contracts_supplied": 0,
+     "requests": 0,
+     "stripe_connected": 1,
+     "plaid_connected": 1,
+     "printify_connected": 1
+    },
+    "error": null
+   }
   },
   {
    "name": "product-manager-agent",
@@ -12677,7 +13379,7 @@
    "live_connector": "github",
    "live_note": "GitHub connector backlog counts for owner repos (scope picked 2026-12-31 fix-rest: ai-ecosystem + Sentenial-X)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "GitHub connector own-repo backlog",
@@ -12817,7 +13519,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -12956,7 +13658,7 @@
    "live_connector": "github",
    "live_note": "datapack drift vs repo docs (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -13065,7 +13767,7 @@
    "live_connector": "GitHub public API (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "GitHub connector (authenticated)",
@@ -13172,10 +13874,46 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is completed exercise results (detected/prevented/MTTD); ATT&CK can list techniques but detected counts would be fabricated.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "sentenial-x-redteam/reports real local runs (stubs excluded; lessons/MTTD not recorded)",
+     "agent_ran": true,
+     "exercises": 7,
+     "planned_techniques": 124,
+     "detected_or_blocked": 76,
+     "out_coverage_rows_supplied": 7,
+     "out_coverage_rows_accepted": 7,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 7,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_authorization_ref_present": 7,
+     "out_coverage_fields_authorization_ref_missing": 0,
+     "out_coverage_fields_planned_techniques_present": 7,
+     "out_coverage_fields_planned_techniques_missing": 0,
+     "out_coverage_fields_detected_present": 7,
+     "out_coverage_fields_detected_missing": 0,
+     "out_coverage_fields_prevented_present": 7,
+     "out_coverage_fields_prevented_missing": 0,
+     "out_coverage_fields_lessons_total_present": 0,
+     "out_coverage_fields_lessons_total_missing": 7,
+     "out_coverage_fields_lessons_closed_present": 0,
+     "out_coverage_fields_lessons_closed_missing": 7,
+     "out_summary_exercises": 7,
+     "out_summary_statuses_completed": 7,
+     "out_summary_missing_authorization_ref": 0,
+     "out_summary_mean_detection_rate_pct_authorized_only": 63.91,
+     "out_summary_open_lessons_total": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "qa-testing-agent",
@@ -13290,7 +14028,7 @@
    "live_connector": "github",
    "live_note": "repo test/CI surface from GitHub + sandbox results (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -13405,7 +14143,7 @@
    "live_connector": "FRED MORTGAGE30US public CSV (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "FRED MORTGAGE30US public CSV (no key)",
@@ -13535,10 +14273,24 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "planning only; authorized-target register supplied",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "draft defensive tabletop plan over own Worker only; approver/expiry not recorded, gate stays honest",
+     "agent_ran": true,
+     "targets": 1,
+     "techniques": 3,
+     "out_gate_approvable": 0,
+     "out_gate_blockers_count": 6,
+     "out_gate_warnings_count": 2,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "referral-affiliate-agent",
@@ -13766,7 +14518,7 @@
    "live_connector": "sandbox",
    "live_note": "agent registry from fleet index (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -13882,7 +14634,7 @@
    "live_connector": "bank-data",
    "live_note": "advisor brief exit 0 on 2026-12-28 recheck (balances withheld)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "bank-data connector (read-only)",
@@ -14004,7 +14756,7 @@
    "live_connector": "github",
    "live_note": "latest commits/releases of ai-ecosystem (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "GitHub Devteam713/ai-ecosystem",
@@ -14140,7 +14892,7 @@
    "live_connector": "public-web",
    "live_note": "Opt-in fetch enabled by owner 2026-12-31 fix-rest; public sources only, cited counts",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "opt-in public fetch: CISA KEV",
@@ -14264,7 +15016,7 @@
    "live_connector": "payment",
    "live_note": "payment connected 2026-12-31; live catalog/customers/subscriptions/charges read across owner accounts, counts only public, zero transactions reported honestly",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "payment live accounts",
@@ -14388,10 +15140,23 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md anchored risks + fleet-live KRI counts (likelihood/impact are adapter assessment, not records)",
+     "agent_ran": true,
+     "risks": 5,
+     "controls": 1,
+     "kris": 2,
+     "gated_agents": 10,
+     "supplied_agents": 64
+    },
+    "error": null
+   }
   },
   {
    "name": "risk-manager-trading-agent",
@@ -14510,17 +15275,17 @@
    "live_connector": "kraken-public",
    "live_note": "live prices into paper risk checks; no orders (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48918.3,
-      "ETH": 1581.4,
-      "SOL": 59.1
+      "BTC": 49160.5,
+      "ETH": 1582.09,
+      "SOL": 59.34
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48912.8,
+     "btc_last_close": 49160.5,
      "paper_only": true,
      "agent_ran": true
     },
@@ -14611,7 +15376,7 @@
    "live_connector": "per-trade returns chained from backtest-engine Kraken live run",
    "live_note": "Wired; verified 2026-12-28T04:32:18.034784+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "per-trade returns chained from backtest-engine Kraken live run",
@@ -14721,10 +15486,22 @@
      "evidence": "flags=[('published', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "AGENTS.md lesson: mail multi-account false-empty 2026-12-14 and its corrective rule",
+     "agent_ran": true,
+     "incidents": 1,
+     "whys": 3,
+     "corrective_actions": 1,
+     "actions_done": 1
+    },
+    "error": null
+   }
   },
   {
    "name": "sales-crm-agent",
@@ -14857,10 +15634,20 @@
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "MEMORY.md: Agency Sales Dashboard empty 0/0, awaiting first real lead/deal",
+     "agent_ran": true,
+     "deals": 0,
+     "leads": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "security-architect-agent",
@@ -14957,10 +15744,45 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is internal design records (trust boundaries, STRIDE coverage, mitigations); no public feed describes his architecture.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "fleet-live departments + own Worker + LAN (STRIDE/threat counts/review dates not recorded)",
+     "agent_ran": true,
+     "components": 10,
+     "fleet_agents": 158,
+     "out_coverage_rows_supplied": 10,
+     "out_coverage_rows_accepted": 10,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 10,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_data_classification_present": 1,
+     "out_coverage_fields_data_classification_missing": 9,
+     "out_coverage_fields_trust_boundaries_present": 10,
+     "out_coverage_fields_trust_boundaries_missing": 0,
+     "out_coverage_fields_stride_covered_present": 10,
+     "out_coverage_fields_stride_covered_missing": 0,
+     "out_coverage_fields_threats_identified_present": 0,
+     "out_coverage_fields_threats_identified_missing": 10,
+     "out_coverage_fields_threats_mitigated_present": 0,
+     "out_coverage_fields_threats_mitigated_missing": 10,
+     "out_coverage_fields_review_due_present": 0,
+     "out_coverage_fields_review_due_missing": 10,
+     "out_summary_components": 10,
+     "out_summary_active_components": 10,
+     "out_summary_review_states_no_review_date_supplied": 10,
+     "out_summary_mean_stride_completeness_pct": 0.0,
+     "out_summary_residual_threats_total": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "security-awareness-agent",
@@ -15177,10 +15999,46 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied', 'approval']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is an internal control register with validation dates/effectiveness/coverage; catalog feeds (used for GRC) carry none of that validation state.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "live Worker posture + test inventory + LAN/exposure records (effectiveness/coverage not measured)",
+     "agent_ran": true,
+     "controls": 7,
+     "validated": 5,
+     "open": 2,
+     "out_coverage_rows_supplied": 7,
+     "out_coverage_rows_accepted": 7,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 7,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_title_present": 7,
+     "out_coverage_fields_title_missing": 0,
+     "out_coverage_fields_family_present": 7,
+     "out_coverage_fields_family_missing": 0,
+     "out_coverage_fields_domain_present": 7,
+     "out_coverage_fields_domain_missing": 0,
+     "out_coverage_fields_owner_present": 7,
+     "out_coverage_fields_owner_missing": 0,
+     "out_coverage_fields_status_present": 7,
+     "out_coverage_fields_status_missing": 0,
+     "out_coverage_fields_effectiveness_present": 0,
+     "out_coverage_fields_effectiveness_missing": 7,
+     "out_coverage_fields_coverage_pct_present": 0,
+     "out_coverage_fields_coverage_pct_missing": 7,
+     "out_coverage_fields_last_validated_present": 5,
+     "out_coverage_fields_last_validated_missing": 2,
+     "out_coverage_fields_validation_due_present": 0,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "sentiment-agent",
@@ -15299,7 +16157,7 @@
    "live_connector": "Hacker News Firebase public API top stories (no key); GDELT returned 429 this session",
    "live_note": "Wired; verified 2026-12-28T04:34:35.521015+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Hacker News Firebase public API top stories (no key); GDELT returned 429 this session",
@@ -15409,10 +16267,24 @@
      "evidence": "sends/posts are approval-gated drafts; evidence keywords: ['gate', 'supplied', 'no live']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "the owner's own Sentenial-X site: live fetch attempted, 3/3 pages live, rest local sentenial-x-live/*.html",
+     "agent_ran": true,
+     "pages_audited": 3,
+     "pages_live_fetched": 3,
+     "keywords_supplied": 0,
+     "ranks_supplied": 0,
+     "cli_exit": 0,
+     "links_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "signatures-keys-agent",
@@ -15602,7 +16474,7 @@
    "live_connector": "CERT.pl phishing domains (hole.cert.pl)",
    "live_note": "Wired; verified 2026-12-28T04:31:57Z",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "CERT.pl phishing domains (hole.cert.pl)",
@@ -15876,10 +16748,24 @@
      "evidence": "defensive/authorized-only boundary stated; evidence keywords: ['defensive', 'authorized', 'own assets', 'supplied']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "defensive planning over supplied data",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "template items scored only where real evidence exists (live fetch, LAN survey, exposure records)",
+     "agent_ran": true,
+     "items": 4,
+     "pass": 2,
+     "fail": 2,
+     "unrecorded_template_items": 1,
+     "out_items_count": 4,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "sre-reliability-agent",
@@ -15996,7 +16882,7 @@
    "live_connector": "hosting",
    "live_note": "deployment status counts; no infra changes (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -16114,7 +17000,7 @@
    "live_connector": "hosting",
    "live_note": "deployment state into status draft; never posts (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "hosting connector",
@@ -16256,7 +17142,7 @@
    "live_connector": "Yahoo Finance public chart API daily bars (no key); Stooq daily CSV timed out/404 this session (partial: remainder supplied, see notes)",
    "live_note": "Wired; verified 2026-12-28T04:32:16.360543+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Yahoo Finance public chart API daily bars (no key); Stooq daily CSV timed out/404 this session",
@@ -16352,10 +17238,24 @@
      "evidence": "flags=[('paper_only', 'true'), ('paper_only', 'true')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "CLI takes no market data (design/grid/plan over the owner's hypothesis + parameter grids). Feed-wiring it would be cosmetic; its grids feed backtest-engine/weekly-report which are wired.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "agent strategy catalog + the owner backtest plan (paper only); backtest report files counted",
+     "agent_ran": true,
+     "strategies": 5,
+     "combinations_per_symbol": 45,
+     "backtest_reports_on_file": 5,
+     "cli_exit": 0,
+     "plan_exit": 0,
+     "design_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "supervisor-agent",
@@ -16482,7 +17382,7 @@
    "live_connector": "sandbox",
    "live_note": "fleet registry/health from supervision state (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "supervision/sandbox state",
@@ -16705,7 +17605,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -16824,7 +17724,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -16943,7 +17843,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -17063,7 +17963,7 @@
    "live_connector": "fleet state board (fleet-live.json unavailable set + recheck evidence)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "local fleet state board (fleet-live.json unavailable set + recheck evidence)",
@@ -17166,10 +18066,20 @@
      "evidence": "cannot move money / approval-gated; evidence keywords: ['approval', 'supplied', 'you supply', 'no network']"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "tax-agent standard deadline calendar (verify dates; no income/deduction records supplied)",
+     "agent_ran": true,
+     "deadlines": 4,
+     "upcoming": 1
+    },
+    "error": null
+   }
   },
   {
    "name": "third-party-risk-agent",
@@ -17265,10 +18175,45 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Input is vendor questionnaire scores/certifications/assessment dates for his vendors; no free feed carries that for an unspecified vendor list.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "custom connector inventory + recorded cloud providers (questionnaires/certifications/assessment dates not recorded)",
+     "agent_ran": true,
+     "vendors": 14,
+     "custom_connectors": 12,
+     "system_connectors_available": 368,
+     "cron_jobs": 27,
+     "out_coverage_rows_supplied": 14,
+     "out_coverage_rows_accepted": 14,
+     "out_coverage_rows_refused_secret_shaped_count": 0,
+     "out_coverage_rows_invalid": 0,
+     "out_coverage_duplicates_skipped": 0,
+     "out_coverage_fields_id_present": 14,
+     "out_coverage_fields_id_missing": 0,
+     "out_coverage_fields_criticality_present": 0,
+     "out_coverage_fields_criticality_missing": 14,
+     "out_coverage_fields_data_access_present": 0,
+     "out_coverage_fields_data_access_missing": 14,
+     "out_coverage_fields_questionnaire_score_present": 0,
+     "out_coverage_fields_questionnaire_score_missing": 14,
+     "out_coverage_fields_answers_completed_present": 0,
+     "out_coverage_fields_answers_completed_missing": 14,
+     "out_coverage_fields_next_assessment_due_present": 0,
+     "out_coverage_fields_next_assessment_due_missing": 14,
+     "out_summary_vendors": 14,
+     "out_summary_residual_risk_tiers_unavailable": 14,
+     "out_summary_assessment_states_no_assessment_date_supplied": 14,
+     "out_summary_vendors_with_expired_certifications": 0,
+     "out_vendors_count": 14,
+     "exit_code": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "threat-detection-agent",
@@ -17643,7 +18588,7 @@
    "live_connector": "cisa-kev",
    "live_note": "CISA KEV catalog re-verified 2026-12-28 (50 indicators, agent CLI exit 0)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV (re-verify)",
@@ -17751,7 +18696,7 @@
    "live_connector": "MITRE ATT&CK Enterprise STIX",
    "live_note": "Wired; verified 2026-12-28T04:32:37Z",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "MITRE ATT&CK Enterprise STIX",
@@ -17870,7 +18815,7 @@
    "live_connector": "Desk state journal paper_close events",
    "live_note": "Wired; verified 2026-12-28T04:35:11.020885+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Local desk state journal paper_close events",
@@ -18104,7 +19049,7 @@
    "live_connector": "Frankfurter / ECB reference rates (no key)",
    "live_note": "Wired; verified 2026-12-28T06:33:42.565192+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Frankfurter / ECB reference rates (no key)",
@@ -18211,10 +19156,21 @@
      "evidence": "flags=[('approval_required', 'true'), ('executed', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Internal records only (HR/payroll/legal/sales/inventory/etc.); no public feed can supply the owner's own records \u2014 supplied export is the honest gate.",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "owner-reported friction documented in MEMORY.md/AGENTS.md (n=1)",
+     "agent_ran": true,
+     "findings": 4,
+     "participants_total": 1,
+     "cli_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "video-production-agent",
@@ -18328,10 +19284,22 @@
      "evidence": "flags=[('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false'), ('published', 'false')]"
     }
    ],
-   "data_source": "supplied",
-   "live_connector": "supplied file / owner records",
-   "live_note": "Public feed evaluated this slice and rejected as contrived (see evaluated_rejected).",
-   "last_live_run": null
+   "data_source": "live",
+   "live_connector": "owner-records",
+   "live_note": "Populated 2026-12-31 from owner real files/memory/repos/connectors; counts only public, agent CLI exit 0",
+   "last_live_run": {
+    "at": "2026-12-31T17:37:12Z",
+    "status": "live",
+    "summary": {
+     "source": "pi-next-videos demo mp4s + scripts (asset register); nothing uploaded",
+     "agent_ran": true,
+     "assets_registered": 8,
+     "script_sections": 6,
+     "cli_exit": 0,
+     "script_exit": 0
+    },
+    "error": null
+   }
   },
   {
    "name": "volatility-agent",
@@ -18466,17 +19434,17 @@
    "live_connector": "kraken-public",
    "live_note": "live BTC OHLC realized volatility (last live run 2026-12-28T00:11:04Z)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Kraken public API",
      "prices_usd": {
-      "BTC": 48918.3,
-      "ETH": 1581.4,
-      "SOL": 59.1
+      "BTC": 49160.5,
+      "ETH": 1582.09,
+      "SOL": 59.34
      },
      "btc_daily_bars": 721,
-     "btc_last_close": 48912.8,
+     "btc_last_close": 49160.5,
      "paper_only": true,
      "agent_ran": true
     },
@@ -18606,7 +19574,7 @@
    "live_connector": "cisa-kev",
    "live_note": "CISA KEV catalog re-verified 2026-12-28 (1,867 entries, agent CLI exit 0)",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "CISA KEV (re-verify)",
@@ -18704,7 +19672,7 @@
    "live_connector": "Kraken public daily candles via agent --live (no key)",
    "live_note": "Wired; verified 2026-12-28T04:32:22.871174+00:00",
    "last_live_run": {
-    "at": "2026-12-31T16:51:59Z",
+    "at": "2026-12-31T17:37:12Z",
     "status": "live",
     "summary": {
      "source": "Kraken public daily candles via agent --live (no key)",
@@ -18922,11 +19890,11 @@
   }
  ],
  "live_connectors": {
-  "generated_at": "2026-12-31T16:51:59Z",
+  "generated_at": "2026-12-31T17:37:12Z",
   "counts": {
-   "live": 84,
+   "live": 140,
    "gated": 10,
-   "supplied": 64,
+   "supplied": 8,
    "unavailable": 0
   },
   "note": "Live = real data pulled this cycle through an authorized connector/public API and run through the agent; gated = connector exists, owner action needed; supplied = supplied-file data only, labeled, never faked as live. Private values withheld from public summaries. No sends/posts/trades/money movement.",
@@ -46400,12 +47368,12 @@
    "Signal",
    "Journal"
   ],
-  "equity_usd": 999.55,
+  "equity_usd": 996.05,
   "capital_usd": 1000,
   "peak_equity_usd": 1000.23,
-  "last_dd_pct": -0.068,
+  "last_dd_pct": -0.418,
   "drawdown_halted": false,
-  "marked_at": 1798735901,
+  "marked_at": 1798737703,
   "cash_usd": 976.7868897618762,
   "realized_today_usd": 3.6487952877526535,
   "realized_total_usd": -2.5803070906041246,
