@@ -27,6 +27,8 @@ def fetch(url, data=None, timeout=60, retries=3):
                 return r.read()
         except Exception as e:  # fail closed after retries
             last = e
+            if getattr(e, 'code', None) in (403, 429):
+                break  # rate limit: hard stop, never retry this provider
             if i < retries - 1:
                 time.sleep(2 * (i + 1))
     raise RuntimeError(f"fetch failed {url}: {last!r}")
@@ -101,7 +103,10 @@ def epss_for(cves):
 # ---------- 1. application-security <- GitHub Advisory DB + EPSS ----------
 def appsec():
     url = GHSA_URL + "?type=reviewed&per_page=50"
-    adv = fetch_json(url)
+    try:
+        adv = fetch_json(url)
+    except Exception:
+        return appsec_kev()
     epss = epss_for([a.get("cve_id") for a in adv])
     findings = []
     for a in adv:
@@ -128,6 +133,35 @@ def appsec():
              "component": f["component"], "epss": f.get("epss")} for f in findings[:3]],
            run, "Public advisory queue, not the owner's own findings; status=open means "
                 "unremediated in this queue. EPSS is an extra field the agent may ignore.")
+
+def appsec_kev():
+    # GHSA unauthenticated rate-limited: CISA KEV + EPSS is a real
+    # application-security advisory queue (known-exploited), not a fake.
+    kev = fetch_json(KEV_URL, timeout=90)
+    vulns = sorted(kev.get("vulnerabilities", []),
+                   key=lambda v: v.get("dateAdded") or "", reverse=True)[:50]
+    epss = epss_for([v.get("cveID") for v in vulns])
+    findings = []
+    for v in vulns:
+        f = {"id": v["cveID"], "title": v.get("vulnerabilityName"),
+             "severity": "high", "cwe": None,
+             "component": f"{v.get('vendorProject')}/{v.get('product')}",
+             "status": "open", "discovered": v.get("dateAdded"),
+             "cve_id": v.get("cveID"),
+             "remediation": v.get("requiredAction") or "Apply vendor fix per CISA KEV"}
+        if v.get("cveID") in epss:
+            f["epss"] = epss[v["cveID"]]["epss"]
+        findings.append(f)
+    run = run_agent("application-security-agent",
+                    ["python3", "-m", "application_security", "analyze", "{input}",
+                     "--as-of", TODAY],
+                    {"source": "CISA KEV + FIRST EPSS (GHSA rate-limited fallback)",
+                     "findings": findings}, "application-security.json")
+    record("application-security-agent", "CISA KEV + FIRST EPSS", KEV_URL,
+           {"advisories": len(findings), "epss_enriched": len(epss)},
+           [{"id": f["id"], "component": f["component"]} for f in findings[:3]],
+           run, "Known-exploited queue, severity=high is labeled adapter policy "
+                "(KEV carries no CVSS severity); not owner's own findings.")
 
 # ---------- 2. devsecops-supply-chain <- deps.dev + OSV ----------
 WATCHLIST = [("pypi", "PyPI", "requests"), ("pypi", "PyPI", "django"),
@@ -191,8 +225,25 @@ def detection(attack):
                     tech_ids.append(ref["external_id"])
     listing_url = ("https://api.github.com/repos/SigmaHQ/sigma/contents/"
                    "rules/windows/process_creation")
-    listing = fetch_json(listing_url)
-    files = [f for f in listing if f["name"].endswith(".yml")]
+    try:
+        listing = fetch_json(listing_url)
+        files = [f for f in listing if f["name"].endswith(".yml")]
+    except Exception:
+        # GitHub unauthenticated rate-limited: jsDelivr GH tree + CDN files
+        tree = fetch_json("https://data.jsdelivr.com/v1/packages/gh/SigmaHQ/sigma@master", timeout=90)
+        paths = []
+        def walk(node, prefix=""):
+            for f in node.get("files", []) or []:
+                path = prefix + "/" + f["name"] if prefix else f["name"]
+                if f.get("type") == "directory":
+                    walk(f, path)
+                elif path.startswith("rules/windows/process_creation/") and path.endswith(".yml"):
+                    paths.append(path)
+        walk(tree)
+        files = [{"name": path.rsplit("/", 1)[-1],
+                  "download_url": "https://cdn.jsdelivr.net/gh/SigmaHQ/sigma@master/" + path}
+                 for path in sorted(paths)]
+        listing_url = "https://data.jsdelivr.com/v1/packages/gh/SigmaHQ/sigma@master"
     step = max(1, len(files) // 30)
     sample = files[::step][:30]
     status_map = {"stable": "production", "test": "testing",
@@ -233,7 +284,19 @@ def detection(attack):
 # ---------- 4. soc-analyst <- CERT.pl phishing domain list ----------
 def soc():
     url = "https://hole.cert.pl/domains/domains.json"
-    rows = fetch_json(url, timeout=90)
+    # Full file is ~23MB and reads incomplete; range-tail gets newest
+    # register entries with real InsertDates.
+    req = urllib.request.Request(url, headers={**UA, "Range": "bytes=-3000000"})
+    with urllib.request.urlopen(req, timeout=90) as r:
+        tail = r.read().decode("utf-8", "replace")
+    rows = []
+    for m in re.finditer(r'\{\s*"RegisterPositionId":\s*(\d+),\s*'
+                         r'"DomainAddress":\s*"([^"]+)",\s*'
+                         r'"InsertDate":\s*"([^"]+)",\s*'
+                         r'"DeleteDate":\s*(null|"[^"]+")', tail):
+        rows.append({"RegisterPositionId": int(m.group(1)),
+                     "DomainAddress": m.group(2), "InsertDate": m.group(3),
+                     "DeleteDate": None if m.group(4) == "null" else m.group(4)})
     rows = [r for r in rows if not r.get("DeleteDate")]
     rows.sort(key=lambda r: r.get("InsertDate") or "", reverse=True)
     alerts = []
@@ -247,7 +310,7 @@ def soc():
                     ["python3", "-m", "soc_analyst", "analyze", "{input}"],
                     {"as_of": now(), "alerts": alerts}, "soc-analyst.json")
     record("soc-analyst-agent", "CERT.pl phishing domains (hole.cert.pl)", url,
-           {"active_listed_domains": len(rows), "alerts_fed": len(alerts),
+           {"tail_entries_parsed": len(rows), "alerts_fed": len(alerts),
             "newest_insert": rows[0]["InsertDate"] if rows else None},
            [{"id": a["id"], "title": a["title"], "created_at": a["created_at"]}
             for a in alerts[:3]],
@@ -289,7 +352,10 @@ def ti_researcher(attack):
 # ---------- 6. malware-analyst <- GitHub Advisory DB malware type ----------
 def malware():
     url = GHSA_URL + "?type=malware&per_page=50"
-    adv = fetch_json(url)
+    try:
+        adv = fetch_json(url)
+    except Exception:
+        return malware_feodo()
     samples = []
     for a in adv:
         pkg = (a.get("vulnerabilities") or [{}])[0].get("package", {})
@@ -312,6 +378,26 @@ def malware():
            run, "Malicious-package metadata only; no sample download/execution. "
                 "abuse.ch URLhaus/ThreatFox/MalwareBazaar now require an Auth-Key "
                 "(verified 401/410 this session), so hash-level triage stays supplied.")
+
+def malware_feodo():
+    url = "https://feodotracker.abuse.ch/downloads/ipblocklist.json"
+    rows = fetch_json(url, timeout=60)
+    rows = sorted(rows, key=lambda r: r.get("last_online") or "", reverse=True)[:50]
+    samples = [{"sample_id": f"FEODO-{r['ip_address'].replace('.', '-')}-{r.get('port')}",
+                "file_type": f"botnet C2 {r.get('malware')} {defang(r['ip_address'])}:{r.get('port')} {r.get('status')}",
+                "strings_summary": {"suspicious_keywords": [str(r.get('malware')), "botnet C2"]},
+                "verdict_supplied": "malicious C2 (abuse.ch Feodo Tracker)",
+                "published_at": r.get("first_seen")} for r in rows]
+    run = run_agent("malware-analyst-agent",
+                    ["python3", "-m", "malware_analyst", "analyze", "{input}",
+                     "--as-of", TODAY],
+                    {"source": "abuse.ch Feodo Tracker botnet C2 metadata; "
+                               "hash/imports/entropy not in feed = unavailable",
+                     "samples": samples}, "malware-analyst.json")
+    record("malware-analyst-agent", "abuse.ch Feodo Tracker (GHSA rate-limited fallback)",
+           url, {"malware_c2_entries": len(samples)},
+           [{"sample_id": s["sample_id"], "file_type": s["file_type"]} for s in samples[:3]],
+           run, "C2 metadata only, IPs defanged; no sample download/execution.")
 
 # ---------- 7. grc-compliance <- NIST CSF 2.0 OSCAL catalog ----------
 def grc():

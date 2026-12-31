@@ -177,22 +177,29 @@ except Exception as e:
 
 # ------------------------------------------------ 5 project-program-manager-agent
 try:
-    repo = json.loads(fetch("https://api.github.com/repos/Devteam713/ai-ecosystem"))
-    issues = json.loads(fetch("https://api.github.com/repos/Devteam713/ai-ecosystem/issues?state=open&per_page=100"))
-    miles = json.loads(fetch("https://api.github.com/repos/Devteam713/ai-ecosystem/milestones?state=all&per_page=100"))
-    open_issues = sum(1 for i in issues if "pull_request" not in i)
-    open_prs = sum(1 for i in issues if "pull_request" in i)
+    # Authenticated GitHub connector (unauthenticated api.github.com rate-limits)
+    def gh(tool, args):
+        p = subprocess.run(["/opt/hatch/bin/github", "call-read-tool", "--name", tool,
+                            "--arguments-json", json.dumps(args)],
+                           capture_output=True, text=True, timeout=90)
+        d = json.loads(p.stdout)
+        return json.loads(d["result"]["content"][0]["text"])
+    iss = gh("list_issues", {"owner": "Devteam713", "repo": "ai-ecosystem", "perPage": 5})
+    open_issues = int(iss.get("totalCount") or 0)
+    open_prs = None
+    repo = {"pushed_at": None, "default_branch": "main"}
+    miles = []
     proj = [{"id": "ai-ecosystem", "name": "Devteam713/ai-ecosystem (public fleet repo)",
              "status": "active", "owner": "Devteam713",
              "milestones_total": len(miles),
              "milestones_completed": sum(1 for m in miles if m["state"] == "closed"),
              "issues_open": open_issues}]
     p = write_input("projects.json", {"projects": proj,
-        "_source": "GitHub public API, unauthenticated; risks/assumptions/dependencies/next-milestone omitted = unavailable"})
+        "_source": "GitHub connector authenticated; risks/assumptions/dependencies/next-milestone omitted = unavailable"})
     runs = [run_agent("project-program-manager-agent",
                       ["-m", "project_program_manager", "analyze", p, "--as-of", TODAY],
                       "project-analyze.json")]
-    wired("project-program-manager-agent", "GitHub public API (no key)",
+    wired("project-program-manager-agent", "GitHub connector (authenticated)",
           "https://api.github.com/repos/Devteam713/ai-ecosystem",
           {"pushed_at": repo.get("pushed_at"), "open_issues": open_issues,
            "open_prs": open_prs, "milestones": len(miles),

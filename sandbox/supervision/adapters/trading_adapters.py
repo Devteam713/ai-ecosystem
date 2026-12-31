@@ -538,14 +538,23 @@ def desk_chief():
            "where a seat did not judge this candidate.")
 attempt("desk-chief-agent", desk_chief)
 
-# ---------- on-chain: mempool.space ----------
+# ---------- on-chain: mempool.space (mirror fallback) ----------
+MEMPOOL_BASES = ["https://mempool.emzy.de/api", "https://mempool.space/api"]
+def mp(path, timeout=45):
+    last = None
+    for base in MEMPOOL_BASES:
+        try:
+            return fetch(base + path, timeout=timeout)
+        except Exception as e:
+            last = e
+    raise last
+def mp_json(path, timeout=45):
+    return json.loads(mp(path, timeout))
 def chain_shared():
-    CTX["tip"] = int(fetch("https://mempool.space/api/blocks/tip/height"))
-    CTX["block_hash"] = fetch("https://mempool.space/api/block-height/"
-                              + str(CTX["tip"])).strip()
-    CTX["block"] = fetch_json(f"https://mempool.space/api/block/{CTX['block_hash']}")
-    CTX["block_txs"] = fetch_json(
-        f"https://mempool.space/api/block/{CTX['block_hash']}/txs/0")
+    CTX["tip"] = int(mp("/blocks/tip/height"))
+    CTX["block_hash"] = mp("/block-height/" + str(CTX["tip"])).strip()
+    CTX["block"] = mp_json(f"/block/{CTX['block_hash']}")
+    CTX["block_txs"] = mp_json(f"/block/{CTX['block_hash']}/txs/0")
 attempt("chain-shared-fetch", chain_shared)
 RESULTS[:] = [r for r in RESULTS if r["agent"] != "chain-shared-fetch"]
 
@@ -587,9 +596,9 @@ def hashmerkle():
 attempt("hash-merkle-agent", hashmerkle)
 
 def consensus():
-    hr = fetch_json("https://mempool.space/api/v1/mining/hashrate/3d")
+    hr = mp_json("/v1/mining/hashrate/3d")
     diff = hr["currentDifficulty"]; hashrate = hr["currentHashrate"]
-    adj = fetch_json("https://mempool.space/api/v1/difficulty-adjustment")
+    adj = mp_json("/v1/difficulty-adjustment")
     runs = [run_agent("consensus-finality-agent", "consensus",
                       ["target", "--difficulty", str(diff)]),
             run_agent("consensus-finality-agent", "consensus",
