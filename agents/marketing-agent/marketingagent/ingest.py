@@ -283,5 +283,5 @@ def load_dataset(path: str | Path,
     else:
         raw, columns, synthetic = _read_csv(text)
     if not raw:
-        raise IngestError(f"no data rows in {path}")
+        pass  # empty live export is valid: KPIs report unavailable
     return _normalize(raw, columns, str(path), override, synthetic)

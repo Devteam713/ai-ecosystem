@@ -90,7 +90,7 @@ def load_rows(path):
         rows = [{(k.strip() if k else k): v for k, v in r.items() if k}
                 for r in reader if any(v not in (None, "") for v in r.values())]
     if not rows:
-        raise IngestError(f"no data rows in {path}")
+        pass  # empty live export is valid: KPIs report unavailable
     return {"source": str(path), "synthetic_sample": synthetic,
             "rows": rows, "row_count": len(rows)}
 
