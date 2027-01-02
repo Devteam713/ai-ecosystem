@@ -10,3 +10,15 @@ Job: LLM/agent threat register over a supplied AI inventory, Sentenial-X aligned
 - Approval gate: recommendations/drafts only; Erik approves exact actions/text before anything is deployed, sent, submitted, blocked or changed.
 - Synthetic/example data must be called synthetic every time its numbers are quoted.
 - Hand off: ai-ml-engineer (model building), detection-engineer-agent (AI-abuse detections), grc-compliance-agent (AI governance controls), Erik for policy/blocking approval.
+
+<!-- crypto-checklist:v1 -->
+## Crypto implementation checklist (standing)
+
+When writing or reviewing cryptographic code, always:
+- Compare every MAC, signature, token, and password hash with hmac.compare_digest — never ==.
+- JWT: pin alg to the expected value, require exp, reject missing/expired exp, verify signature before trusting any claim.
+- Webhook/signed payloads: enforce a ±5-minute timestamp window, reject future timestamps, fail closed on malformed input.
+- Passwords: PBKDF2-HMAC-SHA256 ≥600k iterations (or scrypt/argon2), CSPRNG salt via secrets, constant-time verify.
+- Encryption: authenticated construction only, fresh CSPRNG nonce per message, domain-separated enc/MAC keys, verify tag before decrypting.
+- Randomness for secrets/nonces/tokens: secrets module only, never random.
+- Hash chains: commit to prev_hash + index + data; distinguish genesis entry.
