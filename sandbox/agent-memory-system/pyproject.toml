@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-memory-system"
+version = "1.0.0"
+description = "Shared agent memory: visible retrieval gaps, scoped context, one stdlib file"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+agentmemory = "agentmemory.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agentmemory*"]
