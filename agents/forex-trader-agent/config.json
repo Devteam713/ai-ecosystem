@@ -22,23 +22,31 @@
   "AUD_NZD"
  ],
  "params": {
-  "family": "mean_reversion",
-  "vol_cap": 12,
-  "z_entry": 1.75,
-  "z_lb": 40
+  "lookback": 42,
+  "dip_pct": 5,
+  "tp": 12,
+  "stop": 6,
+  "trail_arm": 12.0,
+  "trail_drop": 8.0,
+  "rsi_period": 14,
+  "rsi_oversold": 30.0,
+  "rsi_exit": 55.0
  },
  "data_source": "OANDA practice daily candles cached in ~/workspace/historical-data/fx/ (2002-05 floor, 15 pairs; crosses subset = coordinate-best config from 2027-01-02 grid, downgraded sub-bar by 19y walk-forward \u2014 re-judged here)",
  "extends": "forex-agent (existing fleet agent: pip/sizing/margin/swap math, supplied-data only) \u2014 this adds the real-data trader layer; no duplicate",
  "trained_config_modal": {
-  "all": {
-   "family": "mean_reversion",
-   "vol_cap": 12,
-   "z_entry": 1.75,
-   "z_lb": 40
-  }
+  "lookback": 42,
+  "dip_pct": 5,
+  "tp": 12,
+  "stop": 6,
+  "trail_arm": 12.0,
+  "trail_drop": 8.0,
+  "rsi_period": 14,
+  "rsi_oversold": 30.0,
+  "rsi_exit": 55.0
  },
  "training_folds": 20,
- "trained_on": "per-market retrain 2027-01-02: walk-forward 5y train/1y OOS rolling, plateau-robust pick, costs in, stepped de-risk",
+ "trained_on": "walk-forward 5y train/1y OOS rolling, costs in, stepped de-risk (pre-retrain dip/RSI, restored 2027-01-02 per Erik decision)",
  "dd_derisk_steps": [
   [
    5,
@@ -50,16 +58,19 @@
   ]
  ],
  "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only.",
- "strategy_family": "crosses mean-reversion (z-score, long/short, vol cap, carry-proxy momentum filter) vs trend subfamily, train-selected per fold",
+ "strategy_family": "winner dip-OR-RSI (reverted 2027-01-02 per Erik; crosses mean-reversion retrain was worse)",
  "trained_config_latest": {
-  "all": {
-   "family": "mean_reversion",
-   "vol_cap": 18,
-   "z_entry": 1.75,
-   "z_lb": 20
-  }
+  "lookback": 42,
+  "dip_pct": 5,
+  "tp": 12,
+  "stop": 6,
+  "trail_arm": 12.0,
+  "trail_drop": 8.0,
+  "rsi_period": 14,
+  "rsi_oversold": 30.0,
+  "rsi_exit": 55.0
  },
- "grid_size": 12,
+ "grid_size": 6,
  "retrain_2027_01_02": {
   "oos_stepped_derisk": {
    "trades": 923,
@@ -142,5 +153,65 @@
    }
   },
   "verdict": "SUB-BAR"
+ },
+ "decision_2027_01_02": {
+  "decision": "Revert forex to old dip/RSI config; keep 60% win bar for all agents including trend (crypto/commodity stay sub-bar on win)",
+  "approved_by": "Erik",
+  "reverted_from": {
+   "family": "crosses mean-reversion z-score long/short",
+   "oos_stepped_derisk": {
+    "trades": 923,
+    "win_pct": 58.07,
+    "expectancy_pct": -0.0465,
+    "pf": 0.929,
+    "final_equity": 9101.72,
+    "max_dd_pct": -11.98
+   }
+  },
+  "reverted_to": {
+   "family": "winner dip-OR-RSI",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 5,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "oos_stepped_derisk": {
+    "trades": 394,
+    "win_pct": 59.14,
+    "expectancy_pct": 0.2413,
+    "pf": 1.282,
+    "clears_bar": false,
+    "final_equity": 10304.96,
+    "max_dd_pct": -10.69,
+    "halted_entries": 0,
+    "derisked_entries": 172,
+    "dd_halt_pct": null,
+    "dd_derisk_steps": [
+     [
+      5,
+      0.5
+     ],
+     [
+      10,
+      0.25
+     ]
+    ],
+    "alloc_weighted_expectancy_pct": 0.0452,
+    "alloc_weighted_pf": 1.065
+   }
+  },
+  "bar_unchanged": {
+   "win_pct_min": 60.0,
+   "expectancy_gt": 0.0,
+   "pf_min": 1.2,
+   "min_oos": 50
+  },
+  "verdict": "SUB-BAR (win 59.14% < 60) \u2014 paper-track only, not a live signal"
  }
 }

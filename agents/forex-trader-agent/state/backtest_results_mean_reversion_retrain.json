@@ -1,0 +1,548 @@
+{
+ "market": "forex",
+ "grid_size": 12,
+ "folds": 20,
+ "fold_detail": [
+  {
+   "train": "2002-2006",
+   "test": "2007",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 2.25,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 117,
+      "win_pct": 60.68,
+      "expectancy_pct": 0.178,
+      "pf": 1.332,
+      "clears_bar": true
+     },
+     "plateau_score": 1.325
+    }
+   }
+  },
+  {
+   "train": "2003-2007",
+   "test": "2008",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 259,
+      "win_pct": 59.46,
+      "expectancy_pct": 0.0337,
+      "pf": 1.059,
+      "clears_bar": false
+     },
+     "plateau_score": 1.02
+    }
+   }
+  },
+  {
+   "train": "2004-2008",
+   "test": "2009",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 271,
+      "win_pct": 58.3,
+      "expectancy_pct": -0.0055,
+      "pf": 0.991,
+      "clears_bar": false
+     },
+     "plateau_score": 0.891
+    }
+   }
+  },
+  {
+   "train": "2005-2009",
+   "test": "2010",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 20,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 389,
+      "win_pct": 62.72,
+      "expectancy_pct": -0.0445,
+      "pf": 0.913,
+      "clears_bar": false
+     },
+     "plateau_score": 0.995
+    }
+   }
+  },
+  {
+   "train": "2006-2010",
+   "test": "2011",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 20,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 342,
+      "win_pct": 60.82,
+      "expectancy_pct": -0.081,
+      "pf": 0.862,
+      "clears_bar": false
+     },
+     "plateau_score": 0.859
+    }
+   }
+  },
+  {
+   "train": "2007-2011",
+   "test": "2012",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 20,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 343,
+      "win_pct": 58.89,
+      "expectancy_pct": -0.1024,
+      "pf": 0.844,
+      "clears_bar": false
+     },
+     "plateau_score": 0.782
+    }
+   }
+  },
+  {
+   "train": "2008-2012",
+   "test": "2013",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 1.75,
+      "vol_cap": 18
+     },
+     "train": {
+      "trades": 248,
+      "win_pct": 52.42,
+      "expectancy_pct": -0.0261,
+      "pf": 0.969,
+      "clears_bar": false
+     },
+     "plateau_score": 0.71
+    }
+   }
+  },
+  {
+   "train": "2009-2013",
+   "test": "2014",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 2.25,
+      "vol_cap": 18
+     },
+     "train": {
+      "trades": 117,
+      "win_pct": 55.56,
+      "expectancy_pct": 0.1758,
+      "pf": 1.238,
+      "clears_bar": false
+     },
+     "plateau_score": 1.017
+    }
+   }
+  },
+  {
+   "train": "2010-2014",
+   "test": "2015",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 2.25,
+      "vol_cap": 18
+     },
+     "train": {
+      "trades": 122,
+      "win_pct": 59.84,
+      "expectancy_pct": 0.2225,
+      "pf": 1.342,
+      "clears_bar": false
+     },
+     "plateau_score": 1.23
+    }
+   }
+  },
+  {
+   "train": "2011-2015",
+   "test": "2016",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 2.25,
+      "vol_cap": 18
+     },
+     "train": {
+      "trades": 122,
+      "win_pct": 55.74,
+      "expectancy_pct": 0.0969,
+      "pf": 1.131,
+      "clears_bar": false
+     },
+     "plateau_score": 0.932
+    }
+   }
+  },
+  {
+   "train": "2012-2016",
+   "test": "2017",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 20,
+      "z_entry": 2.25,
+      "vol_cap": 18
+     },
+     "train": {
+      "trades": 199,
+      "win_pct": 55.78,
+      "expectancy_pct": 0.0105,
+      "pf": 1.015,
+      "clears_bar": false
+     },
+     "plateau_score": 0.864
+    }
+   }
+  },
+  {
+   "train": "2013-2017",
+   "test": "2018",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 20,
+      "z_entry": 1.75,
+      "vol_cap": 18
+     },
+     "train": {
+      "trades": 332,
+      "win_pct": 57.83,
+      "expectancy_pct": 0.0259,
+      "pf": 1.04,
+      "clears_bar": false
+     },
+     "plateau_score": 0.99
+    }
+   }
+  },
+  {
+   "train": "2014-2018",
+   "test": "2019",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 20,
+      "z_entry": 2.25,
+      "vol_cap": 18
+     },
+     "train": {
+      "trades": 194,
+      "win_pct": 54.64,
+      "expectancy_pct": -0.0161,
+      "pf": 0.977,
+      "clears_bar": false
+     },
+     "plateau_score": 0.803
+    }
+   }
+  },
+  {
+   "train": "2015-2019",
+   "test": "2020",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 20,
+      "z_entry": 2.25,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 186,
+      "win_pct": 54.84,
+      "expectancy_pct": -0.1287,
+      "pf": 0.823,
+      "clears_bar": false
+     },
+     "plateau_score": 0.673
+    }
+   }
+  },
+  {
+   "train": "2016-2020",
+   "test": "2021",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 228,
+      "win_pct": 56.58,
+      "expectancy_pct": -0.0296,
+      "pf": 0.956,
+      "clears_bar": false
+     },
+     "plateau_score": 0.853
+    }
+   }
+  },
+  {
+   "train": "2017-2021",
+   "test": "2022",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 249,
+      "win_pct": 56.63,
+      "expectancy_pct": -0.0429,
+      "pf": 0.936,
+      "clears_bar": false
+     },
+     "plateau_score": 0.821
+    }
+   }
+  },
+  {
+   "train": "2018-2022",
+   "test": "2023",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 247,
+      "win_pct": 57.49,
+      "expectancy_pct": 0.0099,
+      "pf": 1.015,
+      "clears_bar": false
+     },
+     "plateau_score": 0.887
+    }
+   }
+  },
+  {
+   "train": "2019-2023",
+   "test": "2024",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 225,
+      "win_pct": 61.33,
+      "expectancy_pct": 0.1584,
+      "pf": 1.271,
+      "clears_bar": true
+     },
+     "plateau_score": 1.213
+    }
+   }
+  },
+  {
+   "train": "2020-2024",
+   "test": "2025",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 40,
+      "z_entry": 1.75,
+      "vol_cap": 12
+     },
+     "train": {
+      "trades": 227,
+      "win_pct": 64.32,
+      "expectancy_pct": 0.1546,
+      "pf": 1.274,
+      "clears_bar": true
+     },
+     "plateau_score": 1.355
+    }
+   }
+  },
+  {
+   "train": "2021-2025",
+   "test": "2026",
+   "selected": {
+    "all": {
+     "params": {
+      "family": "mean_reversion",
+      "z_lb": 20,
+      "z_entry": 1.75,
+      "vol_cap": 18
+     },
+     "train": {
+      "trades": 355,
+      "win_pct": 65.35,
+      "expectancy_pct": 0.0623,
+      "pf": 1.138,
+      "clears_bar": false
+     },
+     "plateau_score": 1.372
+    }
+   }
+  }
+ ],
+ "oos_stepped_derisk": {
+  "trades": 923,
+  "win_pct": 58.07,
+  "expectancy_pct": -0.0465,
+  "pf": 0.929,
+  "clears_bar": false,
+  "final_equity": 9101.72,
+  "max_dd_pct": -11.98,
+  "derisked_entries": 845,
+  "dd_halt_pct": null,
+  "dd_derisk_steps": [
+   [
+    5,
+    0.5
+   ],
+   [
+    10,
+    0.25
+   ]
+  ],
+  "alloc_weighted_pf": 0.839
+ },
+ "regime_breakdown_oos": {
+  "2003-07": {
+   "trades": 32,
+   "win_pct": 53.12,
+   "expectancy_pct": -0.4918,
+   "pf": 0.472,
+   "clears_bar": false
+  },
+  "GFC_2008-09": {
+   "trades": 82,
+   "win_pct": 54.88,
+   "expectancy_pct": -0.0361,
+   "pf": 0.958,
+   "clears_bar": false
+  },
+  "2010-19": {
+   "trades": 494,
+   "win_pct": 53.44,
+   "expectancy_pct": -0.1488,
+   "pf": 0.79,
+   "clears_bar": false
+  },
+  "covid_2020-21": {
+   "trades": 94,
+   "win_pct": 58.51,
+   "expectancy_pct": -0.0685,
+   "pf": 0.889,
+   "clears_bar": false
+  },
+  "bear_2022": {
+   "trades": 37,
+   "win_pct": 56.76,
+   "expectancy_pct": 0.236,
+   "pf": 1.368,
+   "clears_bar": false
+  },
+  "2023-now": {
+   "trades": 204,
+   "win_pct": 70.1,
+   "expectancy_pct": 0.1982,
+   "pf": 1.482,
+   "clears_bar": true
+  }
+ },
+ "trained_config_modal": {
+  "all": {
+   "family": "mean_reversion",
+   "vol_cap": 12,
+   "z_entry": 1.75,
+   "z_lb": 40
+  }
+ },
+ "trained_config_latest": {
+  "all": {
+   "family": "mean_reversion",
+   "vol_cap": 18,
+   "z_entry": 1.75,
+   "z_lb": 20
+  }
+ },
+ "train_aggregate_selected": {
+  "folds_selected": 20,
+  "mean_train_pf": 1.056,
+  "mean_train_win_pct": 58.46,
+  "mean_train_trades": 238.6
+ },
+ "decay": {
+  "train_pf_mean": 1.056,
+  "oos_pf": 0.929,
+  "train_win_mean": 58.46,
+  "oos_win_pct": 58.07
+ },
+ "bar": {
+  "win_pct_min": 60.0,
+  "expectancy_gt": 0.0,
+  "pf_min": 1.2,
+  "min_oos": 50
+ },
+ "method": "5y train/1y OOS rolling, plateau-robust pick (own+neighbor capped PF, trade-count scaled), costs in, stepped de-risk"
+}

@@ -1,6 +1,6 @@
 """forex-trader-agent: paper-only, backtest-first. Stdlib only, no network, no
 orders, no keys. Per-market strategy (Erik 2027-01-02, strategies differ
-per market): crosses mean-reversion (z-score, long/short, vol cap, carry-proxy momentum filter) vs trend subfamily, train-selected per fold.
+per market): winner dip-OR-RSI, reverted 2027-01-02 per Erik after crosses mean-reversion retrain underperformed (PF 0.929 vs 1.282).
 Bar win>=60% + expectancy>0 + PF>=1.2 + >=50 OOS closes. Stepped de-risk
 [[5,0.5],[10,0.25]], dd_halt_pct=null. Costs always in. Walk-forward
 5y train/1y OOS, plateau-robust selection. Learning: experience log +
@@ -13,8 +13,8 @@ BAR={"win_pct_min":60.0,"expectancy_gt":0.0,"pf_min":1.2,"min_oos":50}
 DD_HALT_PCT=None
 DD_DERISK_STEPS=[[5,0.5],[10,0.25]]
 MARKET="forex"
-STRATEGY_FAMILY="crosses mean-reversion (z-score, long/short, vol cap, carry-proxy momentum filter) vs trend subfamily, train-selected per fold"
-GRID=[{'family': 'mean_reversion', 'z_lb': 20, 'z_entry': 1.75, 'vol_cap': 12}, {'family': 'mean_reversion', 'z_lb': 20, 'z_entry': 1.75, 'vol_cap': 18}, {'family': 'mean_reversion', 'z_lb': 20, 'z_entry': 2.25, 'vol_cap': 12}, {'family': 'mean_reversion', 'z_lb': 20, 'z_entry': 2.25, 'vol_cap': 18}, {'family': 'mean_reversion', 'z_lb': 40, 'z_entry': 1.75, 'vol_cap': 12}, {'family': 'mean_reversion', 'z_lb': 40, 'z_entry': 1.75, 'vol_cap': 18}, {'family': 'mean_reversion', 'z_lb': 40, 'z_entry': 2.25, 'vol_cap': 12}, {'family': 'mean_reversion', 'z_lb': 40, 'z_entry': 2.25, 'vol_cap': 18}, {'family': 'trend', 'fast': 20, 'slow': 100, 'trail_pct': 2}, {'family': 'trend', 'fast': 20, 'slow': 100, 'trail_pct': 3}, {'family': 'trend', 'fast': 50, 'slow': 200, 'trail_pct': 2}, {'family': 'trend', 'fast': 50, 'slow': 200, 'trail_pct': 3}]
+STRATEGY_FAMILY="winner dip-OR-RSI (reverted 2027-01-02 per Erik; crosses mean-reversion retrain was worse)"
+GRID=[{'lookback': 42, 'dip_pct': 5, 'tp': 12, 'stop': 6}, {'lookback': 21, 'dip_pct': 5, 'tp': 6, 'stop': 1.8}, {'lookback': 63, 'dip_pct': 10, 'tp': 20, 'stop': 12}, {'lookback': 63, 'dip_pct': 8, 'tp': 30, 'stop': 15}, {'lookback': 42, 'dip_pct': 10, 'tp': 20, 'stop': 12}, {'lookback': 90, 'dip_pct': 12, 'tp': 25, 'stop': 15}]
 SIG_FN=None  # set below after family definitions
 
 def load_bars(path):
@@ -138,7 +138,7 @@ def sig_crypto(ind,p):
     long only above slow SMA, fast>slow, 90d momentum>0, price within
     25% of 365d high, realized vol capped. Exit fast-SMA cross/trail."""
     fast=ind.sma(p["fast"]); slow=ind.sma(p["slow"]); rv=ind.rv(20)
-    mom=ind.mom(90); hi=ind.rollmax(365); rsis=ind.rsi(14)
+    mom=ind.mom(90); hi=ind.rollmax(365); rsis=ind.rsi(int(p.get("rsi_period",14)))
     out=[]; on=False; peak=0.0
     for i in range(ind.n):
         if not on:
@@ -164,7 +164,7 @@ def sig_commodity(ind,p):
     Seasonality: not gated (per-symbol month effects too thin to train
     honestly on ~20y; noted, not faked)."""
     if p.get("family")=="pullback":
-        s200=ind.sma(200); s50=ind.sma(50); rsis=ind.rsi(14)
+        s200=ind.sma(200); s50=ind.sma(50); rsis=ind.rsi(int(p.get("rsi_period",14)))
         out=[]; on=False; entry=peak=0.0
         for i in range(ind.n):
             if not on:
@@ -193,7 +193,7 @@ def sig_commodity(ind,p):
 
 def sig_etf(ind,p):
     """Winner family kept (dip OR RSI-reversion), tuned per ETF class."""
-    rsis=ind.rsi(14); out=[]; dip_on=False; rsi_on=False; entry=peak=0.0
+    rsis=ind.rsi(int(p.get("rsi_period",14))); out=[]; dip_on=False; rsi_on=False; entry=peak=0.0
     for i in range(ind.n):
         if not dip_on:
             lb=p["lookback"]
@@ -201,12 +201,12 @@ def sig_etf(ind,p):
                 dip_on=True; entry=peak=ind.c[i]
         else:
             peak=max(peak,ind.c[i]); gain=ind.c[i]/entry-1; pg=peak/entry-1
-            if gain>=p["tp"]/100 or gain<=-p["stop"]/100 or (pg>=0.12 and ind.c[i]<=peak*0.92):
+            if gain>=p["tp"]/100 or gain<=-p["stop"]/100 or (pg>=p.get("trail_arm",12.0)/100 and ind.c[i]<=peak*(1-p.get("trail_drop",8.0)/100)):
                 dip_on=False
         r=rsis[i]
         if r is not None:
-            if not rsi_on and r<30: rsi_on=True
-            elif rsi_on and r>55: rsi_on=False
+            if not rsi_on and r<p.get("rsi_oversold",30.0): rsi_on=True
+            elif rsi_on and r>p.get("rsi_exit",55.0): rsi_on=False
         out.append(1 if (dip_on or rsi_on) else 0)
     return out
 
@@ -231,8 +231,8 @@ def sig_options(ind,p):
     return out
 
 FAMILIES={
- "forex":(sig_forex,[{"family":"mean_reversion","z_lb":a,"z_entry":b,"vol_cap":c} for a in (20,40) for b in (1.75,2.25) for c in (12,18)]
-        +[{"family":"trend","fast":f,"slow":sl,"trail_pct":t} for f,sl in ((20,100),(50,200)) for t in (2,3)]),
+ "forex":(sig_etf,[{"lookback":lb,"dip_pct":d,"tp":tp,"stop":st} for lb,d,tp,st in
+        [(42,5,12,6),(21,5,6,1.8),(63,10,20,12),(63,8,30,15),(42,10,20,12),(90,12,25,15)]]),
  "crypto":(sig_crypto,[{"family":"trend","fast":f,"slow":s,"trail_pct":t,"vol_cap":150} for f,s in ((20,100),(50,200),(30,150)) for t in (20,30)]
         +[{"family":"pullback","fast":f,"slow":s,"trail_pct":25,"vol_cap":150,"rsi_entry":r} for f,s in ((20,100),(50,200)) for r in (35,45)]),
  "commodity":(sig_commodity,[{"family":"breakout","breakout_lb":a,"exit_sma":b,"curve_filter":c} for a in (55,90) for b in (30,50) for c in (True,False)]
@@ -402,7 +402,7 @@ def walk_forward(market,bars_by_symbol,cost_bps):
 
 ETF_CLASS={"SPY":"broad","QQQ":"broad","IWM":"broad","DIA":"broad","TLT":"bond",
            "XLE":"sector","XLF":"sector","XLK":"sector","SMH":"sector"}
-FAMILIES={MARKET:(sig_forex,GRID)}
+FAMILIES={MARKET:(sig_etf,GRID)}
 
 def _resolve_params(params,symbol=None):
     """ETF params may be per-class {broad/bond/sector:{...}} or flat."""
@@ -415,7 +415,7 @@ def _resolve_params(params,symbol=None):
 
 def signals(bars,params,symbol=None):
     """Position series: 1 long, -1 short (forex only), 0 cash."""
-    return sig_forex(Ind(bars),_resolve_params(params,symbol))
+    return sig_etf(Ind(bars),_resolve_params(params,symbol))
 
 def paper_seed(bars_by_symbol,params):
     out=[]
@@ -463,5 +463,5 @@ class ExperienceLog:
         return {"status":"proposal_only_owner_approval_required","closes":len(closes),
                 "win_pct":round(win,2),"bounds":bounds,"current":current_params}
 
-SIG_FN=sig_forex
+SIG_FN=sig_etf
 FAMILIES={MARKET:(SIG_FN,GRID)}

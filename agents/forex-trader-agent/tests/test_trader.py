@@ -44,3 +44,11 @@ def test_no_live_order_surface():
     src=(Path(__file__).resolve().parent.parent/"trader_engine.py").read_text()
     for bad in ["urllib","requests","socket","api_key","place_order","submit_order"]:
         assert bad not in src, bad
+
+def test_forex_revert_decision():
+    d=CFG["decision_2027_01_02"]
+    assert CFG["params"]["lookback"]==42 and CFG["params"]["dip_pct"]==5
+    assert d["reverted_to"]["oos_stepped_derisk"]["win_pct"]==59.14
+    assert d["reverted_to"]["oos_stepped_derisk"]["pf"]==1.282
+    assert CFG["bar"]["win_pct_min"]==60.0  # 60 bar kept for all incl trend
+    assert "dip-OR-RSI" in STRATEGY_FAMILY

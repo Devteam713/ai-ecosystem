@@ -1,19 +1,24 @@
 {
  "as_of": "2027-01-02",
- "strategy_family": "crosses mean-reversion (z-score, long/short, vol cap, carry-proxy momentum filter) vs trend subfamily, train-selected per fold",
+ "strategy_family": "winner dip-OR-RSI (reverted 2027-01-02 per Erik; crosses mean-reversion retrain was worse)",
  "params": {
-  "family": "mean_reversion",
-  "vol_cap": 12,
-  "z_entry": 1.75,
-  "z_lb": 40
+  "lookback": 42,
+  "dip_pct": 5,
+  "tp": 12,
+  "stop": 6,
+  "trail_arm": 12.0,
+  "trail_drop": 8.0,
+  "rsi_period": 14,
+  "rsi_oversold": 30.0,
+  "rsi_exit": 55.0
  },
  "seed": [
   {
    "symbol": "AUD_JPY",
    "last_date": "2026-12-30",
    "last_close": 105.462,
-   "position": 0,
-   "action": "flat"
+   "position": 1,
+   "action": "hold_paper"
   },
   {
    "symbol": "AUD_NZD",
@@ -26,29 +31,29 @@
    "symbol": "EUR_AUD",
    "last_date": "2026-12-30",
    "last_close": 1.62902,
-   "position": 0,
-   "action": "flat"
+   "position": 1,
+   "action": "hold_paper"
   },
   {
    "symbol": "EUR_CHF",
    "last_date": "2026-12-30",
    "last_close": 0.92192,
-   "position": 0,
-   "action": "flat"
+   "position": 1,
+   "action": "hold_paper"
   },
   {
    "symbol": "EUR_GBP",
    "last_date": "2026-12-30",
    "last_close": 0.83218,
    "position": 1,
-   "action": "pending_paper_entry_next_open"
+   "action": "hold_paper"
   },
   {
    "symbol": "EUR_JPY",
    "last_date": "2026-12-30",
    "last_close": 171.804,
-   "position": 0,
-   "action": "flat"
+   "position": 1,
+   "action": "hold_paper"
   },
   {
    "symbol": "GBP_CHF",
