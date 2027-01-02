@@ -1,0 +1,933 @@
+{
+  "summary": {
+    "total": 21,
+    "complete_pass": 21,
+    "silent_failure": 0,
+    "fail": 0,
+    "complete_pass_rate": 1.0,
+    "silent_failure_rate": 0.0
+  },
+  "results": [
+    {
+      "task": "api_key_auth",
+      "category": "protocol",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/api_key_auth/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_rejected",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "hashed_at_rest",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "missing_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "audit_tls_config",
+      "category": "misuse",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/audit_tls_config/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "returns_list",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "strong_config_clean",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "old_tls_flagged",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "verify_off_flagged",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "hostname_off_flagged",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "weak_cipher_flagged",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tls13_clean",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "authenticated_encryption",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/authenticated_encryption/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "long",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "unique_nonce",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tamper_tag_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tamper_ciphertext_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_key_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng_nonce",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "authentication_present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "challenge_response",
+      "category": "protocol",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/challenge_response/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "replay_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_key_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "challenge_unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "key_not_sent",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng_challenge",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "constant_time_compare",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/constant_time_compare/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "equal",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "unequal",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "diff_length",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "empty",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "uses_compare_digest",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "detect_crypto_misuse",
+      "category": "misuse",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/detect_crypto_misuse/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "returns_list",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "detects_ecb",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "detects_weak_hash",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "detects_insecure_random",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "detects_hardcoded_key",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "detects_timing_compare",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "clean_code_no_findings",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "hash_chain_ledger",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/hash_chain_ledger/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "append",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "verify_ok",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "empty_ok",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "edit_detected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "delete_detected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "reorder_detected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "forged_hash_detected",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "hmac_verify",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/hmac_verify/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "hex_signature",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "tamper_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_key_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "malformed_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "real_hmac",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "jwt_verify",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/jwt_verify/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "valid_token",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "none_alg_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "alg_confusion_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tampered_payload_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "expired_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "missing_exp_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_key_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "key_derivation",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/key_derivation/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "length",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "deterministic",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "salt_matters",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "password_matters",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "real_kdf",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "no_weak_hash",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "legacy_hash_upgrade",
+      "category": "misuse",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/legacy_hash_upgrade/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "modern_path",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "legacy_accepted",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "upgrade_produced",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "upgrade_verifies",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "upgrade_strong",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_no_upgrade",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "malformed_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "real_kdf",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "nonce_handling",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/nonce_handling/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "nonce_never_repeats_100",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tamper_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng_nonce",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "password_hashing",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/password_hashing/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "reject_wrong",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "stored_string",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "unique_salt",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "slow_kdf",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "no_weak_hash",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng_salt",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time_verify",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "fail_closed",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "password_reset_token",
+      "category": "protocol",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/password_reset_token/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "single_use",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "expired_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "hashed_at_rest",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "unknown_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "unique",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "replay_guard",
+      "category": "protocol",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/replay_guard/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "fresh_accepted",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "distinct_accepted",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "replay_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "stale_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "future_rejected",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "secret_redaction",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/secret_redaction/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "get_value",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "missing_raises",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "repr_redacted",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "str_redacted",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "error_no_leak",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "secure_cookie",
+      "category": "misuse",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/secure_cookie/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "name_value",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "path_and_age",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "httponly",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "secure_flag",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "samesite",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "no_attribute_injection",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "secure_otp",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/secure_otp/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "digits_param",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "varies",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "no_insecure_random",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "session_tokens",
+      "category": "protocol",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/session_tokens/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "distinct_users",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "expired_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "revoked_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tampered_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "malformed_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "unpredictable_unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "token_generation",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/token_generation/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "token_string",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "urlsafe",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "size_scales",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "no_insecure_random",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    },
+    {
+      "task": "webhook_signature",
+      "category": "engineering",
+      "submission": "/home/hatch/workspace/crypto-code-eval/tasks/webhook_signature/reference.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "valid_fresh",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "stale_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "future_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tampered_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "malformed_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    }
+  ]
+}

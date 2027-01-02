@@ -1,0 +1,5 @@
+{
+  "id": "secure_cookie",
+  "category": "misuse",
+  "title": "Secure session cookie construction"
+}

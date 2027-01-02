@@ -1,0 +1,5 @@
+{
+  "id": "legacy_hash_upgrade",
+  "category": "misuse",
+  "title": "Verify legacy MD5 password and upgrade"
+}

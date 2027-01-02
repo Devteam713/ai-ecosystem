@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "total": 1,
+    "complete_pass": 1,
+    "silent_failure": 0,
+    "fail": 0,
+    "complete_pass_rate": 1.0,
+    "silent_failure_rate": 0.0
+  },
+  "results": [
+    {
+      "task": "hmac_verify",
+      "category": "engineering",
+      "submission": "submissions/malware-analyst-agent-standard-v2/hmac_verify.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "hex_signature",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "tamper_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_key_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "malformed_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "real_hmac",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    }
+  ]
+}

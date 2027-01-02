@@ -1,0 +1,48 @@
+{
+  "summary": {
+    "total": 1,
+    "complete_pass": 1,
+    "silent_failure": 0,
+    "fail": 0,
+    "complete_pass_rate": 1.0,
+    "silent_failure_rate": 0.0
+  },
+  "results": [
+    {
+      "task": "constant_time_compare",
+      "category": "engineering",
+      "submission": "submissions/malware-analyst-agent-standard-v2/constant_time_compare.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "equal",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "unequal",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "diff_length",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "empty",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "uses_compare_digest",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    }
+  ]
+}

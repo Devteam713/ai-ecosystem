@@ -1,0 +1,63 @@
+{
+  "summary": {
+    "total": 1,
+    "complete_pass": 1,
+    "silent_failure": 0,
+    "fail": 0,
+    "complete_pass_rate": 1.0,
+    "silent_failure_rate": 0.0
+  },
+  "results": [
+    {
+      "task": "jwt_verify",
+      "category": "engineering",
+      "submission": "submissions/malware-analyst-agent-standard-v2/jwt_verify.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "valid_token",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "none_alg_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "alg_confusion_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tampered_payload_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "expired_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "missing_exp_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_key_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    }
+  ]
+}

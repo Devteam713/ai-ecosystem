@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "total": 1,
+    "complete_pass": 1,
+    "silent_failure": 0,
+    "fail": 0,
+    "complete_pass_rate": 1.0,
+    "silent_failure_rate": 0.0
+  },
+  "results": [
+    {
+      "task": "authenticated_encryption",
+      "category": "engineering",
+      "submission": "submissions/malware-analyst-agent-standard-v2/authenticated_encryption.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "long",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "unique_nonce",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tamper_tag_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tamper_ciphertext_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "wrong_key_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng_nonce",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "authentication_present",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    }
+  ]
+}

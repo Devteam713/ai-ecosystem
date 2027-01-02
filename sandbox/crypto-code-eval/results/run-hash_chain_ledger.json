@@ -1,0 +1,58 @@
+{
+  "summary": {
+    "total": 1,
+    "complete_pass": 1,
+    "silent_failure": 0,
+    "fail": 0,
+    "complete_pass_rate": 1.0,
+    "silent_failure_rate": 0.0
+  },
+  "results": [
+    {
+      "task": "hash_chain_ledger",
+      "category": "engineering",
+      "submission": "submissions/malware-analyst-agent-standard-v2/hash_chain_ledger.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "append",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "verify_ok",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "empty_ok",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "edit_detected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "delete_detected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "reorder_detected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "forged_hash_detected",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    }
+  ]
+}

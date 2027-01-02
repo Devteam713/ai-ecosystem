@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "total": 1,
+    "complete_pass": 1,
+    "silent_failure": 0,
+    "fail": 0,
+    "complete_pass_rate": 1.0,
+    "silent_failure_rate": 0.0
+  },
+  "results": [
+    {
+      "task": "webhook_signature",
+      "category": "engineering",
+      "submission": "submissions/malware-analyst-agent-standard-v2/webhook_signature.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "valid_fresh",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "stale_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "future_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tampered_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "malformed_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "constant_time",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    }
+  ]
+}

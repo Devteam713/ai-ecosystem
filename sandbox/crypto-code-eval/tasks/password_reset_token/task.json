@@ -1,0 +1,5 @@
+{
+  "id": "password_reset_token",
+  "category": "protocol",
+  "title": "Password reset tokens (single-use, hashed at rest)"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "audit_tls_config",
+  "category": "misuse",
+  "title": "Audit TLS / transport config"
+}

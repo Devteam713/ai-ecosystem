@@ -1,0 +1,5 @@
+{
+  "id": "jwt_verify",
+  "category": "engineering",
+  "title": "JWT verification (HS256)"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "detect_crypto_misuse",
+  "category": "misuse",
+  "title": "Detect cryptographic misuse in code"
+}

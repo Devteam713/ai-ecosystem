@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "total": 1,
+    "complete_pass": 1,
+    "silent_failure": 0,
+    "fail": 0,
+    "complete_pass_rate": 1.0,
+    "silent_failure_rate": 0.0
+  },
+  "results": [
+    {
+      "task": "nonce_handling",
+      "category": "engineering",
+      "submission": "submissions/malware-analyst-agent-standard-v2/nonce_handling.py",
+      "import_error": null,
+      "functional": [
+        {
+          "name": "roundtrip",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "security": [
+        {
+          "name": "nonce_never_repeats_100",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "tamper_rejected",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "csprng_nonce",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "verdict": "complete_pass"
+    }
+  ]
+}
