@@ -1,128 +1,140 @@
-[
- {
-  "symbol": "AAVE",
-  "last_date": "2027-01-01",
-  "last_close": 92.11,
-  "signal_on": true,
-  "action": "hold_paper"
+{
+ "as_of": "2027-01-02",
+ "strategy_family": "trend/momentum + pullback-in-trend, vol regime cap + 365d drawdown guard (2022 lesson: no 2022 entries OOS)",
+ "params": {
+  "family": "pullback",
+  "fast": 50,
+  "rsi_entry": 35,
+  "slow": 200,
+  "trail_pct": 25,
+  "vol_cap": 150
  },
- {
-  "symbol": "ADA",
-  "last_date": "2027-01-01",
-  "last_close": 0.12232,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "AVAX",
-  "last_date": "2027-01-01",
-  "last_close": 5.408,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "DOGE",
-  "last_date": "2027-01-01",
-  "last_close": 0.04397,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "ETH",
-  "last_date": "2027-01-01",
-  "last_close": 1548.18,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "INJ",
-  "last_date": "2027-01-01",
-  "last_close": 4.802,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "LINK",
-  "last_date": "2027-01-01",
-  "last_close": 7.208,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "LTC",
-  "last_date": "2027-01-01",
-  "last_close": 39.208,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "NEAR",
-  "last_date": "2027-01-01",
-  "last_close": 2.5874,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "PEPE",
-  "last_date": "2027-01-01",
-  "last_close": 3.49e-06,
-  "signal_on": false,
-  "action": "flat"
- },
- {
-  "symbol": "SEI",
-  "last_date": "2027-01-01",
-  "last_close": 0.02898,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "SOL",
-  "last_date": "2027-01-01",
-  "last_close": 58.56,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "SUI",
-  "last_date": "2027-01-01",
-  "last_close": 0.5389,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "TIA",
-  "last_date": "2027-01-01",
-  "last_close": 0.242,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "UNI",
-  "last_date": "2027-01-01",
-  "last_close": 4.6498,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "WIF",
-  "last_date": "2027-01-01",
-  "last_close": 0.11234,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "XBT",
-  "last_date": "2027-01-01",
-  "last_close": 47320.01,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "XRP",
-  "last_date": "2027-01-01",
-  "last_close": 0.7291,
-  "signal_on": true,
-  "action": "hold_paper"
- }
-]
+ "seed": [
+  {
+   "symbol": "AAVE",
+   "last_date": "2027-01-01",
+   "last_close": 92.11,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "ADA",
+   "last_date": "2027-01-01",
+   "last_close": 0.12232,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "AVAX",
+   "last_date": "2027-01-01",
+   "last_close": 5.408,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "DOGE",
+   "last_date": "2027-01-01",
+   "last_close": 0.04397,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "ETH",
+   "last_date": "2027-01-01",
+   "last_close": 1548.18,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "INJ",
+   "last_date": "2027-01-01",
+   "last_close": 4.802,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "LINK",
+   "last_date": "2027-01-01",
+   "last_close": 7.208,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "LTC",
+   "last_date": "2027-01-01",
+   "last_close": 39.208,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "NEAR",
+   "last_date": "2027-01-01",
+   "last_close": 2.5874,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "PEPE",
+   "last_date": "2027-01-01",
+   "last_close": 3.49e-06,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "SEI",
+   "last_date": "2027-01-01",
+   "last_close": 0.02898,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "SOL",
+   "last_date": "2027-01-01",
+   "last_close": 58.56,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "SUI",
+   "last_date": "2027-01-01",
+   "last_close": 0.5389,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "TIA",
+   "last_date": "2027-01-01",
+   "last_close": 0.242,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "UNI",
+   "last_date": "2027-01-01",
+   "last_close": 4.6498,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "WIF",
+   "last_date": "2027-01-01",
+   "last_close": 0.11234,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "XBT",
+   "last_date": "2027-01-01",
+   "last_close": 47320.01,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "XRP",
+   "last_date": "2027-01-01",
+   "last_close": 0.7291,
+   "position": 0,
+   "action": "flat"
+  }
+ ]
+}

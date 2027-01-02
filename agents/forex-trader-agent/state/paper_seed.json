@@ -1,58 +1,68 @@
-[
- {
-  "symbol": "AUD_JPY",
-  "last_date": "2026-12-30",
-  "last_close": 105.462,
-  "signal_on": true,
-  "action": "hold_paper"
+{
+ "as_of": "2027-01-02",
+ "strategy_family": "crosses mean-reversion (z-score, long/short, vol cap, carry-proxy momentum filter) vs trend subfamily, train-selected per fold",
+ "params": {
+  "family": "mean_reversion",
+  "vol_cap": 12,
+  "z_entry": 1.75,
+  "z_lb": 40
  },
- {
-  "symbol": "AUD_NZD",
-  "last_date": "2026-12-30",
-  "last_close": 1.21638,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "EUR_AUD",
-  "last_date": "2026-12-30",
-  "last_close": 1.62902,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "EUR_CHF",
-  "last_date": "2026-12-30",
-  "last_close": 0.92192,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "EUR_GBP",
-  "last_date": "2026-12-30",
-  "last_close": 0.83218,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "EUR_JPY",
-  "last_date": "2026-12-30",
-  "last_close": 171.804,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "GBP_CHF",
-  "last_date": "2026-12-30",
-  "last_close": 1.1078,
-  "signal_on": false,
-  "action": "flat"
- },
- {
-  "symbol": "GBP_JPY",
-  "last_date": "2026-12-30",
-  "last_close": 206.444,
-  "signal_on": true,
-  "action": "hold_paper"
- }
-]
+ "seed": [
+  {
+   "symbol": "AUD_JPY",
+   "last_date": "2026-12-30",
+   "last_close": 105.462,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "AUD_NZD",
+   "last_date": "2026-12-30",
+   "last_close": 1.21638,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "EUR_AUD",
+   "last_date": "2026-12-30",
+   "last_close": 1.62902,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "EUR_CHF",
+   "last_date": "2026-12-30",
+   "last_close": 0.92192,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "EUR_GBP",
+   "last_date": "2026-12-30",
+   "last_close": 0.83218,
+   "position": 1,
+   "action": "pending_paper_entry_next_open"
+  },
+  {
+   "symbol": "EUR_JPY",
+   "last_date": "2026-12-30",
+   "last_close": 171.804,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "GBP_CHF",
+   "last_date": "2026-12-30",
+   "last_close": 1.1078,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "GBP_JPY",
+   "last_date": "2026-12-30",
+   "last_close": 206.444,
+   "position": 1,
+   "action": "hold_paper"
+  }
+ ]
+}

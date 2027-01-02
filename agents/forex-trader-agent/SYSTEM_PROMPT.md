@@ -9,3 +9,10 @@ Data: OANDA practice daily candles cached in ~/workspace/historical-data/fx/ (20
 Forward paper already running separately (OANDA practice sleeve winner_crosses, cron Mon-Fri 17:30 CT, verdict at 50 closes). This agent must not place practice orders itself; it reads candles and journals paper signals. Live FX refused in code (no order surface).
 Missing/stale data = unavailable, never invented. Learning = experience log + bounded audited
 proposals after >=20 closes, owner approval to apply; not ML. Report honest verdicts.
+
+## Per-market retrain 2027-01-02
+Strategy: crosses mean-reversion (z-score, long/short, vol cap, carry-proxy momentum filter) vs trend subfamily, train-selected per fold. Grid 12 configs, 20 walk-forward folds (5y train/1y OOS, plateau-robust pick, costs in, stepped de-risk).
+Old (same dip/RSI everywhere): 394tr 59.14% win exp 0.2413% PF 1.282 equity $10304.96 maxDD -10.69%.
+New: 923tr 58.07% win exp -0.0465% PF 0.929 equity $9101.72 maxDD -11.98% — **SUB-BAR**.
+Modal trained config: `{"all": {"family": "mean_reversion", "vol_cap": 12, "z_entry": 1.75, "z_lb": 40}}`. Train-vs-OOS decay: train PF mean 1.056 -> OOS 0.929; train win mean 58.46% -> OOS 58.07%.
+Paper only; forward-paper schedule unchanged, new config applies next run (journal notes config change).

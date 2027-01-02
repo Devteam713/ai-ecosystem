@@ -7,3 +7,10 @@ Stepped de-risk [[5,0.5],[10,0.25]] (Erik approved 2027-01-02; dd_halt_pct=null)
 Learning: learning.py + hash-chained state/experience_log.jsonl, bounded proposals, audit, owner approval.
 Handoffs: backtesting-agent, risk-manager-trading-agent, trade-journal-agent, broker-agent. Live gate:
 50+ closed forward paper trades clearing bar + Erik approval + own keys host-env. Pushed to Devteam713/ai-ecosystem 2027-01-02 (Erik approved).
+
+## Per-market retrain 2027-01-02
+Strategy: Donchian trend breakout + SMA200/curve-proxy filter vs trend-pullback; seasonality not gated (too thin, labeled). Grid 9 configs, 18 walk-forward folds (5y train/1y OOS, plateau-robust pick, costs in, stepped de-risk).
+Old (same dip/RSI everywhere): 335tr 48.36% win exp -0.5586% PF 0.873 equity $9153.38 maxDD -20.92%.
+New: 184tr 33.15% win exp 0.6458% PF 1.229 equity $11320.18 maxDD -13.77% — **SUB-BAR**.
+Modal trained config: `{"all": {"breakout_lb": 90, "curve_filter": false, "exit_sma": 30, "family": "breakout"}}`. Train-vs-OOS decay: train PF mean 1.97 -> OOS 1.229; train win mean 42.61% -> OOS 33.15%.
+Paper only; forward-paper schedule unchanged, new config applies next run (journal notes config change).

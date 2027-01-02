@@ -7,3 +7,10 @@ Bar win>=60% + expectancy>0 + PF>=1.2 + >=50 OOS. 2027-01-02 verdict (stepped de
 OOS stepped de-risk: `{'trades': 320, 'win_pct': 63.12, 'expectancy_pct': 1.5363, 'pf': 1.495, 'clears_bar': True, 'final_equity': 16582.63, 'max_dd_pct': -18.21, 'halted_entries': 0, 'derisked_entries': 243, 'dd_halt_pct': None, 'dd_derisk_steps': [[5, 0.5], [10, 0.25]], 'alloc_weighted_expectancy_pct': 0.8281, 'alloc_weighted_pf': 1.686}`  Legacy strict-halt diagnostic: `{'trades': 16, 'win_pct': 56.25, 'expectancy_pct': -1.9398, 'pf': 0.733, 'clears_bar': False, 'final_equity': 9480.71, 'max_dd_pct': -13.6, 'halted_entries': 400, 'derisked_entries': 0, 'dd_halt_pct': 5.0, 'dd_derisk_steps': None, 'alloc_weighted_expectancy_pct': -1.4594, 'alloc_weighted_pf': 0.738}`
 Run: `python3 -m pytest tests/ -q` · engine `trader_engine.py` (stdlib, no network/orders/keys).
 ETFs only. Leveraged/inverse ETFs excluded. Judged ensemble sleeves untouched; this is a separate labeled agent.
+
+## Per-market retrain 2027-01-02
+Strategy: winner dip-OR-RSI family kept, tuned per ETF class (broad/bond/sector selected separately per fold). Grid 6 configs, 26 walk-forward folds (5y train/1y OOS, plateau-robust pick, costs in, stepped de-risk).
+Old (same dip/RSI everywhere): 320tr 63.12% win exp 1.5363% PF 1.495 equity $16582.63 maxDD -18.21%.
+New: 412tr 70.39% win exp 2.2073% PF 1.814 equity $16268.7 maxDD -24.59% — **CLEARS BAR**.
+Modal trained config: `{"broad": {"dip_pct": 8, "lookback": 21, "stop": 6, "tp": 12}, "bond": {"dip_pct": 12, "lookback": 90, "stop": 15, "tp": 25}, "sector": {"dip_pct": 8, "lookback": 21, "stop": 6, "tp": 12}}`. Train-vs-OOS decay: train PF mean 3.353 -> OOS 1.814; train win mean 73.2% -> OOS 70.39%.
+Paper only; forward-paper schedule unchanged, new config applies next run (journal notes config change).

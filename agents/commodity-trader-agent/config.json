@@ -19,31 +19,23 @@
   "DBC"
  ],
  "params": {
-  "lookback": 42,
-  "dip_pct": 8,
-  "tp": 30,
-  "stop": 15,
-  "trail_arm": 12,
-  "trail_drop": 8,
-  "rsi_period": 14,
-  "rsi_oversold": 30,
-  "rsi_exit": 55
+  "breakout_lb": 90,
+  "curve_filter": false,
+  "exit_sma": 30,
+  "family": "breakout"
  },
  "data_source": "Yahoo adjusted daily: GLD cached (2004-), SLV/USO/UNG/DBC fetched 2027-01-02 into stage data cache with manifest. Commodity ETFs as spot proxy; futures roll/contango labeled, no futures trading.",
  "extends": "NEW \u2014 no commodity agent in fleet (checked AGENTS_INDEX + workspace). Genuine gap.",
  "trained_config_modal": {
-  "dip_pct": 5,
-  "lookback": 42,
-  "rsi_exit": 55.0,
-  "rsi_oversold": 30.0,
-  "rsi_period": 14,
-  "stop": 6,
-  "tp": 12,
-  "trail_arm": 12.0,
-  "trail_drop": 8.0
+  "all": {
+   "breakout_lb": 90,
+   "curve_filter": false,
+   "exit_sma": 30,
+   "family": "breakout"
+  }
  },
  "training_folds": 18,
- "trained_on": "maximum real historical data, walk-forward 5y train/1y test rolling, costs in, 2027-01-02",
+ "trained_on": "per-market retrain 2027-01-02: walk-forward 5y train/1y OOS rolling, plateau-robust pick, costs in, stepped de-risk",
  "dd_derisk_steps": [
   [
    5,
@@ -54,5 +46,91 @@
    0.25
   ]
  ],
- "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only."
+ "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only.",
+ "strategy_family": "Donchian trend breakout + SMA200/curve-proxy filter vs trend-pullback; seasonality not gated (too thin, labeled)",
+ "trained_config_latest": {
+  "all": {
+   "breakout_lb": 90,
+   "curve_filter": true,
+   "exit_sma": 30,
+   "family": "breakout"
+  }
+ },
+ "grid_size": 9,
+ "retrain_2027_01_02": {
+  "oos_stepped_derisk": {
+   "trades": 184,
+   "win_pct": 33.15,
+   "expectancy_pct": 0.6458,
+   "pf": 1.229,
+   "clears_bar": false,
+   "final_equity": 11320.18,
+   "max_dd_pct": -13.77,
+   "derisked_entries": 135,
+   "dd_halt_pct": null,
+   "dd_derisk_steps": [
+    [
+     5,
+     0.5
+    ],
+    [
+     10,
+     0.25
+    ]
+   ],
+   "alloc_weighted_pf": 1.256
+  },
+  "old_oos_stepped_derisk": {
+   "trades": 335,
+   "win_pct": 48.36,
+   "expectancy_pct": -0.5586,
+   "pf": 0.873,
+   "final_equity": 9153.38,
+   "max_dd_pct": -20.92
+  },
+  "decay": {
+   "train_pf_mean": 1.97,
+   "oos_pf": 1.229,
+   "train_win_mean": 42.61,
+   "oos_win_pct": 33.15
+  },
+  "regime_breakdown_oos_pre_portfolio_cap": {
+   "GFC_2008-09": {
+    "trades": 10,
+    "win_pct": 30.0,
+    "expectancy_pct": -1.2765,
+    "pf": 0.59,
+    "clears_bar": false
+   },
+   "2010-19": {
+    "trades": 99,
+    "win_pct": 28.28,
+    "expectancy_pct": -1.0382,
+    "pf": 0.657,
+    "clears_bar": false
+   },
+   "covid_2020-21": {
+    "trades": 23,
+    "win_pct": 43.48,
+    "expectancy_pct": 5.7813,
+    "pf": 4.128,
+    "clears_bar": false
+   },
+   "bear_2022": {
+    "trades": 7,
+    "win_pct": 71.43,
+    "expectancy_pct": 8.8661,
+    "pf": 4.071,
+    "clears_bar": false
+   },
+   "2023-now": {
+    "trades": 45,
+    "win_pct": 33.33,
+    "expectancy_pct": 0.8745,
+    "pf": 1.314,
+    "clears_bar": false
+   }
+  },
+  "verdict": "SUB-BAR"
+ }
 }

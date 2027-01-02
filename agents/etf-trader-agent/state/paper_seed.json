@@ -1,65 +1,89 @@
-[
- {
-  "symbol": "DIA",
-  "last_date": "2026-12-31",
-  "last_close": 494.26001,
-  "signal_on": true,
-  "action": "hold_paper"
+{
+ "as_of": "2027-01-02",
+ "strategy_family": "winner dip-OR-RSI family kept, tuned per ETF class (broad/bond/sector selected separately per fold)",
+ "params": {
+  "broad": {
+   "dip_pct": 8,
+   "lookback": 21,
+   "stop": 6,
+   "tp": 12
+  },
+  "bond": {
+   "dip_pct": 12,
+   "lookback": 90,
+   "stop": 15,
+   "tp": 25
+  },
+  "sector": {
+   "dip_pct": 8,
+   "lookback": 21,
+   "stop": 6,
+   "tp": 12
+  }
  },
- {
-  "symbol": "IWM",
-  "last_date": "2026-12-31",
-  "last_close": 259.940002,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "QQQ",
-  "last_date": "2026-12-31",
-  "last_close": 662.52002,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "SMH",
-  "last_date": "2026-12-31",
-  "last_close": 431.040009,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "SPY",
-  "last_date": "2026-12-31",
-  "last_close": 723.409973,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "TLT",
-  "last_date": "2026-12-31",
-  "last_close": 77.790001,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "XLE",
-  "last_date": "2026-12-31",
-  "last_close": 62.740002,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "XLF",
-  "last_date": "2026-12-31",
-  "last_close": 54.900002,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "XLK",
-  "last_date": "2026-12-31",
-  "last_close": 162.990005,
-  "signal_on": true,
-  "action": "hold_paper"
- }
-]
+ "seed": [
+  {
+   "symbol": "DIA",
+   "last_date": "2026-12-31",
+   "last_close": 494.26001,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "IWM",
+   "last_date": "2026-12-31",
+   "last_close": 259.940002,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "QQQ",
+   "last_date": "2026-12-31",
+   "last_close": 662.52002,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "SMH",
+   "last_date": "2026-12-31",
+   "last_close": 431.040009,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "SPY",
+   "last_date": "2026-12-31",
+   "last_close": 723.409973,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "TLT",
+   "last_date": "2026-12-31",
+   "last_close": 77.790001,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "XLE",
+   "last_date": "2026-12-31",
+   "last_close": 62.740002,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "XLF",
+   "last_date": "2026-12-31",
+   "last_close": 54.900002,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "XLK",
+   "last_date": "2026-12-31",
+   "last_close": 162.990005,
+   "position": 0,
+   "action": "flat"
+  }
+ ]
+}

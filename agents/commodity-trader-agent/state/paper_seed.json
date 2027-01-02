@@ -1,37 +1,47 @@
-[
- {
-  "symbol": "DBC",
-  "last_date": "2026-12-31",
-  "last_close": 28.190000534057617,
-  "signal_on": true,
-  "action": "hold_paper"
+{
+ "as_of": "2027-01-02",
+ "strategy_family": "Donchian trend breakout + SMA200/curve-proxy filter vs trend-pullback; seasonality not gated (too thin, labeled)",
+ "params": {
+  "breakout_lb": 90,
+  "curve_filter": false,
+  "exit_sma": 30,
+  "family": "breakout"
  },
- {
-  "symbol": "GLD",
-  "last_date": "2026-12-31",
-  "last_close": 326.880005,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "SLV",
-  "last_date": "2026-12-31",
-  "last_close": 38.029998779296875,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "UNG",
-  "last_date": "2026-12-31",
-  "last_close": 8.760000228881836,
-  "signal_on": true,
-  "action": "hold_paper"
- },
- {
-  "symbol": "USO",
-  "last_date": "2026-12-31",
-  "last_close": 136.25,
-  "signal_on": true,
-  "action": "hold_paper"
- }
-]
+ "seed": [
+  {
+   "symbol": "DBC",
+   "last_date": "2026-12-31",
+   "last_close": 28.190000534057617,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "GLD",
+   "last_date": "2026-12-31",
+   "last_close": 326.880005,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "SLV",
+   "last_date": "2026-12-31",
+   "last_close": 38.029998779296875,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "UNG",
+   "last_date": "2026-12-31",
+   "last_close": 8.760000228881836,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "USO",
+   "last_date": "2026-12-31",
+   "last_close": 136.25,
+   "position": 0,
+   "action": "flat"
+  }
+ ]
+}

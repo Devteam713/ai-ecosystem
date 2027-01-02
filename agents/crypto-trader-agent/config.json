@@ -32,31 +32,27 @@
   "WIF"
  ],
  "params": {
-  "lookback": 42,
-  "dip_pct": 8,
-  "tp": 30,
-  "stop": 15,
-  "trail_arm": 12,
-  "trail_drop": 8,
-  "rsi_period": 14,
-  "rsi_oversold": 30,
-  "rsi_exit": 55
+  "family": "pullback",
+  "fast": 50,
+  "rsi_entry": 35,
+  "slow": 200,
+  "trail_pct": 25,
+  "vol_cap": 150
  },
  "data_source": "Coinbase public daily candles cached ~/workspace/historical-data/crypto/data/ (BTC 11.5y, alts 3-6y; Kraken daily capped ~720 bars)",
  "extends": "crypto-agent (existing: portfolio/DCA math, supplied-data) + dex-trading-agent (AMM paper) \u2014 this adds spot trend/reversion trader layer on public candles; no duplicate",
  "trained_config_modal": {
-  "dip_pct": 8,
-  "lookback": 63,
-  "rsi_exit": 55.0,
-  "rsi_oversold": 30.0,
-  "rsi_period": 14,
-  "stop": 15,
-  "tp": 30,
-  "trail_arm": 12.0,
-  "trail_drop": 8.0
+  "all": {
+   "family": "pullback",
+   "fast": 50,
+   "rsi_entry": 35,
+   "slow": 200,
+   "trail_pct": 25,
+   "vol_cap": 150
+  }
  },
  "training_folds": 8,
- "trained_on": "maximum real historical data, walk-forward 5y train/1y test rolling, costs in, 2027-01-02",
+ "trained_on": "per-market retrain 2027-01-02: walk-forward 5y train/1y OOS rolling, plateau-robust pick, costs in, stepped de-risk",
  "dd_derisk_steps": [
   [
    5,
@@ -67,5 +63,72 @@
    0.25
   ]
  ],
- "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only."
+ "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only.",
+ "strategy_family": "trend/momentum + pullback-in-trend, vol regime cap + 365d drawdown guard (2022 lesson: no 2022 entries OOS)",
+ "trained_config_latest": {
+  "all": {
+   "family": "pullback",
+   "fast": 50,
+   "rsi_entry": 35,
+   "slow": 200,
+   "trail_pct": 25,
+   "vol_cap": 150
+  }
+ },
+ "grid_size": 10,
+ "retrain_2027_01_02": {
+  "oos_stepped_derisk": {
+   "trades": 179,
+   "win_pct": 46.37,
+   "expectancy_pct": 3.0415,
+   "pf": 1.624,
+   "clears_bar": false,
+   "final_equity": 15975.43,
+   "max_dd_pct": -12.43,
+   "derisked_entries": 75,
+   "dd_halt_pct": null,
+   "dd_derisk_steps": [
+    [
+     5,
+     0.5
+    ],
+    [
+     10,
+     0.25
+    ]
+   ],
+   "alloc_weighted_pf": 1.875
+  },
+  "old_oos_stepped_derisk": {
+   "trades": 433,
+   "win_pct": 51.27,
+   "expectancy_pct": 1.1668,
+   "pf": 1.145,
+   "final_equity": 11495.75,
+   "max_dd_pct": -22.58
+  },
+  "decay": {
+   "train_pf_mean": 3.845,
+   "oos_pf": 1.624,
+   "train_win_mean": 58.92,
+   "oos_win_pct": 46.37
+  },
+  "regime_breakdown_oos_pre_portfolio_cap": {
+   "covid_2020-21": {
+    "trades": 79,
+    "win_pct": 41.77,
+    "expectancy_pct": 7.4664,
+    "pf": 3.138,
+    "clears_bar": false
+   },
+   "2023-now": {
+    "trades": 118,
+    "win_pct": 49.15,
+    "expectancy_pct": -0.7912,
+    "pf": 0.872,
+    "clears_bar": false
+   }
+  },
+  "verdict": "SUB-BAR"
+ }
 }

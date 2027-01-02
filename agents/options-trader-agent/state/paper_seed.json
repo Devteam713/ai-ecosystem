@@ -1,8 +1,41 @@
 {
- "snapshot_as_of": "2027-01-02",
- "spot": 723.41,
- "expiry": "2027-02-19",
- "dte": 48,
- "candidates": [],
- "note": "paper candidates only; no historical backtest claimed; verdict at 50 forward closes"
+ "as_of": "2027-01-02",
+ "strategy_family": "IV-rank proxy (realized-vol rank) premium vs directional regime on underlying; defined-risk chain layer unchanged, no chain backtest claimed",
+ "params": {
+  "premium_only": false,
+  "rv_rank_hi": 60,
+  "sma": 200,
+  "stop": 10,
+  "tp": 20
+ },
+ "seed": [
+  {
+   "symbol": "IWM",
+   "last_date": "2026-12-31",
+   "last_close": 259.940002,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "QQQ",
+   "last_date": "2026-12-31",
+   "last_close": 662.52002,
+   "position": 0,
+   "action": "flat"
+  },
+  {
+   "symbol": "SPY",
+   "last_date": "2026-12-31",
+   "last_close": 723.409973,
+   "position": 1,
+   "action": "hold_paper"
+  },
+  {
+   "symbol": "XLF",
+   "last_date": "2026-12-31",
+   "last_close": 54.900002,
+   "position": 1,
+   "action": "hold_paper"
+  }
+ ]
 }

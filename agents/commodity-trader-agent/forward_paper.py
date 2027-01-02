@@ -12,7 +12,7 @@ candidates from state/chain_snapshot_*.json and closes expired ones at
 intrinsic value using underlying bars when supplied.
 """
 from __future__ import annotations
-import argparse, json, math, statistics, sys
+import argparse, hashlib, json, math, statistics, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from trader_engine import load_bars, signals, derisk_scale, ExperienceLog, metrics
@@ -22,12 +22,12 @@ HERE = Path(__file__).resolve().parent
 def replay(bars_by_symbol, params, cost_bps, start):
     events = []  # (date, kind, symbol, payload) kind 0=exit 1=entry
     for sym, bars in bars_by_symbol.items():
-        sig = signals(bars, params)
+        sig = signals(bars, params, symbol=sym)
         seeded = False
         for i in range(1, len(bars)):
             if bars[i]["date"] < start:
                 continue
-            if sig[i-1] == 1 and (not seeded or i < 2 or sig[i-2] == 0):
+            if sig[i-1] != 0 and (not seeded or i < 2 or sig[i-2] != sig[i-1]):
                 seeded = True
                 if abs(bars[i]["open"]/bars[i-1]["close"]-1)*100 > 5.0:
                     continue  # gap-skip
@@ -38,15 +38,16 @@ def replay(bars_by_symbol, params, cost_bps, start):
                     vol = statistics.pstdev(rets)*math.sqrt(252)*100
                 alloc = max(5.0, min(20.0, 20*30/vol)) if vol else 10.0
                 events.append((bars[i]["date"], 1, sym,
-                               {"price": bars[i]["open"], "alloc_pct": round(alloc, 2)}))
-            elif sig[i-1] == 0 and i >= 2 and sig[i-2] == 1:
+                               {"price": bars[i]["open"], "alloc_pct": round(alloc, 2),
+                                "direction": sig[i-1]}))
+            elif sig[i-1] == 0 and i >= 2 and sig[i-2] != 0:
                 events.append((bars[i]["date"], 0, sym, {"price": bars[i]["open"]}))
     events.sort(key=lambda e: (e[0], e[1], e[2]))
     equity = peak = 10000.0; open_pos = {}; journal = []; closes = []
     for date, kind, sym, p in events:
         if kind == 0 and sym in open_pos:
             pos = open_pos.pop(sym)
-            ret = (p["price"]/pos["price"]-1)*100 - 2*cost_bps/100
+            ret = pos.get("direction",1)*(p["price"]/pos["price"]-1)*100 - 2*cost_bps/100
             equity += equity*pos["alloc_pct_effective"]/100*ret/100
             peak = max(peak, equity)
             closes.append(ret)
@@ -58,11 +59,13 @@ def replay(bars_by_symbol, params, cost_bps, start):
         elif kind == 1 and sym not in open_pos and len(open_pos) < 5:
             scale = derisk_scale(equity, peak)
             pos = {"date": date, "price": p["price"],
+                   "direction": p.get("direction",1),
                    "alloc_pct_effective": round(p["alloc_pct"]*scale, 3),
                    "derisk_scale": scale}
             open_pos[sym] = pos
             journal.append({"kind": "paper_fill", "date": date, "symbol": sym,
-                            "price": p["price"], **{k: pos[k] for k in
+                            "price": p["price"], "direction": pos["direction"],
+                            **{k: pos[k] for k in
                             ("alloc_pct_effective", "derisk_scale")}})
     return journal, open_pos, closes, equity, peak
 
@@ -89,7 +92,7 @@ def main():
     ap.add_argument("--start", default="2027-01-01")
     args = ap.parse_args()
     cfg = json.loads((HERE/"config.json").read_text())
-    params = cfg.get("trained_config_modal") or cfg.get("params")
+    params = cfg.get("params") or cfg.get("trained_config_modal")
     bars = {}
     for sym in cfg.get("universe", []):
         f = Path(args.data_dir)/f"{sym}.csv"
@@ -100,6 +103,13 @@ def main():
         journal, open_pos, closes, equity, peak = replay(
             bars, params, cfg.get("cost_bps_per_side", 15), args.start)
     journal += options_candidates()
+    cfg_hash = hashlib.sha256(json.dumps(
+        {"params": params, "strategy_family": cfg.get("strategy_family")},
+        sort_keys=True).encode()).hexdigest()[:16]
+    journal.insert(0, {"kind": "config_change", "date": args.start,
+                       "config_hash": cfg_hash,
+                       "strategy_family": cfg.get("strategy_family"),
+                       "params": params})
     log_path = HERE/"state/forward_journal.jsonl"
     seen = set()
     if log_path.exists():
@@ -108,12 +118,12 @@ def main():
                 r = json.loads(line)
                 seen.add(json.dumps({k: r.get(k) for k in
                     ("kind", "date", "symbol", "entry_date", "expiry",
-                     "short_strike", "long_strike")}, sort_keys=True))
+                     "short_strike", "long_strike", "config_hash")}, sort_keys=True))
     log = ExperienceLog(log_path); new = []
     for ev in journal:
         key = json.dumps({k: ev.get(k) for k in
             ("kind", "date", "symbol", "entry_date", "expiry",
-             "short_strike", "long_strike")}, sort_keys=True)
+             "short_strike", "long_strike", "config_hash")}, sort_keys=True)
         if key not in seen:
             log.record(ev); new.append(ev); seen.add(key)
     m = metrics([{"ret_pct": c} for c in closes])

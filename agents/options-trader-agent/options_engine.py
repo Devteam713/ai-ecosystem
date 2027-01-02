@@ -22,11 +22,24 @@ def bs_delta(kind,spot,strike,years,rate,vol):
     if years<=0 or vol<=0 or spot<=0 or strike<=0: return None
     d1=(math.log(spot/strike)+(rate+vol*vol/2)*years)/(vol*math.sqrt(years))
     return _cdf(d1) if kind=="call" else _cdf(d1)-1
-def scan_spreads(snapshot,equity=10000.0,portfolio_dd_pct=0.0):
+def iv_rank_proxy(snapshot,rv_rank=None):
+    """Premium regime check: chain median IV vs realized-vol rank proxy.
+    Returns regime label; premium selling favored when IV rich vs RV."""
+    ivs=[l["iv"] for side in ("calls","puts") for l in snapshot.get(side,[]) if l.get("iv")]
+    med=sorted(ivs)[len(ivs)//2] if ivs else None
+    if med is None: return {"regime":"unknown","median_iv":None,"rv_rank":rv_rank}
+    if rv_rank is not None and rv_rank>=60 and med>=0.18: regime="premium_rich"
+    elif med<0.12: regime="premium_cheap_directional"
+    else: regime="neutral"
+    return {"regime":regime,"median_iv":round(med,4),"rv_rank":rv_rank}
+
+def scan_spreads(snapshot,equity=10000.0,portfolio_dd_pct=0.0,rv_rank=None,require_premium_rich=False):
     """snapshot: {symbol,spot,as_of,expiry,dte,rate,calls:[],puts:[]}
     each leg {strike,bid,ask,iv,openInterest}. Returns ranked defined-risk
     credit spreads passing every risk check, or [] (honest empty)."""
     out=[]; spot=snapshot["spot"]; years=snapshot["dte"]/365.0
+    regime=iv_rank_proxy(snapshot,rv_rank)
+    if require_premium_rich and regime["regime"]!="premium_rich": return out
     if not (21<=snapshot["dte"]<=60): return out
     for kind,side in [("put","bull_put_credit"),("call","bear_call_credit")]:
         legs=sorted(snapshot.get(kind+"s",[]),key=lambda x:x["strike"])
@@ -51,7 +64,7 @@ def scan_spreads(snapshot,equity=10000.0,portfolio_dd_pct=0.0):
                         "dte":snapshot["dte"],"short_strike":short["strike"],"long_strike":long["strike"],
                         "credit_per_share":round(credit,4),"width":width,"max_gain":round(max_gain,2),
                         "max_loss":round(max_loss,2),"short_delta":round(delta,3),
-                        "pop_approx":round(pop,3),"defined_risk":True,"paper_only":True,"derisk_scale":derisk_scale(portfolio_dd_pct)})
+                        "pop_approx":round(pop,3),"iv_regime":regime["regime"],"defined_risk":True,"paper_only":True,"derisk_scale":derisk_scale(portfolio_dd_pct)})
     return sorted(out,key=lambda x:-x["credit_per_share"]/x["width"])
 def verdict(closes):
     if len(closes)<BAR["min_forward_closes"]:

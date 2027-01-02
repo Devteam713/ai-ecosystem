@@ -22,31 +22,23 @@
   "AUD_NZD"
  ],
  "params": {
-  "lookback": 21,
-  "dip_pct": 5,
-  "tp": 6,
-  "stop": 1.8,
-  "trail_arm": 1.2,
-  "trail_drop": 0.8,
-  "rsi_period": 14,
-  "rsi_oversold": 20,
-  "rsi_exit": 50
+  "family": "mean_reversion",
+  "vol_cap": 12,
+  "z_entry": 1.75,
+  "z_lb": 40
  },
  "data_source": "OANDA practice daily candles cached in ~/workspace/historical-data/fx/ (2002-05 floor, 15 pairs; crosses subset = coordinate-best config from 2027-01-02 grid, downgraded sub-bar by 19y walk-forward \u2014 re-judged here)",
  "extends": "forex-agent (existing fleet agent: pip/sizing/margin/swap math, supplied-data only) \u2014 this adds the real-data trader layer; no duplicate",
  "trained_config_modal": {
-  "dip_pct": 5,
-  "lookback": 42,
-  "rsi_exit": 55.0,
-  "rsi_oversold": 30.0,
-  "rsi_period": 14,
-  "stop": 6,
-  "tp": 12,
-  "trail_arm": 12.0,
-  "trail_drop": 8.0
+  "all": {
+   "family": "mean_reversion",
+   "vol_cap": 12,
+   "z_entry": 1.75,
+   "z_lb": 40
+  }
  },
  "training_folds": 20,
- "trained_on": "maximum real historical data, walk-forward 5y train/1y test rolling, costs in, 2027-01-02",
+ "trained_on": "per-market retrain 2027-01-02: walk-forward 5y train/1y OOS rolling, plateau-robust pick, costs in, stepped de-risk",
  "dd_derisk_steps": [
   [
    5,
@@ -57,5 +49,98 @@
    0.25
   ]
  ],
- "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only."
+ "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only.",
+ "strategy_family": "crosses mean-reversion (z-score, long/short, vol cap, carry-proxy momentum filter) vs trend subfamily, train-selected per fold",
+ "trained_config_latest": {
+  "all": {
+   "family": "mean_reversion",
+   "vol_cap": 18,
+   "z_entry": 1.75,
+   "z_lb": 20
+  }
+ },
+ "grid_size": 12,
+ "retrain_2027_01_02": {
+  "oos_stepped_derisk": {
+   "trades": 923,
+   "win_pct": 58.07,
+   "expectancy_pct": -0.0465,
+   "pf": 0.929,
+   "clears_bar": false,
+   "final_equity": 9101.72,
+   "max_dd_pct": -11.98,
+   "derisked_entries": 845,
+   "dd_halt_pct": null,
+   "dd_derisk_steps": [
+    [
+     5,
+     0.5
+    ],
+    [
+     10,
+     0.25
+    ]
+   ],
+   "alloc_weighted_pf": 0.839
+  },
+  "old_oos_stepped_derisk": {
+   "trades": 394,
+   "win_pct": 59.14,
+   "expectancy_pct": 0.2413,
+   "pf": 1.282,
+   "final_equity": 10304.96,
+   "max_dd_pct": -10.69
+  },
+  "decay": {
+   "train_pf_mean": 1.056,
+   "oos_pf": 0.929,
+   "train_win_mean": 58.46,
+   "oos_win_pct": 58.07
+  },
+  "regime_breakdown_oos_pre_portfolio_cap": {
+   "2003-07": {
+    "trades": 32,
+    "win_pct": 53.12,
+    "expectancy_pct": -0.4918,
+    "pf": 0.472,
+    "clears_bar": false
+   },
+   "GFC_2008-09": {
+    "trades": 82,
+    "win_pct": 54.88,
+    "expectancy_pct": -0.0361,
+    "pf": 0.958,
+    "clears_bar": false
+   },
+   "2010-19": {
+    "trades": 494,
+    "win_pct": 53.44,
+    "expectancy_pct": -0.1488,
+    "pf": 0.79,
+    "clears_bar": false
+   },
+   "covid_2020-21": {
+    "trades": 94,
+    "win_pct": 58.51,
+    "expectancy_pct": -0.0685,
+    "pf": 0.889,
+    "clears_bar": false
+   },
+   "bear_2022": {
+    "trades": 37,
+    "win_pct": 56.76,
+    "expectancy_pct": 0.236,
+    "pf": 1.368,
+    "clears_bar": false
+   },
+   "2023-now": {
+    "trades": 204,
+    "win_pct": 70.1,
+    "expectancy_pct": 0.1982,
+    "pf": 1.482,
+    "clears_bar": true
+   }
+  },
+  "verdict": "SUB-BAR"
+ }
 }

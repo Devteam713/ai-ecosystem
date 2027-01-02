@@ -14,7 +14,7 @@
  "max_loss_pct_equity": 2.0,
  "extends": "options-trader-agent existing (BS pricing/Greeks/IV/payoffs, supplied-data) \u2014 adds real chain snapshot scan + forward paper journal",
  "data_source": "Yahoo options chain snapshots labeled delayed; NO historical chain backtest faked",
- "trained_on": "maximum real historical data, walk-forward 5y train/1y test rolling, costs in, 2027-01-02",
+ "trained_on": "per-market retrain 2027-01-02: walk-forward 5y train/1y OOS rolling, plateau-robust pick, costs in, stepped de-risk",
  "dd_derisk_steps": [
   [
    5,
@@ -25,5 +25,137 @@
    0.25
   ]
  ],
- "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only."
+ "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only.",
+ "strategy_family": "IV-rank proxy (realized-vol rank) premium vs directional regime on underlying; defined-risk chain layer unchanged, no chain backtest claimed",
+ "params": {
+  "premium_only": false,
+  "rv_rank_hi": 60,
+  "sma": 200,
+  "stop": 10,
+  "tp": 20
+ },
+ "trained_config_modal": {
+  "all": {
+   "premium_only": false,
+   "rv_rank_hi": 60,
+   "sma": 200,
+   "stop": 10,
+   "tp": 20
+  }
+ },
+ "trained_config_latest": {
+  "all": {
+   "premium_only": false,
+   "rv_rank_hi": 75,
+   "sma": 200,
+   "stop": 10,
+   "tp": 20
+  }
+ },
+ "training_folds": 29,
+ "grid_size": 12,
+ "retrain_2027_01_02": {
+  "oos_stepped_derisk": {
+   "trades": 468,
+   "win_pct": 56.41,
+   "expectancy_pct": 0.6486,
+   "pf": 1.301,
+   "clears_bar": false,
+   "final_equity": 12110.22,
+   "max_dd_pct": -11.58,
+   "derisked_entries": 281,
+   "dd_halt_pct": null,
+   "dd_derisk_steps": [
+    [
+     5,
+     0.5
+    ],
+    [
+     10,
+     0.25
+    ]
+   ],
+   "alloc_weighted_pf": 1.148
+  },
+  "old_oos_stepped_derisk": {
+   "trades": 232,
+   "win_pct": 65.52,
+   "expectancy_pct": 1.6013,
+   "pf": 1.584,
+   "final_equity": 11880.7,
+   "max_dd_pct": -14.76
+  },
+  "decay": {
+   "train_pf_mean": 2.122,
+   "oos_pf": 1.301,
+   "train_win_mean": 62.39,
+   "oos_win_pct": 56.41
+  },
+  "regime_breakdown_oos_pre_portfolio_cap": {
+   "pre-2000": {
+    "trades": 15,
+    "win_pct": 53.33,
+    "expectancy_pct": -0.269,
+    "pf": 0.904,
+    "clears_bar": false
+   },
+   "dotcom_2000-02": {
+    "trades": 26,
+    "win_pct": 42.31,
+    "expectancy_pct": -0.3945,
+    "pf": 0.853,
+    "clears_bar": false
+   },
+   "2003-07": {
+    "trades": 77,
+    "win_pct": 50.65,
+    "expectancy_pct": 0.0001,
+    "pf": 1.0,
+    "clears_bar": false
+   },
+   "GFC_2008-09": {
+    "trades": 23,
+    "win_pct": 56.52,
+    "expectancy_pct": 1.5288,
+    "pf": 1.684,
+    "clears_bar": false
+   },
+   "2010-19": {
+    "trades": 178,
+    "win_pct": 60.11,
+    "expectancy_pct": 1.3006,
+    "pf": 1.743,
+    "clears_bar": true
+   },
+   "covid_2020-21": {
+    "trades": 37,
+    "win_pct": 64.86,
+    "expectancy_pct": 0.3199,
+    "pf": 1.12,
+    "clears_bar": false
+   },
+   "bear_2022": {
+    "trades": 9,
+    "win_pct": 0.0,
+    "expectancy_pct": -5.4536,
+    "pf": 0.0,
+    "clears_bar": false
+   },
+   "2023-now": {
+    "trades": 103,
+    "win_pct": 60.19,
+    "expectancy_pct": 0.8583,
+    "pf": 1.397,
+    "clears_bar": true
+   }
+  },
+  "verdict": "SUB-BAR (underlying proxy only; chain verdict at 50 forward closes)"
+ },
+ "universe": [
+  "SPY",
+  "QQQ",
+  "IWM",
+  "XLF"
+ ],
+ "cost_bps_per_side": 15
 }
