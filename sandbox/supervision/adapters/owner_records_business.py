@@ -345,7 +345,7 @@ def run():
             anchor(memory, "Pi Next deadline 2027-01-05",
                    "Retro Pixel Fighter (listing in review, entry in)",
                    "Sentenial-X (pack staged Dec 27, nothing submitted",
-                   "Grocery Merge (61s narrated demo exists",
+                   "Grocery Merge (entry pack built Jan 1",
                    what="Pi Next entries")
             store = {
                 "launch": {"name": "Pi Next", "launch_date": "2027-01-05"},

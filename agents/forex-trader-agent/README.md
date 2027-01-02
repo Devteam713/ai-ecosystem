@@ -5,8 +5,20 @@ Data: OANDA practice daily candles cached in ~/workspace/historical-data/fx/ (20
 Universe: EUR_GBP, EUR_JPY, GBP_JPY, EUR_CHF, AUD_JPY, EUR_AUD, GBP_CHF, AUD_NZD. Cost 3bps/side. Stepped de-risk x0.5@-5%DD/x0.25@-10%DD, exits run, entries never stranded.
 Bar win>=60% + expectancy>0 + PF>=1.2 + >=50 OOS. 2027-01-02 verdict (stepped de-risk): **SUB-BAR (win 59.14% < 60) — paper-track only, not a live signal**
 OOS stepped de-risk: `{'trades': 394, 'win_pct': 59.14, 'expectancy_pct': 0.2413, 'pf': 1.282, 'clears_bar': False, 'final_equity': 10304.96, 'max_dd_pct': -10.69, 'halted_entries': 0, 'derisked_entries': 172, 'dd_halt_pct': None, 'dd_derisk_steps': [[5, 0.5], [10, 0.25]], 'alloc_weighted_expectancy_pct': 0.0452, 'alloc_weighted_pf': 1.065}`  Legacy strict-halt diagnostic: `{'trades': 25, 'win_pct': 48.0, 'expectancy_pct': -1.1735, 'pf': 0.591, 'clears_bar': False, 'final_equity': 9407.1, 'max_dd_pct': -10.08, 'halted_entries': 392, 'derisked_entries': 0, 'dd_halt_pct': 5.0, 'dd_derisk_steps': None, 'alloc_weighted_expectancy_pct': -1.1663, 'alloc_weighted_pf': 0.592}`
-Run: `python3 -m pytest tests/ -q` · engine `trader_engine.py` (stdlib, no network/orders/keys).
+Engine: `trader_engine.py` (stdlib, no network/orders/keys). Engine tests are pytest-style in `tests/test_trader.py`.
 Forward paper already running separately (OANDA practice sleeve winner_crosses, cron Mon-Fri 17:30 CT, verdict at 50 closes). This agent must not place practice orders itself; it reads candles and journals paper signals. Live FX refused in code (no order surface).
+
+## CLI (paper only)
+
+```bash
+python3 -m forextrader demo
+python3 -m forextrader signal examples/synthetic_bars.csv
+python3 -m unittest discover -s tests
+```
+
+Demo is labeled synthetic, JSON on stdout, `paper_only: true`. Signal reads a supplied daily-bars CSV (`date,open,close`, at least 60 bars); missing/short/secret-shaped input fails closed with exit 2, never echoed.
+
+No command places an order, connects to a broker/exchange, or uses a key. Missing data is reported unavailable, never invented. Live FX refused; no practice/live orders placed by this agent.
 
 ## Per-market retrain 2027-01-02
 Strategy: crosses mean-reversion (z-score, long/short, vol cap, carry-proxy momentum filter) vs trend subfamily, train-selected per fold. Grid 12 configs, 20 walk-forward folds (5y train/1y OOS, plateau-robust pick, costs in, stepped de-risk).
