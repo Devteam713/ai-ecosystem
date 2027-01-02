@@ -67,4 +67,21 @@ class TestVideo(unittest.TestCase):
         names=[getattr(t,"name",getattr(t,"__name__","")) for t in TOOLS]
         self.assertEqual(len(TOOLS),4)
         self.assertFalse(any(k in n for n in names for k in ("approve","upload","publish")))
+    def test_store_empty_object_graceful(self):
+        p=Path(self.tmp.name)/"empty.json"; p.write_text("{}")
+        s=Store(p)
+        self.assertEqual(s.queue_list()["count"],0)
+        self.assertEqual(s.checklist_list()["runs"],[])
+        self.assertEqual(s.asset_list()["count"],0)
+        self.assertEqual(s.queue_add("V")["id"],"vid-0001")
+    def test_store_bad_schema_fails_closed_clean(self):
+        p=Path(self.tmp.name)/"bad.json"
+        for payload in ('[]','{"publish_queue": {}}','{"publish_queue": [1]}','{"next": {"vid": 0}}','not json'):
+            p.write_text(payload)
+            with self.assertRaises(VideoError): Store(p)
+    def test_cli_empty_store_no_traceback(self):
+        p=Path(self.tmp.name)/"empty.json"; p.write_text("{}")
+        code,out,err=run(["queue-list","--store",str(p)])
+        self.assertEqual(code,0); self.assertEqual(json.loads(out)["count"],0)
+        self.assertNotIn("Traceback",err)
 if __name__=="__main__": unittest.main()

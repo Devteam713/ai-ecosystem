@@ -58,7 +58,28 @@ class Store:
     def __init__(self, path):
         self.path = Path(path)
         if self.path.exists():
-            self.data = json.loads(self.path.read_text(encoding="utf-8"))
+            try:
+                data = json.loads(self.path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as e:
+                raise VideoError(f"store {path} is unreadable/corrupt: {e}") from e
+            # Schema guard (fleet battery 2027-01-02: a {} store crashed
+            # queue-list with KeyError publish_queue). Missing keys default
+            # to empty; wrong types fail closed with a clean error.
+            if not isinstance(data, dict):
+                raise VideoError(f"store {path}: root must be a JSON object")
+            for key in ("checklist_runs", "publish_queue", "assets"):
+                data.setdefault(key, [])
+                if not isinstance(data[key], list) or \
+                        not all(isinstance(x, dict) for x in data[key]):
+                    raise VideoError(f"store {path}: {key} must be a list of objects")
+            nxt = data.setdefault("next", {})
+            if not isinstance(nxt, dict):
+                raise VideoError(f"store {path}: next must be an object")
+            for kind in ("run", "vid", "asset"):
+                nxt.setdefault(kind, 1)
+                if not isinstance(nxt[kind], int) or nxt[kind] < 1:
+                    raise VideoError(f"store {path}: next.{kind} must be a positive integer")
+            self.data = data
         else:
             self.data = {"checklist_runs": [], "publish_queue": [], "assets": [],
                          "next": {"run": 1, "vid": 1, "asset": 1}}

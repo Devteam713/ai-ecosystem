@@ -3,7 +3,7 @@ from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from podcastagent.cli import main
-from podcastagent.core import PUBLISH_CHECKLIST, PodcastError, Store, mask_email, mask_phone, plan_episode, show_notes
+from podcastagent.core import PUBLISH_CHECKLIST, PodcastError, Store, mask_email, mask_phone, plan_episode, redact_secrets, show_notes
 from podcastagent.langchain_tools import TOOLS
 ROOT=Path(__file__).resolve().parent.parent
 def run(argv):
@@ -60,4 +60,20 @@ class TestPodcast(unittest.TestCase):
         names=[getattr(t,"name",getattr(t,"__name__","")) for t in TOOLS]
         self.assertEqual(len(TOOLS),4)
         self.assertFalse(any(k in n for n in names for k in ("approve","publish","upload")))
+    def test_show_notes_redacts_secret_shaped(self):
+        fake="sk-"+"A"*24
+        text="# Launch\n00:00 intro api_key="+fake+"\nsee https://user:passw0rdvalue@example.invalid/x Bearer "+"B"*20
+        r=show_notes("Ep "+fake,text)
+        blob=json.dumps(r)
+        self.assertNotIn(fake,blob); self.assertNotIn("passw0rdvalue",blob)
+        self.assertGreaterEqual(r["secret_redactions"],3)
+        self.assertIn("[REDACTED]",blob)
+    def test_redact_secrets_keeps_normal_text(self):
+        out,n=redact_secrets("token economy episode about secret recipes")
+        self.assertEqual((out,n),("token economy episode about secret recipes",0))
+    def test_store_empty_object_graceful_and_bad_type_fails_closed(self):
+        p=Path(self.tmp.name)/"empty.json"; p.write_text("{}")
+        self.assertEqual(Store(p).guest_list()["count"],0)
+        p.write_text('{"guests": "nope"}')
+        with self.assertRaises(PodcastError): Store(p)
 if __name__=="__main__": unittest.main()

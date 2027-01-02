@@ -51,6 +51,38 @@ def plan_episode(title, topic="", segments=None, target_minutes=30):
 _TS = re.compile(r"\[?(\d{1,2}:\d{2}(?::\d{2})?)\]?")
 _LINK = re.compile(r"https?://\S+")
 
+# Secret-shaped strings must never be echoed into show notes (fleet battery
+# 2027-01-02: outline content was emitted verbatim, secret included).
+_SECRET_PATTERNS = [
+    re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----.*?-----END [A-Z ]*PRIVATE KEY-----", re.S),
+    re.compile(r"(?i)\b(api[_-]?key|access[_-]?token|auth[_-]?token|secret|password|passwd|token|authorization)\s*[:=]\s*\S+"),
+    re.compile(r"(?i)\bBearer\s+[A-Za-z0-9._\-]{8,}"),
+    re.compile(r"\bsk-(?:ant-)?[A-Za-z0-9_\-]{16,}"),
+    re.compile(r"\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{20,}"),
+    re.compile(r"\bgithub_pat_[A-Za-z0-9_]{20,}"),
+    re.compile(r"\bAKIA[0-9A-Z]{16}\b"),
+    re.compile(r"\bxox[baprs]-[A-Za-z0-9\-]{10,}"),
+    re.compile(r"\bAIza[A-Za-z0-9_\-]{20,}"),
+    re.compile(r"\b(?:glpat|hf|npm|pypi)-[A-Za-z0-9_\-]{16,}"),
+    re.compile(r"\beyJ[A-Za-z0-9_\-]{8,}\.[A-Za-z0-9_\-]{8,}\.[A-Za-z0-9_\-]{8,}"),
+    re.compile(r"(https?://)[^/\s:@]+:[^/\s@]+@"),
+]
+
+def redact_secrets(text):
+    """Replace secret-shaped substrings with [REDACTED]; return (text, count)."""
+    out, total = str(text), 0
+    for pat in _SECRET_PATTERNS:
+        def _sub(m):
+            # Keep a labelled key name / URL scheme, drop only the value.
+            if m.lastindex and m.group(1) and m.group(0).lower().startswith(("http",)):
+                return m.group(1) + "[REDACTED]@"
+            if m.lastindex and m.group(1):
+                return m.group(1) + "=[REDACTED]"
+            return "[REDACTED]"
+        out, n = pat.subn(_sub, out)
+        total += n
+    return out, total
+
 def show_notes(title, text):
     """Extractive only: headings, timestamps, links, opening lines from the
     supplied outline/transcript. Nothing is summarized by invention."""
@@ -58,7 +90,11 @@ def show_notes(title, text):
         raise PodcastError("title required")
     if not str(text or "").strip():
         raise PodcastError("supplied outline/transcript text required (empty = unavailable)")
-    lines = [l.strip() for l in str(text).splitlines() if l.strip()]
+    # Redact before any extraction so headings/chapters/links/opening lines
+    # can never echo a secret-shaped string from the supplied file.
+    clean_title, n_title = redact_secrets(title)
+    clean_text, n_text = redact_secrets(text)
+    lines = [l.strip() for l in clean_text.splitlines() if l.strip()]
     headings = [re.sub(r"^#+\s*", "", l) for l in lines if l.startswith("#")]
     chapters = []
     for l in lines:
@@ -67,15 +103,17 @@ def show_notes(title, text):
             label = l[m.end():].strip(" :-") or l[:m.start()].strip(" :-")
             if label:
                 chapters.append({"timestamp": m.group(1), "label": label})
-    links = sorted(set(_LINK.findall(str(text))))
-    words = len(re.findall(r"\S+", str(text)))
+    links = sorted(set(_LINK.findall(clean_text)))
+    words = len(re.findall(r"\S+", clean_text))
     opening = [l for l in lines if not l.startswith("#")][:3]
-    return {"title": title, "headings": headings, "chapters": chapters,
+    return {"title": clean_title, "headings": headings, "chapters": chapters,
             "links_found_in_supplied_text": links, "word_count": words,
             "est_spoken_minutes_at_130wpm": round(words / 130, 1),
             "opening_lines_verbatim": opening,
-            "method": "extractive from supplied text only; no invented summary, "
-                      "guests, or claims",
+            "secret_redactions": n_title + n_text,
+            "method": "extractive from supplied text only; secret-shaped "
+                      "strings redacted before extraction; no invented "
+                      "summary, guests, or claims",
             "published": False}
 
 PUBLISH_CHECKLIST = ["audio_edited", "show_notes_ready", "title_final",
@@ -88,7 +126,25 @@ class Store:
     def __init__(self, path):
         self.path = Path(path)
         if self.path.exists():
-            self.data = json.loads(self.path.read_text(encoding="utf-8"))
+            try:
+                data = json.loads(self.path.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError) as e:
+                raise PodcastError(f"store {path} is unreadable/corrupt: {e}") from e
+            if not isinstance(data, dict):
+                raise PodcastError(f"store {path}: root must be a JSON object")
+            for key in ("guests", "episodes"):
+                data.setdefault(key, [])
+                if not isinstance(data[key], list) or \
+                        not all(isinstance(x, dict) for x in data[key]):
+                    raise PodcastError(f"store {path}: {key} must be a list of objects")
+            nxt = data.setdefault("next", {})
+            if not isinstance(nxt, dict):
+                raise PodcastError(f"store {path}: next must be an object")
+            for kind in ("guest", "ep"):
+                nxt.setdefault(kind, 1)
+                if not isinstance(nxt[kind], int) or nxt[kind] < 1:
+                    raise PodcastError(f"store {path}: next.{kind} must be a positive integer")
+            self.data = data
         else:
             self.data = {"guests": [], "episodes": [], "next": {"guest": 1, "ep": 1}}
     def _save(self):
