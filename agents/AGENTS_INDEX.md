@@ -10,7 +10,7 @@ Added 2026-12-25: Erik's personal backtesting team — strategy-designer-agent (
 
 Added 2026-12-25: opportunity-scanner-agent (11 tests, Trading Desk / Trading Research Team; Erik's personal backtesting team) — broad-universe scan (20 Kraken crypto pairs + 25 equities/ETFs, public daily data), 26 strategy variants/symbol incl. clever-fox dip-buy, walk-forward OOS ranking by shrunk expectancy with drawdown/volatility; proven = win>=75% + expectancy>0 + PF>=1.2 + >=50 OOS trades, else research only; paper-only, never orders/keys, multiple-testing + survivorship warnings; initial training recorded, fleet now 122 agents.
 
-## Fleet (158 agents)
+## Fleet (162 agents)
 
 - `agents/accounting-bookkeeping-agent/` — learning wired ✅
 - `agents/adversary-emulation-library-agent/` — learning wired ✅
@@ -187,3 +187,17 @@ Added 2026-12-25: Ten-Agent Trading Desk Team — desk-chief-agent (15 tests) , 
 - `agents/desk-sentiment-agent/` — learning wired ✅
 - `agents/desk-signal-agent/` — learning wired ✅
 - `agents/desk-journal-agent/` — learning wired ✅
+
+Added 2027-01-02: trader agents trained on maximum real historical data
+(walk-forward OOS, costs in, stepped de-risk [[5,0.5],[10,0.25]] approved
+by Erik, paper-only, bar win>=60%/expectancy>0/PF>=1.2/>=50 OOS) —
+forex-trader-agent (trader-layer extension of forex-agent, SUB-BAR win
+59.14%), crypto-trader-agent (extension of crypto-agent, SUB-BAR),
+etf-trader-agent (dedicated ETF split from stocks-etf-agent, CLEARS BAR),
+commodity-trader-agent (new, SUB-BAR); options-trader-agent trader layer
+merged in place (extension, not counted again; underlying clears, chain
+verdict at 50 forward closes). Fleet 158 -> 162 agents.
+- `agents/forex-trader-agent/` — learning wired ✅
+- `agents/crypto-trader-agent/` — learning wired ✅
+- `agents/etf-trader-agent/` — learning wired ✅
+- `agents/commodity-trader-agent/` — learning wired ✅

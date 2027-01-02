@@ -1,0 +1,29 @@
+{
+ "agent": "options-trader-agent",
+ "department": "Trading Desk",
+ "team": "Trading Research Team",
+ "paper_only": true,
+ "bar": {
+  "win_pct_min": 60.0,
+  "expectancy_gt": 0.0,
+  "pf_min": 1.2,
+  "min_forward_closes": 50
+ },
+ "dd_halt_pct": null,
+ "defined_risk_only": true,
+ "max_loss_pct_equity": 2.0,
+ "extends": "options-trader-agent existing (BS pricing/Greeks/IV/payoffs, supplied-data) \u2014 adds real chain snapshot scan + forward paper journal",
+ "data_source": "Yahoo options chain snapshots labeled delayed; NO historical chain backtest faked",
+ "trained_on": "maximum real historical data, walk-forward 5y train/1y test rolling, costs in, 2027-01-02",
+ "dd_derisk_steps": [
+  [
+   5,
+   0.5
+  ],
+  [
+   10,
+   0.25
+  ]
+ ],
+ "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only."
+}

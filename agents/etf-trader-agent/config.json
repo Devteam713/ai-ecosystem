@@ -1,0 +1,62 @@
+{
+ "agent": "etf-trader-agent",
+ "department": "Trading Desk",
+ "team": "Trading Research Team",
+ "paper_only": true,
+ "bar": {
+  "win_pct_min": 60.0,
+  "expectancy_gt": 0.0,
+  "pf_min": 1.2,
+  "min_oos": 50
+ },
+ "dd_halt_pct": null,
+ "cost_bps_per_side": 15,
+ "universe": [
+  "SPY",
+  "QQQ",
+  "IWM",
+  "DIA",
+  "TLT",
+  "XLE",
+  "XLF",
+  "XLK",
+  "SMH"
+ ],
+ "params": {
+  "lookback": 42,
+  "dip_pct": 8,
+  "tp": 30,
+  "stop": 15,
+  "trail_arm": 12,
+  "trail_drop": 8,
+  "rsi_period": 14,
+  "rsi_oversold": 30,
+  "rsi_exit": 55
+ },
+ "data_source": "Yahoo adjusted daily cached ~/workspace/historical-data/stocks/ (SPY 33.9y) + OHLC.io daily cache for forward bars",
+ "extends": "stocks-etf-agent (existing combined equity/ETF analytics, supplied-data) \u2014 dedicated ETF trader split out; stocks stay with ensemble sleeves; no duplicate",
+ "trained_config_modal": {
+  "dip_pct": 8,
+  "lookback": 63,
+  "rsi_exit": 55.0,
+  "rsi_oversold": 30.0,
+  "rsi_period": 14,
+  "stop": 15,
+  "tp": 30,
+  "trail_arm": 12.0,
+  "trail_drop": 8.0
+ },
+ "training_folds": 27,
+ "trained_on": "maximum real historical data, walk-forward 5y train/1y test rolling, costs in, 2027-01-02",
+ "dd_derisk_steps": [
+  [
+   5,
+   0.5
+  ],
+  [
+   10,
+   0.25
+  ]
+ ],
+ "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only."
+}

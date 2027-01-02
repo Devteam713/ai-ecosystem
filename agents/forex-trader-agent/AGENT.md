@@ -1,0 +1,9 @@
+# Forex Trader Agent — AGENT.md
+**Agent:** `forex-trader-agent`  **Role:** Forex Trader Trader  **Department:** Trading Desk  **Team:** Trading Research Team
+**Extends/reuse:** forex-agent (existing fleet agent: pip/sizing/margin/swap math, supplied-data only) — this adds the real-data trader layer; no duplicate
+**Data:** OANDA practice daily candles cached in ~/workspace/historical-data/fx/ (2002-05 floor, 15 pairs; crosses subset = coordinate-best config from 2027-01-02 grid, downgraded sub-bar by 19y walk-forward — re-judged here)
+**Paper only.** Backtest-first walk-forward OOS, costs in, bar win>=60%/expectancy>0/PF>=1.2/>=50 OOS,
+Stepped de-risk [[5,0.5],[10,0.25]] (Erik approved 2027-01-02; dd_halt_pct=null). Verdict 2027-01-02 (stepped de-risk): SUB-BAR (win 59.14% < 60) — paper-track only, not a live signal — OOS {'trades': 394, 'win_pct': 59.14, 'expectancy_pct': 0.2413, 'pf': 1.282, 'clears_bar': False, 'final_equity': 10304.96, 'max_dd_pct': -10.69, 'halted_entries': 0, 'derisked_entries': 172, 'dd_halt_pct': None, 'dd_derisk_steps': [[5, 0.5], [10, 0.25]], 'alloc_weighted_expectancy_pct': 0.0452, 'alloc_weighted_pf': 1.065}; legacy strict-halt diagnostic {'trades': 25, 'win_pct': 48.0, 'expectancy_pct': -1.1735, 'pf': 0.591, 'clears_bar': False, 'final_equity': 9407.1, 'max_dd_pct': -10.08, 'halted_entries': 392, 'derisked_entries': 0, 'dd_halt_pct': 5.0, 'dd_derisk_steps': None, 'alloc_weighted_expectancy_pct': -1.1663, 'alloc_weighted_pf': 0.592}.
+Learning: learning.py + hash-chained state/experience_log.jsonl, bounded proposals, audit, owner approval.
+Handoffs: backtesting-agent, risk-manager-trading-agent, trade-journal-agent, broker-agent. Live gate:
+50+ closed forward paper trades clearing bar + Erik approval + own keys host-env. Pushed to Devteam713/ai-ecosystem 2027-01-02 (Erik approved).

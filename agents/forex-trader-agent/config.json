@@ -1,0 +1,61 @@
+{
+ "agent": "forex-trader-agent",
+ "department": "Trading Desk",
+ "team": "Trading Research Team",
+ "paper_only": true,
+ "bar": {
+  "win_pct_min": 60.0,
+  "expectancy_gt": 0.0,
+  "pf_min": 1.2,
+  "min_oos": 50
+ },
+ "dd_halt_pct": null,
+ "cost_bps_per_side": 3,
+ "universe": [
+  "EUR_GBP",
+  "EUR_JPY",
+  "GBP_JPY",
+  "EUR_CHF",
+  "AUD_JPY",
+  "EUR_AUD",
+  "GBP_CHF",
+  "AUD_NZD"
+ ],
+ "params": {
+  "lookback": 21,
+  "dip_pct": 5,
+  "tp": 6,
+  "stop": 1.8,
+  "trail_arm": 1.2,
+  "trail_drop": 0.8,
+  "rsi_period": 14,
+  "rsi_oversold": 20,
+  "rsi_exit": 50
+ },
+ "data_source": "OANDA practice daily candles cached in ~/workspace/historical-data/fx/ (2002-05 floor, 15 pairs; crosses subset = coordinate-best config from 2027-01-02 grid, downgraded sub-bar by 19y walk-forward \u2014 re-judged here)",
+ "extends": "forex-agent (existing fleet agent: pip/sizing/margin/swap math, supplied-data only) \u2014 this adds the real-data trader layer; no duplicate",
+ "trained_config_modal": {
+  "dip_pct": 5,
+  "lookback": 42,
+  "rsi_exit": 55.0,
+  "rsi_oversold": 30.0,
+  "rsi_period": 14,
+  "stop": 6,
+  "tp": 12,
+  "trail_arm": 12.0,
+  "trail_drop": 8.0
+ },
+ "training_folds": 20,
+ "trained_on": "maximum real historical data, walk-forward 5y train/1y test rolling, costs in, 2027-01-02",
+ "dd_derisk_steps": [
+  [
+   5,
+   0.5
+  ],
+  [
+   10,
+   0.25
+  ]
+ ],
+ "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only."
+}

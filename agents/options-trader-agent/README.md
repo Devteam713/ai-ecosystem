@@ -200,3 +200,12 @@ functions.
 ## License
 
 MIT — see LICENSE.
+
+## Trader layer (added 2027-01-02, Erik approved push + stepped de-risk)
+
+Real chain-snapshot scan + forward paper journal (`options_engine.py`,
+`forward_paper.py`, `config.json`, `state/`, detail in `TRADER_LAYER.md`).
+Defined-risk vertical credit spreads only, paper only. Stepped de-risk
+[[5,0.5],[10,0.25]] scales the max-loss cap; dd_halt_pct=null. No
+historical chain backtest claimed; underlying walk-forward OOS clears bar
+on underlying only; verdict at 50 forward closes.

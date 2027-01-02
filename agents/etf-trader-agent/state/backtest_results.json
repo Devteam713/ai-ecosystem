@@ -1,0 +1,587 @@
+{
+ "folds": 27,
+ "fold_detail": [
+  {
+   "train": "1995-1999",
+   "test": "2000",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 63.582,
+   "test_trades": 19
+  },
+  {
+   "train": "1996-2000",
+   "test": "2001",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 2.343,
+   "test_trades": 17
+  },
+  {
+   "train": "1997-2001",
+   "test": "2002",
+   "params": {
+    "lookback": 21,
+    "dip_pct": 8,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 1.302,
+   "test_trades": 34
+  },
+  {
+   "train": "1998-2002",
+   "test": "2003",
+   "params": {
+    "lookback": 21,
+    "dip_pct": 8,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 0.902,
+   "test_trades": 14
+  },
+  {
+   "train": "1999-2003",
+   "test": "2004",
+   "params": {
+    "lookback": 21,
+    "dip_pct": 8,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 1.085,
+   "test_trades": 21
+  },
+  {
+   "train": "2000-2004",
+   "test": "2005",
+   "params": {
+    "lookback": 21,
+    "dip_pct": 8,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 0.918,
+   "test_trades": 25
+  },
+  {
+   "train": "2001-2005",
+   "test": "2006",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 1.39,
+   "test_trades": 5
+  },
+  {
+   "train": "2002-2006",
+   "test": "2007",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 2.863,
+   "test_trades": 15
+  },
+  {
+   "train": "2003-2007",
+   "test": "2008",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 6.829,
+   "test_trades": 20
+  },
+  {
+   "train": "2004-2008",
+   "test": "2009",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 5,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 1.306,
+   "test_trades": 44
+  },
+  {
+   "train": "2005-2009",
+   "test": "2010",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 5,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 1.647,
+   "test_trades": 16
+  },
+  {
+   "train": "2006-2010",
+   "test": "2011",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 5,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 1.485,
+   "test_trades": 18
+  },
+  {
+   "train": "2007-2011",
+   "test": "2012",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 5,
+    "tp": 12,
+    "stop": 6,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 1.336,
+   "test_trades": 15
+  },
+  {
+   "train": "2008-2012",
+   "test": "2013",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 10,
+    "tp": 20,
+    "stop": 12,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 1.696,
+   "test_trades": 12
+  },
+  {
+   "train": "2009-2013",
+   "test": "2014",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 24.115,
+   "test_trades": 25
+  },
+  {
+   "train": "2010-2014",
+   "test": "2015",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 20.889,
+   "test_trades": 11
+  },
+  {
+   "train": "2011-2015",
+   "test": "2016",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 9.551,
+   "test_trades": 3
+  },
+  {
+   "train": "2012-2016",
+   "test": "2017",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 14.217,
+   "test_trades": 9
+  },
+  {
+   "train": "2013-2017",
+   "test": "2018",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 10.833,
+   "test_trades": 10
+  },
+  {
+   "train": "2014-2018",
+   "test": "2019",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 4.038,
+   "test_trades": 2
+  },
+  {
+   "train": "2015-2019",
+   "test": "2020",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 11.776,
+   "test_trades": 18
+  },
+  {
+   "train": "2016-2020",
+   "test": "2021",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 5.518,
+   "test_trades": 14
+  },
+  {
+   "train": "2017-2021",
+   "test": "2022",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 6.202,
+   "test_trades": 13
+  },
+  {
+   "train": "2018-2022",
+   "test": "2023",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 2.205,
+   "test_trades": 6
+  },
+  {
+   "train": "2019-2023",
+   "test": "2024",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 3.577,
+   "test_trades": 12
+  },
+  {
+   "train": "2020-2024",
+   "test": "2025",
+   "params": {
+    "lookback": 63,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 3.653,
+   "test_trades": 8
+  },
+  {
+   "train": "2021-2025",
+   "test": "2026",
+   "params": {
+    "lookback": 42,
+    "dip_pct": 8,
+    "tp": 30,
+    "stop": 15,
+    "trail_arm": 12.0,
+    "trail_drop": 8.0,
+    "rsi_period": 14,
+    "rsi_oversold": 30.0,
+    "rsi_exit": 55.0
+   },
+   "train_pf": 6.533,
+   "test_trades": 13
+  }
+ ],
+ "oos_stepped_derisk": {
+  "trades": 320,
+  "win_pct": 63.12,
+  "expectancy_pct": 1.5363,
+  "pf": 1.495,
+  "clears_bar": true,
+  "final_equity": 16582.63,
+  "max_dd_pct": -18.21,
+  "halted_entries": 0,
+  "derisked_entries": 243,
+  "dd_halt_pct": null,
+  "dd_derisk_steps": [
+   [
+    5,
+    0.5
+   ],
+   [
+    10,
+    0.25
+   ]
+  ],
+  "alloc_weighted_expectancy_pct": 0.8281,
+  "alloc_weighted_pf": 1.686
+ },
+ "oos_legacy_5pct_dd_halt_diagnostic": {
+  "trades": 16,
+  "win_pct": 56.25,
+  "expectancy_pct": -1.9398,
+  "pf": 0.733,
+  "clears_bar": false,
+  "final_equity": 9480.71,
+  "max_dd_pct": -13.6,
+  "halted_entries": 400,
+  "derisked_entries": 0,
+  "dd_halt_pct": 5.0,
+  "dd_derisk_steps": null,
+  "alloc_weighted_expectancy_pct": -1.4594,
+  "alloc_weighted_pf": 0.738
+ },
+ "oos_no_halt_diagnostic": {
+  "trades": 320,
+  "win_pct": 63.12,
+  "expectancy_pct": 1.5363,
+  "pf": 1.495,
+  "clears_bar": true,
+  "final_equity": 28323.18,
+  "max_dd_pct": -33.74,
+  "halted_entries": 0,
+  "derisked_entries": 0,
+  "dd_halt_pct": null,
+  "dd_derisk_steps": null,
+  "alloc_weighted_expectancy_pct": 1.7185,
+  "alloc_weighted_pf": 1.703
+ },
+ "bar": {
+  "win_pct_min": 60.0,
+  "expectancy_gt": 0.0,
+  "pf_min": 1.2,
+  "min_oos": 50
+ },
+ "regime_breakdown_oos_no_halt_basis": {
+  "dotcom_bust_2000-02": {
+   "trades": 70,
+   "win_pct": 40.0,
+   "expectancy_pct": -4.1652,
+   "pf": 0.407,
+   "clears_bar": false
+  },
+  "2003-07": {
+   "trades": 80,
+   "win_pct": 73.75,
+   "expectancy_pct": 2.3297,
+   "pf": 2.642,
+   "clears_bar": true
+  },
+  "GFC_2008-09": {
+   "trades": 64,
+   "win_pct": 60.94,
+   "expectancy_pct": 2.0633,
+   "pf": 1.526,
+   "clears_bar": true
+  },
+  "2010-19": {
+   "trades": 121,
+   "win_pct": 70.25,
+   "expectancy_pct": 2.2171,
+   "pf": 2.268,
+   "clears_bar": true
+  },
+  "covid_2020-21": {
+   "trades": 32,
+   "win_pct": 81.25,
+   "expectancy_pct": 8.1635,
+   "pf": 15.049,
+   "clears_bar": false
+  },
+  "bear_2022": {
+   "trades": 13,
+   "win_pct": 30.77,
+   "expectancy_pct": -7.2154,
+   "pf": 0.219,
+   "clears_bar": false
+  },
+  "2023-now": {
+   "trades": 39,
+   "win_pct": 69.23,
+   "expectancy_pct": 5.3606,
+   "pf": 3.643,
+   "clears_bar": false
+  }
+ },
+ "trained_config_modal": {
+  "dip_pct": 8,
+  "lookback": 63,
+  "rsi_exit": 55.0,
+  "rsi_oversold": 30.0,
+  "rsi_period": 14,
+  "stop": 15,
+  "tp": 30,
+  "trail_arm": 12.0,
+  "trail_drop": 8.0
+ },
+ "training_note": "params learned per train window, judged OOS; modal = most-selected trained config"
+}

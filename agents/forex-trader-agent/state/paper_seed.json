@@ -1,0 +1,58 @@
+[
+ {
+  "symbol": "AUD_JPY",
+  "last_date": "2026-12-30",
+  "last_close": 105.462,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "AUD_NZD",
+  "last_date": "2026-12-30",
+  "last_close": 1.21638,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "EUR_AUD",
+  "last_date": "2026-12-30",
+  "last_close": 1.62902,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "EUR_CHF",
+  "last_date": "2026-12-30",
+  "last_close": 0.92192,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "EUR_GBP",
+  "last_date": "2026-12-30",
+  "last_close": 0.83218,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "EUR_JPY",
+  "last_date": "2026-12-30",
+  "last_close": 171.804,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "GBP_CHF",
+  "last_date": "2026-12-30",
+  "last_close": 1.1078,
+  "signal_on": false,
+  "action": "flat"
+ },
+ {
+  "symbol": "GBP_JPY",
+  "last_date": "2026-12-30",
+  "last_close": 206.444,
+  "signal_on": true,
+  "action": "hold_paper"
+ }
+]

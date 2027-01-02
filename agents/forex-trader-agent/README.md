@@ -1,0 +1,9 @@
+# Forex Trader Trader Agent
+Paper-only forex trader trader: real-data backtest (walk-forward OOS, costs in) + paper seed.
+Extends: forex-agent (existing fleet agent: pip/sizing/margin/swap math, supplied-data only) — this adds the real-data trader layer; no duplicate
+Data: OANDA practice daily candles cached in ~/workspace/historical-data/fx/ (2002-05 floor, 15 pairs; crosses subset = coordinate-best config from 2027-01-02 grid, downgraded sub-bar by 19y walk-forward — re-judged here)
+Universe: EUR_GBP, EUR_JPY, GBP_JPY, EUR_CHF, AUD_JPY, EUR_AUD, GBP_CHF, AUD_NZD. Cost 3bps/side. Stepped de-risk x0.5@-5%DD/x0.25@-10%DD, exits run, entries never stranded.
+Bar win>=60% + expectancy>0 + PF>=1.2 + >=50 OOS. 2027-01-02 verdict (stepped de-risk): **SUB-BAR (win 59.14% < 60) — paper-track only, not a live signal**
+OOS stepped de-risk: `{'trades': 394, 'win_pct': 59.14, 'expectancy_pct': 0.2413, 'pf': 1.282, 'clears_bar': False, 'final_equity': 10304.96, 'max_dd_pct': -10.69, 'halted_entries': 0, 'derisked_entries': 172, 'dd_halt_pct': None, 'dd_derisk_steps': [[5, 0.5], [10, 0.25]], 'alloc_weighted_expectancy_pct': 0.0452, 'alloc_weighted_pf': 1.065}`  Legacy strict-halt diagnostic: `{'trades': 25, 'win_pct': 48.0, 'expectancy_pct': -1.1735, 'pf': 0.591, 'clears_bar': False, 'final_equity': 9407.1, 'max_dd_pct': -10.08, 'halted_entries': 392, 'derisked_entries': 0, 'dd_halt_pct': 5.0, 'dd_derisk_steps': None, 'alloc_weighted_expectancy_pct': -1.1663, 'alloc_weighted_pf': 0.592}`
+Run: `python3 -m pytest tests/ -q` · engine `trader_engine.py` (stdlib, no network/orders/keys).
+Forward paper already running separately (OANDA practice sleeve winner_crosses, cron Mon-Fri 17:30 CT, verdict at 50 closes). This agent must not place practice orders itself; it reads candles and journals paper signals. Live FX refused in code (no order surface).

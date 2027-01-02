@@ -106,3 +106,12 @@ LangChain tools: `_floats`, `paper_positions`, `price_option`, `solve_implied_vo
 - Fleet index: `../AGENTS_INDEX.md` · Org chart: `../ORG_CHART.md` · Live feed: `../../sandbox/fleet-live.json`
 
 _Updated 2026-12-25 from this agent's code, README, SYSTEM_PROMPT.md, sandbox report, and live-connectors audit. Data-source status as of fleet feed 2026-12-25T12:03:10Z._
+
+## Trader layer (added 2027-01-02, Erik approved push + stepped de-risk)
+
+Real chain-snapshot scan + forward paper journal (`options_engine.py`,
+`forward_paper.py`, `config.json`, `state/`, detail in `TRADER_LAYER.md`).
+Defined-risk vertical credit spreads only, paper only. Stepped de-risk
+[[5,0.5],[10,0.25]] scales the max-loss cap; dd_halt_pct=null. No
+historical chain backtest claimed; underlying walk-forward OOS clears bar
+on underlying only; verdict at 50 forward closes.

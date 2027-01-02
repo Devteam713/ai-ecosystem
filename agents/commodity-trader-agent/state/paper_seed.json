@@ -1,0 +1,37 @@
+[
+ {
+  "symbol": "DBC",
+  "last_date": "2026-12-31",
+  "last_close": 28.190000534057617,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "GLD",
+  "last_date": "2026-12-31",
+  "last_close": 326.880005,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "SLV",
+  "last_date": "2026-12-31",
+  "last_close": 38.029998779296875,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "UNG",
+  "last_date": "2026-12-31",
+  "last_close": 8.760000228881836,
+  "signal_on": true,
+  "action": "hold_paper"
+ },
+ {
+  "symbol": "USO",
+  "last_date": "2026-12-31",
+  "last_close": 136.25,
+  "signal_on": true,
+  "action": "hold_paper"
+ }
+]

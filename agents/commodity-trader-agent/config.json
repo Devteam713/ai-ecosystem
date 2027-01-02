@@ -1,0 +1,58 @@
+{
+ "agent": "commodity-trader-agent",
+ "department": "Trading Desk",
+ "team": "Trading Research Team",
+ "paper_only": true,
+ "bar": {
+  "win_pct_min": 60.0,
+  "expectancy_gt": 0.0,
+  "pf_min": 1.2,
+  "min_oos": 50
+ },
+ "dd_halt_pct": null,
+ "cost_bps_per_side": 15,
+ "universe": [
+  "GLD",
+  "SLV",
+  "USO",
+  "UNG",
+  "DBC"
+ ],
+ "params": {
+  "lookback": 42,
+  "dip_pct": 8,
+  "tp": 30,
+  "stop": 15,
+  "trail_arm": 12,
+  "trail_drop": 8,
+  "rsi_period": 14,
+  "rsi_oversold": 30,
+  "rsi_exit": 55
+ },
+ "data_source": "Yahoo adjusted daily: GLD cached (2004-), SLV/USO/UNG/DBC fetched 2027-01-02 into stage data cache with manifest. Commodity ETFs as spot proxy; futures roll/contango labeled, no futures trading.",
+ "extends": "NEW \u2014 no commodity agent in fleet (checked AGENTS_INDEX + workspace). Genuine gap.",
+ "trained_config_modal": {
+  "dip_pct": 5,
+  "lookback": 42,
+  "rsi_exit": 55.0,
+  "rsi_oversold": 30.0,
+  "rsi_period": 14,
+  "stop": 6,
+  "tp": 12,
+  "trail_arm": 12.0,
+  "trail_drop": 8.0
+ },
+ "training_folds": 18,
+ "trained_on": "maximum real historical data, walk-forward 5y train/1y test rolling, costs in, 2027-01-02",
+ "dd_derisk_steps": [
+  [
+   5,
+   0.5
+  ],
+  [
+   10,
+   0.25
+  ]
+ ],
+ "dd_note": "Erik approved 2027-01-02 stepped de-risk (same form as ensemble sleeves): size x0.5 at >=5% DD, x0.25 at >=10%, no hard halt strand. Paper only."
+}

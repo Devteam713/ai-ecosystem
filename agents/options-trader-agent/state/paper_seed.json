@@ -1,0 +1,8 @@
+{
+ "snapshot_as_of": "2027-01-02",
+ "spot": 723.41,
+ "expiry": "2027-02-19",
+ "dte": 48,
+ "candidates": [],
+ "note": "paper candidates only; no historical backtest claimed; verdict at 50 forward closes"
+}
