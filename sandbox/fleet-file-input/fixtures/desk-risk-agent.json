@@ -1,0 +1,18 @@
+{
+  "_synthetic": true,
+  "bankroll": 10000,
+  "symbol": "SYNTH",
+  "sector": "memes",
+  "proposed_notional": 400,
+  "stop_loss_pct": 20,
+  "daily_pnl_pct": -0.5,
+  "correlation_to_portfolio": 0.2,
+  "existing_positions": [
+    {
+      "symbol": "OTHER",
+      "sector": "memes",
+      "notional": 300
+    }
+  ],
+  "note": "SYNTHETIC sample proposal, invented symbol/numbers."
+}

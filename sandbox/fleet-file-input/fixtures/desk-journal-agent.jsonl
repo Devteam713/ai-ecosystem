@@ -1,0 +1,2 @@
+{"seq": 1, "type": "verdict", "symbol": "SYNTH", "agent": "desk-risk-agent", "verdict": "VETO", "pnl_usd": null}
+{"seq": 2, "type": "trade_close", "symbol": "SYNTH", "agent": "desk-journal-agent", "verdict": "CLOSED", "pnl_usd": 42.5}

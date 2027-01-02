@@ -1,0 +1,23 @@
+{
+  "label": "SYNTHETIC SAMPLE DATA",
+  "releases": [
+    {
+      "id": "REL-1",
+      "version": "1.2.0",
+      "train": "train-1",
+      "planned_date": "2026-12-21",
+      "owner": "synthetic-owner",
+      "status": "released"
+    },
+    {
+      "id": "REL-2",
+      "version": "1.3.0",
+      "train": "train-2",
+      "planned_date": "2027-01-04",
+      "owner": "synthetic-owner",
+      "status": "planned"
+    }
+  ],
+  "rollback_gates": [],
+  "readiness_runs": []
+}

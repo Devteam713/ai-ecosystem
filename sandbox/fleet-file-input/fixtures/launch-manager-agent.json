@@ -1,0 +1,174 @@
+{
+  "label": "SYNTHETIC SAMPLE DATA - generated example, not Erik's or any real product's records",
+  "launch": {
+    "name": "Sample Product v1 launch (synthetic)",
+    "launch_date": "2027-01-15"
+  },
+  "checklist": [
+    {
+      "id": "CHK-1",
+      "title": "Production deploy rehearsed",
+      "category": "engineering",
+      "status": "done",
+      "owner": "sample-eng",
+      "required": true,
+      "due": "2026-12-20"
+    },
+    {
+      "id": "CHK-2",
+      "title": "Rollback plan tested",
+      "category": "engineering",
+      "status": "done",
+      "owner": "sample-eng",
+      "required": true,
+      "due": "2026-12-20"
+    },
+    {
+      "id": "CHK-3",
+      "title": "Support macros + on-call rota",
+      "category": "support",
+      "status": "in_progress",
+      "owner": "sample-support",
+      "required": true,
+      "due": "2027-01-05"
+    },
+    {
+      "id": "CHK-4",
+      "title": "Pricing page + checkout verified",
+      "category": "revenue",
+      "status": "done",
+      "owner": "sample-pm",
+      "required": true,
+      "due": "2026-12-22"
+    },
+    {
+      "id": "CHK-5",
+      "title": "Legal review of launch claims",
+      "category": "legal",
+      "status": "waived",
+      "owner": "sample-legal",
+      "required": true,
+      "due": "2026-12-18"
+    },
+    {
+      "id": "CHK-6",
+      "title": "Status page + alerting live",
+      "category": "engineering",
+      "status": "done",
+      "owner": "sample-eng",
+      "required": true,
+      "due": "2026-12-21"
+    },
+    {
+      "id": "CHK-7",
+      "title": "Launch blog post drafted",
+      "category": "marketing",
+      "status": "pending",
+      "owner": "sample-mktg",
+      "required": false,
+      "due": "2027-01-10"
+    },
+    {
+      "id": "CHK-8",
+      "title": "Social posts scheduled by human",
+      "category": "marketing",
+      "status": "done",
+      "owner": "sample-mktg",
+      "required": false,
+      "due": "2026-12-23"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "MS-1",
+      "title": "Feature freeze",
+      "date": "2026-12-15",
+      "status": "done",
+      "owner": "sample-pm"
+    },
+    {
+      "id": "MS-2",
+      "title": "Beta exit review",
+      "date": "2026-12-22",
+      "status": "done",
+      "owner": "sample-pm"
+    },
+    {
+      "id": "MS-3",
+      "title": "Go/no-go gate",
+      "date": "2027-01-08",
+      "status": "pending",
+      "owner": "sample-approver"
+    },
+    {
+      "id": "MS-4",
+      "title": "Public launch",
+      "date": "2027-01-15",
+      "status": "pending",
+      "owner": "sample-pm"
+    }
+  ],
+  "risks": [
+    {
+      "id": "RISK-1",
+      "title": "Payment webhook drops events",
+      "kind": "blocker",
+      "severity": "critical",
+      "status": "resolved",
+      "owner": "sample-eng",
+      "mitigation": "Idempotent retry shipped (synthetic)"
+    },
+    {
+      "id": "RISK-2",
+      "title": "Support rota unstaffed launch weekend",
+      "kind": "blocker",
+      "severity": "high",
+      "status": "open",
+      "owner": "sample-support",
+      "mitigation": "Recruit backup (synthetic)"
+    },
+    {
+      "id": "RISK-3",
+      "title": "Press embargo leaks early",
+      "kind": "risk",
+      "severity": "medium",
+      "status": "mitigating",
+      "owner": "sample-mktg",
+      "mitigation": "Embargo reminders (synthetic)"
+    }
+  ],
+  "comms": [
+    {
+      "id": "COM-1",
+      "title": "Launch announcement email",
+      "channel": "email",
+      "audience": "waitlist",
+      "body": "Synthetic draft body",
+      "status": "approved",
+      "approved_by": "sample-approver",
+      "dispatched_by_agent": false
+    },
+    {
+      "id": "COM-2",
+      "title": "Pricing change notice",
+      "channel": "email",
+      "audience": "existing users",
+      "body": "Synthetic draft body",
+      "status": "pending_approval",
+      "approved_by": null,
+      "dispatched_by_agent": false
+    },
+    {
+      "id": "COM-3",
+      "title": "Social launch thread",
+      "channel": "social",
+      "audience": "followers",
+      "body": "Synthetic draft body",
+      "status": "draft",
+      "approved_by": null,
+      "dispatched_by_agent": false
+    }
+  ],
+  "checklist_runs": [],
+  "gate_decisions": []
+}

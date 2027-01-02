@@ -1,0 +1,8 @@
+{
+  "_synthetic": true,
+  "label": "SYNTHETIC demo signature over sha256('hello') for the secp256k1 generator point as public key -- a textbook test vector, not a real wallet or identity",
+  "public_key": "0279be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798",
+  "msg_hash": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+  "r": "c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+  "s": "f97b66a750cf103dab96bdccadbd2fba991e44c72def8fa0ef414dd460193c25"
+}

@@ -1,0 +1,123 @@
+{
+  "label": "SYNTHETIC SAMPLE DATA - generated example, not Erik's or any real product's records",
+  "current_version": "v2.0",
+  "docs": [
+    {
+      "id": "DOC-1",
+      "title": "Getting started (synthetic)",
+      "path": "docs/getting-started.md",
+      "version": "v2.0",
+      "updated": "2026-12-20",
+      "owner": "sample-docs",
+      "category": "guide",
+      "topics": [
+        "getting-started",
+        "install"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "DOC-2",
+      "title": "API reference (synthetic)",
+      "path": "docs/api.md",
+      "version": "v1.5",
+      "updated": "2026-08-01",
+      "owner": "sample-docs",
+      "category": "reference",
+      "topics": [
+        "api"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "DOC-3",
+      "title": "Billing guide (synthetic)",
+      "path": "docs/billing.md",
+      "version": "v2.0",
+      "updated": null,
+      "owner": "sample-docs",
+      "category": "guide",
+      "topics": [
+        "billing"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "DOC-4",
+      "title": "Troubleshooting (synthetic draft)",
+      "path": "docs/troubleshooting.md",
+      "version": "v2.0",
+      "updated": "2026-11-01",
+      "owner": "sample-docs",
+      "category": "guide",
+      "topics": [
+        "troubleshooting"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "DOC-5",
+      "title": "API changelog page (synthetic)",
+      "path": "docs/api-changelog.md",
+      "version": "v2.0",
+      "updated": "2026-12-01",
+      "owner": "sample-docs",
+      "category": "reference",
+      "topics": [
+        "api"
+      ],
+      "status": "published"
+    }
+  ],
+  "changelog_entries": [
+    {
+      "id": "ENT-1",
+      "version": "v2.0",
+      "type": "added",
+      "text": "Bulk invite flow (synthetic)",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "ENT-2",
+      "version": "v2.0",
+      "type": "added",
+      "text": "Usage-based add-on (synthetic)",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "ENT-3",
+      "version": "v2.0",
+      "type": "changed",
+      "text": "Dashboard navigation reorganized (synthetic)",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "ENT-4",
+      "version": "v2.0",
+      "type": "fixed",
+      "text": "Export no longer drops the last row (synthetic)",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "ENT-5",
+      "version": "v2.0",
+      "type": "fixed",
+      "text": "Password reset redirect loop (synthetic)",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "ENT-6",
+      "version": "v2.0",
+      "type": "security",
+      "text": "Session tokens rotated on password change (synthetic)",
+      "date": "2026-12-20"
+    }
+  ],
+  "required_topics": [
+    "getting-started",
+    "api",
+    "billing",
+    "troubleshooting",
+    "security"
+  ]
+}

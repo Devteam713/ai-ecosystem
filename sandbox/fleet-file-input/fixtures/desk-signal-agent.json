@@ -1,0 +1,12 @@
+{
+  "_synthetic": true,
+  "symbol": "SYNTH",
+  "price": 1.2,
+  "momentum_pct": 24,
+  "volume_ratio": 2.6,
+  "liquidity_usd": 250000,
+  "liquidity_trend_pct": 12,
+  "spread_pct": 0.8,
+  "signal_age_minutes": 5,
+  "note": "SYNTHETIC sample candidate, invented numbers."
+}
